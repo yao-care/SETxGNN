@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-29T14:56:25.805257+00:00",
+  "fetched_at": "2026-11-29T22:00:48.718816+00:00",
   "source": "Google News Health RSS",
-  "count": 43,
+  "count": 41,
   "articles": [
     {
       "id": "2f0d797ea465",
@@ -44,10 +44,10 @@
       }
     },
     {
-      "id": "d1df9cd5cf8a",
-      "title": "Nya läkemedel för viktminskning på väg - Forskning.se",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpU2NtTVBnR1gyekhwVGdzYldsMzhaS3l6d2FiR3JQVVlDZExMaUhLUzNmeW8xbE1uRkFJVVNxZlM2RG56Z3ZlOFgyc0FScUhSYllOd2RoaEdvNnRsUnA0dE8ySDZpZHRhRy1fN2ZZSnVyUQ?oc=5",
-      "published": "2026-11-23T14:42:12+00:00",
+      "id": "0f9aafea0a18",
+      "title": "Pappor med högre föräldraersättning har bättre psykisk hälsa - Forskning.se",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTFGOGk5MEdYN29yRHQtTVpDS1JXUXhFN1NwY2JkWUJNaFZmM2RIWFAxeXRPWTE3NGRnN0EtQjJrNlVmZkFpNnhwd0ZFWlhpdndNVFdsMlFaYXFBbzdVdTVSZDd6bWhCTDU0ZmdZRURDOVpkLS10eTc5QWJQaW91cVdzcGVGTW9HcHRVc1Brd0pyaGhaV2VaeQ?oc=5",
+      "published": "2026-11-20T13:09:22+00:00",
       "source": {
         "name": "Forskning.se",
         "url": "https://forskning.se"
@@ -94,23 +94,13 @@
       }
     },
     {
-      "id": "0f9aafea0a18",
-      "title": "Pappor med högre föräldraersättning har bättre psykisk hälsa - Forskning.se",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTFGOGk5MEdYN29yRHQtTVpDS1JXUXhFN1NwY2JkWUJNaFZmM2RIWFAxeXRPWTE3NGRnN0EtQjJrNlVmZkFpNnhwd0ZFWlhpdndNVFdsMlFaYXFBbzdVdTVSZDd6bWhCTDU0ZmdZRURDOVpkLS10eTc5QWJQaW91cVdzcGVGTW9HcHRVc1Brd0pyaGhaV2VaeQ?oc=5",
-      "published": "2026-11-20T13:09:22+00:00",
+      "id": "d1df9cd5cf8a",
+      "title": "Nya läkemedel för viktminskning på väg - Forskning.se",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpU2NtTVBnR1gyekhwVGdzYldsMzhaS3l6d2FiR3JQVVlDZExMaUhLUzNmeW8xbE1uRkFJVVNxZlM2RG56Z3ZlOFgyc0FScUhSYllOd2RoaEdvNnRsUnA0dE8ySDZpZHRhRy1fN2ZZSnVyUQ?oc=5",
+      "published": "2026-11-23T14:42:12+00:00",
       "source": {
         "name": "Forskning.se",
         "url": "https://forskning.se"
-      }
-    },
-    {
-      "id": "e72d391433d5",
-      "title": "Främja det finansiella samarbetet mellan Storbritannien och Vietnam inom hälso- och sjukvårdssektorn. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUVMTlhXR3NFREEwdlFpU1V2Tk54SjY4LWxNUWprZmkzdndRQm1PUFVqYXJ1dG9ISVpZclpxMV9WajZ5bVRCWGpydFpfVTlmbFA5Y0Y3RzEtaUtUODFrenNITnBTeDZPNmRVMDdPbmhsRFVoam1zMkxMNWgtTkp4SkNaSDhaeG9h?oc=5",
-      "published": "2026-11-25T14:21:58+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -131,6 +121,16 @@
       "source": {
         "name": "Svensk Farmaci",
         "url": "https://www.svenskfarmaci.se"
+      }
+    },
+    {
+      "id": "e72d391433d5",
+      "title": "Främja det finansiella samarbetet mellan Storbritannien och Vietnam inom hälso- och sjukvårdssektorn. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUVMTlhXR3NFREEwdlFpU1V2Tk54SjY4LWxNUWprZmkzdndRQm1PUFVqYXJ1dG9ISVpZclpxMV9WajZ5bVRCWGpydFpfVTlmbFA5Y0Y3RzEtaUtUODFrenNITnBTeDZPNmRVMDdPbmhsRFVoam1zMkxMNWgtTkp4SkNaSDhaeG9h?oc=5",
+      "published": "2026-11-25T14:21:58+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -167,7 +167,7 @@
       "id": "4b8a4b682325",
       "title": "Ny forskning: Fetmaläkemedel lindrar artros-smärta - Aftonbladet",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMF9PcUhTbHhQbzNUU2U2RmVPVEVJOEFTbjhmNWtjcFV6U21NdnRZYWRuXzJoa3A1RG9KVm9xaXBtSUNGQnhObnZQXzlaTUpPZTlwUFRGUzhXOWVKQjZJbnJpLWlvdy11REV1RzNWcUVubDZCeU5BdVd6S1pwak14dEFNQldWTzU0cUVZN29nVmlLRjQxT3RHX244aW9jMnV2V3NoYkprOGlKZmRGQzRZ?oc=5",
-      "published": "2026-11-15T08:00:00+00:00",
+      "published": "2026-11-16T05:31:21+00:00",
       "source": {
         "name": "Aftonbladet",
         "url": "https://www.aftonbladet.se"
@@ -204,16 +204,6 @@
       }
     },
     {
-      "id": "0ba89490f52a",
-      "title": "Novo nära att lansera Wegovy som tablett i Sverige - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDd5RTFNSmZ5Ylp1bzkyOHJLN0o1Ri1GcU0wWS1SSmluWjVUVnpHaURtS2NQYU11bm5jMUlubWNPVE4tNWd2a3JsSWNNc1duU295dlRGSV9WWjA0YWlXbHpuV3ZsVkgtbXlvdjhlLWFyUlJIMmswMEwteHlMaXZEWXp2TTRaTXZjMFlWWHlGTmJJYnpNdFNDaVFEWHBkUzlJZkpCa0dn?oc=5",
-      "published": "2026-11-23T00:18:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
       "id": "ee66ba6fdcbe",
       "title": "Frukost hos UUniCORN: Att minska föroreningarna från läkemedel utan att kompromissa med människors och djurs hälsa – Uppsala universitet - Uppsala universitet",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPWGpkcTlyWHdwaURwaWttbXR6SEdFQ1pXUkpOMHI5RGhjZm5td2JhN2cyaXNqaGNtSWdBeHNYdFRmSHBHbTc3OXZqdC12U1NLVGpDOTFUXy12MzZWOWJfUVRTS2lsX29KVExKWE9HRlptMTl1OVFHOFI5RG9oU3hfQXo2U2pjM2d6UFl3Qk9TVHhhOXlaTEU2V1NMQXhRT3cwakhnYTFXLUlwV2hzdEtNZHJ5c3hncEwyM3g0VFNnbTRCRkJyWl9tVGhTaFNGZ3dIRWsyemhBcWcxbVBkR3U0NTRXM2gtZnlfVkxQMFk5NkM1MkJnOU1MTEdkX0NudWM1SzNrekd6Q3pmbDFVNjBkU0hjY3BPY2s?oc=5",
@@ -221,6 +211,16 @@
       "source": {
         "name": "Uppsala universitet",
         "url": "https://www.uu.se"
+      }
+    },
+    {
+      "id": "0ba89490f52a",
+      "title": "Novo nära att lansera Wegovy som tablett i Sverige - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDd5RTFNSmZ5Ylp1bzkyOHJLN0o1Ri1GcU0wWS1SSmluWjVUVnpHaURtS2NQYU11bm5jMUlubWNPVE4tNWd2a3JsSWNNc1duU295dlRGSV9WWjA0YWlXbHpuV3ZsVkgtbXlvdjhlLWFyUlJIMmswMEwteHlMaXZEWXp2TTRaTXZjMFlWWHlGTmJJYnpNdFNDaVFEWHBkUzlJZkpCa0dn?oc=5",
+      "published": "2026-11-23T00:18:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -278,16 +278,6 @@
       "title": "”Vi behöver tänka mer på vård som trängs undan” - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVZGZHkxNzBYMUhTMzRDVmJ1VHhfLTZSa1p4RXVCN1dGNXBBZ1oyaFFGQWt1VVlMTWtybjF5VlNNMjhQNWNHa3NnQXFiWGZhMlRWX1FybHU1Q2dKSTE2R2tCc3d1X21iZzBMWlE0TFdMbGZCYVRkSUdQam1KQlF6MGl1SmpDc09mMW11WExwUHZfTnMyMHY0ZWdyY0RGRjQ?oc=5",
       "published": "2025-02-18T08:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "af524865792f",
-      "title": "”Stärk kampen mot falska läkemedel” - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMndpMWhNeGlCR3ZteFBFZEZjeV9jWHVZS1kweFZmOFBxbVNnNlF1T2k4WWJQMXR3Q3lIbWJrUHZpTXZGeHUzQjQtUUlkNWpzQjNoN2VTMmJtV3pIMXpsSFA5LXlmdEREXzI4dE1QcmZ4RUFUZnZHSHVNUXNPV2JmOW51NUQ?oc=5",
-      "published": "2024-09-15T07:00:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -421,16 +411,6 @@
       "source": {
         "name": "Dagens.se",
         "url": "https://www.dagens.se"
-      }
-    },
-    {
-      "id": "c58b2327f3c3",
-      "title": "”Utan medicinen skulle jag inte vara vid liv idag” - FrihetsNytt",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0VW5fN0pSaTBURUhYWXJQVzliMW55ZmdidmVNSmJQUUJhZ0N3cFlvcE5fb1gxWUhMOEl1aldtc1NGRUgtdF9pVEx4VXlKLVIyY2NWbW5INzcwSF9yR3hZVjk2TzZJcGthdlRyTF9KYm0wM0NSeGtiT0NTQko?oc=5",
-      "published": "2026-11-29T13:17:03+00:00",
-      "source": {
-        "name": "FrihetsNytt",
-        "url": "https://frihetsnytt.se"
       }
     }
   ]
