@@ -86,7 +86,13 @@ Den tillgängliga litteraturen stöder den inte direkt. De flesta artiklarna han
 
 ## Marknadsinformation Sverige
 
-Läkemedlet är marknadsfört och 20 godkännanden är giltiga. Indikationstext finns inte angiven i godkännandedata. De fem första godkännandena:
+Läkemedlet är marknadsfört. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Indikationstext finns inte angiven i godkännandedata. De fem första godkännandena:
+
+<!-- review:begin se-lic-20261201p-baclofen-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört och 20 godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-baclofen-1 -->
 
 <!-- licenses:begin -->
 
@@ -150,6 +156,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „Läkemedlet är marknadsfört och 20 godkännanden är giltiga.“ → „Läkemedlet är marknadsfört. Aktuella antal och status för godkännandena finns i snabbövers…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

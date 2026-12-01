@@ -95,7 +95,13 @@ Tabellen visar ett urval av 10 publikationer. Inga av dem är behandlingsstudier
 
 ### Marknadsinformation Sverige
 
-Läkemedlet har 20 giltiga godkännanden. Listan nedan visar de fem första. Indikationstext finns inte registrerad i de lokala uppgifterna.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Listan nedan visar de fem första. Indikationstext finns inte registrerad i de lokala uppgifterna.
+
+<!-- review:begin se-lic-20261201p-progesterone-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet har 20 giltiga godkännanden.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-progesterone-1 -->
 
 <!-- licenses:begin -->
 
@@ -137,6 +143,18 @@ Se produktresumén för varningar och kontraindikationer. Någon sådan informat
 - Kontrollerade kliniska studier som direkt testar progesteron vid sjukdomen.
 - En bedömning av bröstsäkerhet, eftersom progesteron kan ha proliferativa effekter i bröstvävnad.
 - Uppgifter om verkningsmekanism, varningar och kontraindikationer från produktresumén.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „Läkemedlet har 20 giltiga godkännanden.“ → „Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Mar…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

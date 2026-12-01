@@ -70,7 +70,13 @@ Dessutom är förhöjt plasmazink ett laboratoriefynd snarare än en väldefinie
 
 ### Marknadsinformation Sverige
 
-Läkemedlet är marknadsfört och har 20 giltiga godkännanden. Ingen indikationstext finns registrerad. De fem första godkännandena visas nedan.
+Läkemedlet är marknadsfört. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Ingen indikationstext finns registrerad. De fem första godkännandena visas nedan.
+
+<!-- review:begin se-lic-20261201p-ethinylestradiol-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört och har 20 giltiga godkännanden.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-ethinylestradiol-1 -->
 
 <!-- licenses:begin -->
 
@@ -131,6 +137,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga svenska godkännanden är avregistrerade, vilket minskar den praktiska relevansen” | Rättad | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „Läkemedlet är marknadsfört och har 20 giltiga godkännanden.“ → „Läkemedlet är marknadsfört. Aktuella antal och status för godkännandena finns i snabbövers…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

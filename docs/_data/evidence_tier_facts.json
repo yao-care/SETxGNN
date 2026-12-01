@@ -9,7 +9,7 @@
   "with_current": 27,
   "none_current": 0,
   "without_data": 6,
-  "with_reviews": 25,
+  "with_reviews": 26,
   "rows": [
    {
     "t": "Bendamustine",
@@ -194,8 +194,8 @@
     "i": "Akne",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Levonorgestrel är marknadsfört i Sverige och 20 godkännanden är giltiga.“ → „Levonorgestrel är marknadsfört…",
     "x": 0
    },
    {
@@ -328,7 +328,7 @@
   "with_current": 54,
   "none_current": 0,
   "without_data": 15,
-  "with_reviews": 45,
+  "with_reviews": 48,
   "rows": [
    {
     "t": "Acitretin",
@@ -348,8 +348,8 @@
     "i": "Insomni",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Minst 20 godkännanden finns registrerade och alla är giltiga.“ → „Aktuella antal och status för…",
     "x": 0
    },
    {
@@ -546,8 +546,8 @@
     "i": "ADHD",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„Den möjliga RCT:n från 2026 är ännu inte verifierad, och läkemedlet är marknadsfört med 20…“ → „Den möjliga…",
     "x": 0
    },
    {
@@ -854,8 +854,8 @@
     "i": "Fibrocystisk bröstsjukdom",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Läkemedlet har 20 giltiga godkännanden.“ → „Aktuella antal och status för godkännandena finns i…",
     "x": 0
    },
    {
@@ -943,7 +943,7 @@
   "with_current": 366,
   "none_current": 2,
   "without_data": 76,
-  "with_reviews": 278,
+  "with_reviews": 281,
   "rows": [
    {
     "t": "Ambrisentan",
@@ -963,8 +963,8 @@
     "i": "Familjär horisontell blickpares med progressiv skolios",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Minst 20 godkännanden för enkomponentsprodukter är giltiga, och listan kan vara ofullständ…“ →…",
     "x": 0
    },
    {
@@ -974,7 +974,7 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
@@ -1007,8 +1007,8 @@
     "i": "Campailla–Martinelli-typ",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Samtliga 20 listade godkännanden är giltiga.“ → „Aktuella antal och status för godkännandena finns i…",
     "x": 0
    },
    {
@@ -1106,8 +1106,8 @@
     "i": "Förhöjt plasmazink",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Borttaget: ”Samtliga svenska godkännanden är avregistrerade, vilket minskar den praktiska relevansen”",
+    "r": 2,
+    "rs": "„Läkemedlet är marknadsfört och har 20 giltiga godkännanden.“ → „Läkemedlet är marknadsfört. Aktuella antal…",
     "x": 0
    },
    {
@@ -1326,8 +1326,8 @@
     "i": "Duodenal obstruktion",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Samtliga 20 listade godkännanden för enkomponentsprodukter är giltiga.“ → „De listade godkännandena avser…",
     "x": 0
    },
    {
@@ -1612,8 +1612,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 19,
-    "r": 3,
-    "rs": "Rättat: förslagets premiss om indragna godkännanden",
+    "r": 4,
+    "rs": "„- Utreda om någon produkt kan marknadsföras.“ → „- Utreda vilka produkter som marknadsförs; aktuella antal…",
     "x": 0
    },
    {
@@ -1810,8 +1810,8 @@
     "i": "familial visceral myopathy",
     "lt": 0,
     "lv": 18,
-    "r": 1,
-    "rs": "Borttaget: ”Samtliga godkännanden är avregistrerade”",
+    "r": 2,
+    "rs": "„- Beredningsform och administrationsväg utreds, eftersom befintliga produkter är infusions…“ → „-…",
     "x": 0
    },
    {

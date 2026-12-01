@@ -138,7 +138,13 @@ Se produktresumén för säkerhetsinformation.
 - Produktresumé med varningar och kontraindikationer hämtas från Läkemedelsverket och granskas, eftersom säkerhetsgranskning annars inte kan genomföras.
 - Systematisk litteratursökning görs specifikt för serin och familjär visceral myopati (inte bara sökordet "serin").
 - Prekliniska studier (cell- eller djurmodeller av visceral myopati) genomförs för att pröva hypotesen.
-- Beredningsform och administrationsväg utreds, eftersom befintliga produkter är infusionsvätskor för parenteral nutrition och inte avregistrerade preparat med en etablerad användning för denna sjukdom.
+- Beredningsform och administrationsväg utreds, eftersom befintliga produkter främst är infusionsvätskor för parenteral nutrition och inte preparat med en etablerad användning för denna sjukdom.
+
+<!-- review:begin se-lic-20261201p-serine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Beredningsform och administrationsväg utreds, eftersom befintliga produkter är infusionsvätskor för parenteral nutrition och inte avregistrerade preparat med en etablerad användning för denna sjukdom.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-serine-1 -->
 
 <!-- review:begin log -->
 
@@ -149,6 +155,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga godkännanden är avregistrerade” | Rättad | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „- Beredningsform och administrationsväg utreds, eftersom befintliga produkter är infusions…“ → „- Beredningsform och administrationsväg utreds, eftersom befintliga produkter främst är in…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

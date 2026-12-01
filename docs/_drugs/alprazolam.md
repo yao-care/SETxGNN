@@ -104,7 +104,13 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Minst 20 godkännanden finns registrerade och alla är giltiga. Listan ovan visar endast ett urval och kan vara ofullständig.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Listan ovan visar endast ett urval och kan vara ofullständig.
+
+<!-- review:begin se-lic-20261201p-alprazolam-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Minst 20 godkännanden finns registrerade och alla är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-alprazolam-1 -->
 
 ---
 
@@ -130,6 +136,18 @@ Se i övrigt produktresumén för varningar och kontraindikationer. Litteraturen
 - Randomiserade kontrollerade studier av alprazolam vid primär insomni.
 - Kompletterande mekanismdata och en genomgång av produktresumén för varningar och kontraindikationer.
 - Utvärdering av risker för beroende, tolerans, fall och kognitiv påverkan, särskilt hos äldre patienter.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „Minst 20 godkännanden finns registrerade och alla är giltiga.“ → „Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Mar…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

@@ -91,7 +91,13 @@ Sambandet är dock indirekt: omeprazol behandlar den syrarelaterade orsaken, int
 
 ### Marknadsinformation Sverige
 
-Minst 20 godkännanden finns registrerade, och listan kan vara ofullständig. Samtliga 20 listade godkännanden för enkomponentsprodukter är giltiga.
+Minst 20 godkännanden finns registrerade, och listan kan vara ofullständig. De listade godkännandena avser enkomponentsprodukter. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201p-omeprazol-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Samtliga 20 listade godkännanden för enkomponentsprodukter är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-omeprazol-1 -->
 
 <!-- licenses:begin -->
 
@@ -129,6 +135,19 @@ Se produktresumén för säkerhetsinformation. Inga interaktionsdata fanns tillg
 - Hämtning av verkningsmekanismdata från DrugBank.
 - Kontrollerade studier som direkt undersöker omeprazol vid duodenal obstruktion, med skillnad mellan inflammatoriskt/ulcusrelaterat ödem och fibrotisk striktur.
 - Bedömning av om syrahämning kan vara ett komplement till endoskopisk eller kirurgisk behandling snarare än en självständig behandling.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „Samtliga 20 listade godkännanden för enkomponentsprodukter är giltiga.“ → „De listade godkännandena avser enkomponentsprodukter. Aktuella antal och status för godkän…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

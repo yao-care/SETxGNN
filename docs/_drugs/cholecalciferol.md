@@ -80,7 +80,13 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ### Marknadsinformation Sverige
 
-Läkemedlet har marknadsstatus **Marknadsförd**. Minst 20 godkännanden finns, och listan kan vara ofullständig. Samtliga 20 listade godkännanden är giltiga. Ett urval av godkännandena:
+Läkemedlet har marknadsstatus **Marknadsförd**. Minst 20 godkännanden finns, och listan kan vara ofullständig. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Ett urval av godkännandena:
+
+<!-- review:begin se-lic-20261201p-cholecalciferol-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Samtliga 20 listade godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-cholecalciferol-1 -->
 
 <!-- licenses:begin -->
 
@@ -122,6 +128,19 @@ Se produktresumén för övrig säkerhetsinformation, inklusive varningar och ko
 - Litteratursökning och eventuella fallrapporter som specifikt rör denna sjukdom
 - Hämtning av produktresumé med varningar och kontraindikationer från Läkemedelsverket
 - Uppgifter om verkningsmekanismen från DrugBank
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „Samtliga 20 listade godkännanden är giltiga.“ → „Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Mar…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

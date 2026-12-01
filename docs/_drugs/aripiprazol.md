@@ -81,7 +81,13 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ### Marknadsinformation Sverige
 
-Aripiprazol är marknadsfört i Sverige. Minst 20 godkännanden för enkomponentsprodukter är giltiga, och listan kan vara ofullständig. Inga godkännanden är avregistrerade eller icke marknadsförda.
+Aripiprazol är marknadsfört i Sverige. Godkännandena avser enkomponentsprodukter, och listan kan vara ofullständig. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201p-aripiprazol-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Minst 20 godkännanden för enkomponentsprodukter är giltiga, och listan kan vara ofullständig. Inga godkännanden är avregistrerade eller icke marknadsförda.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-aripiprazol-1 -->
 
 <!-- licenses:begin -->
 
@@ -120,6 +126,19 @@ Se produktresumén för säkerhetsinformation.
 - Prekliniska eller kliniska data som direkt studerar aripiprazol vid den förutsagda sjukdomen.
 - Säkerhetsinformation (varningar, kontraindikationer, interaktioner) hämtad från produktresumén.
 - Bedömning av vilket kliniskt behov som skulle kunna motivera en behandlingsstudie vid denna mycket sällsynta sjukdom.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „Minst 20 godkännanden för enkomponentsprodukter är giltiga, och listan kan vara ofullständ…“ → „Godkännandena avser enkomponentsprodukter, och listan kan vara ofullständig. Aktuella anta…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

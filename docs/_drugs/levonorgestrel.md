@@ -88,7 +88,13 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 
 ## Marknadsinformation Sverige
 
-Levonorgestrel är marknadsfört i Sverige och 20 godkännanden är giltiga. Listan i underlaget kan vara ofullständig. Nedan visas ett urval av godkännanden för preparat med enbart levonorgestrel.
+Levonorgestrel är marknadsfört i Sverige. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Listan i underlaget kan vara ofullständig. Nedan visas ett urval av godkännanden för preparat med enbart levonorgestrel.
+
+<!-- review:begin se-lic-20261201p-levonorgestrel-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Levonorgestrel är marknadsfört i Sverige och 20 godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-levonorgestrel-1 -->
 
 <!-- licenses:begin -->
 
@@ -134,6 +140,18 @@ Se produktresumén för varningar och kontraindikationer.
 - Studier som skiljer levonorgestrels bidrag från etinylestradiols, eller som jämför med gestagener som har antiandrogen verkan.
 - Granskning av varningar och kontraindikationer i produktresumén för de aktuella preparaten.
 - Genomgång av läkemedelsinteraktioner, särskilt med blodsockersänkande läkemedel.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „Levonorgestrel är marknadsfört i Sverige och 20 godkännanden är giltiga.“ → „Levonorgestrel är marknadsfört i Sverige. Aktuella antal och status för godkännandena finn…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

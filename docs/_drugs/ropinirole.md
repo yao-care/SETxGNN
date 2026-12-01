@@ -88,7 +88,13 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 
 ## Marknadsinformation Sverige
 
-Läkemedlet är marknadsfört, med 20 giltiga godkännanden. Indikationstexter finns inte i underlaget.
+Läkemedlet är marknadsfört. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Indikationstexter finns inte i underlaget.
+
+<!-- review:begin se-lic-20261201p-ropinirole-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört, med 20 giltiga godkännanden.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-ropinirole-1 -->
 
 <!-- licenses:begin -->
 
@@ -123,13 +129,33 @@ Varningar och kontraindikationer från produktresumén ingår inte i underlaget.
 **Beslut: Fortsätt med försiktighet**
 
 **Motivering:**
-- Det finns ett rimligt biologiskt samband via dopaminsystemet och samsjukligheten med restless legs-syndrom, men evidensen är i dagsläget begränsad till översikter och ett enskilt fallrapport. Den möjliga RCT:n från 2026 är ännu inte verifierad, och läkemedlet är marknadsfört med 20 giltiga godkännanden.
+- Det finns ett rimligt biologiskt samband via dopaminsystemet och samsjukligheten med restless legs-syndrom, men evidensen är i dagsläget begränsad till översikter och ett enskilt fallrapport. Den möjliga RCT:n från 2026 är ännu inte verifierad, och läkemedlet är marknadsfört.
+
+<!-- review:begin se-lic-20261201p-ropinirole-2 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Den möjliga RCT:n från 2026 är ännu inte verifierad, och läkemedlet är marknadsfört med 20 giltiga godkännanden.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201p-ropinirole-2 -->
 
 **För att gå vidare krävs:**
 - Verifiera fulltexten för PMID 42640474: design, urval, primärt utfallsmått, effekt och biverkningar.
 - Kontrollera om studien är registrerad i ett prövningsregister, och sök efter ytterligare kontrollerade studier.
 - Komplettera verkningsmekanism och produktresumé (varningar och kontraindikationer) för ropinirol.
 - Utvärdera säkerheten hos barn och ungdomar, särskilt med avseende på psykiatriska biverkningar, impulskontrollstörningar och interaktioner med ADHD-läkemedel.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „Läkemedlet är marknadsfört, med 20 giltiga godkännanden.“ → „Läkemedlet är marknadsfört. Aktuella antal och status för godkännandena finns i snabbövers…“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „Den möjliga RCT:n från 2026 är ännu inte verifierad, och läkemedlet är marknadsfört med 20…“ → „Den möjliga RCT:n från 2026 är ännu inte verifierad, och läkemedlet är marknadsfört.“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.
