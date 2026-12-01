@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 352
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-02
 monitor_inn: "pioglitazone"
 predicted_indications: ["opsismodysplasia", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-description: "Pioglitazone: predikterad ny indikation Opsismodysplasia (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Pioglitazone: predikterad ny indikation Opsismodysplasia (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 0)"
 ---
 
 # Pioglitazone
@@ -52,8 +52,8 @@ Pioglitazon är ett läkemedel i gruppen tiazolidindioner som ursprungligen anv�
 | Förutsagd ny indikation | Opsismodysplasia |
 | TxGNN-förutsägelsepoäng | 0.9959 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Inte marknadsförd (avregistrerade godkännanden: 3 av 3) |
+| Antal godkännanden | 3 (giltiga: 0) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -76,9 +76,9 @@ Andra förutsagda indikationer i modellen (till exempel lipodystrofier, stiff pe
 
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
-| 57713 | Pioglitazone Holsten | Tablett | Holsten Pharma GmbH | Godkänd |
-| 57714 | Pioglitazone Holsten | Tablett | Holsten Pharma GmbH | Godkänd |
-| 57712 | Pioglitazone Holsten | Tablett | Holsten Pharma GmbH | Godkänd |
+| 57713 | Pioglitazone Holsten | Tablett | Holsten Pharma GmbH | Avregistrerad |
+| 57714 | Pioglitazone Holsten | Tablett | Holsten Pharma GmbH | Avregistrerad |
+| 57712 | Pioglitazone Holsten | Tablett | Holsten Pharma GmbH | Avregistrerad |
 
 Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
 
