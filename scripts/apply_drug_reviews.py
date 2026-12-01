@@ -58,8 +58,8 @@ DISCLAIMER_RE = C.DISCLAIMER_RE
 
 # 作用機轉紀錄（mechanism，2026-11-19）的查核紀錄表字樣
 MOA_ACTION = 'Mening om att data om verkningsmekanismen saknades ersatt med ett utdrag med källa'
-MOA_INTRO_ONLY = 'Nedan finns granskningsloggen för denna sida. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen (med inofficiell översättning); modellens förutsägelser, evidensnivåer och slutsatser har inte skrivits om.'
-MOA_INTRO_ADD = ' Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen (med inofficiell översättning).'
+MOA_INTRO_ONLY = 'Nedan finns granskningsloggen för denna sida. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning); modellens förutsägelser, evidensnivåer och slutsatser har inte skrivits om.'
+MOA_INTRO_ADD = ' Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning).'
 ACTION_EN = dict(ACTION_EN, mechanism=MOA_ACTION)
 
 

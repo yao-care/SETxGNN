@@ -60,7 +60,7 @@ Abakavir är en nukleosidanalog som hämmar omvänt transkriptas och används mo
 
 ### Varför är denna förutsägelse rimlig?
 
-Abakavir är en karbocyklisk guanosinanalog som hämmar omvänt transkriptas (NRTI). Enligt avsnittet ”Mechanism of Action” i den produktinformation som godkänts av amerikanska FDA (Prescribing Information) för abacavir and lamivudine (kombinationspreparat med Abacavir) (inofficiell översättning): ”Abakavir och lamivudin är ett antiretroviralt medel med aktivitet mot HIV-1.” Engelsk originaltext: "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1." ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), version från 2026-09-18; hämtad 2026-11-19).
+Abakavir är en karbocyklisk guanosinanalog som hämmar omvänt transkriptas (NRTI). Enligt ChEMBL (EMBL-EBI) är den registrerade verkningsmekanismen för Abacavir (inofficiell översättning): ”Hämmare av omvänt transkriptas hos humant immunbristvirus typ 1”. Engelsk originaltext: "Human immunodeficiency virus type 1 reverse transcriptase inhibitor" ([ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288), CC BY-SA 3.0; hämtad 2026-12-01).
 
 Simian immunbristvirus (SIV) är ett lentivirus nära besläktat med hiv och har ett homologt omvänt transkriptas. Den mekanistiska rimligheten är därför hög, vilket stämmer med den höga förutsägelsepoängen.
 
@@ -130,11 +130,11 @@ Se produktresumén för övrig säkerhetsinformation, eftersom varningar och kon
 
 ## Granskningslogg
 
-Nedan finns granskningsloggen för denna sida. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen (med inofficiell översättning); modellens förutsägelser, evidensnivåer och slutsatser har inte skrivits om.
+Nedan finns granskningsloggen för denna sida. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning); modellens förutsägelser, evidensnivåer och slutsatser har inte skrivits om.
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
-| 2026-11-19 | Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation | Mening om att data om verkningsmekanismen saknades ersatt med ett utdrag med källa | [DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c) |
+| 2026-12-01 | Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur databasen ChEMBL | Mening om att data om verkningsmekanismen saknades ersatt med ett utdrag med källa (reviderad 2026-12-01; tidigare version sparad i posten) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
 
 <!-- review:end log -->
 

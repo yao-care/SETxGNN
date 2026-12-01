@@ -161,7 +161,7 @@ Se produktresumén för varningar och kontraindikationer, eftersom sådan inform
 
 ## Granskningslogg
 
-Nedan finns granskningsloggen för denna sida. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen (med inofficiell översättning); modellens förutsägelser, evidensnivåer och slutsatser har inte skrivits om.
+Nedan finns granskningsloggen för denna sida. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning); modellens förutsägelser, evidensnivåer och slutsatser har inte skrivits om.
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
