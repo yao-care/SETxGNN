@@ -7,8 +7,8 @@ evidence_level: L3
 indication_count: 3
 monitor_inn: "clonazepam"
 predicted_indications: ["restless legs syndrome", "insomnia (disease)", "trigeminal nerve neoplasm"]
-last_modified_at: 2026-11-24
-description: "Clonazepam: predikterad ny indikation Restless legs-syndrom (restless legs syndrome) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
+last_modified_at: 2026-12-02
+description: "Clonazepam: predikterad ny indikation Restless legs-syndrom (restless legs syndrome) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 4)"
 ---
 
 # Clonazepam
@@ -52,8 +52,8 @@ Klonazepam är en bensodiazepin som i Sverige finns som flera läkemedelsprodukt
 | Förutsagd ny indikation | Restless legs-syndrom (restless legs syndrome) |
 | TxGNN-förutsägelsepoäng | 0,9965 |
 | Evidensnivå | L3 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
-| Antal godkännanden | 6 (giltiga: 6) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 6) |
+| Antal godkännanden | 6 (giltiga: 4) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -97,7 +97,7 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
-| 64375 | Clonazepam Holsten | Tablett | Holsten Pharma GmbH | Godkänd |
+| 64375 | Clonazepam Holsten | Tablett | Holsten Pharma GmbH | Avregistrerad |
 | 8987 | Iktorivil | Tablett | Cheplapharm Arzneimittel GmbH | Godkänd |
 | 8988 | Iktorivil | Tablett | Cheplapharm Arzneimittel GmbH | Godkänd |
 | 58017 | Iktorivil | Orala droppar, lösning | Abboxia AB | Godkänd |

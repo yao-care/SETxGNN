@@ -13,12 +13,12 @@
  "licence_snapshot": "se_licenses.json.gz",
  "licence": {
   "drugs_with_data": 362,
-  "drugs_with_current": 360,
-  "drugs_none_current": 2,
+  "drugs_with_current": 359,
+  "drugs_none_current": 3,
   "drugs_without_data": 97,
   "drugs_partial": 0,
-  "items_total": 2276,
-  "items_current": 2248
+  "items_total": 2281,
+  "items_current": 2244
  },
  "reviews": {
   "records": 794,
@@ -42,6 +42,15 @@
    "lv": 20,
    "r": 3,
    "i": "retinal dystrophy with or without extraocular anomalies"
+  },
+  {
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "l": "L4",
+   "lt": 20,
+   "lv": 20,
+   "r": 3,
+   "i": "Neurotiskt tillstånd"
   },
   {
    "t": "Carbamazepine",
@@ -96,15 +105,6 @@
    "lv": 18,
    "r": 0,
    "i": "Polyklonalt hyperviskositetssyndrom"
-  },
-  {
-   "t": "Enzalutamide",
-   "u": "/drugs/enzalutamide/",
-   "l": "L5",
-   "lt": 18,
-   "lv": 18,
-   "r": 1,
-   "i": "prostate leiomyoma"
   }
  ],
  "no_current": [
@@ -125,6 +125,15 @@
    "lv": 0,
    "r": 3,
    "i": "Reumatoid artrit"
+  },
+  {
+   "t": "Pioglitazone",
+   "u": "/drugs/pioglitazone/",
+   "l": "L5",
+   "lt": 3,
+   "lv": 0,
+   "r": 3,
+   "i": "opsismodysplasia"
   }
  ],
  "no_current_more": 0,
@@ -412,7 +421,7 @@
   },
   "L5": {
    "n": 368,
-   "current": 366
+   "current": 365
   }
  },
  "cross": {

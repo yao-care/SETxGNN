@@ -5,7 +5,7 @@ parent: Endast kända användningar (inga nya prediktioner)
 nav_order: 66
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-02
 description: "Brinzolamide: kända användningar och marknadsstatus i Sverige; för närvarande ingen ny kandidatindikation"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Alla kandidater som TxGNN-modellen (score ≥ 0,99) föreslår för Brinzolamide
 | Nya förutsagda indikationer | Inga (alla spårbara modellkandidater är kända användningar) |
 | Kända användningar bland modellens kandidater | 1 |
 | Evidensnivå | Ej tillämpligt |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 16 av 16) |
-| Antal godkännanden | 16 (giltiga: 16) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 15 av 16) |
+| Antal godkännanden | 16 (giltiga: 15) |
 
 ## Kända användningar bland modellens kandidater
 
@@ -90,7 +90,7 @@ Alla kandidater som TxGNN-modellen (score ≥ 0,99) föreslår för Brinzolamide
 | 59495 | Brinzolamide/Timolol Accord | Ögondroppar, suspension | Accord Healthcare B.V. | Godkänd |
 | 65214 | Zolbrym | Ögondroppar, suspension | Blumont Ofta Trading Ltd | Godkänd |
 | 57333 | Brinzolamide/Timolol STADA | Ögondroppar, suspension | STADA Arzneimittel AG | Godkänd |
-| 59508 | Brinzolamide/Timolol AZAD | Ögondroppar, suspension | AZAD Pharma GmbH | Godkänd |
+| 59508 | Brinzolamide/Timolol AZAD | Ögondroppar, suspension | AZAD Pharma GmbH | Avregistrerad |
 | 63651 | Brinzolamid/Brimonidin Zentiva | Ögondroppar, suspension | Zentiva k.s. | Godkänd |
 
 Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).

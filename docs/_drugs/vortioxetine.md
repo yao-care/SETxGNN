@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 452
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-02
 monitor_inn: "vortioxetine"
 predicted_indications: ["neurotic disorder", "benign paroxysmal torticollis of infancy"]
-description: "Vortioxetine: predikterad ny indikation Neurotiskt tillstånd (neurotic disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)"
+description: "Vortioxetine: predikterad ny indikation Neurotiskt tillstånd (neurotic disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)"
 ---
 
 # Vortioxetine
@@ -52,8 +52,8 @@ Vortioxetin är ett antidepressivt läkemedel som ursprungligen används vid ege
 | Förutsagd ny indikation | Neurotiskt tillstånd (neurotic disorder) |
 | TxGNN-förutsägelsepoäng | 0.9924 |
 | Evidensnivå | L4 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 16 av 16) |
-| Antal godkännanden | 16 (giltiga: 16) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 20 av 20) |
+| Antal godkännanden | 20 (giltiga: 20) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -102,7 +102,7 @@ Inget av godkännandena har någon registrerad indikationstext. Aktuella antal o
 | 65566 | Vortioxetin Amarox | Filmdragerad tablett | Amarox Pharma B.V | Godkänd |
 | 65568 | Vortioxetin Amarox | Filmdragerad tablett | Amarox Pharma B.V | Godkänd |
 
-Tabellen visar 5 av 16 godkännanden i uppgifterna.
+Tabellen visar 5 av 20 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
 

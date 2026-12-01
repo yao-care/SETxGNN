@@ -5,7 +5,7 @@ parent: Endast modellprediktion (L5)
 nav_order: 163
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-02
 monitor_inn: "entacapone"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
 description: "Entacapone: predikterad ny indikation PLA2G6-associated neurodegeneration (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20"
@@ -52,7 +52,7 @@ Entakapon är en COMT-hämmare som används som tillägg till levodopa vid behan
 | Förutsagd ny indikation | PLA2G6-associated neurodegeneration |
 | TxGNN-förutsägelsepoäng | 0.9976 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 20) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 16) |
 | Antal godkännanden | minst 20 |
 | Rekommenderat beslut | Avvakta |
 
@@ -91,7 +91,7 @@ Nedan visas de fem första. Någon godkänd indikationstext finns inte i de samm
 | 44588 | Entacapone Viatris | Filmdragerad tablett | Viatris Limited | Godkänd |
 | 50289 | Levodopa/Carbidopa/Entacapone Holsten | Filmdragerad tablett | Holsten Pharma GmbH | Godkänd |
 | 50348 | Levodopa/Carbidopa/Entacapone STADA Arzneimittel AG | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
-| 50337 | Tapidola | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
+| 50337 | Tapidola | Filmdragerad tablett | STADA Arzneimittel AG | Avregistrerad |
 | 50302 | Sastravi | Filmdragerad tablett | Actavis Group PTC ehf. | Godkänd |
 
 Tabellen visar 5 av minst 20 godkännanden; uppgifterna innehåller bara en del av godkännandena, så listan kan vara ofullständig.
