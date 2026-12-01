@@ -80,7 +80,13 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ## Marknadsinformation Sverige
 
-Marknadsstatus: marknadsförd. Alla tre godkännanden i underlaget är giltiga.
+Marknadsstatus: marknadsförd. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201s-mitomycin-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla tre godkännanden i underlaget är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-mitomycin-1 -->
 
 <!-- licenses:begin -->
 
@@ -146,6 +152,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-12 | Tabell: 3 godkännanden (45894, 45895, 50421) är godkända, inte indragna | Ersatt av den programgenererade licenstabellen (tidigare: Rättad) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

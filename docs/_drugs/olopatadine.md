@@ -86,11 +86,11 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Samtliga godkännanden är giltiga. Läkemedlet är marknadsfört.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Läkemedlet är marknadsfört.
 
 <!-- review:begin se-lic-20261125-olopatadine-1 -->
 
-> **Granskningsrättelse (2026-11-25)**: Ursprungligen stod det: ”Samtliga sju godkännanden är giltiga; två till (65953 och 68475) finns utöver de fem som visas ovan.” Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler ögondroppar med olopatadin (Olopatadine Sandoz, Olpalan, Olopatadin Evolan), alla med registreringsstatus Godkänd. Det fasta antalet och uppräkningen av godkännanden utanför tabellen har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Samtliga sju godkännanden är giltiga; två till (65953 och 68475) finns utöver de fem som visas ovan.” Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler ögondroppar med olopatadin (Olopatadine Sandoz, Olpalan, Olopatadin Evolan), alla med registreringsstatus Godkänd. Det fasta antalet och uppräkningen av godkännanden utanför tabellen har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
 
 <!-- review:end se-lic-20261125-olopatadine-1 -->
 
@@ -141,7 +141,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Dessutom är alla svenska godkännanden indragna och säkerhetsunderlaget från produktresumén saknas” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”eftersom alla svenska godkännanden är indragna och administrationsvägens förenlighet inte är bedömd” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
-| 2026-11-25 | Rättat: antal godkännanden | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | Rättat: antal godkännanden | Rättad (reviderad 2026-12-01; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

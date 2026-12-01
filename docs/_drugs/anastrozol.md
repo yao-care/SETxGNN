@@ -83,11 +83,11 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ## Marknadsinformation Sverige
 
-Anastrozol är marknadsfört i Sverige. Alla godkännanden är giltiga och avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning).
+Anastrozol är marknadsfört i Sverige. Godkännandena avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
 
 <!-- review:begin se-lic-20261125-anastrozol-1 -->
 
-> **Granskningsrättelse (2026-11-25)**: Ursprungligen stod det: ”Alla 8 godkännanden är giltiga och avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning). Tabellen visar de 5 första av de 8 godkännandena.” Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Anastrozole Amarox, filmdragerad tablett, Godkänd). Det fasta antalet och meningen om tabellens rader har tagits bort; tabellen anger själv hur många rader som visas. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla 8 godkännanden är giltiga och avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning). Tabellen visar de 5 första av de 8 godkännandena.” Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Anastrozole Amarox, filmdragerad tablett, Godkänd). Det fasta antalet och meningen om tabellens rader har tagits bort; tabellen anger själv hur många rader som visas. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
 
 <!-- review:end se-lic-20261125-anastrozol-1 -->
 
@@ -136,7 +136,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
-| 2026-11-25 | Rättat: antal godkännanden | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | Rättat: antal godkännanden | Rättad (reviderad 2026-12-01; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

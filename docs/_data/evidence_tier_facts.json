@@ -9,7 +9,7 @@
   "with_current": 27,
   "none_current": 0,
   "without_data": 6,
-  "with_reviews": 22,
+  "with_reviews": 25,
   "rows": [
    {
     "t": "Bendamustine",
@@ -40,8 +40,8 @@
     "i": "Ångestsyndrom",
     "lt": 6,
     "lv": 6,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -62,8 +62,8 @@
     "i": "Huvudvärkssjukdom",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Borttaget: ”Samtliga svenska godkännanden är avregistrerade, kontraindikationslistan är lång och uppgifter…",
+    "r": 2,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -84,8 +84,8 @@
     "i": "Trombotisk sjukdom",
     "lt": 6,
     "lv": 6,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -117,8 +117,8 @@
     "i": "Manisk bipolär sjukdom",
     "lt": 15,
     "lv": 15,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -128,8 +128,8 @@
     "i": "Sömnlöshet",
     "lt": 13,
     "lv": 13,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "r": 2,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -161,8 +161,8 @@
     "i": "alopecia areata",
     "lt": 0,
     "lv": 16,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "r": 2,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -172,8 +172,8 @@
     "i": "Huvudvärkssjukdom",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Borttaget: ”eftersom alla nuvarande godkännanden är indragna”",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -227,8 +227,8 @@
     "i": "ADHD",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Borttaget: ”eftersom det enda svenska godkännandet är indraget”",
+    "r": 4,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -328,7 +328,7 @@
   "with_current": 54,
   "none_current": 0,
   "without_data": 15,
-  "with_reviews": 42,
+  "with_reviews": 45,
   "rows": [
    {
     "t": "Acitretin",
@@ -403,8 +403,8 @@
     "i": "Småcellig lungcancer",
     "lt": 7,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -447,8 +447,8 @@
     "i": "Schizotyp personlighetsstörning",
     "lt": 13,
     "lv": 12,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -579,8 +579,8 @@
     "i": "Sjukdomar i näshålan",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Rättat: förslagets premiss om indragna godkännanden",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -590,8 +590,8 @@
     "i": "Hypertrikos",
     "lt": 16,
     "lv": 16,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -755,8 +755,8 @@
     "i": "Sjukdomar i näshålan",
     "lt": 14,
     "lv": 14,
-    "r": 2,
-    "rs": "Borttaget: ”eftersom inget godkännande är giltigt”",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -788,8 +788,8 @@
     "i": "Sjukdomar i näshålan",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "Borttaget: ”eftersom inga nasala produkter finns bland de avregistrerade godkännandena”",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -920,8 +920,8 @@
     "i": "Neurotiskt tillstånd",
     "lt": 16,
     "lv": 16,
-    "r": 1,
-    "rs": "Borttaget: ”Läkemedlet har dessutom inga gällande godkännanden i Sverige”",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    }
   ],
@@ -943,7 +943,7 @@
   "with_current": 366,
   "none_current": 2,
   "without_data": 76,
-  "with_reviews": 260,
+  "with_reviews": 278,
   "rows": [
    {
     "t": "Ambrisentan",
@@ -974,8 +974,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -1271,8 +1271,8 @@
     "i": "Fokalt stelbenssyndrom",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -1381,8 +1381,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Borttaget: ”Samtliga 20 godkännanden är avregistrerade, och inget är giltigt idag”",
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -1645,8 +1645,8 @@
     "i": "Klassiskt stelmanssyndrom",
     "lt": 19,
     "lv": 19,
-    "r": 1,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -1689,8 +1689,8 @@
     "i": "Migrän",
     "lt": 0,
     "lv": 18,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -1766,8 +1766,8 @@
     "i": "Gastropares",
     "lt": 0,
     "lv": 18,
-    "r": 2,
-    "rs": "Rättat: godkännandena beskrevs som tidigare",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -1964,8 +1964,8 @@
     "i": "Hepatisk porfyri",
     "lt": 16,
     "lv": 16,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -2096,8 +2096,8 @@
     "i": "Malign hypertensiv njursjukdom",
     "lt": 14,
     "lv": 14,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„14 giltiga godkännanden“ → enkomponents + hänvisning",
     "x": 0
    },
    {
@@ -2118,8 +2118,8 @@
     "i": "Duodenal obstruktion",
     "lt": 14,
     "lv": 14,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„marknadsfört, samtliga 14 giltiga“ → enkomponents + hänvisning",
     "x": 0
    },
    {
@@ -2173,8 +2173,8 @@
     "i": "vulvovaginal candidiasis",
     "lt": 13,
     "lv": 13,
-    "r": 2,
-    "rs": "Borttaget: ”Samtliga 13 godkännanden är avregistrerade”",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -2360,8 +2360,8 @@
     "i": "alopecia mucinosa",
     "lt": 11,
     "lv": 11,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -2448,8 +2448,8 @@
     "i": "Kronisk hepatit C-virusinfektion",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -2470,8 +2470,8 @@
     "i": "Bröstvårtscancer",
     "lt": 10,
     "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
     "x": 0
    },
    {
@@ -2536,8 +2536,8 @@
     "i": "Migrän",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "Rättat: förslagets premiss om indragna godkännanden",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -2558,8 +2558,8 @@
     "i": "Polyklonalt hyperviskositetssyndrom",
     "lt": 9,
     "lv": 9,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -2580,8 +2580,8 @@
     "i": "Akne",
     "lt": 9,
     "lv": 9,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -2624,8 +2624,8 @@
     "i": "Hunter-Thompson-typ",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -2679,8 +2679,8 @@
     "i": "Aortamissbildning",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "r": 2,
+    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
     "x": 0
    },
    {
@@ -2833,8 +2833,8 @@
     "i": "Bröstcancer hos kvinnor",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Borttaget: ”och samtliga svenska godkännanden är avregistrerade”",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -2855,8 +2855,8 @@
     "i": "Gastriskt adenokarcinom och proximal polypos i magsäcken",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "r": 2,
+    "rs": "„på marknaden, alla 7 giltiga“ → beredningsform + hänvisning",
     "x": 0
    },
    {
@@ -2943,8 +2943,8 @@
     "i": "Bilateral parasagittal parieto-occipital polymikrogyri",
     "lt": 7,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -2965,8 +2965,8 @@
     "i": "Katekolaminerg polymorf ventrikeltakykardi",
     "lt": 6,
     "lv": 6,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -3031,8 +3031,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Borttaget: ”Ytterligare ett godkännande (25505, Granisetron Hameln, koncentrat till…",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -3097,8 +3097,8 @@
     "i": "Insomni",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "r": 2,
+    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
     "x": 0
    },
    {
@@ -3119,8 +3119,8 @@
     "i": "Migrän",
     "lt": 6,
     "lv": 6,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -3691,8 +3691,8 @@
     "i": "Primärt pulmonellt lymfom",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -3801,8 +3801,8 @@
     "i": "Osteoklastisk jättecellstumör i bukspottkörteln",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -3823,8 +3823,8 @@
     "i": "dermatofibrosarcoma protuberans",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -3966,8 +3966,8 @@
     "i": "Caudaequinaneoplasm",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
     "x": 0
    },
    {
@@ -4021,8 +4021,8 @@
     "i": "Migrän",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Borttaget: ”eftersom båda godkännandena är indragna”",
+    "r": 4,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -4109,8 +4109,8 @@
     "i": "Fibromatos i tandköttet",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Borttaget: ”Dessutom är samtliga svenska godkännanden avregistrerade”",
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -4120,8 +4120,8 @@
     "i": "Irritabelt tarmsyndrom",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„båda giltiga, Novo Nordisk“ → endast innehavare",
     "x": 0
    },
    {
@@ -4230,8 +4230,8 @@
     "i": "Förhöjt zink i plasma",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "r": 5,
+    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
     "x": 0
    },
    {
@@ -4285,8 +4285,8 @@
     "i": "Rubbning av tyrosinmetabolismen",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "r": 2,
+    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
     "x": 0
    },
    {
@@ -4329,8 +4329,8 @@
     "i": "thrombotic disease",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„båda … giltiga“ → endast innehåll",
     "x": 0
    },
    {
@@ -4340,8 +4340,8 @@
     "i": "Kvinnlig bröstcancer",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Borttaget: ”Dessutom är båda svenska godkännandena avregistrerade, och s”",
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -4868,8 +4868,8 @@
     "i": "HIV-infektion",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "r": 3,
+    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
     "x": 0
    },
    {
@@ -4901,8 +4901,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„enkel substans och giltigt“ → „enkomponentsprodukt“",
     "x": 0
    },
    {
@@ -4989,8 +4989,8 @@
     "i": "Reumatoid artrit",
     "lt": 2,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    }
   ],

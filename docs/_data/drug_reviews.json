@@ -24759,10 +24759,10 @@
    "file": "febuxostat.md",
    "action": "correct",
    "claim": "- Klargörande av den regulatoriska statusen, eftersom det enda svenska godkännandet är avregistrerat.",
-   "replacement": "- Klargörande av den regulatoriska statusen: av tre svenska godkännanden är två giltiga (Feburo, 55201 och 55202) och ett avregistrerat (56645).",
+   "replacement": "- Klargörande av den regulatoriska statusen för de svenska godkännandena (Feburo 55201 och 55202 samt Febuxostat Accord 56645).",
    "summary": "Nästa steg: två av tre svenska godkännanden är giltiga, inte bara ett avregistrerat",
-   "note": "Enligt Läkemedelsverkets registreringsstatus har Feburo (55201, 55202) status Godkänd och Febuxostat Accord (56645) status Avregistrerad. Texten utgick från att det enda svenska godkännandet var avregistrerat. Endast den faktiska uppgiften har ändrats.",
-   "finding": "證據包漏收 Feburo 55201／55202（config/license_own_extra.json 2026-11-16 併入事實層：3 張中 2 張有效），正文下一步建立在「唯一許可已註銷」錯誤前提上；改成事實層張數",
+   "note": "Enligt Läkemedelsverkets registreringsstatus har Feburo (55201, 55202) status Godkänd och Febuxostat Accord (56645) status Avregistrerad. Texten utgick från att det enda svenska godkännandet var avregistrerat. Endast den faktiska uppgiften har ändrats. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen.",
+   "finding": "證據包漏收 Feburo 55201／55202（config/license_own_extra.json 2026-11-16 併入事實層：3 張中 2 張有效），正文下一步建立在「唯一許可已註銷」錯誤前提上；改成事實層張數；2026-12-01 寫死狀態句改寫：att göra-punkt: fast status per godkännandenummer borttagen, åtgärden kvar",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
@@ -24770,8 +24770,32 @@
      "accessed": "2026-11-12"
     }
    ],
-   "checked": "2026-11-16",
-   "method": "2026-11-16 license_own_extra 併入後排程擋頁，逐句對照事實層"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "se-lic-20261116-febuxostat-1",
+     "drug": "febuxostat",
+     "file": "febuxostat.md",
+     "action": "correct",
+     "claim": "- Klargörande av den regulatoriska statusen, eftersom det enda svenska godkännandet är avregistrerat.",
+     "replacement": "- Klargörande av den regulatoriska statusen: av tre svenska godkännanden är två giltiga (Feburo, 55201 och 55202) och ett avregistrerat (56645).",
+     "summary": "Nästa steg: två av tre svenska godkännanden är giltiga, inte bara ett avregistrerat",
+     "note": "Enligt Läkemedelsverkets registreringsstatus har Feburo (55201, 55202) status Godkänd och Febuxostat Accord (56645) status Avregistrerad. Texten utgick från att det enda svenska godkännandet var avregistrerat. Endast den faktiska uppgiften har ändrats.",
+     "finding": "證據包漏收 Feburo 55201／55202（config/license_own_extra.json 2026-11-16 併入事實層：3 張中 2 張有效），正文下一步建立在「唯一許可已註銷」錯誤前提上；改成事實層張數",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-12"
+      }
+     ],
+     "checked": "2026-11-16",
+     "method": "2026-11-16 license_own_extra 併入後排程擋頁，逐句對照事實層",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "se-moa-20261119-abacavir-1",
@@ -26594,10 +26618,10 @@
    "file": "thiamine.md",
    "action": "correct",
    "claim": "Totalt 13 giltiga godkännanden för enkomponentsprodukter, inga avregistrerade eller ej marknadsförda.",
-   "replacement": "Godkännandena gäller främst enkomponentsprodukter men även kombinationsprodukter med andra vitaminer (Zubatmin, Viant); inga är avregistrerade eller ej marknadsförda.",
+   "replacement": "Godkännandena gäller främst enkomponentsprodukter men även kombinationsprodukter med andra vitaminer (Zubatmin, Viant). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
    "summary": "Tiamin: Zubatmin och Viant är kombinationsprodukter med andra vitaminer",
-   "note": "Enligt Läkemedelsverkets uppgifter är Zubatmin och Viant kombinationsprodukter där tiaminhydroklorid ingår tillsammans med andra vitaminer; texten angav alla godkännanden som enkomponentsprodukter. Uppgiften om enkomponents- och kombinationsprodukter följer de verksamma ämnena i Läkemedelsverkets uppgifter; antal godkännanden och status finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "證據包 13 張中 11 張單方、2 張多種維生素複方（Zubatmin、Viant），正文寫「13 張單方」",
+   "note": "Enligt Läkemedelsverkets uppgifter är Zubatmin och Viant kombinationsprodukter där tiaminhydroklorid ingår tillsammans med andra vitaminer; texten angav alla godkännanden som enkomponentsprodukter. Uppgiften om enkomponents- och kombinationsprodukter följer de verksamma ämnena i Läkemedelsverkets uppgifter; antal godkännanden och status finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen.",
+   "finding": "證據包 13 張中 11 張單方、2 張多種維生素複方（Zubatmin、Viant），正文寫「13 張單方」；2026-12-01 寫死狀態句改寫：fast status (inga avregistrerade/ej marknadsförda) i post se-lic-20261124-thiamine-1",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)",
@@ -26605,8 +26629,32 @@
      "accessed": "2026-11-23"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 正文單方／複方說法逐句對照證據包成分欄（Läkemedelsverket verksamma ämnen；用戶 2026-11-24 決定）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "se-lic-20261124-thiamine-1",
+     "drug": "thiamine",
+     "file": "thiamine.md",
+     "action": "correct",
+     "claim": "Totalt 13 giltiga godkännanden för enkomponentsprodukter, inga avregistrerade eller ej marknadsförda.",
+     "replacement": "Godkännandena gäller främst enkomponentsprodukter men även kombinationsprodukter med andra vitaminer (Zubatmin, Viant); inga är avregistrerade eller ej marknadsförda.",
+     "summary": "Tiamin: Zubatmin och Viant är kombinationsprodukter med andra vitaminer",
+     "note": "Enligt Läkemedelsverkets uppgifter är Zubatmin och Viant kombinationsprodukter där tiaminhydroklorid ingår tillsammans med andra vitaminer; texten angav alla godkännanden som enkomponentsprodukter. Uppgiften om enkomponents- och kombinationsprodukter följer de verksamma ämnena i Läkemedelsverkets uppgifter; antal godkännanden och status finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "證據包 13 張中 11 張單方、2 張多種維生素複方（Zubatmin、Viant），正文寫「13 張單方」",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 正文單方／複方說法逐句對照證據包成分欄（Läkemedelsverket verksamma ämnen；用戶 2026-11-24 決定）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "se-lic-20261124b-cabazitaxel-1",
@@ -28229,10 +28277,10 @@
    "file": "alfacalcidol.md",
    "action": "correct",
    "claim": "Alla sju godkännanden är giltiga och avser enkomponentsprodukter.",
-   "replacement": "Alla godkännanden är giltiga och avser enkomponentsprodukter.",
+   "replacement": "Godkännandena avser enkomponentsprodukter.",
    "summary": "Rättat: antal godkännanden",
-   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler godkännanden för alfakalcidol (bland annat Alfastrin), alla med registreringsstatus Godkänd. Det fasta antalet har tagits bort; övrig text är oförändrad. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "補收 Alfastrin 67465–67467 後 10 張、全部 Godkänd、全部單方；正文寫「Alla sju」",
+   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler godkännanden för alfakalcidol (bland annat Alfastrin), alla med registreringsstatus Godkänd. Det fasta antalet har tagits bort; övrig text är oförändrad. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen.",
+   "finding": "補收 Alfastrin 67465–67467 後 10 張、全部 Godkänd、全部單方；正文寫「Alla sju」；2026-12-01 寫死狀態句改寫：fast status (alla giltiga); enkomponentsuppgiften behålls (10 av 10 enkomponents)",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
@@ -28240,8 +28288,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "se-lic-20261125-alfacalcidol-1",
+     "drug": "alfacalcidol",
+     "file": "alfacalcidol.md",
+     "action": "correct",
+     "claim": "Alla sju godkännanden är giltiga och avser enkomponentsprodukter.",
+     "replacement": "Alla godkännanden är giltiga och avser enkomponentsprodukter.",
+     "summary": "Rättat: antal godkännanden",
+     "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler godkännanden för alfakalcidol (bland annat Alfastrin), alla med registreringsstatus Godkänd. Det fasta antalet har tagits bort; övrig text är oförändrad. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "補收 Alfastrin 67465–67467 後 10 張、全部 Godkänd、全部單方；正文寫「Alla sju」",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "se-lic-20261125-anastrozol-1",
@@ -28249,10 +28321,10 @@
    "file": "anastrozol.md",
    "action": "correct",
    "claim": "Alla 8 godkännanden är giltiga och avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning). Tabellen visar de 5 första av de 8 godkännandena.",
-   "replacement": "Alla godkännanden är giltiga och avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning).",
+   "replacement": "Godkännandena avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
    "summary": "Rättat: antal godkännanden",
-   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Anastrozole Amarox, filmdragerad tablett, Godkänd). Det fasta antalet och meningen om tabellens rader har tagits bort; tabellen anger själv hur många rader som visas. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "補收 68419 後 9 張、全部 Godkänd、全部單方膜衣錠；正文寫「Alla 8」「de 5 första av de 8」",
+   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Anastrozole Amarox, filmdragerad tablett, Godkänd). Det fasta antalet och meningen om tabellens rader har tagits bort; tabellen anger själv hur många rader som visas. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen.",
+   "finding": "補收 68419 後 9 張、全部 Godkänd、全部單方膜衣錠；正文寫「Alla 8」「de 5 första av de 8」；2026-12-01 寫死狀態句改寫：fast status; beredningsform finns i tabellen (alla filmdragerad tablett)",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
@@ -28260,8 +28332,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "se-lic-20261125-anastrozol-1",
+     "drug": "anastrozol",
+     "file": "anastrozol.md",
+     "action": "correct",
+     "claim": "Alla 8 godkännanden är giltiga och avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning). Tabellen visar de 5 första av de 8 godkännandena.",
+     "replacement": "Alla godkännanden är giltiga och avser enkomponentsprodukter i beredningsformen filmdragerad tablett (oral användning).",
+     "summary": "Rättat: antal godkännanden",
+     "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Anastrozole Amarox, filmdragerad tablett, Godkänd). Det fasta antalet och meningen om tabellens rader har tagits bort; tabellen anger själv hur många rader som visas. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "補收 68419 後 9 張、全部 Godkänd、全部單方膜衣錠；正文寫「Alla 8」「de 5 första av de 8」",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "se-lic-20261125-ciprofloxacin-1",
@@ -28269,10 +28365,10 @@
    "file": "ciprofloxacin.md",
    "action": "correct",
    "claim": "Samtliga sex godkännanden i underlaget är giltiga; fem av dem visas ovan.",
-   "replacement": "Samtliga godkännanden i underlaget är giltiga.",
+   "replacement": "",
    "summary": "Rättat: antal godkännanden",
-   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Ciprofloxacin Noridem, infusionsvätska, Godkänd). Det fasta antalet och uppgiften om hur många som visas har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "補收 68104 後 7 張、全部 Godkänd；正文寫「Samtliga sex」「fem av dem visas ovan」",
+   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Ciprofloxacin Noridem, infusionsvätska, Godkänd). Det fasta antalet och uppgiften om hur många som visas har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen.",
+   "finding": "補收 68104 後 7 張、全部 Godkänd；正文寫「Samtliga sex」「fem av dem visas ovan」；2026-12-01 寫死狀態句改寫：enda stycket efter tabellen: fast status (i post se-lic-20261125-ciprofloxacin-1)",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
@@ -28280,8 +28376,33 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "se-lic-20261125-ciprofloxacin-1",
+     "drug": "ciprofloxacin",
+     "file": "ciprofloxacin.md",
+     "action": "correct",
+     "claim": "Samtliga sex godkännanden i underlaget är giltiga; fem av dem visas ovan.",
+     "replacement": "Samtliga godkännanden i underlaget är giltiga.",
+     "summary": "Rättat: antal godkännanden",
+     "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Ciprofloxacin Noridem, infusionsvätska, Godkänd). Det fasta antalet och uppgiften om hur många som visas har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "補收 68104 後 7 張、全部 Godkänd；正文寫「Samtliga sex」「fem av dem visas ovan」",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ],
+   "anchor": "<!-- licenses:end -->"
   },
   {
    "id": "se-lic-20261125-clonidine-1",
@@ -28309,10 +28430,10 @@
    "file": "lenvatinib.md",
    "action": "correct",
    "claim": "Totalt finns 10 godkännanden i Sverige, alla giltiga; här visas de fem första.",
-   "replacement": "Alla godkännanden i Sverige är giltiga.",
+   "replacement": "",
    "summary": "Rättat: antal godkännanden",
-   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler godkännanden för lenvatinib (Lenvatinib Viatris, Lenvatinib Mylan), alla med registreringsstatus Godkänd. Det fasta antalet och uppgiften om hur många som visas har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "補收 69295、69296、69432、69433 後 14 張、全部 Godkänd；正文寫「Totalt finns 10」",
+   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler godkännanden för lenvatinib (Lenvatinib Viatris, Lenvatinib Mylan), alla med registreringsstatus Godkänd. Det fasta antalet och uppgiften om hur många som visas har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen.",
+   "finding": "補收 69295、69296、69432、69433 後 14 張、全部 Godkänd；正文寫「Totalt finns 10」；2026-12-01 寫死狀態句改寫：enda stycket efter tabellen: fast status (i post se-lic-20261125-lenvatinib-1)",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
@@ -28320,8 +28441,33 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "se-lic-20261125-lenvatinib-1",
+     "drug": "lenvatinib",
+     "file": "lenvatinib.md",
+     "action": "correct",
+     "claim": "Totalt finns 10 godkännanden i Sverige, alla giltiga; här visas de fem första.",
+     "replacement": "Alla godkännanden i Sverige är giltiga.",
+     "summary": "Rättat: antal godkännanden",
+     "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler godkännanden för lenvatinib (Lenvatinib Viatris, Lenvatinib Mylan), alla med registreringsstatus Godkänd. Det fasta antalet och uppgiften om hur många som visas har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "補收 69295、69296、69432、69433 後 14 張、全部 Godkänd；正文寫「Totalt finns 10」",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ],
+   "anchor": "<!-- licenses:end -->"
   },
   {
    "id": "se-lic-20261125-olopatadine-1",
@@ -28329,10 +28475,10 @@
    "file": "olopatadine.md",
    "action": "correct",
    "claim": "Samtliga sju godkännanden är giltiga; två till (65953 och 68475) finns utöver de fem som visas ovan.",
-   "replacement": "Samtliga godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
    "summary": "Rättat: antal godkännanden",
-   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler ögondroppar med olopatadin (Olopatadine Sandoz, Olpalan, Olopatadin Evolan), alla med registreringsstatus Godkänd. Det fasta antalet och uppräkningen av godkännanden utanför tabellen har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "補收 67172、67317、68275 後 10 張、全部 Godkänd；正文寫「Samtliga sju」「två till … utöver de fem」",
+   "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler ögondroppar med olopatadin (Olopatadine Sandoz, Olpalan, Olopatadin Evolan), alla med registreringsstatus Godkänd. Det fasta antalet och uppräkningen av godkännanden utanför tabellen har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen.",
+   "finding": "補收 67172、67317、68275 後 10 張、全部 Godkänd；正文寫「Samtliga sju」「två till … utöver de fem」；2026-12-01 寫死狀態句改寫：fast status (i post se-lic-20261125-olopatadine-1)",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
@@ -28340,8 +28486,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "se-lic-20261125-olopatadine-1",
+     "drug": "olopatadine",
+     "file": "olopatadine.md",
+     "action": "correct",
+     "claim": "Samtliga sju godkännanden är giltiga; två till (65953 och 68475) finns utöver de fem som visas ovan.",
+     "replacement": "Samtliga godkännanden är giltiga.",
+     "summary": "Rättat: antal godkännanden",
+     "note": "Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler ögondroppar med olopatadin (Olopatadine Sandoz, Olpalan, Olopatadin Evolan), alla med registreringsstatus Godkänd. Det fasta antalet och uppräkningen av godkännanden utanför tabellen har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "補收 67172、67317、68275 後 10 張、全部 Godkänd；正文寫「Samtliga sju」「två till … utöver de fem」",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "se-lic-20261125-temozolomide-1",
@@ -28362,6 +28532,1259 @@
    ],
    "checked": "2026-11-25",
    "method": "2026-11-25 第六輪：依原收集規則補收 Läkemedelsverket 現行清單的新 MT 號（scripts/add_current_licences.py）後，改到的頁全量寬偵測、逐句對照證據包全部紀錄（用戶 2026-11-25 決定）"
+  },
+  {
+   "id": "se-lic-20261201s-acetylcysteine-1",
+   "drug": "acetylcysteine",
+   "file": "acetylcysteine.md",
+   "action": "correct",
+   "claim": "Läkemedlet är marknadsfört i Sverige, och alla sex registrerade godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus och antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-allopurinol-1",
+   "drug": "allopurinol",
+   "file": "allopurinol.md",
+   "action": "correct",
+   "claim": "Marknadsstatus är marknadsförd, och samtliga 16 godkännanden i de lokala data är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus och antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-alprostadil-1",
+   "drug": "alprostadil",
+   "file": "alprostadil.md",
+   "action": "correct",
+   "claim": "Totalt finns 8 godkännanden, och samtliga är giltiga.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "stycket efter tabellen bestod bara av fast antal/status",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-amiodarone-1",
+   "drug": "amiodarone",
+   "file": "amiodarone.md",
+   "action": "correct",
+   "claim": "Alla 6 registrerade godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga; följande „Tabellen visar fem av dem“ syftar på godkännandena",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-atenolol-1",
+   "drug": "atenolol",
+   "file": "atenolol.md",
+   "action": "correct",
+   "claim": "Atenolol har 14 giltiga godkännanden för enkomponentsprodukter i Sverige.",
+   "replacement": "Godkännandena för atenolol i Sverige avser enkomponentsprodukter. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„14 giltiga godkännanden“ → enkomponents + hänvisning",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga; enkomponentsuppgiften stämmer (14 av 14)",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-atropine-1",
+   "drug": "atropine",
+   "file": "atropine.md",
+   "action": "correct",
+   "claim": "Läkemedlet är marknadsfört och samtliga 9 godkännanden är giltiga, men den ursprungliga indikationstexten saknas i det data som sammanställts för rapporten.",
+   "replacement": "Den ursprungliga indikationstexten saknas i det data som sammanställts för rapporten.",
+   "summary": "„marknadsfört, samtliga 9 giltiga“ → borttaget; indikationsuppgiften behålls",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "sammanfattning: fast marknadsstatus och antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-atropine-2",
+   "drug": "atropine",
+   "file": "atropine.md",
+   "action": "correct",
+   "claim": "- Läkemedlet är marknadsfört i Sverige (9 av 9 godkännanden är giltiga), och den antikolinerga biverkningsprofilen samt den stora interaktionsbördan talar för försiktighet.",
+   "replacement": "- Den antikolinerga biverkningsprofilen samt den stora interaktionsbördan talar för försiktighet.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-bleomycin-1",
+   "drug": "bleomycin",
+   "file": "bleomycin.md",
+   "action": "correct",
+   "claim": "Båda godkännandena är giltiga.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "enda stycket efter tabellen: fast status",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-capecitabine-1",
+   "drug": "capecitabine",
+   "file": "capecitabine.md",
+   "action": "correct",
+   "claim": "Kapecitabin är på marknaden i Sverige, och alla 7 godkännanden är giltiga. Samtliga är enkomponentsprodukter i oral beredningsform (filmdragerad tablett).",
+   "replacement": "Godkännandena avser enkomponentsprodukter i oral beredningsform (filmdragerad tablett). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„på marknaden, alla 7 giltiga“ → beredningsform + hänvisning",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus och antal giltiga; följande mening (Samtliga är …) tas med så att syftningen håller",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-ceftriaxone-1",
+   "drug": "ceftriaxone",
+   "file": "ceftriaxone.md",
+   "action": "correct",
+   "claim": "Ceftriaxon är marknadsfört i Sverige och samtliga 9 godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus och antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-clomipramine-1",
+   "drug": "clomipramine",
+   "file": "clomipramine.md",
+   "action": "correct",
+   "claim": "Samtliga 6 godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-clotrimazole-1",
+   "drug": "clotrimazole",
+   "file": "clotrimazole.md",
+   "action": "correct",
+   "claim": "Alla registrerade godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast status efter uppräkning av fler godkännanden",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-clozapine-1",
+   "drug": "clozapine",
+   "file": "clozapine.md",
+   "action": "correct",
+   "claim": "Läkemedlet är på marknaden och samtliga 15 licenser är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus och antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-cytarabine-1",
+   "drug": "cytarabine",
+   "file": "cytarabine.md",
+   "action": "correct",
+   "claim": "Läkemedlet är marknadsfört i Sverige, och alla 7 registrerade godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus och antal giltiga; „Nedan visas fem av dem“ syftar på godkännandena",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-dapoxetine-1",
+   "drug": "dapoxetine",
+   "file": "dapoxetine.md",
+   "action": "correct",
+   "claim": " Läkemedlet är marknadsfört i Sverige med 2 giltiga godkännanden av 2.",
+   "replacement": "",
+   "anchor": "Det finns inga kliniska prövningar, ingen dapoxetinspecifik litteratur och ofullständiga säkerhetsdata.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-diazepam-1",
+   "drug": "diazepam",
+   "file": "diazepam.md",
+   "action": "correct",
+   "claim": "Alla 13 godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-entecavir-1",
+   "drug": "entecavir",
+   "file": "entecavir.md",
+   "action": "correct",
+   "claim": "Entecavir är marknadsfört i Sverige, och samtliga 10 godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus och antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-epirubicin-1",
+   "drug": "epirubicin",
+   "file": "epirubicin.md",
+   "action": "correct",
+   "claim": "Alla tre registrerade godkännanden är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-gadodiamide-1",
+   "drug": "gadodiamide",
+   "file": "gadodiamide.md",
+   "action": "correct",
+   "claim": "Båda godkännandena tillhör GE Healthcare AS och är indragna.",
+   "replacement": "Godkännandena innehas av GE Healthcare AS.",
+   "summary": "„båda indragna“ → endast innehavare",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast status (båda indragna; i data „Tillfälligt återkallad“); innehavaren visas i tabellen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-gadodiamide-2",
+   "drug": "gadodiamide",
+   "file": "gadodiamide.md",
+   "action": "correct",
+   "claim": "Det finns inga giltiga godkännanden i Sverige.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast status (inga giltiga)",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-gadodiamide-3",
+   "drug": "gadodiamide",
+   "file": "gadodiamide.md",
+   "action": "correct",
+   "claim": " Dessutom saknas giltiga godkännanden i Sverige.",
+   "replacement": "",
+   "anchor": "den litteratur som finns rör enbart bilddiagnostik.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen; beslut oförändrat",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-gefitinib-1",
+   "drug": "gefitinib",
+   "file": "gefitinib.md",
+   "action": "correct",
+   "claim": "- Klargöra regulatorisk status, eftersom 2 giltiga godkännanden av 2 finns i Sverige",
+   "replacement": "- Klargöra regulatorisk status i Sverige",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "att göra-punkt: statuspremissen borttagen, åtgärden kvar",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-glucagon-1",
+   "drug": "glucagon",
+   "file": "glucagon.md",
+   "action": "correct",
+   "claim": "Båda godkännandena är giltiga och innehas av Novo Nordisk A/S.",
+   "replacement": "Godkännandena innehas av Novo Nordisk A/S.",
+   "summary": "„båda giltiga, Novo Nordisk“ → endast innehavare",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast status (båda giltiga); innehavaren visas i tabellen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-granisetron-1",
+   "drug": "granisetron",
+   "file": "granisetron.md",
+   "action": "correct",
+   "claim": "Läkemedlet är marknadsfört i Sverige med 6 giltiga godkännanden av 6, men viktiga data om varningar och kontraindikationer saknas.",
+   "replacement": "Viktiga data om varningar och kontraindikationer saknas.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-ketamine-1",
+   "drug": "ketamine",
+   "file": "ketamine.md",
+   "action": "correct",
+   "claim": "- Säkerhetsunderlaget är ofullständigt (ingen produktresumé), men alla fyra svenska godkännanden är giltiga och läkemedlet är marknadsfört.",
+   "replacement": "- Säkerhetsunderlaget är ofullständigt (ingen produktresumé).",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-ketorolac-1",
+   "drug": "ketorolac",
+   "file": "ketorolac.md",
+   "action": "correct",
+   "claim": "Läkemedlet är marknadsfört i Sverige och alla fyra giltiga godkännanden (4 av 4) är i kraft.",
+   "replacement": "Aktuell status för de svenska godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "sammanfattning: fast marknadsstatus och antal",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-lansoprazol-1",
+   "drug": "lansoprazol",
+   "file": "lansoprazol.md",
+   "action": "correct",
+   "claim": "Lansoprazol är marknadsfört i Sverige, och samtliga 14 godkännanden för enkomponentsprodukter är giltiga.",
+   "replacement": "Godkännandena för lansoprazol i Sverige avser enkomponentsprodukter. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„marknadsfört, samtliga 14 giltiga“ → enkomponents + hänvisning",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus och antal giltiga; enkomponents stämmer (14 av 14)",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-letrozol-1",
+   "drug": "letrozol",
+   "file": "letrozol.md",
+   "action": "correct",
+   "claim": "Fem av totalt tio giltiga godkännanden visas här.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "enda stycket efter tabellen: fast antal/status; tabellen anger själv antal rader",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-methylprednisolone-1",
+   "drug": "methylprednisolone",
+   "file": "methylprednisolone.md",
+   "action": "correct",
+   "claim": "Alla de godkännanden som listas nedan är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast status för listade godkännanden",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-mitomycin-1",
+   "drug": "mitomycin",
+   "file": "mitomycin.md",
+   "action": "correct",
+   "claim": "Alla tre godkännanden i underlaget är giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-modafinil-1",
+   "drug": "modafinil",
+   "file": "modafinil.md",
+   "action": "correct",
+   "claim": "Sex godkännanden är giltiga; de fem första visas här.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "enda stycket efter tabellen: fast antal/status",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-norgestimate-1",
+   "drug": "norgestimate",
+   "file": "norgestimate.md",
+   "action": "correct",
+   "claim": "Båda godkännandena är giltiga.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "stycket efter tabellen: fast status",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-norgestimate-2",
+   "drug": "norgestimate",
+   "file": "norgestimate.md",
+   "action": "correct",
+   "claim": " Läkemedlet är marknadsfört i Sverige med 2 giltiga godkännanden av 2.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "stycket efter tabellen: fast marknadsstatus och antal",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-nortriptyline-1",
+   "drug": "nortriptyline",
+   "file": "nortriptyline.md",
+   "action": "correct",
+   "claim": "- Den biologiska rimligheten är god och det finns en kontrollerad studie och en Cochrane-översikt, men inga registrerade kliniska prövningar, och säkerhetsprofilen (hjärta, interaktioner, överdos) samt avsaknaden av giltigt godkännande i Sverige begränsar den praktiska genomförbarheten.",
+   "replacement": "- Den biologiska rimligheten är god och det finns en kontrollerad studie och en Cochrane-översikt, men inga registrerade kliniska prövningar, och säkerhetsprofilen (hjärta, interaktioner, överdos) begränsar den praktiska genomförbarheten.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: premissen om saknat giltigt godkännande stämmer inte (godkännandet är Godkänt) och tas bort",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-oxymetazoline-1",
+   "drug": "oxymetazoline",
+   "file": "oxymetazoline.md",
+   "action": "correct",
+   "claim": "- Alla 14 svenska godkännanden är giltiga, och viktig säkerhets- och mekanismdata saknas.",
+   "replacement": "- Viktig säkerhets- och mekanismdata saknas.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-rifabutin-1",
+   "drug": "rifabutin",
+   "file": "rifabutin.md",
+   "action": "correct",
+   "claim": "Rifabutin är marknadsfört i Sverige.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast marknadsstatus (enda godkännandet)",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-rifabutin-2",
+   "drug": "rifabutin",
+   "file": "rifabutin.md",
+   "action": "correct",
+   "claim": " Det finns ett giltigt godkännande.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal/status (ett giltigt)",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-sapropterin-1",
+   "drug": "sapropterin",
+   "file": "sapropterin.md",
+   "action": "correct",
+   "claim": "Båda godkännandena är giltiga.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "enda stycket efter tabellen: fast status",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-tenoxicam-1",
+   "drug": "tenoxicam",
+   "file": "tenoxicam.md",
+   "action": "correct",
+   "claim": "Godkännandet gäller enbart enkel substans och är giltigt.",
+   "replacement": "Godkännandet avser en enkomponentsprodukt.",
+   "summary": "„enkel substans och giltigt“ → „enkomponentsprodukt“",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast status (giltigt); enkomponents behålls",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-theophylline-1",
+   "drug": "theophylline",
+   "file": "theophylline.md",
+   "action": "correct",
+   "claim": "Båda godkännandena gäller preparat med enbart theofyllin och är giltiga.",
+   "replacement": "Godkännandena avser preparat med enbart theofyllin.",
+   "summary": "„båda … giltiga“ → endast innehåll",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast status (båda giltiga); innehållsuppgiften behålls",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-topotecan-1",
+   "drug": "topotecan",
+   "file": "topotecan.md",
+   "action": "correct",
+   "claim": "- Klargörande av tillgänglighet i Sverige, eftersom läkemedlet är marknadsfört och 2 av 2 godkännanden är giltiga.",
+   "replacement": "- Klargörande av tillgänglighet i Sverige.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "att göra-punkt: statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-trabectedin-1",
+   "drug": "trabectedin",
+   "file": "trabectedin.md",
+   "action": "correct",
+   "claim": "- Följa läkemedlets tillgänglighet i Sverige; läkemedlet är marknadsfört och alla 8 godkännanden är giltiga.",
+   "replacement": "- Följa läkemedlets tillgänglighet i Sverige.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "att göra-punkt: statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-vortioxetine-1",
+   "drug": "vortioxetine",
+   "file": "vortioxetine.md",
+   "action": "correct",
+   "claim": "Alla 16 godkännanden är giltiga och ingen har någon registrerad indikationstext.",
+   "replacement": "Inget av godkännandena har någon registrerad indikationstext. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„alla 16 giltiga“ → indikationsuppgift + hänvisning",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga; indikationsuppgiften behålls",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-apixaban-1",
+   "drug": "apixaban",
+   "file": "apixaban.md",
+   "action": "correct",
+   "claim": "Apixaban har minst 20 registrerade godkännanden i Sverige (listan kan vara ofullständig), varav 18 giltiga och 2 avregistrerade.",
+   "replacement": "Listan över apixabans godkännanden i Sverige kan vara ofullständig. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga/avregistrerade",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-baclofen-1",
+   "drug": "baclofen",
+   "file": "baclofen.md",
+   "action": "correct",
+   "claim": "- Läkemedlets giltiga godkännanden i Sverige saknas, och säkerhetsinformation från produktresumén saknas i underlaget.",
+   "replacement": "- Säkerhetsinformation från produktresumén saknas i underlaget.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: premissen att giltiga godkännanden saknas stämmer inte (godkännanden med status Godkänd finns) och tas bort",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-bicalutamide-1",
+   "drug": "bicalutamide",
+   "file": "bicalutamide.md",
+   "action": "correct",
+   "claim": "Totalt 16 godkännanden, samtliga giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal och status; „Nedan visas fem av dem“ syftar på godkännandena",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-fluoxetine-1",
+   "drug": "fluoxetine",
+   "file": "fluoxetine.md",
+   "action": "correct",
+   "claim": "Totalt finns 13 godkännanden, varav 12 är giltiga och 1 är avregistrerat.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga/avregistrerade",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-flurbiprofen-1",
+   "drug": "flurbiprofen",
+   "file": "flurbiprofen.md",
+   "action": "correct",
+   "claim": "Flurbiprofen har 9 giltiga godkännanden i Sverige.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-hydrocortisone-1",
+   "drug": "hydrocortisone",
+   "file": "hydrocortisone.md",
+   "action": "correct",
+   "claim": "Av 20 registrerade godkännanden är 16 giltiga och 4 avregistrerade.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga/avregistrerade",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-isoleucine-1",
+   "drug": "isoleucine",
+   "file": "isoleucine.md",
+   "action": "correct",
+   "claim": "Det saknas kliniska prövningar, litteratur och mekanismdata, och inga av de 20 godkännandena i Sverige är längre giltiga.",
+   "replacement": "Det saknas kliniska prövningar, litteratur och mekanismdata.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: premissen stämmer inte redan i dag (godkännanden med status Godkänd finns) och tas bort",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-ivermectin-1",
+   "drug": "ivermectin",
+   "file": "ivermectin.md",
+   "action": "correct",
+   "claim": " Läkemedlet är marknadsfört i Sverige, och 13 av 13 godkännanden är giltiga.",
+   "replacement": "",
+   "anchor": "Inga studier, ingen litteratur och ingen känd antifungal mekanism stöder den.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-metformin-1",
+   "drug": "metformin",
+   "file": "metformin.md",
+   "action": "correct",
+   "claim": "- Klargöra marknadsläget: läkemedlet är marknadsfört och 20 giltiga godkännanden finns.",
+   "replacement": "- Klargöra marknadsläget i Sverige.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "att göra-punkt: statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-nilotinib-1",
+   "drug": "nilotinib",
+   "file": "nilotinib.md",
+   "action": "correct",
+   "claim": " Läkemedlet är marknadsfört i Sverige med 3 giltiga godkännanden av 3.",
+   "replacement": "",
+   "anchor": "Dessutom saknas säkerhetsdata från produktresumén.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-nilotinib-2",
+   "drug": "nilotinib",
+   "file": "nilotinib.md",
+   "action": "correct",
+   "claim": "- Klarläggning av tillgänglighet i Sverige; läkemedlet är marknadsfört med 3 giltiga godkännanden av 3",
+   "replacement": "- Klarläggning av tillgänglighet i Sverige",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "att göra-punkt: statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-phenylephrine-1",
+   "drug": "phenylephrine",
+   "file": "phenylephrine.md",
+   "action": "correct",
+   "claim": "Av 12 godkännanden är 12 giltiga.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal giltiga",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-phenylephrine-2",
+   "drug": "phenylephrine",
+   "file": "phenylephrine.md",
+   "action": "correct",
+   "claim": "- Läkemedlet är marknadsfört i Sverige med 12 giltiga godkännanden av 12, och produktresumédata för säkerhetsbedömning saknas.",
+   "replacement": "- Produktresumédata för säkerhetsbedömning saknas.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-riluzole-1",
+   "drug": "riluzole",
+   "file": "riluzole.md",
+   "action": "correct",
+   "claim": "Enligt de lokala licensuppgifterna är alla 7 godkännanden giltiga och läkemedlet är marknadsfört.",
+   "replacement": "Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "summary": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "fast antal och marknadsstatus",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-risperidone-1",
+   "drug": "risperidone",
+   "file": "risperidone.md",
+   "action": "correct",
+   "claim": "- Beslut om vilken beredning som ska användas, eftersom ingen är marknadsförd i Sverige i dag.",
+   "replacement": "- Beslut om vilken beredning som ska användas.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "att göra-punkt: premissen stämmer inte redan i dag (godkännanden med status Godkänd finns) och tas bort",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-rocuronium-1",
+   "drug": "rocuronium",
+   "file": "rocuronium.md",
+   "action": "correct",
+   "claim": "Rocuronium är marknadsfört i Sverige med 6 giltiga godkännanden av 6, men är ett läkemedel för sjukhusbruk som ger förlamning, vilket gör det olämpligt för en kronisk, icke-akut sjukdom som migrän.",
+   "replacement": "Rocuronium är ett läkemedel för sjukhusbruk som ger förlamning, vilket gör det olämpligt för en kronisk, icke-akut sjukdom som migrän.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-vildagliptin-1",
+   "drug": "vildagliptin",
+   "file": "vildagliptin.md",
+   "action": "correct",
+   "claim": "- Läkemedlets regulatoriska status i Sverige: det är marknadsfört, med 19 giltiga godkännanden av 19.",
+   "replacement": "- Läkemedlets regulatoriska status i Sverige.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "att göra-punkt: statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-vortioxetine-2",
+   "drug": "vortioxetine",
+   "file": "vortioxetine.md",
+   "action": "correct",
+   "claim": "- Klarhet i läkemedlets regulatoriska status i Sverige, där 16 av 16 godkännanden är giltiga.",
+   "replacement": "- Klarhet i läkemedlets regulatoriska status i Sverige.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "att göra-punkt: statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "se-lic-20261201s-xylometazoline-1",
+   "drug": "xylometazoline",
+   "file": "xylometazoline.md",
+   "action": "correct",
+   "claim": " Läkemedlet är dessutom marknadsfört i Sverige med 20 giltiga godkännanden.",
+   "replacement": "",
+   "anchor": "och stödet består av små, huvudsakligen procedurrelaterade studier utan registrerade kliniska prövningar.",
+   "summary": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "note": "Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "motivering: endast statuspremissen borttagen",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

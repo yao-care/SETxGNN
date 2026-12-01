@@ -130,7 +130,13 @@ Varningar och kontraindikationer från produktresumén saknas i underlaget. Se p
 - Hämta verkningsmekanismdata (t.ex. via DrugBank) och produktresumétexter om varningar och kontraindikationer från Läkemedelsverket
 - Prekliniska studier (t.ex. fibroblastmodeller) som testar om EGFR-hämning påverkar fibros i tandköttet
 - Fallserier eller prövningar vid gingival fibromatos innan en klinisk bedömning görs
-- Klargöra regulatorisk status, eftersom 2 giltiga godkännanden av 2 finns i Sverige
+- Klargöra regulatorisk status i Sverige
+
+<!-- review:begin se-lic-20261201s-gefitinib-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Klargöra regulatorisk status, eftersom 2 giltiga godkännanden av 2 finns i Sverige” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-gefitinib-1 -->
 
 <!-- review:begin log -->
 
@@ -141,6 +147,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Dessutom är samtliga svenska godkännanden avregistrerade” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

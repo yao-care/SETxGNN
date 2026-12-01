@@ -82,7 +82,13 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ### Marknadsinformation Sverige
 
-Enligt de lokala licensuppgifterna är alla 7 godkännanden giltiga och läkemedlet är marknadsfört.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201s-riluzole-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Enligt de lokala licensuppgifterna är alla 7 godkännanden giltiga och läkemedlet är marknadsfört.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-riluzole-1 -->
 
 <!-- licenses:begin -->
 
@@ -122,6 +128,18 @@ Se i övrigt produktresumén för fullständig säkerhetsinformation, inklusive 
 - Systematisk litteratursökning efter relevanta fall- eller observationsstudier
 - Komplettering av verkningsmekanismdata och säkerhetsinformation från produktresumén
 - Bedömning av lämplig administreringsväg och patientgrupp
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

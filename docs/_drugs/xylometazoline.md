@@ -129,7 +129,13 @@ För fullständig säkerhetsinformation, se produktresumén.
 **Beslut: Avvakta**
 
 **Motivering:**
-- Förutsägelsen är mekanistiskt rimlig men överlappar i stort sett med läkemedlets redan kända användning vid nästäppa, och stödet består av små, huvudsakligen procedurrelaterade studier utan registrerade kliniska prövningar. Läkemedlet är dessutom marknadsfört i Sverige med 20 giltiga godkännanden.
+- Förutsägelsen är mekanistiskt rimlig men överlappar i stort sett med läkemedlets redan kända användning vid nästäppa, och stödet består av små, huvudsakligen procedurrelaterade studier utan registrerade kliniska prövningar.
+
+<!-- review:begin se-lic-20261201s-xylometazoline-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är dessutom marknadsfört i Sverige med 20 giltiga godkännanden.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-xylometazoline-1 -->
 
 **För att gå vidare krävs:**
 - Hämta och granska produktresumé med varningar och kontraindikationer.
@@ -154,6 +160,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga 20 godkännanden är avregistrerade” | Rättad | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-24 | Rättat: förslagets premiss om indragna godkännanden | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

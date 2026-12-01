@@ -81,7 +81,11 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Båda godkännandena är giltiga.
+<!-- review:begin se-lic-20261201s-bleomycin-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Båda godkännandena är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-bleomycin-1 -->
 
 ## Cytotoxicitet
 
@@ -110,6 +114,18 @@ Se i övrigt produktresumén för varningar och kontraindikationer.
 - Prekliniska eller kliniska data som direkt studerar bleomycin vid tumörer i cauda equina eller närliggande ryggmärgstumörer
 - Mekanistisk analys av läkemedlets verkningsmekanism och möjlighet att nå tumörvävnad i CNS
 - Genomgång av säkerhetsinformationen i produktresumén, särskilt lungtoxicitet
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → borttaget (tabellen står direkt ovanför) | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

@@ -130,7 +130,13 @@ Varnings- och kontraindikationstexter från produktresumén saknas i underlaget,
 - Dokumenterad biologisk eller klinisk koppling mellan risperidons verkningssätt och sjukdomens patofysiologi (ROBO3-relaterad axonledning).
 - Prekliniska data eller fallrapporter som visar någon nytta.
 - Säkerhetsdata från produktresumén, som i nuläget saknas i underlaget.
-- Beslut om vilken beredning som ska användas, eftersom ingen är marknadsförd i Sverige i dag.
+- Beslut om vilken beredning som ska användas.
+
+<!-- review:begin se-lic-20261201s-risperidone-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Beslut om vilken beredning som ska användas, eftersom ingen är marknadsförd i Sverige i dag.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-risperidone-1 -->
 
 **Notering om övriga förutsägelser för risperidon:** Bland de andra förutsägelserna har **egentlig affektiv sjukdom** (depression) klart starkast stöd (evidensnivå L1). Där finns två avslutade fas 3-studier av tilläggsbehandling med risperidon vid behandlingsresistent depression (NCT00095134, 630 deltagare, och NCT00044681, 258 deltagare), plus flera systematiska översikter. Det är dock delvis en redan känd off-label-användning och inte en ny signal. Trikotillomani och Phelan-McDermids syndrom har endast svag evidens (L4, fallrapporter och prekliniska data). Dessa bör bedömas separat.
 
@@ -143,6 +149,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga 20 godkännanden är avregistrerade, och inget är giltigt idag” | Rättad | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

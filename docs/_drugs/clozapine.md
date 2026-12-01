@@ -93,7 +93,13 @@ Det finns inga avslutade fas 3-prövningar för denna indikation i underlaget.
 
 ### Marknadsinformation Sverige
 
-Klozapin är registrerat som enkomponentsläkemedel i tablettform. Underlaget saknar indikationstext för licenserna. Läkemedlet är på marknaden och samtliga 15 licenser är giltiga. Nedan visas ett urval av de huvudsakliga godkännandena.
+Klozapin är registrerat som enkomponentsläkemedel i tablettform. Underlaget saknar indikationstext för licenserna. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Nedan visas ett urval av de huvudsakliga godkännandena.
+
+<!-- review:begin se-lic-20261201s-clozapine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är på marknaden och samtliga 15 licenser är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-clozapine-1 -->
 
 <!-- licenses:begin -->
 
@@ -139,6 +145,18 @@ Klozapin är inte ett antineoplastiskt läkemedel, så denna sektion är inte ti
 - Tillgång till publicerade resultat från NCT00029458.
 - Genomgång av produktresumén för varningar, kontraindikationer och krav på blodövervakning.
 - Bedömning av nytta mot risker (agranulocytos, kramper, metabola och kardiella effekter) samt av interaktionsrisker.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

@@ -105,7 +105,13 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Totalt finns 13 godkännanden, varav 12 är giltiga och 1 är avregistrerat.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201s-fluoxetine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Totalt finns 13 godkännanden, varav 12 är giltiga och 1 är avregistrerat.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-fluoxetine-1 -->
 
 ---
 
@@ -130,6 +136,18 @@ Se även produktresumén för fullständig säkerhetsinformation.
 - Utvärdering av risken för psykotisk försämring i denna population
 - Granskning av produktresumén för varningar och kontraindikationer
 - Genomgång av interaktionsrisker vid samtidig medicinering
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

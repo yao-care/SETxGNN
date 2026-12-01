@@ -83,7 +83,13 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ### Marknadsinformation Sverige
 
-Lansoprazol är marknadsfört i Sverige, och samtliga 14 godkännanden för enkomponentsprodukter är giltiga. Indikationstext finns inte registrerad i de lokala uppgifterna. Nedan visas fem av godkännandena.
+Godkännandena för lansoprazol i Sverige avser enkomponentsprodukter. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Indikationstext finns inte registrerad i de lokala uppgifterna. Nedan visas fem av godkännandena.
+
+<!-- review:begin se-lic-20261201s-lansoprazol-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Lansoprazol är marknadsfört i Sverige, och samtliga 14 godkännanden för enkomponentsprodukter är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-lansoprazol-1 -->
 
 <!-- licenses:begin -->
 
@@ -120,6 +126,19 @@ Se produktresumén för säkerhetsinformation.
 - Litteraturgenomgång och prekliniska eller kliniska data som direkt studerar lansoprazol vid duodenal obstruktion.
 - Inhämtning av läkemedlets verkningsmekanism och säkerhetsuppgifter (varningar, kontraindikationer, interaktioner) från produktresumén.
 - Klargörande av vilka patientgrupper (till exempel förträngning orsakad av sårsjukdom) där syrahämning över huvud taget kan vara relevant.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „marknadsfört, samtliga 14 giltiga“ → enkomponents + hänvisning | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

@@ -92,7 +92,13 @@ Modellens höga poäng ska därför tolkas med stor försiktighet. Den visar lik
 
 ## Marknadsinformation Sverige
 
-Entecavir är marknadsfört i Sverige, och samtliga 10 godkännanden är giltiga. Tabellen visar fem av dem. Godkänd indikationstext finns inte registrerad i de lokala uppgifterna.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Tabellen visar fem av dem. Godkänd indikationstext finns inte registrerad i de lokala uppgifterna.
+
+<!-- review:begin se-lic-20261201s-entecavir-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Entecavir är marknadsfört i Sverige, och samtliga 10 godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-entecavir-1 -->
 
 <!-- licenses:begin -->
 
@@ -147,6 +153,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-12 | Tabell: 5 godkännanden (59213, 57766, 55066, 57818, 55026) är godkända, inte indragna | Ersatt av den programgenererade licenstabellen (tidigare: Rättad) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

@@ -108,7 +108,11 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Fem av totalt tio giltiga godkännanden visas här.
+<!-- review:begin se-lic-20261201s-letrozol-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Fem av totalt tio giltiga godkännanden visas här.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-letrozol-1 -->
 
 ---
 
@@ -141,6 +145,19 @@ Se produktresumén för säkerhetsinformation.
 - Studier eller retrospektiva data som direkt undersöker letrozol vid bröstvårtscancer, med uppgift om hormonreceptorstatus.
 - Verkningsmekanism och säkerhetsinformation (varningar, kontraindikationer) från produktresumén.
 - Bedömning av om tillgängliga beredningsformer (oral tablett) passar den tänkta användningen.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → borttaget (tabellen står direkt ovanför) | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

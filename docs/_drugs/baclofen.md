@@ -125,7 +125,13 @@ Produktresumétext om varningar och kontraindikationer ingick inte i underlaget.
 
 **Motivering:**
 - Förutsägelsen bygger enbart på en modellpoäng. Det finns inga kliniska prövningar, och ingen publikation har testat baclofen mot ADHD hos människor.
-- Läkemedlets giltiga godkännanden i Sverige saknas, och säkerhetsinformation från produktresumén saknas i underlaget.
+- Säkerhetsinformation från produktresumén saknas i underlaget.
+
+<!-- review:begin se-lic-20261201s-baclofen-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlets giltiga godkännanden i Sverige saknas, och säkerhetsinformation från produktresumén saknas i underlaget.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-baclofen-1 -->
 
 **För att gå vidare krävs:**
 - Kliniska eller åtminstone prekliniska studier som direkt testar baclofen vid ADHD.
@@ -134,6 +140,19 @@ Produktresumétext om varningar och kontraindikationer ingick inte i underlaget.
 - Bedömning av beredningsform och administreringsväg för en eventuell ADHD-behandling.
 
 **Jämförande notering:** I samma analys förutsägs även **nikotinberoende** (poäng 0,9919). Den indikationen har betydligt starkare stöd: tre fas 2-prövningar (varav en genomförd med 44 deltagare) och prekliniska data. Den bedöms som evidensnivå L2 och som en forskningsfråga. Den kan vara en mer lovande kandidat att utvärdera först.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

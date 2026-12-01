@@ -91,7 +91,19 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Båda godkännandena tillhör GE Healthcare AS och är indragna. Det finns inga giltiga godkännanden i Sverige.
+Godkännandena innehas av GE Healthcare AS. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201s-gadodiamide-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Båda godkännandena tillhör GE Healthcare AS och är indragna.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-gadodiamide-1 -->
+
+<!-- review:begin se-lic-20261201s-gadodiamide-2 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Det finns inga giltiga godkännanden i Sverige.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-gadodiamide-2 -->
 
 ---
 
@@ -108,13 +120,34 @@ Se produktresumén för varningar och kontraindikationer. Gadoliniumbaserade kon
 **Beslut: Avvakta**
 
 **Motivering:**
-- Gadodiamid är ett diagnostiskt kontrastmedel utan känd terapeutisk verkan vid reumatoid artrit, och den litteratur som finns rör enbart bilddiagnostik. Dessutom saknas giltiga godkännanden i Sverige.
+- Gadodiamid är ett diagnostiskt kontrastmedel utan känd terapeutisk verkan vid reumatoid artrit, och den litteratur som finns rör enbart bilddiagnostik.
+
+<!-- review:begin se-lic-20261201s-gadodiamide-3 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Dessutom saknas giltiga godkännanden i Sverige.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-gadodiamide-3 -->
 
 **För att gå vidare krävs:**
 - Oberoende mekanistisk evidens för en behandlande effekt, vilket för ett kontrastmedel är högst osannolikt.
 - Prekliniska eller kliniska studier som visar sjukdomspåverkan, vilket för närvarande saknas.
 - Komplett säkerhetsinformation från produktresumén, särskilt risken för nefrogen systemisk fibros och gadoliniumretention.
 - Det andra förutsagda området, **osteoartritkänslighet** (99,1 %), saknar all evidens (evidensnivå L5). Det beskriver en genetisk riskbild snarare än ett behandlingsbart sjukdomstillstånd och bör inte prioriteras.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „båda indragna“ → endast innehavare | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

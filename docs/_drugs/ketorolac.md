@@ -40,7 +40,13 @@ Evidensnivå: **L1** | Förutsagda indikationer: **3** st
 
 ## Sammanfattning
 
-Ketorolak (Ketorolac S.A.L.F.) användes ursprungligen för behandling av allergisk (atopisk), papillär och vernal konjunktivit. TxGNN-modellen (deep learning) förutsäger att läkemedlet kan vara effektivt mot **huvudvärkssjukdom** (framför allt migrän och spänningshuvudvärk), med **18 kliniska prövningar** och **18 publikationer** som för närvarande stöder denna riktning. Läkemedlet är marknadsfört i Sverige och alla fyra giltiga godkännanden (4 av 4) är i kraft.
+Ketorolak (Ketorolac S.A.L.F.) användes ursprungligen för behandling av allergisk (atopisk), papillär och vernal konjunktivit. TxGNN-modellen (deep learning) förutsäger att läkemedlet kan vara effektivt mot **huvudvärkssjukdom** (framför allt migrän och spänningshuvudvärk), med **18 kliniska prövningar** och **18 publikationer** som för närvarande stöder denna riktning. Aktuell status för de svenska godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201s-ketorolac-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört i Sverige och alla fyra giltiga godkännanden (4 av 4) är i kraft.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-ketorolac-1 -->
 
 ---
 
@@ -167,6 +173,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga svenska godkännanden är avregistrerade, kontraindikationslistan är lång och uppgifter från produktresumén om varningar saknas, så e” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

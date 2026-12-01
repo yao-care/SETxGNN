@@ -152,7 +152,13 @@ Produktresumé med varningar och kontraindikationer ingick inte i de sammanstäl
 
 **Motivering:**
 - Modellpoängen är mycket hög och det finns flera randomiserade studier, men bara en fas 3-studie är avslutad (THINK) och resultaten är blandade mellan huvudvärkstyper, doser och administrationssätt.
-- Säkerhetsunderlaget är ofullständigt (ingen produktresumé), men alla fyra svenska godkännanden är giltiga och läkemedlet är marknadsfört. Kunskapsgrafen anger dessutom flera möjliga kardiovaskulära och intrakraniella kontraindikationer.
+- Säkerhetsunderlaget är ofullständigt (ingen produktresumé). Kunskapsgrafen anger dessutom flera möjliga kardiovaskulära och intrakraniella kontraindikationer.
+
+<!-- review:begin se-lic-20261201s-ketamine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Säkerhetsunderlaget är ofullständigt (ingen produktresumé), men alla fyra svenska godkännanden är giltiga och läkemedlet är marknadsfört.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-ketamine-1 -->
 
 **För att gå vidare krävs:**
 - Resultat från THINK-studien och från KetHead (förväntas slutföras 2027), analyserade per huvudvärkstyp.
@@ -176,6 +182,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Alla fyra godkännanden är indragna, och inget giltigt godkännande finns för närvarande” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”eftersom alla nuvarande godkännanden är indragna” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

@@ -96,7 +96,13 @@ Underlaget är starkast för trombotisk mikroangiopati och TTP. För trombotisk 
 
 ## Marknadsinformation Sverige
 
-Läkemedlet är marknadsfört i Sverige, och alla sex registrerade godkännanden är giltiga. Ingen indikationstext är registrerad i de lokala uppgifterna.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Ingen indikationstext är registrerad i de lokala uppgifterna.
+
+<!-- review:begin se-lic-20261201s-acetylcysteine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört i Sverige, och alla sex registrerade godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-acetylcysteine-1 -->
 
 <!-- licenses:begin -->
 
@@ -140,6 +146,18 @@ För varningar och kontraindikationer, se produktresumén.
 - Kontrollerade studier med kliniska trombosutfall, inte bara mekanismmarkörer.
 - Närmare avgränsning av vilka trombotiska tillstånd som kan omfattas (TA-TMA, TTP eller bredare).
 - Genomgång av varningar, kontraindikationer och interaktioner i produktresumén för relevanta beredningsformer, särskilt för intravenös användning.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

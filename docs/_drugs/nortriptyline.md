@@ -135,7 +135,13 @@ Uppgifter om varningar och kontraindikationer från svensk produktresumé saknas
 **Beslut: Fortsätt med försiktighet**
 
 **Motivering:**
-- Den biologiska rimligheten är god och det finns en kontrollerad studie och en Cochrane-översikt, men inga registrerade kliniska prövningar, och säkerhetsprofilen (hjärta, interaktioner, överdos) samt avsaknaden av giltigt godkännande i Sverige begränsar den praktiska genomförbarheten.
+- Den biologiska rimligheten är god och det finns en kontrollerad studie och en Cochrane-översikt, men inga registrerade kliniska prövningar, och säkerhetsprofilen (hjärta, interaktioner, överdos) begränsar den praktiska genomförbarheten.
+
+<!-- review:begin se-lic-20261201s-nortriptyline-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Den biologiska rimligheten är god och det finns en kontrollerad studie och en Cochrane-översikt, men inga registrerade kliniska prövningar, och säkerhetsprofilen (hjärta, interaktioner, överdos) samt avsaknaden av giltigt godkännande i Sverige begränsar den praktiska genomförbarheten.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-nortriptyline-1 -->
 
 **För att gå vidare krävs:**
 - Granskning av fulltexten i PMID 11052409 och den Cochrane-översikten (PMID 25238582) för att verifiera design, urvalsstorlek och utfall.
@@ -161,6 +167,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | 2026-11-06 | Borttaget: ”Det finns inget giltigt godkännande i Sverige för närvarande” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”eftersom det enda svenska godkännandet är indraget” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-12 | Tabell: 1 godkännande (7623) är godkänd, inte indragna | Ersatt av den programgenererade licenstabellen (tidigare: Rättad) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

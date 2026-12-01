@@ -100,7 +100,13 @@ De flesta kliniska prövningarna gäller tvångssyndrom. Direkt evidens för and
 
 ## Marknadsinformation Sverige
 
-Klomipramin är marknadsförd i Sverige. Samtliga 6 godkännanden är giltiga.
+Klomipramin är marknadsförd i Sverige. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201s-clomipramine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Samtliga 6 godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-clomipramine-1 -->
 
 <!-- licenses:begin -->
 
@@ -158,6 +164,18 @@ Se produktresumén för fullständig information om varningar och kontraindikati
 - Genomgång av produktresumén för varningar och kontraindikationer, eftersom säkerhetsdata saknas i underlaget.
 - Riskbedömning av hjärt-, kramp- och antikolinerga risker samt av interaktioner, särskilt med serotonerga läkemedel och CYP2D6-substrat.
 - Uppgifter om verkningsmekanismen från en kompletterande källa.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

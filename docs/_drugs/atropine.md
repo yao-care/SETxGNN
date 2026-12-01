@@ -40,7 +40,13 @@ Evidensnivå: **L5** | Förutsagda indikationer: **2** st
 
 ## Sammanfattning
 
-Atropin är ett antikolinergt läkemedel (muskarinantagonist) som i Sverige har haft flera godkännanden som injektionsvätska och ögondroppar. Läkemedlet är marknadsfört och samtliga 9 godkännanden är giltiga, men den ursprungliga indikationstexten saknas i det data som sammanställts för rapporten. TxGNN-modellen (djupinlärning) förutsäger att atropin kan vara effektivt mot **migrän** (poäng 0,9956), men det finns **inga kliniska prövningar** och endast **prekliniska eller indirekta publikationer**. Poängen kommer från TxGNN-modellen och kan spegla likheter som modellen lärt sig mellan relaterade sjukdomar, inte biologisk evidens. Evidensen är därför mycket begränsad (nivå L5).
+Atropin är ett antikolinergt läkemedel (muskarinantagonist) som i Sverige har haft flera godkännanden som injektionsvätska och ögondroppar. Den ursprungliga indikationstexten saknas i det data som sammanställts för rapporten. TxGNN-modellen (djupinlärning) förutsäger att atropin kan vara effektivt mot **migrän** (poäng 0,9956), men det finns **inga kliniska prövningar** och endast **prekliniska eller indirekta publikationer**. Poängen kommer från TxGNN-modellen och kan spegla likheter som modellen lärt sig mellan relaterade sjukdomar, inte biologisk evidens. Evidensen är därför mycket begränsad (nivå L5).
+
+<!-- review:begin se-lic-20261201s-atropine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört och samtliga 9 godkännanden är giltiga, men den ursprungliga indikationstexten saknas i det data som sammanställts för rapporten.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-atropine-1 -->
 
 ---
 
@@ -120,7 +126,13 @@ Varningar och kontraindikationer från produktresumén saknas i det data som sam
 
 **Motivering:**
 - Trots mycket hög modellpoäng bygger förutsägelsen enbart på prekliniska och indirekta data. Inga kliniska prövningar finns, och ingen studie visar att atropin lindrar migrän hos människa. Dessutom pekar en studie på att muskarinblockad kan vara ogynnsam vid migränaura.
-- Läkemedlet är marknadsfört i Sverige (9 av 9 godkännanden är giltiga), och den antikolinerga biverkningsprofilen samt den stora interaktionsbördan talar för försiktighet.
+- Den antikolinerga biverkningsprofilen samt den stora interaktionsbördan talar för försiktighet.
+
+<!-- review:begin se-lic-20261201s-atropine-2 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört i Sverige (9 av 9 godkännanden är giltiga), och den antikolinerga biverkningsprofilen samt den stora interaktionsbördan talar för försiktighet.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-atropine-2 -->
 
 **För att gå vidare krävs:**
 - Komplettera produktresumédata (varningar, kontraindikationer, ursprunglig indikation) och verkningsmekanism, vilket är blockerande för säkerhetsbedömningen.
@@ -142,6 +154,8 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-24 | Rättat: förslagets premiss om indragna godkännanden | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „marknadsfört, samtliga 9 giltiga“ → borttaget; indikationsuppgiften behålls | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

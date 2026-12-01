@@ -131,14 +131,40 @@ Eftersom uppgifter från produktresumén saknas bör **Se produktresumén för s
 **Beslut: Avvakta**
 
 **Motivering:**
-- Den mekanistiska logiken (PDGFR-hämning vid COL1A1-PDGFB-driven DFSP) och den höga modellpoängen är lovande, men det finns inga kliniska prövningar och endast en översiktsartikel. Dessutom saknas säkerhetsdata från produktresumén. Läkemedlet är marknadsfört i Sverige med 3 giltiga godkännanden av 3.
+- Den mekanistiska logiken (PDGFR-hämning vid COL1A1-PDGFB-driven DFSP) och den höga modellpoängen är lovande, men det finns inga kliniska prövningar och endast en översiktsartikel. Dessutom saknas säkerhetsdata från produktresumén.
+
+<!-- review:begin se-lic-20261201s-nilotinib-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört i Sverige med 3 giltiga godkännanden av 3.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-nilotinib-1 -->
 
 **För att gå vidare krävs:**
 - Systematisk litteratursökning efter nilotinibspecifika data vid DFSP (fallserier, fas 2-studier) och jämförelse med imatinib
 - Hämtning av verkningsmekanismdata från DrugBank
 - Hämtning och genomgång av produktresumén (varningar, kontraindikationer), särskilt QT-förlängning, lever- och blodtoxicitet
 - Utvärdering av interaktionsrisker, särskilt med CYP3A4-hämmare/-inducerare och syrahämmande läkemedel
-- Klarläggning av tillgänglighet i Sverige; läkemedlet är marknadsfört med 3 giltiga godkännanden av 3
+- Klarläggning av tillgänglighet i Sverige
+
+<!-- review:begin se-lic-20261201s-nilotinib-2 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Klarläggning av tillgänglighet i Sverige; läkemedlet är marknadsfört med 3 giltiga godkännanden av 3” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-nilotinib-2 -->
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

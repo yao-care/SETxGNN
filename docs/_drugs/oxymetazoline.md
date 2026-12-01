@@ -131,7 +131,13 @@ Se produktresumén för fullständig säkerhetsinformation, eftersom varnings- o
 
 **Motivering:**
 - Förutsägelsen bygger i princip bara på modellen, utan registrerade kliniska prövningar. Den enda läkemedelsspecifika evidensen är en kaninstudie, och den höga poängen speglar främst närheten till den ursprungliga förkylningsindikationen.
-- Alla 14 svenska godkännanden är giltiga, och viktig säkerhets- och mekanismdata saknas.
+- Viktig säkerhets- och mekanismdata saknas.
+
+<!-- review:begin se-lic-20261201s-oxymetazoline-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla 14 svenska godkännanden är giltiga, och viktig säkerhets- och mekanismdata saknas.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-oxymetazoline-1 -->
 
 **För att gå vidare krävs:**
 - Hämta varnings- och kontraindikationstexter från produktresumén i Läkemedelsverkets register, eftersom säkerhetsunderlaget är ofullständigt.
@@ -159,6 +165,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga 14 godkännanden är avregistrerade” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”eftersom inget godkännande är giltigt” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

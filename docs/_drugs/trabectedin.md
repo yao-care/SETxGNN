@@ -166,8 +166,14 @@ För varningar och kontraindikationer: se produktresumén för säkerhetsinforma
 - Granska resultaten från fas 2-studierna (PMID 25239225, 24692579, 27266804) vad gäller svarsfrekvens, progressionsfri överlevnad och säkerhet.
 - Identifiera eller genomföra effektstudier vid bröstcancer, helst med fokus på BRCA-muterade eller HRD-positiva undergrupper.
 - Hämta varningar och kontraindikationer från produktresumén, eftersom säkerhetsdata saknas i de sammanställda uppgifterna.
-- Följa läkemedlets tillgänglighet i Sverige; läkemedlet är marknadsfört och alla 8 godkännanden är giltiga.
+- Följa läkemedlets tillgänglighet i Sverige.
 - Komplettera verkningsmekanismdata, till exempel via DrugBank.
+
+<!-- review:begin se-lic-20261201s-trabectedin-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Följa läkemedlets tillgänglighet i Sverige; läkemedlet är marknadsfört och alla 8 godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-trabectedin-1 -->
 
 <!-- review:begin log -->
 
@@ -179,6 +185,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga åtta godkännanden är avregistrerade, och i” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”och samtliga svenska godkännanden är avregistrerade” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

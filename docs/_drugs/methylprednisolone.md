@@ -80,7 +80,13 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ## Marknadsinformation Sverige
 
-Läkemedlet har marknadsstatus "på marknaden" i Sverige. Alla de godkännanden som listas nedan är giltiga. Beredningsformen är tablett (oral användning).
+Läkemedlet har marknadsstatus "på marknaden" i Sverige. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Beredningsformen är tablett (oral användning).
+
+<!-- review:begin se-lic-20261201s-methylprednisolone-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla de godkännanden som listas nedan är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-methylprednisolone-1 -->
 
 <!-- licenses:begin -->
 
@@ -123,6 +129,18 @@ Se produktresumén för information om varningar och kontraindikationer.
 - Data om verkningsmekanism och en mer detaljerad analys av sambandet mellan läkemedlets effekter och sjukdomens patologi.
 - Genomgång av produktresumén för varningar, kontraindikationer och dosering, eftersom säkerhetsdata från etikettext saknas i underlaget.
 - Vid fortsatt intresse: en väldesignad klinisk studie eller ett kontrollerat prövarinitierat försök innan någon klinisk användning övervägs.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

@@ -84,7 +84,13 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 
 ## Marknadsinformation Sverige
 
-Alla 16 godkännanden är giltiga och ingen har någon registrerad indikationstext. De fem första visas nedan.
+Inget av godkännandena har någon registrerad indikationstext. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. De fem första visas nedan.
+
+<!-- review:begin se-lic-20261201s-vortioxetine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla 16 godkännanden är giltiga och ingen har någon registrerad indikationstext.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-vortioxetine-1 -->
 
 <!-- licenses:begin -->
 
@@ -137,7 +143,13 @@ Se produktresumén för varningar och kontraindikationer.
 - Att diagnosen "neurotiskt tillstånd" omsätts till moderna diagnoser (t.ex. ihållande depressiv sjukdom eller ångestsyndrom) och bedöms mot de redan etablerade indikationerna.
 - Verkningsmekanismdata och säkerhetsinformation (varningar och kontraindikationer) från produktresumén.
 - Kontrollerade studier med vortioxetin i en tydligt definierad patientgrupp, om en ny indikation ändå ska prövas.
-- Klarhet i läkemedlets regulatoriska status i Sverige, där 16 av 16 godkännanden är giltiga.
+- Klarhet i läkemedlets regulatoriska status i Sverige.
+
+<!-- review:begin se-lic-20261201s-vortioxetine-2 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Klarhet i läkemedlets regulatoriska status i Sverige, där 16 av 16 godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-vortioxetine-2 -->
 
 <!-- review:begin log -->
 
@@ -148,6 +160,8 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Läkemedlet har dessutom inga gällande godkännanden i Sverige” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „alla 16 giltiga“ → indikationsuppgift + hänvisning | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

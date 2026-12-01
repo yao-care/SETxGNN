@@ -91,7 +91,13 @@ Ingen av publikationerna testar epirubicin vid primärt pulmonellt lymfom. De ä
 
 ### Marknadsinformation Sverige
 
-Epirubicin är på marknaden i Sverige. Alla tre registrerade godkännanden är giltiga.
+Epirubicin är på marknaden i Sverige. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201s-epirubicin-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla tre registrerade godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-epirubicin-1 -->
 
 <!-- licenses:begin -->
 
@@ -151,6 +157,18 @@ Se produktresumén för fullständig säkerhetsinformation.
 - Ett kliniskt prövningsupplägg eller retrospektiva data som direkt belyser effekt och säkerhet vid denna sjukdom.
 - Bedömning av hjärt- och benmärgsrisk hos aktuell patientgrupp.
 - Komplettering av detaljerad verkningsmekanismdata och produktresumétext om varningar och kontraindikationer.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

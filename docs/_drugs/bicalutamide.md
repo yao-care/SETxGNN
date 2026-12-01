@@ -82,7 +82,13 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 
 ## Marknadsinformation Sverige
 
-Totalt 16 godkännanden, samtliga giltiga. Nedan visas fem av dem.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Nedan visas fem av dem.
+
+<!-- review:begin se-lic-20261201s-bicalutamide-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Totalt 16 godkännanden, samtliga giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-bicalutamide-1 -->
 
 <!-- licenses:begin -->
 
@@ -134,6 +140,18 @@ Se produktresumén för övrig säkerhetsinformation.
 - Avgränsning av vilka former av hypertrikos (androgenberoende eller läkemedelsinducerad) som är aktuella
 - Kontrollerade eller prospektiva studier av bicalutamid vid hypertrikos
 - Genomgång av produktresumén för säkerhet, särskilt leverpåverkan, och bedömning av nytta och risk i den aktuella patientgruppen
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

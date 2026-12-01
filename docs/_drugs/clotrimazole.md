@@ -100,7 +100,13 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Fler godkännanden finns, bland annat Clotic (örondroppar), Canesten vaginalkapsel och Canesten vaginalkräm. Alla registrerade godkännanden är giltiga.
+Fler godkännanden finns, bland annat Clotic (örondroppar), Canesten vaginalkapsel och Canesten vaginalkräm. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.
+
+<!-- review:begin se-lic-20261201s-clotrimazole-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla registrerade godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-clotrimazole-1 -->
 
 ---
 
@@ -130,6 +136,18 @@ Se produktresumén för övrig säkerhetsinformation, till exempel varningar och
 - Kontrollerade kliniska studier med klotrimazol som enda aktiva substans vid akne.
 - Genomgång av produktresumén, eftersom säkerhetsdata för varningar och kontraindikationer saknas i den sammanställda datan.
 - Bedömning av lämplig beredningsform för hudbehandling vid akne.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

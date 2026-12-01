@@ -112,12 +112,31 @@ Se produktresumén för information om varningar och kontraindikationer.
 **Beslut: Avvakta**
 
 **Motivering:**
-- Förutsägelsen för migrän bygger enbart på en modellpoäng utan mekanistiskt stöd, utan relevanta kliniska prövningar och utan litteratur. Rocuronium är marknadsfört i Sverige med 6 giltiga godkännanden av 6, men är ett läkemedel för sjukhusbruk som ger förlamning, vilket gör det olämpligt för en kronisk, icke-akut sjukdom som migrän.
+- Förutsägelsen för migrän bygger enbart på en modellpoäng utan mekanistiskt stöd, utan relevanta kliniska prövningar och utan litteratur. Rocuronium är ett läkemedel för sjukhusbruk som ger förlamning, vilket gör det olämpligt för en kronisk, icke-akut sjukdom som migrän.
+
+<!-- review:begin se-lic-20261201s-rocuronium-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Rocuronium är marknadsfört i Sverige med 6 giltiga godkännanden av 6, men är ett läkemedel för sjukhusbruk som ger förlamning, vilket gör det olämpligt för en kronisk, icke-akut sjukdom som migrän.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-rocuronium-1 -->
 
 **För att gå vidare krävs:**
 - Ett trovärdigt biologiskt eller prekliniskt underlag som kopplar neuromuskulär blockad till migrän (för närvarande saknas det).
 - Verkningsmekanismdata och uppgifter om godkänd indikation, varningar och kontraindikationer från produktresumén.
 - Utvärdering av om en säker administreringsväg och dosering för icke-anestesiologisk användning ens är möjlig.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

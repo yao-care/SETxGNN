@@ -80,11 +80,11 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ## Marknadsinformation Sverige
 
-Godkännandena gäller främst enkomponentsprodukter men även kombinationsprodukter med andra vitaminer (Zubatmin, Viant); inga är avregistrerade eller ej marknadsförda. Nedan visas fem av dem.
+Godkännandena gäller främst enkomponentsprodukter men även kombinationsprodukter med andra vitaminer (Zubatmin, Viant). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Nedan visas fem av dem.
 
 <!-- review:begin se-lic-20261124-thiamine-1 -->
 
-> **Granskningsrättelse (2026-11-24)**: Ursprungligen stod det: ”Totalt 13 giltiga godkännanden för enkomponentsprodukter, inga avregistrerade eller ej marknadsförda.” Enligt Läkemedelsverkets uppgifter är Zubatmin och Viant kombinationsprodukter där tiaminhydroklorid ingår tillsammans med andra vitaminer; texten angav alla godkännanden som enkomponentsprodukter. Uppgiften om enkomponents- och kombinationsprodukter följer de verksamma ämnena i Läkemedelsverkets uppgifter; antal godkännanden och status finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Totalt 13 giltiga godkännanden för enkomponentsprodukter, inga avregistrerade eller ej marknadsförda.” Enligt Läkemedelsverkets uppgifter är Zubatmin och Viant kombinationsprodukter där tiaminhydroklorid ingår tillsammans med andra vitaminer; texten angav alla godkännanden som enkomponentsprodukter. Uppgiften om enkomponents- och kombinationsprodukter följer de verksamma ämnena i Läkemedelsverkets uppgifter; antal godkännanden och status finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen. Källa: [Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
 
 <!-- review:end se-lic-20261124-thiamine-1 -->
 
@@ -134,7 +134,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
-| 2026-11-24 | Tiamin: Zubatmin och Viant är kombinationsprodukter med andra vitaminer | Rättad | [Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | Tiamin: Zubatmin och Viant är kombinationsprodukter med andra vitaminer | Rättad (reviderad 2026-12-01; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

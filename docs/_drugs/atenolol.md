@@ -82,7 +82,13 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ### Marknadsinformation Sverige
 
-Atenolol har 14 giltiga godkännanden för enkomponentsprodukter i Sverige. Indikationstext finns inte registrerad i de lokala uppgifterna. Nedan visas de fem första.
+Godkännandena för atenolol i Sverige avser enkomponentsprodukter. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Indikationstext finns inte registrerad i de lokala uppgifterna. Nedan visas de fem första.
+
+<!-- review:begin se-lic-20261201s-atenolol-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Atenolol har 14 giltiga godkännanden för enkomponentsprodukter i Sverige.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-atenolol-1 -->
 
 <!-- licenses:begin -->
 
@@ -124,6 +130,19 @@ Se produktresumén för övrig säkerhetsinformation, inklusive varningar och ko
 - Jämförelse med etablerad behandling av malign hypertoni och dess njurpåverkan
 - Hämtning av verkningsmekanism och säkerhetsinformation (varningar, kontraindikationer) från produktresumén
 - Vid behov planering av en kliniskt kontrollerad studie
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „14 giltiga godkännanden“ → enkomponents + hänvisning | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

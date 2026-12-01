@@ -101,11 +101,9 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Samtliga godkännanden i underlaget är giltiga.
-
 <!-- review:begin se-lic-20261125-ciprofloxacin-1 -->
 
-> **Granskningsrättelse (2026-11-25)**: Ursprungligen stod det: ”Samtliga sex godkännanden i underlaget är giltiga; fem av dem visas ovan.” Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Ciprofloxacin Noridem, infusionsvätska, Godkänd). Det fasta antalet och uppgiften om hur många som visas har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Samtliga sex godkännanden i underlaget är giltiga; fem av dem visas ovan.” Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller ytterligare ett godkännande (Ciprofloxacin Noridem, infusionsvätska, Godkänd). Det fasta antalet och uppgiften om hur många som visas har tagits bort. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
 
 <!-- review:end se-lic-20261125-ciprofloxacin-1 -->
 
@@ -148,7 +146,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
-| 2026-11-25 | Rättat: antal godkännanden | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | Rättat: antal godkännanden | Rättad (reviderad 2026-12-01; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

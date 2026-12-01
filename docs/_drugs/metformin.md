@@ -135,7 +135,13 @@ Produktresumés varningar och kontraindikationer ingick inte i underlaget. Se pr
 - Komplettera data om metforminets verkningsmekanism (t.ex. via DrugBank).
 - Genomföra en systematisk litteratursökning och en sökning efter kliniska prövningar för fokalt stelbenssyndrom och klassiskt stelmanssyndrom.
 - Undersöka om en biologiskt rimlig mekanism finns, till exempel via prekliniska studier, innan fortsatta steg övervägs.
-- Klargöra marknadsläget: läkemedlet är marknadsfört och 20 giltiga godkännanden finns.
+- Klargöra marknadsläget i Sverige.
+
+<!-- review:begin se-lic-20261201s-metformin-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Klargöra marknadsläget: läkemedlet är marknadsfört och 20 giltiga godkännanden finns.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-metformin-1 -->
 
 <!-- review:begin log -->
 
@@ -147,6 +153,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga 20 godkännanden är avregistrerade” | Rättad | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-24 | Rättat: godkännandena är inte indragna/ogiltiga | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

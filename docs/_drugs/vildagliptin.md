@@ -124,7 +124,13 @@ Se produktresumén för säkerhetsinformation.
 - Mekanistiskt stöd för en roll för DPP-4-hämning vid stelmanssyndrom, till exempel prekliniska studier eller immunologiska data.
 - Systematisk litteraturgenomgång och sökning efter registrerade prövningar för denna sjukdom.
 - Tillgång till produktresumé med varningar och kontraindikationer för en fullständig säkerhetsbedömning.
-- Läkemedlets regulatoriska status i Sverige: det är marknadsfört, med 19 giltiga godkännanden av 19.
+- Läkemedlets regulatoriska status i Sverige.
+
+<!-- review:begin se-lic-20261201s-vildagliptin-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlets regulatoriska status i Sverige: det är marknadsfört, med 19 giltiga godkännanden av 19.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-vildagliptin-1 -->
 
 <!-- review:begin log -->
 
@@ -135,6 +141,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-24 | Rättat: godkännandena är inte indragna/ogiltiga | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

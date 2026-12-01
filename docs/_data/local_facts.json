@@ -21,11 +21,11 @@
   "items_current": 2248
  },
  "reviews": {
-  "records": 720,
-  "pages": 327,
-  "public_pages_with_records": 324,
+  "records": 782,
+  "pages": 351,
+  "public_pages_with_records": 348,
   "by_action": {
-   "correct": 661,
+   "correct": 723,
    "mechanism": 59
   }
  },
@@ -85,7 +85,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 1,
+   "r": 2,
    "i": "Klassiskt stelmanssyndrom"
   },
   {
@@ -123,7 +123,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 0,
+   "r": 3,
    "i": "Reumatoid artrit"
   }
  ],
@@ -139,6 +139,15 @@
    "i": "Hepatisk porfyri"
   },
   {
+   "t": "Norgestimate",
+   "u": "/drugs/norgestimate/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 5,
+   "i": "Förhöjt zink i plasma"
+  },
+  {
    "t": "Salbutamol",
    "u": "/drugs/salbutamol/",
    "l": "L5",
@@ -146,6 +155,15 @@
    "lv": 20,
    "r": 5,
    "i": "Papillär konjunktivit"
+  },
+  {
+   "t": "Dapoxetine",
+   "u": "/drugs/dapoxetine/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 4,
+   "i": "Migrän"
   },
   {
    "t": "Diphenhydramine",
@@ -164,24 +182,6 @@
    "lv": 4,
    "r": 4,
    "i": "Ambras typ av hypertrichosis universalis congenita"
-  },
-  {
-   "t": "Empagliflozin",
-   "u": "/drugs/empagliflozin/",
-   "l": "L5",
-   "lt": 16,
-   "lv": 16,
-   "r": 4,
-   "i": "Fokalt stelbensyndrom"
-  },
-  {
-   "t": "Eplerenone",
-   "u": "/drugs/eplerenone/",
-   "l": "L5",
-   "lt": 18,
-   "lv": 18,
-   "r": 4,
-   "i": "pulmonary hypertension owing to lung disease and/or hypoxia"
   }
  ],
  "example": {
@@ -190,203 +190,203 @@
   "l": "L1",
   "lt": 6,
   "lv": 6,
-  "r": 0,
+  "r": 1,
   "i": "Ångestsyndrom"
  },
  "recent_reviews": [
   {
-   "t": "Temozolomide",
-   "u": "/drugs/temozolomide/",
-   "s": "Rättat: antal godkännanden och innehavare",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Olopatadine",
-   "u": "/drugs/olopatadine/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Lenvatinib",
-   "u": "/drugs/lenvatinib/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Clonidine",
-   "u": "/drugs/clonidine/",
-   "s": "Rättat: beredningsform",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ciprofloxacin",
-   "u": "/drugs/ciprofloxacin/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Anastrozol",
-   "u": "/drugs/anastrozol/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Alfacalcidol",
-   "u": "/drugs/alfacalcidol/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ramipril",
-   "u": "/drugs/ramipril/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Propofol",
-   "u": "/drugs/propofol/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "Borttaget: punkt om indragna godkännanden",
-   "d": "2026-11-24"
-  },
-  {
    "t": "Xylometazoline",
    "u": "/drugs/xylometazoline/",
-   "s": "Rättat: förslagets premiss om indragna godkännanden",
-   "d": "2026-11-24"
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Urofollitropin",
-   "u": "/drugs/urofollitropin/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
+   "t": "Trabectedin",
+   "u": "/drugs/trabectedin/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tretinoin",
-   "u": "/drugs/tretinoin/",
-   "s": "Rättat: godkännandena beskrevs som tidigare",
-   "d": "2026-11-24"
+   "t": "Topotecan",
+   "u": "/drugs/topotecan/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tetracaine",
-   "u": "/drugs/tetracaine/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
+   "t": "Theophylline",
+   "u": "/drugs/theophylline/",
+   "s": "„båda … giltiga“ → endast innehåll",
+   "d": "2026-12-01"
   },
   {
-   "t": "Telmisartan",
-   "u": "/drugs/telmisartan/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
+   "t": "Tenoxicam",
+   "u": "/drugs/tenoxicam/",
+   "s": "„enkel substans och giltigt“ → „enkomponentsprodukt“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tacrolimus",
-   "u": "/drugs/tacrolimus/",
-   "s": "Rättat: förslagets premiss om indragna godkännanden",
-   "d": "2026-11-24"
+   "t": "Sapropterin",
+   "u": "/drugs/sapropterin/",
+   "s": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sulbactam",
-   "u": "/drugs/sulbactam/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
+   "t": "Rocuronium",
+   "u": "/drugs/rocuronium/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sorbitol",
-   "u": "/drugs/sorbitol/",
-   "s": "Rättat: godkännandena beskrevs som tidigare",
-   "d": "2026-11-24"
+   "t": "Risperidone",
+   "u": "/drugs/risperidone/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sertraline",
-   "u": "/drugs/sertraline/",
-   "s": "Rättat: fast antal giltiga godkännanden",
-   "d": "2026-11-24"
+   "t": "Riluzole",
+   "u": "/drugs/riluzole/",
+   "s": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "d": "2026-12-01"
   },
   {
-   "t": "Salbutamol",
-   "u": "/drugs/salbutamol/",
-   "s": "Rättat: förslagets premiss om indragna godkännanden",
-   "d": "2026-11-24"
+   "t": "Rifabutin",
+   "u": "/drugs/rifabutin/",
+   "s": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ropivacaine",
-   "u": "/drugs/ropivacaine/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
+   "t": "Phenylephrine",
+   "u": "/drugs/phenylephrine/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rivaroxaban",
-   "u": "/drugs/rivaroxaban/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
+   "t": "Oxymetazoline",
+   "u": "/drugs/oxymetazoline/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Propafenone",
-   "u": "/drugs/propafenone/",
-   "s": "Rättat: förslagets premiss om indragna godkännanden",
-   "d": "2026-11-24"
+   "t": "Nortriptyline",
+   "u": "/drugs/nortriptyline/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Norgestimate",
+   "u": "/drugs/norgestimate/",
+   "s": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Nilotinib",
+   "u": "/drugs/nilotinib/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Modafinil",
+   "u": "/drugs/modafinil/",
+   "s": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Mitomycin",
+   "u": "/drugs/mitomycin/",
+   "s": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Methylprednisolone",
+   "u": "/drugs/methylprednisolone/",
+   "s": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Metformin",
+   "u": "/drugs/metformin/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Letrozol",
+   "u": "/drugs/letrozol/",
+   "s": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Lansoprazol",
+   "u": "/drugs/lansoprazol/",
+   "s": "„marknadsfört, samtliga 14 giltiga“ → enkomponents + hänvisning",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ketorolac",
+   "u": "/drugs/ketorolac/",
+   "s": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Temozolomide",
-   "u": "/drugs/temozolomide/",
-   "s": "Rättat: antal godkännanden och innehavare",
-   "d": "2026-11-25"
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Olopatadine",
-   "u": "/drugs/olopatadine/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Lenvatinib",
-   "u": "/drugs/lenvatinib/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Clonidine",
-   "u": "/drugs/clonidine/",
-   "s": "Rättat: beredningsform",
-   "d": "2026-11-25"
+   "t": "Trabectedin",
+   "u": "/drugs/trabectedin/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ciprofloxacin",
-   "u": "/drugs/ciprofloxacin/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
+   "t": "Topotecan",
+   "u": "/drugs/topotecan/",
+   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+   "d": "2026-12-01"
   },
   {
-   "t": "Anastrozol",
-   "u": "/drugs/anastrozol/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
+   "t": "Theophylline",
+   "u": "/drugs/theophylline/",
+   "s": "„båda … giltiga“ → endast innehåll",
+   "d": "2026-12-01"
   },
   {
-   "t": "Alfacalcidol",
-   "u": "/drugs/alfacalcidol/",
-   "s": "Rättat: antal godkännanden",
-   "d": "2026-11-25"
+   "t": "Tenoxicam",
+   "u": "/drugs/tenoxicam/",
+   "s": "„enkel substans och giltigt“ → „enkomponentsprodukt“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ramipril",
-   "u": "/drugs/ramipril/",
-   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "d": "2026-11-24"
+   "t": "Sapropterin",
+   "u": "/drugs/sapropterin/",
+   "s": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+   "d": "2026-12-01"
   }
  ],
  "files": {

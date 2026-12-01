@@ -88,7 +88,13 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 
 ## Marknadsinformation Sverige
 
-Av 12 godkännanden är 12 giltiga. Ingen indikationstext finns i underlaget. De fem första visas nedan.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Ingen indikationstext finns i underlaget. De fem första visas nedan.
+
+<!-- review:begin se-lic-20261201s-phenylephrine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Av 12 godkännanden är 12 giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-phenylephrine-1 -->
 
 <!-- licenses:begin -->
 
@@ -127,7 +133,13 @@ Information från produktresumén (varningar och kontraindikationer) saknas i un
 
 **Motivering:**
 - Den höga TxGNN-poängen speglar främst en befintlig användning som avsvällande medel, inte en ny indikation. Evidensen består av översikter och indirekta rapporter utan kliniska prövningar.
-- Läkemedlet är marknadsfört i Sverige med 12 giltiga godkännanden av 12, och produktresumédata för säkerhetsbedömning saknas.
+- Produktresumédata för säkerhetsbedömning saknas.
+
+<!-- review:begin se-lic-20261201s-phenylephrine-2 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört i Sverige med 12 giltiga godkännanden av 12, och produktresumédata för säkerhetsbedömning saknas.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-phenylephrine-2 -->
 
 **För att gå vidare krävs:**
 - Hämta och analysera produktresumé med varningar och kontraindikationer.
@@ -155,6 +167,8 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”eftersom inga nasala produkter finns bland de avregistrerade godkännandena” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

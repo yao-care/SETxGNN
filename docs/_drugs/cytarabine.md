@@ -90,7 +90,13 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 
 ### Marknadsinformation Sverige
 
-Läkemedlet är marknadsfört i Sverige, och alla 7 registrerade godkännanden är giltiga. Nedan visas fem av dem.
+Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Nedan visas fem av dem.
+
+<!-- review:begin se-lic-20261201s-cytarabine-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört i Sverige, och alla 7 registrerade godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-cytarabine-1 -->
 
 <!-- licenses:begin -->
 
@@ -145,6 +151,18 @@ Se produktresumén för varningar och kontraindikationer. Denna information finn
 - Moderna, kontrollerade studier som jämför cytarabin med nuvarande standardbehandling vid småcellig lungcancer.
 - Verkningsmekanismdata samt information om varningar och kontraindikationer från produktresumén.
 - En bedömning av nytta och risk mot den höga myelosuppressionsrisken.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

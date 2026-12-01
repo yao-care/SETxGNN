@@ -98,11 +98,11 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Alla godkännanden är giltiga och avser enkomponentsprodukter.
+Godkännandena avser enkomponentsprodukter.
 
 <!-- review:begin se-lic-20261125-alfacalcidol-1 -->
 
-> **Granskningsrättelse (2026-11-25)**: Ursprungligen stod det: ”Alla sju godkännanden är giltiga och avser enkomponentsprodukter.” Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler godkännanden för alfakalcidol (bland annat Alfastrin), alla med registreringsstatus Godkänd. Det fasta antalet har tagits bort; övrig text är oförändrad. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla sju godkännanden är giltiga och avser enkomponentsprodukter.” Antalet godkännanden stämmer inte längre: Läkemedelsverkets aktuella förteckning innehåller fler godkännanden för alfakalcidol (bland annat Alfastrin), alla med registreringsstatus Godkänd. Det fasta antalet har tagits bort; övrig text är oförändrad. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Uppdaterat 2026-12-01: fasta antal och statusuppgifter för godkännandena har tagits bort; aktuell status finns i snabböversikten och tabellen. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
 
 <!-- review:end se-lic-20261125-alfacalcidol-1 -->
 
@@ -135,7 +135,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
-| 2026-11-25 | Rättat: antal godkännanden | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | Rättat: antal godkännanden | Rättad (reviderad 2026-12-01; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 

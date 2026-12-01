@@ -104,7 +104,13 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Båda godkännandena gäller preparat med enbart theofyllin och är giltiga. Innehavare är Karo Pharma AB. Administrering sker via munnen.
+Godkännandena avser preparat med enbart theofyllin. Innehavare är Karo Pharma AB. Administrering sker via munnen.
+
+<!-- review:begin se-lic-20261201s-theophylline-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Båda godkännandena gäller preparat med enbart theofyllin och är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-theophylline-1 -->
 
 ---
 
@@ -136,6 +142,19 @@ Uppgifter om varningar och kontraindikationer från produktresumén saknas i und
 - En systematisk litteraturgenomgång för att utesluta eller bekräfta kliniska data vid trombotisk sjukdom.
 - Fullständiga säkerhetsuppgifter från produktresumén och en bedömning av nytta och risk för tänkt patientgrupp.
 - Definition av en specifik trombotisk indikation, eftersom "trombotisk sjukdom" är en bred kategori, samt eventuell planering av en explorativ klinisk prövning.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „båda … giltiga“ → endast innehåll | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

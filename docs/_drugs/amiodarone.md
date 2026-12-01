@@ -93,7 +93,13 @@ Publikationerna nedan handlar om sjukdomen i sig eller om behandling av kammarar
 
 ## Marknadsinformation Sverige
 
-Läkemedlet är marknadsförd i Sverige. Alla 6 registrerade godkännanden är giltiga. Tabellen visar fem av dem.
+Läkemedlet är marknadsförd i Sverige. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Tabellen visar fem av dem.
+
+<!-- review:begin se-lic-20261201s-amiodarone-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Alla 6 registrerade godkännanden är giltiga.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-amiodarone-1 -->
 
 <!-- licenses:begin -->
 
@@ -141,6 +147,18 @@ För övrig säkerhetsinformation, inklusive varningar och kontraindikationer, s
 - Jämförelse med etablerad behandling (betablockerare, flekainid).
 - Tillgång till produktresumén med varningar och kontraindikationer, så att nytta och risk kan bedömas, särskilt hos barn och unga.
 - Detaljerad data om verkningsmekanismen.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „fast status/antal“ → hänvisning till snabböversikten och tabellen | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
 
 ## Ansvarsfriskrivning
 

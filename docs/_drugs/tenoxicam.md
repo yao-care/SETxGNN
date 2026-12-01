@@ -90,7 +90,13 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Godkännandet gäller enbart enkel substans och är giltigt.
+Godkännandet avser en enkomponentsprodukt.
+
+<!-- review:begin se-lic-20261201s-tenoxicam-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Godkännandet gäller enbart enkel substans och är giltigt.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-tenoxicam-1 -->
 
 ---
 
@@ -112,6 +118,19 @@ Se produktresumén för säkerhetsinformation.
 - Hitta en biologisk hypotes eller prekliniska data som kopplar COX-hämning eller prostaglandinsignalering till sjukdomens patogenes.
 - Gör en systematisk litteratursökning efter studier av tenoxikam eller andra NSAID vid denna sjukdom.
 - Bland andra förutsagda indikationer för tenoxikam har **huvudvärkssjukdom** mest stöd. Där pågår en fas 4-prövning (NCT06786650) som jämför intravenöst tenoxikam med ibuprofen vid akut migrän. Den bör prioriteras framför den här förutsägelsen.
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | „enkel substans och giltigt“ → „enkomponentsprodukt“ | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.

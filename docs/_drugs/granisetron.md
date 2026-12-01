@@ -133,7 +133,13 @@ Se i övrigt produktresumén för fullständig säkerhetsinformation, eftersom v
 **Beslut: Avvakta**
 
 **Motivering:**
-- Förutsägelsen för manisk bipolär sjukdom bygger enbart på en modellberäkning (evidensnivå L5), utan kliniska prövningar eller publikationer. Läkemedlet är marknadsfört i Sverige med 6 giltiga godkännanden av 6, men viktiga data om varningar och kontraindikationer saknas.
+- Förutsägelsen för manisk bipolär sjukdom bygger enbart på en modellberäkning (evidensnivå L5), utan kliniska prövningar eller publikationer. Viktiga data om varningar och kontraindikationer saknas.
+
+<!-- review:begin se-lic-20261201s-granisetron-1 -->
+
+> **Granskningsrättelse (2026-12-01)**: Ursprungligen stod det: ”Läkemedlet är marknadsfört i Sverige med 6 giltiga godkännanden av 6, men viktiga data om varningar och kontraindikationer saknas.” Fasta antal och statusuppgifter för godkännandena har tagits bort (granskning 2026-12-01) eftersom de ändras med Läkemedelsverkets veckovisa uppgifter; aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+
+<!-- review:end se-lic-20261201s-granisetron-1 -->
 
 **För att gå vidare krävs:**
 - Hämta produktresumé från Läkemedelsverket (MPA) för att komplettera varningar, kontraindikationer och godkänd indikation.
@@ -152,6 +158,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Samtliga sex godkännanden är avregistrerade” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”Ytterligare ett godkännande (25505, Granisetron Hameln, koncentrat till injektions-/infusionsvätska, lösning) finns också och är avregistrer” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | „premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->
 
