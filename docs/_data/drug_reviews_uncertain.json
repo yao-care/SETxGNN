@@ -5,7 +5,7 @@
    "file": "biperiden.md",
    "drug": "biperiden",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -16,7 +16,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'biperiden' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1101 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'biperiden' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1101 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'biperiden' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1101 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "se-moa-20261201-biperiden-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "cinchocaine.md",
@@ -56,7 +61,7 @@
    "file": "ethambutol.md",
    "drug": "ethambutol",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -67,7 +72,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'ethambutol' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL44884 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'ethambutol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL44884 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'ethambutol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL44884 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "se-moa-20261201-ethambutol-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "levobupivacaine.md",
@@ -88,7 +98,7 @@
    "file": "levocabastine.md",
    "drug": "levocabastine",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -99,13 +109,18 @@
    ],
    "reason": "no single-ingredient US prescription label for 'levocabastine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1615438 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'levocabastine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1615438 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'levocabastine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1615438 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "se-moa-20261201-levocabastine-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "naphazoline.md",
    "drug": "naphazoline",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -116,7 +131,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'naphazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL761 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'naphazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL761 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'naphazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL761 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "se-moa-20261201-naphazoline-1"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "roxithromycin.md",

@@ -60,7 +60,7 @@ Levocabastin är en histamin H1-receptorantagonist som ursprungligen användes m
 
 ## Varför är denna förutsägelse rimlig?
 
-Data om verkningsmekanism saknas i den insamlade informationen. Utifrån etablerad farmakologi är levocabastin en selektiv H1-receptorantagonist. Vid allergisk urtikaria driver histamin, via H1-receptorer i hudens små blodkärl och sensoriska nerver, bildandet av kvaddlar och rodnad. H1-blockad är därför mekanistiskt rimlig, och andra antihistaminer är förstahandsbehandling vid urtikaria.
+Enligt ChEMBL (EMBL-EBI) är den registrerade verkningsmekanismen för Levocabastine (inofficiell översättning): ”Histamin H1-receptorantagonist”. Engelsk originaltext: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102), CC BY-SA 3.0; hämtad 2026-12-01). Utifrån etablerad farmakologi är levocabastin en selektiv H1-receptorantagonist. Vid allergisk urtikaria driver histamin, via H1-receptorer i hudens små blodkärl och sensoriska nerver, bildandet av kvaddlar och rodnad. H1-blockad är därför mekanistiskt rimlig, och andra antihistaminer är förstahandsbehandling vid urtikaria.
 
 Kopplingen till den ursprungliga indikationen är att båda tillstånden är histaminmedierade allergiska reaktioner. Förutsägelsen bygger dock på läkemedelsklassen och inte på levocabastin självt.
 
@@ -136,12 +136,13 @@ Mekanismkopplingen är spekulativ eftersom okulär rosacea främst drivs av meib
 
 ## Granskningslogg
 
-Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning).
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”essutom är alla svenska godkännanden indragna, och d” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-12 | Tabell: 3 godkännanden (11504, 61691, 11328) är godkända, inte indragna | Ersatt av den programgenererade licenstabellen (tidigare: Rättad) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-01 | Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur databasen ChEMBL | Mening om att data om verkningsmekanismen saknades ersatt med ett utdrag med källa | [ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102) |
 
 <!-- review:end log -->
 

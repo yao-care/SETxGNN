@@ -943,7 +943,7 @@
   "with_current": 365,
   "none_current": 3,
   "without_data": 76,
-  "with_reviews": 281,
+  "with_reviews": 282,
   "rows": [
    {
     "t": "Ambrisentan",
@@ -3757,7 +3757,7 @@
     "i": "allergic urticaria",
     "lt": 3,
     "lv": 3,
-    "r": 2,
+    "r": 3,
     "rs": "Borttaget: ”essutom är alla svenska godkännanden indragna, och d”",
     "x": 0
    },
@@ -4472,8 +4472,8 @@
     "i": "Rasmussens subakuta encefalit",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur databasen ChEMBL",
     "x": 0
    },
    {
@@ -4593,7 +4593,7 @@
     "i": "epiglottitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Borttaget: ”Läkemedlets enda svenska godkännande är avregistrerat”",
     "x": 0
    },
@@ -4780,7 +4780,7 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Borttaget: ”Dessutom är den enda svenska licensen avregistrerad”",
     "x": 0
    },

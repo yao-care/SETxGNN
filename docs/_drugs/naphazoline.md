@@ -103,7 +103,7 @@ Följande kommer från kunskapsgrafen (läkemedels-sjukdomskopplingar som kontra
 <!-- review:end se-lic-20261106-naphazoline-2 -->
 
 **För att gå vidare krävs:**
-- Verkningsmekanismdata, som saknas i underlaget.
+- Enligt ChEMBL (EMBL-EBI) är den registrerade verkningsmekanismen för Naphazoline (inofficiell översättning): ”Alfaadrenerg receptoragonist”. Engelsk originaltext: "Adrenergic receptor alpha agonist" ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; hämtad 2026-12-01).
 - Produktresumé från Läkemedelsverket med varningar och kontraindikationer, vilket är ett blockerande datagap för säkerhetsbedömning.
 - En biologisk hypotes som förklarar hur en alfa-adrenerg agonist skulle kunna påverka hårväxt, med prekliniska data som stöd.
 
@@ -123,12 +123,13 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 ## Granskningslogg
 
-Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning).
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Den enda svenska licensen är dock avregistrerad och saknar registrerad indikationstext” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”Dessutom är den enda svenska licensen avregistrerad” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur databasen ChEMBL | Mening om att data om verkningsmekanismen saknades ersatt med ett utdrag med källa | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
 
 <!-- review:end log -->
 

@@ -60,7 +60,7 @@ Etambutol är ett antimykobakteriellt läkemedel som ursprungligen används vid 
 
 ## Varför är denna förutsägelse rimlig?
 
-Någon detaljerad uppgift om verkningsmekanismen finns inte i de data som sammanställts för denna rapport. Etambutol är dock allmänt känt som ett läkemedel mot mykobakterier. Det hämmar arabinosyltransferas och stör därmed uppbyggnaden av arabinogalaktan i mykobakteriernas cellvägg.
+Enligt ChEMBL (EMBL-EBI) är den registrerade verkningsmekanismen för Ethambutol (inofficiell översättning): ”Arabinosyltransferas A-hämmare”. Engelsk originaltext: "Arabinosyltransferase A inhibitor" ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; hämtad 2026-12-01). Etambutol är dock allmänt känt som ett läkemedel mot mykobakterier. Det hämmar arabinosyltransferas och stör därmed uppbyggnaden av arabinogalaktan i mykobakteriernas cellvägg.
 
 Sambandet mellan lungtuberkulos och epiglottit är **indirekt**. Den enda relaterade publikationen beskriver struptuberkulos, där epiglottis ibland är angripen som en del av en tuberkulossjukdom som behandlas med en standardkombination som innehåller etambutol. Det är alltså den befintliga tuberkulosindikationen som visar sig i ett annat organ, och inte en ny användning.
 
@@ -123,11 +123,12 @@ Varnings- och kontraindikationstext från produktresumén saknas. Se produktresu
 
 ## Granskningslogg
 
-Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om.
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning).
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-06 | Borttaget: ”Läkemedlets enda svenska godkännande är avregistrerat” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-01 | Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur databasen ChEMBL | Mening om att data om verkningsmekanismen saknades ersatt med ett utdrag med källa | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
 
 <!-- review:end log -->
 

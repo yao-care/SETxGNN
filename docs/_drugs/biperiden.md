@@ -60,7 +60,7 @@ Biperiden är ett centralt verkande antikolinergt läkemedel som används vid pa
 
 ### Varför är denna förutsägelse rimlig?
 
-Detaljerad data om verkningsmekanismen saknas i de sammanställda uppgifterna. Biperiden är dock känt som en central muskarin M1-antagonist. I prekliniska modeller (till exempel kramper orsakade av nervgifter) har substansen visat antikonvulsiva och neuroskyddande effekter.
+Enligt ChEMBL (EMBL-EBI) är den registrerade verkningsmekanismen för Biperiden (inofficiell översättning): ”Antagonist till den muskarina acetylkolinreceptorn M1”. Engelsk originaltext: "Muscarinic acetylcholine receptor M1 antagonist" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; hämtad 2026-12-01). Biperiden är dock känt som en central muskarin M1-antagonist. I prekliniska modeller (till exempel kramper orsakade av nervgifter) har substansen visat antikonvulsiva och neuroskyddande effekter.
 
 Rasmussens encefalit är en immunmedierad, kronisk fokal hjärninflammation med svårbehandlade epileptiska anfall. Ett möjligt, men mycket svagt, samband är att biperidens påverkan på kolinerg signalering kan dämpa anfallsaktivitet.
 
@@ -114,6 +114,19 @@ Produktresumén bör konsulteras för fullständig information om varningar och 
 - Kartläggning av verkningsmekanismen och dess relevans för sjukdomen
 - Fullständig säkerhetsgranskning utifrån produktresumén, särskilt med tanke på antikolinerga biverkningar och interaktioner
 - Kliniska data i patienter innan någon klinisk bedömning kan göras
+
+<!-- review:begin log -->
+
+## Granskningslogg
+
+Nedan finns granskningsloggen för denna sida. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning); modellens förutsägelser, evidensnivåer och slutsatser har inte skrivits om.
+
+| Granskningsdatum | Punkt | Åtgärd | Källa |
+|------|------|------|------|
+| 2026-12-01 | Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur databasen ChEMBL | Mening om att data om verkningsmekanismen saknades ersatt med ett utdrag med källa | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
+
+<!-- review:end log -->
+
 ## Ansvarsfriskrivning
 
 Detta innehåll är endast avsett för forskningsändamål och utgör inte medicinsk rådgivning.
