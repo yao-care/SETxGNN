@@ -142,3 +142,12 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 
 用戶 2026-11-25 決定（第七輪第 4 條）：第六輪 `scripts/add_current_licences.py` 現行對照用的 2026-10-12 rescue_ingredient 原本讀站上手抄複本 `scripts/rescue_mapping_20261012.py`；母 repo 把 `.claude/rescue_mapping.py` 納入 sync_site_tools.py 同步清單後，改讀 `tools/txgnn/.claude/rescue_mapping.py`（import 前設 `RESCUE_MAPPING_VOCAB` 指向本站 data/external/drugbank_vocab.csv，載完還原 sys.path），站上複本刪掉；規則要改只改母 repo 再同步。
 驗證（Release data-20261125-015947）：`--dry-run` 改前改後都是 0 個證據包 0 筆、報告逐位元組相同；drug_mapping.csv 與 .bak_20261012 的 2,754 個成分字串逐一比 rescue_ingredient 結果，新舊版 0 個不同（1,448 個補救得到）。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `se-lic-20261201s-*` 62 筆、既有紀錄同 id 重發約 7 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `se-lic-20261201p-*` 12 筆；「至少 N」這類保留句不動。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
