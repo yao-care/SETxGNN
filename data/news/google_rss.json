@@ -1,8 +1,28 @@
 {
-  "fetched_at": "2026-12-02T01:00:13.731439+00:00",
+  "fetched_at": "2026-12-02T23:44:51.159289+00:00",
   "source": "Google News Health RSS",
-  "count": 50,
+  "count": 55,
   "articles": [
+    {
+      "id": "7df04b3acc50",
+      "title": "Sverige kan behöva betala mer för läkemedel - Svenska Dagbladet",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43QlVuNjJqREhCdm8wSXJHeEhVclJXNHVLekxvSkVJaUQ2SUlaaVdCYVRrR3JZQ19PMWdkNFFSbnpMX0NWNV9yM0FsVEV6S3ZEN0VsdW10c25VLThwYTBQaGR6TWhFTEZfc0pyekUzbHdkeDF2d1ZqNWxWMA?oc=5",
+      "published": "2026-12-01T13:02:30+00:00",
+      "source": {
+        "name": "Svenska Dagbladet",
+        "url": "https://www.svd.se"
+      }
+    },
+    {
+      "id": "60ce69458760",
+      "title": "Tinnitus oftast reversibel biverkning av klomipramin - Läkartidningen",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnJubmZTNHF3cDdsbkVVSGl5ZGNWMjR2dDV1ejlxXzZsbFpRWllrcURqSHF3clc3cWxxaExCdFNaWVlVNl9peXRsb0ItSmY2TzgxMUdqUXEwenpieDB3bHhUMnFvT2Z2c0pBRXJvSUZad09WWWJVaVhwY3NZODQxbjNVLWU4b1kySDZMa2xyZ0UzVnM?oc=5",
+      "published": "2026-12-02T11:00:14+00:00",
+      "source": {
+        "name": "Läkartidningen",
+        "url": "https://lakartidningen.se"
+      }
+    },
     {
       "id": "a191a971e50f",
       "title": "Allt fler barn får antipsykotiska läkemedel – ofta off label - Svensk Farmaci",
@@ -11,16 +31,6 @@
       "source": {
         "name": "Svensk Farmaci",
         "url": "https://www.svenskfarmaci.se"
-      }
-    },
-    {
-      "id": "7e9c23f1e8f5",
-      "title": "Sverige kan behöva betala mer för läkemedel - Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzFaTzJsQzI5Z1FOLWU3dGl3el9LWmRGMEVTQ2FVeFd6Z3hjT3RDU0lLaENOSk03cTJBclZHaDZYSnhyX0NITkdLYklCQTlfaXRRdWRKRWtxOXBva1dhYmQwZ1FubGxoNHh1U0VydkhzZFBqWnlfM1VIdGJGZ3NPV3dXZmFZYlpXeVRSX1NkR2w?oc=5",
-      "published": "2026-12-01T13:02:29+00:00",
-      "source": {
-        "name": "Aftonbladet",
-        "url": "https://www.aftonbladet.se"
       }
     },
     {
@@ -34,6 +44,16 @@
       }
     },
     {
+      "id": "abf307732657",
+      "title": "Då kan vårdköerna följas på individnivå - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3FUYVVhazdFS1JsOTFsZVoxWFVpVXlfMzJjeWRDM3F1UGVBUkF3N0E5Qno0SXFzVG83dGp0ZXlfbmNOY2hsOWxadXVfQks3QlJxSzJrQUZ1OWc4Q2ZhTEFqZHBlaDRKNlZ6b0Y3WUl0aXBDS1JvaUNjUkFtSEplc0hrcnN6MmJxczRwQ1VaSkNwc1Jya0pSTmp3?oc=5",
+      "published": "2026-12-02T02:47:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
       "id": "be4410353d24",
       "title": "Kan Trumps politik driva upp priserna på läkemedel i Sverige? - e55.se",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWtNYVNMZ1lnamk5OXRmckZoQTNCX0J0eW1UN0h3cGIyNXYwbDhMZ0ZEV283OG9LWEN3LWpsSEtpMlotRE8yekhmRTVzZ05OV0ZzSkU5Z3d1U0hfeXN0QkV2ZFJIOGR0X195WldYSnpuT1g1M2QyUGM3YTJ6UnFtTkJEcmMxczFjdWRpZmdsZw?oc=5",
@@ -41,36 +61,6 @@
       "source": {
         "name": "e55.se",
         "url": "https://www.e55.se"
-      }
-    },
-    {
-      "id": "960d6f9bae3f",
-      "title": "Novo gör ytterligare nedskärningar - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2xvTzJxbkRHdlRZX0lCU2ZoVXJoYzNlVzZiMW02c05DY3lVRUl0MGh6d0FxTklXT01zeUJaMHR0T2FxUzNRdm1abHBoYVBXOHFlU0FORFRTdEdkcVlzeV9yS1BMUXF3bWRJWnJTcGljcU53S0ZLY1dCYXU0UVJsOTR5V0l4MHdUTHVfM1BINDI?oc=5",
-      "published": "2026-12-01T04:49:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "8c8083ea8a12",
-      "title": "Ny kunskap från Läkemedelsverket ska bidra till att förebygga suicid - Via TT",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmZRN05UZUtVYUtBT2t2Yl9VR0stenl4SVVJN28xMUIxUDgzSnlLTUd2d25oQlltdEZzdE5BMk4weDFpZVRPZGNpY1gyYUZvdi1takVmSkxiNnpUZ3ZyWm90bUZmdHFUcG9JVWFZQzU4WE9tZEZNaHdnXzV2alZVZkx1LU13dTRJdGNqT2Z1bWtPZGw1MkhNUm5wZGVMV0VPZGZTVW8yZjNCcVpkcGIyd05TT0FKcjZUVjNGVGVESTM3NUdLZnVsa2ZUeG44V19WdTNXOQ?oc=5",
-      "published": "2026-12-01T07:03:30+00:00",
-      "source": {
-        "name": "Via TT",
-        "url": "https://via.tt.se"
-      }
-    },
-    {
-      "id": "2f0d797ea465",
-      "title": "Varannan svensk föredrar läkemedel framför livsstilsförändringar - ICA Gruppen",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1N5NnpQa2FrYWp6MEkxVy1ONFA5bVFhcUF0NW01bEJpbTZUV1NiZmk3RkNfMnVPb1pJZF9zSF91LUJkb0pTUkxERkM5UVAxdEdRYm5NQ01vdzVseU1PZFFFbU1kSlFsUzNZLVQyaDkxNVdyVGZ5OEpPX1gwaGE3WnhuOUV1eEpmekVuVTFyZHZYc29mSjRLdzNxeC1Nbm85U256Smd6LVhRTl9sX2VCbFM4aGZFMUQtSFRBeDhpZm4?oc=5",
-      "published": "2026-11-25T12:59:53+00:00",
-      "source": {
-        "name": "ICA Gruppen",
-        "url": "https://www.icagruppen.se"
       }
     },
     {
@@ -84,6 +74,46 @@
       }
     },
     {
+      "id": "caf4456f6143",
+      "title": "LISTA: Då är ditt läkemedel tillbaka - Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDFteDl6eUo1TVZyWWJPUzgyQ095ZzF4TUdXYVlXM1A0M1o4WFVhOU9ZazVzeXJDUEJVaFFzWm4yUlNmVHpqdjFDR1RTZjJvNWJKb2tncUc3bFJvcVJaTlJETXNOTlFzTGVrY0JwbVAtdWlQMFRhNnBtSWFQODVmZ25vSEk4M3VFM1JPc3liOVJOTG1TRk8zQmw1RmJYNzA?oc=5",
+      "published": "2026-11-24T08:00:00+00:00",
+      "source": {
+        "name": "Aftonbladet",
+        "url": "https://www.aftonbladet.se"
+      }
+    },
+    {
+      "id": "2199390cecba",
+      "title": "Diabetesmedicin tas mest för viktnedgång - Corren",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLS0wWWM0SEN5OFFpMXFZQVp5Mm9QU2NtdlhKWlg1djc0Y0YyZ1Y2UWs1YlVwdXFWQ2t6Yy1JT2JFcDctUlhuRXZfYXlkM2tYSGNsSXMwc05xamF1bWhfaGpwMnFqOUN4RF9uNmswRW93UEpveGkwQUVVRFF4RmRkMkF0MDIxMk92LXFMRGhfeTR2bTlmc3lnRFdLTDFkeUNoUFU4?oc=5",
+      "published": "2026-11-30T21:33:00+00:00",
+      "source": {
+        "name": "Corren",
+        "url": "https://www.corren.se"
+      }
+    },
+    {
+      "id": "2f0d797ea465",
+      "title": "Varannan svensk föredrar läkemedel framför livsstilsförändringar - ICA Gruppen",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1N5NnpQa2FrYWp6MEkxVy1ONFA5bVFhcUF0NW01bEJpbTZUV1NiZmk3RkNfMnVPb1pJZF9zSF91LUJkb0pTUkxERkM5UVAxdEdRYm5NQ01vdzVseU1PZFFFbU1kSlFsUzNZLVQyaDkxNVdyVGZ5OEpPX1gwaGE3WnhuOUV1eEpmekVuVTFyZHZYc29mSjRLdzNxeC1Nbm85U256Smd6LVhRTl9sX2VCbFM4aGZFMUQtSFRBeDhpZm4?oc=5",
+      "published": "2026-11-25T12:59:53+00:00",
+      "source": {
+        "name": "ICA Gruppen",
+        "url": "https://www.icagruppen.se"
+      }
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver - News55",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5",
+      "published": "2026-11-28T18:00:00+00:00",
+      "source": {
+        "name": "News55",
+        "url": "https://www.news55.se"
+      }
+    },
+    {
       "id": "37ffb7085892",
       "title": "Under sommar och semester: Viktiga råd om vård, läkemedel och hälsa - Region Stockholm",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc29wZVpvNUticDZRcDlfcHdNU2NnNmpZSXpyMWZ6Yy0tdTBxWElvRGNLM010cTZha1J4YnRlUTZKX0dWY0VFaFNsN1dxUUZrZmZ2SFNwWi1NR3Y5WndsamlPalFpTFU4WEthbmQzVHNjWU5ISWhyRU5nOHhHVndoMWJfZl9WTGJvQUJJc2xpb1c1OGhHc09LMUF1N1pwckNNZjhVbm02OHlKNjNzR3lmVlAzMA?oc=5",
@@ -91,6 +121,26 @@
       "source": {
         "name": "Region Stockholm",
         "url": "https://www.regionstockholm.se"
+      }
+    },
+    {
+      "id": "907adee2e0b8",
+      "title": "“Det ledde till en ekonomisk situation som jag inte klarade av själv” – Sandra, 26, om att få cancer som ung - Mynewsdesk",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbGtXWFFJX204YjF3OG44bDdvZ2pUT0pWb1A0cTdjM2NVOEdMMmMxZ2NsT0lxOFRIZHQ1SjlEMTIyRTRpb1Z4X3RGdXM2bG84VjFpdGl4dFFXeTA4NENGVlNSaUhDaUYzNnFRdkFQdnppSDczRVY3SFA2YTVGS3hlR0xkRnUzRHh6QXRUYVI2TnUyR0l0U3dyZ2R1SHR0enoxczlnb1RZV05wWFZ5NFBzWTRjVG5Fd3JHbXd0eFBXc1BwSkdocXBXS0FSYnFISHJ4TmpTYnBkWDRPT1NzWGtsYW9ZN1RmRHR0MkZoRC1OS2syQ1JvT2FQbl9n?oc=5",
+      "published": "2026-12-01T10:17:12+00:00",
+      "source": {
+        "name": "Mynewsdesk",
+        "url": "https://www.mynewsdesk.com"
+      }
+    },
+    {
+      "id": "8c8083ea8a12",
+      "title": "Ny kunskap från Läkemedelsverket ska bidra till att förebygga suicid - Via TT",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmZRN05UZUtVYUtBT2t2Yl9VR0stenl4SVVJN28xMUIxUDgzSnlLTUd2d25oQlltdEZzdE5BMk4weDFpZVRPZGNpY1gyYUZvdi1takVmSkxiNnpUZ3ZyWm90bUZmdHFUcG9JVWFZQzU4WE9tZEZNaHdnXzV2alZVZkx1LU13dTRJdGNqT2Z1bWtPZGw1MkhNUm5wZGVMV0VPZGZTVW8yZjNCcVpkcGIyd05TT0FKcjZUVjNGVGVESTM3NUdLZnVsa2ZUeG44V19WdTNXOQ?oc=5",
+      "published": "2026-12-01T07:03:30+00:00",
+      "source": {
+        "name": "Via TT",
+        "url": "https://via.tt.se"
       }
     },
     {
@@ -104,43 +154,23 @@
       }
     },
     {
-      "id": "e7061821a1bf",
-      "title": "Wegovy som tablett kan köpas i Sverige från och med julafton - Expressen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzhJUUhLQ1Z3TjJyYnd4Vm9JeFhxLTF3bE9HTFd6aTJHWERIY0UwdTRHQ1Z5S2hKOWMzWW00al9Ba1g0V214Q0JaZGNqNHFxNjA2NnVCS1ZVSlhmZkxuNXcyd2p2Yi1vcmhSS2xVZDlpTlpBR3IwTGVIMFA1YmVOZHZLbjUtMFZmTEdV?oc=5",
-      "published": "2026-11-27T11:20:26+00:00",
-      "source": {
-        "name": "Expressen",
-        "url": "https://www.expressen.se"
-      }
-    },
-    {
-      "id": "caf4456f6143",
-      "title": "LISTA: Då är ditt läkemedel tillbaka - Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDFteDl6eUo1TVZyWWJPUzgyQ095ZzF4TUdXYVlXM1A0M1o4WFVhOU9ZazVzeXJDUEJVaFFzWm4yUlNmVHpqdjFDR1RTZjJvNWJKb2tncUc3bFJvcVJaTlJETXNOTlFzTGVrY0JwbVAtdWlQMFRhNnBtSWFQODVmZ25vSEk4M3VFM1JPc3liOVJOTG1TRk8zQmw1RmJYNzA?oc=5",
-      "published": "2026-11-25T05:01:31+00:00",
-      "source": {
-        "name": "Aftonbladet",
-        "url": "https://www.aftonbladet.se"
-      }
-    },
-    {
-      "id": "2ae6e84d46fc",
-      "title": "De tar helhetsgrepp kring sjukdomar med koppling till psykisk hälsa och hud - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkxZMzhQMGx3aVhPVU92ZmFCcWxYZTROOHp5YmJYNS1WaEtKMWVXSEVoZ2pVWkVOTmczRlJWcThVcm04WTJyT0hWOU1heV9WaDVaejlWTExIQUlzalhPU2pFRWlkcXNQSmNWYU8tTnBHMl8zNWhhcTVlejEtTS1LcHRZbnFpVWtfMDNZLTRfMmFtQWZpd2lTQXZOTndwLUV0MURSbXBoY1FsWm5GY3lWbWdlUzUxSS1qSEYyb01pNGR3SFdrTmc?oc=5",
-      "published": "2026-11-26T20:00:00+00:00",
+      "id": "960d6f9bae3f",
+      "title": "Novo gör ytterligare nedskärningar - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2xvTzJxbkRHdlRZX0lCU2ZoVXJoYzNlVzZiMW02c05DY3lVRUl0MGh6d0FxTklXT01zeUJaMHR0T2FxUzNRdm1abHBoYVBXOHFlU0FORFRTdEdkcVlzeV9yS1BMUXF3bWRJWnJTcGljcU53S0ZLY1dCYXU0UVJsOTR5V0l4MHdUTHVfM1BINDI?oc=5",
+      "published": "2026-12-01T04:49:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
       }
     },
     {
-      "id": "d1df9cd5cf8a",
-      "title": "Nya läkemedel för viktminskning på väg - Forskning.se",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpU2NtTVBnR1gyekhwVGdzYldsMzhaS3l6d2FiR3JQVVlDZExMaUhLUzNmeW8xbE1uRkFJVVNxZlM2RG56Z3ZlOFgyc0FScUhSYllOd2RoaEdvNnRsUnA0dE8ySDZpZHRhRy1fN2ZZSnVyUQ?oc=5",
-      "published": "2026-11-23T14:42:12+00:00",
+      "id": "69da0188fa11",
+      "title": "Nya lagen absurd: Äldre blir utan livsviktiga mediciner - e55.se",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWxJY2pySHBwM3R5R2ZsVlEwZUFIQjhqSkRSNThESFBiUlNWRW44Q1FEalY3cm1IS1gxWVZlaHFJd210REdQd1BEcVRxcUhRT0lNdUNKOXUwODJHZW9YV1U4VUszcFBaQ3R0ejhGdEJ4U2VRakFDNjNudXNmNjNvek55S1Q3LU0?oc=5",
+      "published": "2026-11-28T08:31:17+00:00",
       "source": {
-        "name": "Forskning.se",
-        "url": "https://forskning.se"
+        "name": "e55.se",
+        "url": "https://www.e55.se"
       }
     },
     {
@@ -154,10 +184,30 @@
       }
     },
     {
+      "id": "2ae6e84d46fc",
+      "title": "De tar helhetsgrepp kring sjukdomar med koppling till psykisk hälsa och hud - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkxZMzhQMGx3aVhPVU92ZmFCcWxYZTROOHp5YmJYNS1WaEtKMWVXSEVoZ2pVWkVOTmczRlJWcThVcm04WTJyT0hWOU1heV9WaDVaejlWTExIQUlzalhPU2pFRWlkcXNQSmNWYU8tTnBHMl8zNWhhcTVlejEtTS1LcHRZbnFpVWtfMDNZLTRfMmFtQWZpd2lTQXZOTndwLUV0MURSbXBoY1FsWm5GY3lWbWdlUzUxSS1qSEYyb01pNGR3SFdrTmc?oc=5",
+      "published": "2026-11-26T20:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "dfb6b45a37cd",
+      "title": "Novo fälls för reklam om storsäljaren Wegovy - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjZtX2NsSXczTUJHU1p5bDE4ekF0YlpkaVNmcGtYaXJHYVdSM2V0WXp2ZkNTem9zbEd0OFVTc1dKSVBZMW9yUVVqYU9fLVhVUGhJakVrZ1FTMzhKZlNEanF4cVJTTzR2WE51NTMtNFdfVExzUExDa0dMTlpkWjZITTZDRTM4WHFFS3Y2MkhaNndITEo5VVFyb3U3b3h5UQ?oc=5",
+      "published": "2026-11-30T04:05:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
       "id": "5ac359578132",
       "title": "Varnar: Kan förlora synen av läkemedlen - Aftonbladet",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS0lYN1NsUXlVTzVoamFuRGJfLUVoOHdxUG9rRXpMeDQ2a0ZLYlotM2cxbjRfTGdBWDlIWi1FS0czZHNic1BCemdOREZlV2xhMFE2cG8zdUtYbld1UVFkNlllVGpDN2hSRjcxVVFkaC1Gc2xvSFNtRU9HeVcwNjVpTzhEczVyN2FhakN1NXZlQkJTUkJ2SlI0MlhiOGZaOHFEaHFKaw?oc=5",
-      "published": "2026-11-23T08:19:54+00:00",
+      "published": "2026-11-23T08:00:00+00:00",
       "source": {
         "name": "Aftonbladet",
         "url": "https://www.aftonbladet.se"
@@ -174,50 +224,20 @@
       }
     },
     {
-      "id": "dfb6b45a37cd",
-      "title": "Novo fälls för reklam om storsäljaren Wegovy - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjZtX2NsSXczTUJHU1p5bDE4ekF0YlpkaVNmcGtYaXJHYVdSM2V0WXp2ZkNTem9zbEd0OFVTc1dKSVBZMW9yUVVqYU9fLVhVUGhJakVrZ1FTMzhKZlNEanF4cVJTTzR2WE51NTMtNFdfVExzUExDa0dMTlpkWjZITTZDRTM4WHFFS3Y2MkhaNndITEo5VVFyb3U3b3h5UQ?oc=5",
-      "published": "2026-11-30T04:05:00+00:00",
+      "id": "74d12f33dfc5",
+      "title": "Läkemedel mot cancer överraskar – tumörer krympte hos 6 av 10 - News55",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0xxWlpZbHlocEFFX2pEU1p1N184T0dPYnRMdUJBRExnVGtHWEwzSFRINXBuVnlBSmtYcGVRTS0yOE9FRGdoRllzazZlYWo0MTBGMWZWMzlQM1VVZ181Y1dJenRMSmI4MTlmcXdJVlk4b0M2NTJ0NG1obnhYbTd1OS05ZjRlTXVJQlJUMEZQWVg4UQ?oc=5",
+      "published": "2026-11-27T19:35:48+00:00",
       "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
+        "name": "News55",
+        "url": "https://www.news55.se"
       }
     },
     {
-      "id": "760bc60145cf",
-      "title": "NT-rådet: Avvakta med kombo i första linjen vid her2-positiv bröstcancer - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzR0Z0xmVURZLWNRckNkaGlLVHdoeDN2X2ptZ0x5d0MwMVdXWTZCTmh5T044ZUVoWTlOcERvYUw2OEk1ZC01akhiRmJTcDRiWkxpM0VXcmNoWURMUi1IcXpfUUdKa0tEc3Q5cUNPY3pGMGhRZDJNeU42NWh5SXIxdlk3UFRQMVQtWTFpWWpzbThvRTFHektCeV9XalE4Vzl2MTJYdlFGLTg3UlcyQ1ZxYlVEZkJQaHZWOEluY2d2bk1zY3Nq?oc=5",
-      "published": "2026-11-30T03:58:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "fbecbb9b8ddc",
-      "title": "Datum är spikat för Novos lansering av Wegovytabletter - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFVReGota3laRF95dldxQWZGdDZ4dWJXeUkzRU9lUnk2Qk1ucmkxZDVsNW5jMW9Wdl9FWlRWc1BONE40d2VidTlVbU9fWEJwRXh1Slg3NmJKMkxEY3I4S2xqSWVsbXVtckQ4UW5UcEFGRkJ6U0NLMUNvQ3NKQlFESHVxdXZnR01MRl9nYm9ua3N4dTJsWHVIbUtMVEZSVmEzYzZ6bFctQXZTenc?oc=5",
-      "published": "2026-11-26T23:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "679c0b81bbcf",
-      "title": "”Med merförsäljning får vården pengarna tillbaka” - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ0ZvcUtoUXAwUkJvWGlpYmJIYld2MXRLS0VKeHZHWXRqbUUtSHUtUjUwNWNXTlJYbzg5b1RYcGt0elkzREduTWdfSVh1WVpibTU0Y1VkT3lvX19yZWdKNnlOcmNTbGh3U3FNLUIxaUpIN1hMT3hNbXZ1QlQzSmdJNEU0T2tXemtPT3FFTk1SbjlhaDVRb1JWdmlwSE4yUQ?oc=5",
-      "published": "2026-11-26T20:30:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "2b7a547de48f",
-      "title": "Lyckat med serd som första behandling vid bröstcancer efter kirurgi - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT3dVYjVwdVdJZm9HVVU1U0lBaDlILUxHWU9oSUpHakhUZUZGdFJLczh3R2pMNnhWdmdHWklFcTdUbWphZG5wUlN2TVRQQ2MzTVlJR1ZEeFpqTnI2SUNCTU1pOGpzWVFHdHJRX3dMMU1EWDVFcDVSeV9iS1R2WUFFNlNJSVViUEFpRlZReW5lWE1yaFJ2ekdCSG5rUlF3VlRWSjhBQUxQdmJwVHV2LUFiamh1LWpEcWp1RXA0SjJFTQ?oc=5",
-      "published": "2026-11-27T00:35:00+00:00",
+      "id": "cb721b659d7e",
+      "title": "Lista: De slåss om toppjobbet i Värmland - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb21TYWEwaHMza2NXM3V6WWYyemdpdVZjSGlZTHVwNGh4dlAtckx4TkFlM01ELTNSek5aX3V3Ry1aN0ZfRGtuazdVZ0UydGVPeTdwUlBTdmpvLU4xOHJzZE9OdTVPRW8takJNWHRoakdZSzJyellZd0kzeUUtVHpzX2FLejNTdkJBRWl2YUdqZUs4VzA?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -234,6 +254,16 @@
       }
     },
     {
+      "id": "679c0b81bbcf",
+      "title": "”Med merförsäljning får vården pengarna tillbaka” - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ0ZvcUtoUXAwUkJvWGlpYmJIYld2MXRLS0VKeHZHWXRqbUUtSHUtUjUwNWNXTlJYbzg5b1RYcGt0elkzREduTWdfSVh1WVpibTU0Y1VkT3lvX19yZWdKNnlOcmNTbGh3U3FNLUIxaUpIN1hMT3hNbXZ1QlQzSmdJNEU0T2tXemtPT3FFTk1SbjlhaDVRb1JWdmlwSE4yUQ?oc=5",
+      "published": "2026-11-26T20:30:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
       "id": "b839bf00c97e",
       "title": "”När politiska budskap påverkar hälsa och tillgång till läkemedel” - Svensk Farmaci",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSW9FaGZQZmRZbUp2WDFsX3dkRFQ1Q1R0UHlhTGlIREc4LUpDT05Od1h2SUhieFh3aWUxUnFjTXYwNGZBWFJkdENQTTVmbWZTR0tkSEZ4eUZZUlBaa24yVFdvd1dMS2dmZVJLMjlLOWNfUmprNGJvZDVTaGpYZEVETXFPcnhVR3A3LXNVWGlZeDE5dDFMTEdpWHliUHkwSUJuTzhxS1prN2I?oc=5",
@@ -241,6 +271,36 @@
       "source": {
         "name": "Svensk Farmaci",
         "url": "https://www.svenskfarmaci.se"
+      }
+    },
+    {
+      "id": "2b7a547de48f",
+      "title": "Lyckat med serd som första behandling vid bröstcancer efter kirurgi - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT3dVYjVwdVdJZm9HVVU1U0lBaDlILUxHWU9oSUpHakhUZUZGdFJLczh3R2pMNnhWdmdHWklFcTdUbWphZG5wUlN2TVRQQ2MzTVlJR1ZEeFpqTnI2SUNCTU1pOGpzWVFHdHJRX3dMMU1EWDVFcDVSeV9iS1R2WUFFNlNJSVViUEFpRlZReW5lWE1yaFJ2ekdCSG5rUlF3VlRWSjhBQUxQdmJwVHV2LUFiamh1LWpEcWp1RXA0SjJFTQ?oc=5",
+      "published": "2026-11-27T00:35:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "fbecbb9b8ddc",
+      "title": "Datum är spikat för Novos lansering av Wegovytabletter - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFVReGota3laRF95dldxQWZGdDZ4dWJXeUkzRU9lUnk2Qk1ucmkxZDVsNW5jMW9Wdl9FWlRWc1BONE40d2VidTlVbU9fWEJwRXh1Slg3NmJKMkxEY3I4S2xqSWVsbXVtckQ4UW5UcEFGRkJ6U0NLMUNvQ3NKQlFESHVxdXZnR01MRl9nYm9ua3N4dTJsWHVIbUtMVEZSVmEzYzZ6bFctQXZTenc?oc=5",
+      "published": "2026-11-26T23:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "9db9d4e79691",
+      "title": "Vilket är det största hotet mot att sjukvården ska fungera i en kris? - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVk0tOVBpd2IwR3lBRS1sSXhaam9ZMVdCa1gxaFpXS2ZUVjRJTUl5MnQ3Umhxak9kZ1Ntc0dLelFKQWhiM0NIZjQtQ3ZjYnd4SE9qV2RJUXpXQlAzam1sNFFyODMwT2JzTUV6bUZWYVJzcDdwRmtBWHpVdzIyZGpxb3BmOEcwcUZtcU1vLTI3TE93Rk9CT2gyOWlTV3B4OWJxdHNGdlJKSkR5T09sWUpqa3luVjhEUHI0Q0x6Tl9CY1pOeUl1LXpWdm0zVQ?oc=5",
+      "published": "2026-11-26T05:51:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -284,10 +344,10 @@
       }
     },
     {
-      "id": "0ba89490f52a",
-      "title": "Novo nära att lansera Wegovy som tablett i Sverige - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDd5RTFNSmZ5Ylp1bzkyOHJLN0o1Ri1GcU0wWS1SSmluWjVUVnpHaURtS2NQYU11bm5jMUlubWNPVE4tNWd2a3JsSWNNc1duU295dlRGSV9WWjA0YWlXbHpuV3ZsVkgtbXlvdjhlLWFyUlJIMmswMEwteHlMaXZEWXp2TTRaTXZjMFlWWHlGTmJJYnpNdFNDaVFEWHBkUzlJZkpCa0dn?oc=5",
-      "published": "2026-11-23T00:18:00+00:00",
+      "id": "5386e9af41d0",
+      "title": "Hon är Årets bröstsjuksköterska - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUl9uTnFmT2E2U1FaazY5dUtNYXpITzdobjd3QXN2bmtVNG42Q2w3VTRMSUtSR2xNNGhESldTQlhkRnppMFhMRlV1cjBUOUdIR3lSX2EwQWFFaUZCRk9fQVlucFd4aUpFdU5DbVNpSC1qNHMtd3U0OEhvMTJVNmRmWjBBMWM2N0NMMEE?oc=5",
+      "published": "2026-11-18T08:00:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -314,13 +374,13 @@
       }
     },
     {
-      "id": "c81ae16d478b",
-      "title": "Nytt fetmaläkemedel blir billigare – så funkar det - Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVM1S3N4ZmlDZ3IwMDVZMHp3WjBQWk9PM2ZzNDRidzgwY3NOTF82VG5PdzJZTmk4WElMakVtVWEtaVk4UFh1ZHZwU3VRRzVWc08yRXRCdGdTUlFiSTB6d2FCRGNHMDRaQVpCUnpXTHA2RFpZNm9aQW4zRnk1d1BXUnlxTmd5d1R0cjh5eWd5VjJHR0FB?oc=5",
-      "published": "2026-04-14T07:00:00+00:00",
+      "id": "d6fca557003c",
+      "title": "”Vi behöver tänka mer på vård som trängs undan” - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVZGZHkxNzBYMUhTMzRDVmJ1VHhfLTZSa1p4RXVCN1dGNXBBZ1oyaFFGQWt1VVlMTWtybjF5VlNNMjhQNWNHa3NnQXFiWGZhMlRWX1FybHU1Q2dKSTE2R2tCc3d1X21iZzBMWlE0TFdMbGZCYVRkSUdQam1KQlF6MGl1SmpDc09mMW11WExwUHZfTnMyMHY0ZWdyY0RGRjQ?oc=5",
+      "published": "2025-02-18T08:00:00+00:00",
       "source": {
-        "name": "Aftonbladet",
-        "url": "https://www.aftonbladet.se"
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -331,16 +391,6 @@
       "source": {
         "name": "Riksrevisionen",
         "url": "https://www.riksrevisionen.se"
-      }
-    },
-    {
-      "id": "d6fca557003c",
-      "title": "”Vi behöver tänka mer på vård som trängs undan” - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVZGZHkxNzBYMUhTMzRDVmJ1VHhfLTZSa1p4RXVCN1dGNXBBZ1oyaFFGQWt1VVlMTWtybjF5VlNNMjhQNWNHa3NnQXFiWGZhMlRWX1FybHU1Q2dKSTE2R2tCc3d1X21iZzBMWlE0TFdMbGZCYVRkSUdQam1KQlF6MGl1SmpDc09mMW11WExwUHZfTnMyMHY0ZWdyY0RGRjQ?oc=5",
-      "published": "2025-02-18T08:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -361,6 +411,16 @@
       "source": {
         "name": "Via TT",
         "url": "https://via.tt.se"
+      }
+    },
+    {
+      "id": "aea7675d0a6a",
+      "title": "(+) Medlen med bäst effekt mot ångest – ny studie - Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnh3a1VhbjVRSkJEeUJ6a0pZeTRkS3A0cmczX18tNXloa2JQXy13WDRuOVFOaXVIOERXdE9COEo0VDRqWC1nSTcxeUNRWlFlcVg4UWtsZ3JySkpwWWZWOF9HX0J4bXZZWk1IaW5sZTZoZWJsZWN4RF9VOF9UX1UwaEdRUV9fTlp1YjFFTVMwMjJfLWs?oc=5",
+      "published": "2026-02-04T08:00:00+00:00",
+      "source": {
+        "name": "Aftonbladet",
+        "url": "https://www.aftonbladet.se"
       }
     },
     {
@@ -414,13 +474,13 @@
       }
     },
     {
-      "id": "394bdc306a6e",
-      "title": "Södersjukhuset utökar samarbetet kring patientmåltider - Mynewsdesk",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajlONGZmVll5cmlVNDhTTGlIMUNjNm9HZjUweHF2NFNXTE9iVFNXZVJvc1BMYnYxb0hyZ2VkbGdmb2dTS2V3WFZQdDZ1TFMwWm04dTRsS2lDamlIUkNtd3BBeTA5Q25BazFNRXBrb3NEV3h1UWlIc2J4OVhjX2R5ckQxSDZLVUxGY1UzSlZTTlJMTzVDdGRlSlptc2h6czJTZHhmeVd0WjVWaU1yd0tzcGxDeDJhLW5CSGRqbEFqR3E0UQ?oc=5",
-      "published": "2026-12-01T12:01:26+00:00",
+      "id": "296096b7644e",
+      "title": "Region Stockholm stärker försörjningsberedskapen för läkemedel - Region Stockholm",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ01UX1ZuaThMOWxzdmo4a3lfTWN3bm1MbTlNWkVfNzg1Y29SRnVKM0RHcTZiNW9HSU51cE5mWDdfX1JDbTEtQkFXN05QbXpmNEtTME1jbk5ZVGxsZ0RoX055b0s1OEF3aWZKejcxRHh0OWh0dUtpUXhqVzZwOEx0M05rN213cV9DYW1BdUI4R1VwdktyRGJVN3NFLVlKaWQyZ0wwWktsQ2lGNkRySVEw?oc=5",
+      "published": "2024-08-27T07:00:00+00:00",
       "source": {
-        "name": "Mynewsdesk",
-        "url": "https://www.mynewsdesk.com"
+        "name": "Region Stockholm",
+        "url": "https://www.regionstockholm.se"
       }
     },
     {
@@ -471,16 +531,6 @@
       "source": {
         "name": "Region Gävleborg",
         "url": "https://www.regiongavleborg.se"
-      }
-    },
-    {
-      "id": "552b1d13466f",
-      "title": "Dieterna kan ge liknande resultat som Ozempic - Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjhycHpNOTcxUm5mOUlWZHNNUWlsVGQ2ZnRBellkb0hXUE9ITWJKNzM2Z05UQ3p5VzRYTmx5UnJ1MUxRT2dnc1kyQmhlTGJ6YUhtMEdfOVBzM1k2SkZZRW5mUjZYRms4aTM2NTQtcDhGbFJHY1N6d3QtUTFFZEtsTVF6XzVvMGk2OVloTmI0cGJDNkJJb21vNFBnUU9QQQ?oc=5",
-      "published": "2025-08-19T07:00:00+00:00",
-      "source": {
-        "name": "Aftonbladet",
-        "url": "https://www.aftonbladet.se"
       }
     },
     {

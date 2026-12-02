@@ -1,1 +1,350 @@
-{}
+{
+  "/drugs/baclofen/": [
+    {
+      "url": "/news/baclofen/",
+      "title": "Nyheter om Baclofen",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/bendamustine/": [
+    {
+      "url": "/news/bendamustine/",
+      "title": "Nyheter om Bendamustine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/biperiden/": [
+    {
+      "url": "/news/biperiden/",
+      "title": "Nyheter om Biperiden",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Nyheter om Bupropion",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/clomipramine/": [
+    {
+      "url": "/news/clomipramine/",
+      "title": "Nyheter om Clomipramine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/clozapine/": [
+    {
+      "url": "/news/clozapine/",
+      "title": "Nyheter om Clozapine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Nyheter om Cytarabine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/dasatinib/": [
+    {
+      "url": "/news/dasatinib/",
+      "title": "Nyheter om Dasatinib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Nyheter om Diazepam",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/docetaxel/": [
+    {
+      "url": "/news/docetaxel/",
+      "title": "Nyheter om Docetaxel",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/dorzolamide/": [
+    {
+      "url": "/news/dorzolamide/",
+      "title": "Nyheter om Dorzolamide",
+      "count": 1
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Nyheter om andningssvikt (respiratory failure)",
+      "count": 1
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Nyheter om Doxorubicin",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/dronedarone/": [
+    {
+      "url": "/news/dronedarone/",
+      "title": "Nyheter om Dronedarone",
+      "count": 1
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Nyheter om stroke",
+      "count": 1
+    }
+  ],
+  "/drugs/droperidol/": [
+    {
+      "url": "/news/droperidol/",
+      "title": "Nyheter om Droperidol",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Nyheter om Everolimus",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/famciclovir/": [
+    {
+      "url": "/news/famciclovir/",
+      "title": "Nyheter om Famciclovir",
+      "count": 6
+    },
+    {
+      "url": "/news/chickenpox/",
+      "title": "Nyheter om vattkoppor (chickenpox)",
+      "count": 6
+    }
+  ],
+  "/drugs/fludarabine/": [
+    {
+      "url": "/news/fludarabine/",
+      "title": "Nyheter om Fludarabine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/lenalidomide/": [
+    {
+      "url": "/news/lenalidomide/",
+      "title": "Nyheter om Lenalidomide",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/lenvatinib/": [
+    {
+      "url": "/news/lenvatinib/",
+      "title": "Nyheter om Lenvatinib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/lomustine/": [
+    {
+      "url": "/news/lomustine/",
+      "title": "Nyheter om Lomustine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Nyheter om Mercaptopurine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/midodrine/": [
+    {
+      "url": "/news/midodrine/",
+      "title": "Nyheter om Midodrine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/nortriptyline/": [
+    {
+      "url": "/news/nortriptyline/",
+      "title": "Nyheter om Nortriptyline",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/oxaliplatin/": [
+    {
+      "url": "/news/oxaliplatin/",
+      "title": "Nyheter om Oxaliplatin",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/pazopanib/": [
+    {
+      "url": "/news/pazopanib/",
+      "title": "Nyheter om Pazopanib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Nyheter om Ropinirole",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Nyheter om Rotigotine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "Nyheter om Sunitinib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/vinblastine/": [
+    {
+      "url": "/news/vinblastine/",
+      "title": "Nyheter om Vinblastine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om tumör (cancer)",
+      "count": 3
+    }
+  ]
+}

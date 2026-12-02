@@ -1,0 +1,150 @@
+---
+layout: default
+title: "Nyheter om Famciclovir"
+parent: Hälsonyheter
+nav_exclude: true
+description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
+permalink: /news/famciclovir/
+last_modified_at: 2026-12-02
+---
+
+# Nyheter om Famciclovir
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
+<strong>Famciclovir</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Förutsagda indikationer (9)</strong>:<ul>
+<li>post-infectious neuralgia</li>
+<li>sequela of COVID-19</li>
+<li>hepatitis C induced liver cirrhosis</li>
+<li>malignant pleural mesothelioma</li>
+<li>AIDS-related disorder</li>
+<li>malignant epithelioid mesothelioma</li>
+<li class="indication-matched">chickenpox<span class="indication-tag">📰 vattkoppor</span></li>
+<li>sarcomatoid mesothelioma</li>
+<li>malignant visceral pleura tumor</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (6)
+
+### [Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5)
+
+---
+
+### [Vattkoppor kan orsaka lunginflammation och blodkoagulationsrubbningar hos vuxna.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2RkZUxhaDJVMlUtdEl0azVLM0xTRnVpS1J6MEJrZ3ZUUGdjUFdTQTVvS0pGa0x6MmY3c3hIcEZTUmNzY3pVVW5NNEZGWHhzT0dYZEJQblRYbzVIM3JLMWpCNWdmbWdGV2Z2WkxIdEY5UFFTVDVvSk9PYXUtaXgycldidjMzV3p3ZExJWEw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2RkZUxhaDJVMlUtdEl0azVLM0xTRnVpS1J6MEJrZ3ZUUGdjUFdTQTVvS0pGa0x6MmY3c3hIcEZTUmNzY3pVVW5NNEZGWHhzT0dYZEJQblRYbzVIM3JLMWpCNWdmbWdGV2Z2WkxIdEY5UFFTVDVvSk9PYXUtaXgycldidjMzV3p3ZExJWEw?oc=5)
+
+---
+
+### [Om man bortser från vattkoppor utvecklade en 44-årig man komplikationer till följd av akut andningssvikt.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">andningssvikt</span> <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5)
+
+---
+
+### [Vaccin mot vattkoppor blir gratis – men inte för alla barn](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVW9ibFctODV5eWJfOC1KUWN4S0dUT3V5UFdGLU41TFJQZC1UZ1dLajI5X2FyS1pXTjhnT2l4Z3pBdkY3VVRPTER3OFIzOXJMQTN4cVZ0cGJLYlB3WXRnWWxhVTBickNabWhEMzJkQWxvZWhMcXNJRFo0ZnNZMHkyeks4YVhSZTYyNVhYSjRXWHVRN2JoUVU2R3JKTXdET3lXWFdMckUzUlFDdmhZR3dNcUdmM29hMjJ5b3ZGYVhoa1dtbEstRnBpMEhCNA?oc=5)
+
+2026-11-27 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Göteborgs-Posten](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVW9ibFctODV5eWJfOC1KUWN4S0dUT3V5UFdGLU41TFJQZC1UZ1dLajI5X2FyS1pXTjhnT2l4Z3pBdkY3VVRPTER3OFIzOXJMQTN4cVZ0cGJLYlB3WXRnWWxhVTBickNabWhEMzJkQWxvZWhMcXNJRFo0ZnNZMHkyeks4YVhSZTYyNVhYSjRXWHVRN2JoUVU2R3JKTXdET3lXWFdMckUzUlFDdmhZR3dNcUdmM29hMjJ5b3ZGYVhoa1dtbEstRnBpMEhCNA?oc=5)
+
+---
+
+### [Beslutet: Barn och unga får gratis vaccin mot vattkoppor - Sveriges Radio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkUtREFURmRtTlpVZU51dlZsYjE0WlFSVHNQb0cwS1V2Tmc1TmVIdjA4M2lxMXJYenlRVXE0TE1iNzQ5V2tGd3UxRUZDM09iXzZXT24wYzNBUDVHTjhDWXpKTnlvSnFsYWNXeEFlZl9QMzMyS3RQYXNDZVlSUUtLelZqTjJhLWdQdWlZ?oc=5)
+
+2026-11-26 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkUtREFURmRtTlpVZU51dlZsYjE0WlFSVHNQb0cwS1V2Tmc1TmVIdjA4M2lxMXJYenlRVXE0TE1iNzQ5V2tGd3UxRUZDM09iXzZXT24wYzNBUDVHTjhDWXpKTnlvSnFsYWNXeEFlZl9QMzMyS3RQYXNDZVlSUUtLelZqTjJhLWdQdWlZ?oc=5)
+
+---
+
+### [Beslutet: Gratis vaccin mot vattkoppor åt barn och unga - Sveriges Radio](https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1NkdnVKdjloZnR2RU1ibThRWFJKWFI0bmRGN1JnWExCNlZ3c0N3Sms0VmhVYm5ZOVNyVFQ2SDQ2aVUtQXBLWUxaQXpNYkxITXNsdXk1d3ZXMEJRV04tdmNFa1hXOUphY3RZNVJMMzZHVFVKMld1TFZ0Nk5VT2JkYmJzLWZhT0dYX0F0MnRFLVZMMHJUU2c?oc=5)
+
+2026-11-26 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1NkdnVKdjloZnR2RU1ibThRWFJKWFI0bmRGN1JnWExCNlZ3c0N3Sms0VmhVYm5ZOVNyVFQ2SDQ2aVUtQXBLWUxaQXpNYkxITXNsdXk1d3ZXMEJRV04tdmNFa1hXOUphY3RZNVJMMzZHVFVKMld1TFZ0Nk5VT2JkYmJzLWZhT0dYX0F0MnRFLVZMMHJUU2c?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

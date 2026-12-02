@@ -1,0 +1,149 @@
+---
+layout: default
+title: "Nyheter om Clomipramine"
+parent: Hälsonyheter
+nav_exclude: true
+description: "Hälsonyheter om Clomipramine. 8 förutsagda indikationer."
+permalink: /news/clomipramine/
+last_modified_at: 2026-12-02
+---
+
+# Nyheter om Clomipramine
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Clomipramine?">
+<strong>Clomipramine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Clomipramine med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L1</li>
+<li><strong>Förutsagda indikationer (8)</strong>:<ul>
+<li>Ångestsyndrom (anxiety disorder)</li>
+<li>benign paroxysmal torticollis of infancy</li>
+<li>schizoid personlighetsstörning (schizoid personality disorder)</li>
+<li>histrionic personality disorder (disease)</li>
+<li>schizotyp personlighetsstörning (schizotypal personality disorder)</li>
+<li>paranoid personality disorder</li>
+<li>agoraphobia</li>
+<li>ADHD (attention deficit-hyperactivity disorder)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (6)
+
+### [ADHD, relationer och jakten på ett meningsfullt liv - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5)
+
+---
+
+### [Autism och adhd hos kvinnor: Stödbehoven kvarstår i vuxen ålder - Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5)
+
+---
+
+### [Finansministern om sin adhd-diagnos: ”Man får kämpa väldigt mycket” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTcyakRpd0oyMTVVRTdtUFlfeVBMZ2FEWU1QZm9yZ2lnVHdQVEhNREhySXh1YlMwU2ZxTUpvWXV2dG4wUTRrTmdOUGQ2UDVmMlY0VEptTXV6SUw2SjJlampWLXFxWkpGY1hZQlBNeGtUOEtlNmNHRmtkQWxSRHd6dWM0M1A4eEtPYlJjb19jLTloV3hEY0ZMOEdDLURkMjd4My16SEFuZVExcTdKeXE1eUo0WQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTcyakRpd0oyMTVVRTdtUFlfeVBMZ2FEWU1QZm9yZ2lnVHdQVEhNREhySXh1YlMwU2ZxTUpvWXV2dG4wUTRrTmdOUGQ2UDVmMlY0VEptTXV6SUw2SjJlampWLXFxWkpGY1hZQlBNeGtUOEtlNmNHRmtkQWxSRHd6dWM0M1A4eEtPYlJjb19jLTloV3hEY0ZMOEdDLURkMjd4My16SEFuZVExcTdKeXE1eUo0WQ?oc=5)
+
+---
+
+### [Därför vill unga ompröva sina autism- och adhd-diagnoser](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6RHlIWUdic0hlSmJ2MExEYWR3Y1VRZjdEbHhic3NJX0VISE94T2hpUDE4N2lGci14aDZRN0VTYnRRUkdNS2dlX0x2WTROUl9GeXVPM21rMlNUbUZSODUyVGFyQnZqMG5vM0RzNy1yUXNUVXdKcHlxZE54dnVaQ0NxclNIdmpfTkRfaTFLZ1gwdw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Forskning.se](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6RHlIWUdic0hlSmJ2MExEYWR3Y1VRZjdEbHhic3NJX0VISE94T2hpUDE4N2lGci14aDZRN0VTYnRRUkdNS2dlX0x2WTROUl9GeXVPM21rMlNUbUZSODUyVGFyQnZqMG5vM0RzNy1yUXNUVXdKcHlxZE54dnVaQ0NxclNIdmpfTkRfaTFLZ1gwdw?oc=5)
+
+---
+
+### [”Risk att adhd-vård inte blir patientsäker” - Svenska Dagbladet](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGhYTlZMR2FTVlplS2xQc0dPV0pFcTZ0Qnd5LXVHSkNzWXRVWHZGdzg3YkhDM3A2d2cwX2RFTEFURy1vSFpRSExpUkVZOG5RM3dmSmc2QWFjaEZYQ2dMdk1vbDBaYVV0QmpKM1draUNSUUctcE51MVIzUGNsQUNEaTdwWFFQREtKNTBxUnJmb3g4anRPanF2Wg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGhYTlZMR2FTVlplS2xQc0dPV0pFcTZ0Qnd5LXVHSkNzWXRVWHZGdzg3YkhDM3A2d2cwX2RFTEFURy1vSFpRSExpUkVZOG5RM3dmSmc2QWFjaEZYQ2dMdk1vbDBaYVV0QmpKM1draUNSUUctcE51MVIzUGNsQUNEaTdwWFFQREtKNTBxUnJmb3g4anRPanF2Wg?oc=5)
+
+---
+
+### [Nova fick hjälp för adhd - 8 Sidor](https://news.google.com/rss/articles/CBMia0FVX3lxTE45WDJMb3ptTGxRWXQ2SlprYm5vSElja0tvLW1OOERtNzVTRHdwSDREUEs0MnlZSXF0b0x0M2djSmRqdXU0OXd1cG9iS3VDSllQdWY5TmZXZXM5bk1vdHJKRVhiaDFXX1lTOV9Z?oc=5)
+
+2026-11-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [8 Sidor](https://news.google.com/rss/articles/CBMia0FVX3lxTE45WDJMb3ptTGxRWXQ2SlprYm5vSElja0tvLW1OOERtNzVTRHdwSDREUEs0MnlZSXF0b0x0M2djSmRqdXU0OXd1cG9iS3VDSllQdWY5TmZXZXM5bk1vdHJKRVhiaDFXX1lTOV9Z?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

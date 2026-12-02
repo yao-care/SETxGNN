@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/sulfasalazine/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/sulfasalazine/">
+<meta http-equiv="refresh" content="0; url=/drugs/sulfasalazine/">
+<script>location="/drugs/sulfasalazine/"</script>
+<a href="/drugs/sulfasalazine/">/drugs/sulfasalazine/</a>
+</html>

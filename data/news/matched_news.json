@@ -1,6 +1,602 @@
 {
-  "last_updated": "2026-12-02T01:00:13.772708+00:00",
-  "total_count": 0,
-  "matched_count": 0,
-  "news": []
+  "last_updated": "2026-12-02T23:45:44.326280+00:00",
+  "total_count": 38,
+  "matched_count": 16,
+  "news": [
+    {
+      "id": "c7a9570e0a55",
+      "title": "Lao Cai: Proaktiv vaccination i väntan på sjukdomsutbrott.",
+      "published": "2026-12-02T16:50:27+00:00",
+      "summary": "Lao Cai: Proaktiv vaccination i väntan på sjukdomsutbrott.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1RHTUpNLWZ3RU1sU1VGTlJxOWR6UGV5UjhZMzVaUTBBVjdLd1hzTUhMQW9Tejd4S2dWRG5qRXUtcHN5UHo2cDFWYzZkTVB5R0QxdmYyVnMtTElaaWROTE90SVNvNmlxZEhiTk93V19nci1NMUJXR1FhdVFBU2hBOUNkYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "94e75d6ea2dc",
+      "title": "Medan en ung man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.",
+      "published": "2026-12-02T11:48:53+00:00",
+      "summary": "Medan en ung man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumör"
+        }
+      ]
+    },
+    {
+      "id": "5b8497b0171d",
+      "title": "Ångest ökar risken för stroke med 71 %: Hjärtpatienter bör inte vara självbelåtna.",
+      "published": "2026-12-02T11:48:53+00:00",
+      "summary": "Ångest ökar risken för stroke med 71 %: Hjärtpatienter bör inte vara självbelåtna.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEVvRmVXTkNGaERzMnlIdEx5cWZlaXdZNjNqNW9jZ3VsTXdQZzh2RGlUMHZuS1VEYTFfVlNtUlc2eFZ5VjJ6YWN3TFlGd3pHZzlSTXRsNnJ5RW1ncllyR3hsamFrMXFRQmJLYlVBNDJqd1VGV2wycEp6ZnNOR0pLb3ZYbWlXWEJSMG9aVGk3NmQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke"
+        }
+      ]
+    },
+    {
+      "id": "dfd9f75b4206",
+      "title": "Efter att ha levt med en tumör i nio år på grund av rädsla för operation upptäckte kvinnan oväntat att hon hade ett utomkvedshavandeskap.",
+      "published": "2026-12-02T09:44:10+00:00",
+      "summary": "Efter att ha levt med en tumör i nio år på grund av rädsla för operation upptäckte kvinnan oväntat att hon hade ett utomkvedshavandeskap.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFREcksxaGxNWHIzSlVvVFRwbTk1RnhRWXREeFpWd3hQVVRvaXhzcC14OEdUeS1lOTZ4VWkxTmdEQjVEX01tcTFEek04WDY4Q1QzR05KSkZQVGtlUjJ4VXQ5X0F1STl6REFaWWwxTmw4VVlqVWxZWWFRSzg4Rm9yWEtMM0JJQTR6TDlWMGlvMi1wUG5jN1dld2RRLVFfcFF2RzM1YTB2bVA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumör"
+        }
+      ]
+    },
+    {
+      "id": "6fc401174789",
+      "title": "Mystiskt hundvirus sprids i Norge – därför sticker dobermann ut - Metro Mode",
+      "published": "2026-12-02T06:39:27+00:00",
+      "summary": "Mystiskt hundvirus sprids i Norge – därför sticker dobermann ut&nbsp;&nbsp;Metro Mode",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhOZ0w4dXNfSk5Rdm9WQS1Ja2Q3QlhaVWpoajVES1FJVGdIM0w4NWxqNVNpa2d0cXk5RjhISWNHMjI1aVJZdlpEUzJ6NVgzUC04aVl0Q0ttVXBYdnFFU3RnWkE0ZFFlWk5keGlkb0FsYUoyR3d3ZWpETWtkMEdHMjRnbHNJRTJfWEl5WmRwdU5sQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "da88ca89d839",
+      "title": "ADHD, relationer och jakten på ett meningsfullt liv - Svenska Epoch Times",
+      "published": "2026-12-02T06:33:09+00:00",
+      "summary": "ADHD, relationer och jakten på ett meningsfullt liv&nbsp;&nbsp;Svenska Epoch Times",
+      "sources": [
+        {
+          "name": "Svenska Epoch Times",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "ecca0c0d180f",
+      "title": "Den 45-årige mannen, deprimerad efter att ha förlorat sitt jobb, låtsades gå till jobbet varje dag för att hålla sin fru omedveten.",
+      "published": "2026-12-02T03:49:01+00:00",
+      "summary": "Den 45-årige mannen, deprimerad efter att ha förlorat sitt jobb, låtsades gå till jobbet varje dag för att hålla sin fru omedveten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVhVTG1PdERRcFc3VDVEVGl2c0labFlVZGZlRkxDbnhmUF9PcjZ2SEw1N0hfZG1KUmdGMHphYnZmZm9CTzB5dWxVSlVhOWpkbmtuN0ZIMW1aQkV0WTFNdGlQSGwxaFBPdWZld3RnZUJhVjQwWnN0YlQ0SlRWazZpeXRoQlh4TGw1Q2tiSjJtWGNpTnp4YVB2TGFRZFVqQThFQXB5dzZXeFI3YVRKU1VYanl4Q3VRb2IzME9n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0e2842c2905d",
+      "title": "Fortsatt fler patienter i barn- och vuxenpsykiatrin - Dagens Medicin",
+      "published": "2026-12-02T03:28:00+00:00",
+      "summary": "Fortsatt fler patienter i barn- och vuxenpsykiatrin&nbsp;&nbsp;Dagens Medicin",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ25IckNRdXN4OE5uNC1sV3pkTF9ubE9mdzdfX2lqODJmTWRQYUJFUHo5cVF0SmY0clpqa0F3YzVRcTdYTEozNDZfSVR2dFVPbjdhbUIzRXVRQ3Rab1Vwc0xqOVNRRXBSdUo4X2F3ZGIwZ05hNURSdDJRYUoyMDBLOGxSQ0lUNExvR2lHSktGclNxYzktT1dCLVpVY3dHZ0JCaUJzRmE0Mi12VHNt?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1d6f9a29a998",
+      "title": "Schema för vitamin A-tillskott i december: Vilka barn kan ta det, och vad bör föräldrar vara medvetna om?",
+      "published": "2026-12-01T11:47:50+00:00",
+      "summary": "Schema för vitamin A-tillskott i december: Vilka barn kan ta det, och vad bör föräldrar vara medvetna om?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd3Y1WmFLb0xyY1VOTEU5TFpwNU1Xbm5IeFpyT2plNl8xSTVyY0pnWkNlTjRTb2txTGs4MEZGdHpIVHYxaC15VlVkV0FLbGpRQzF3OXdXZFlRcGJkYnl5M05ucXZoc0xDTkhQNUdBZ2NSSmFBWml0OVJSRFl5eUtMNUhtYWY0b0QyWkpBbEk3dlZoTXVWSnpLb05lNlc0alE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9bff74c553cd",
+      "title": "”Klokt att invänta utredningarna” - Svenska Dagbladet",
+      "published": "2026-12-01T08:47:36+00:00",
+      "summary": "”Klokt att invänta utredningarna”&nbsp;&nbsp;Svenska Dagbladet",
+      "sources": [
+        {
+          "name": "Svenska Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnpSOTZqd1Yxck54eTd0Q0dqM2ZFZkhhbk95eFVKT3A0MzNQcXVfWW5pVU1samxMV3h2blplaVBTazFqcDhBeFpUZzJvZjdpMEhFUVBFVXMxRnpwWGhCcWlqZThlNUlac283WmtlRlhKNDY0MmxneEJzMTQ4UXN2MHM1Y1d4QkN4aWx6OXFzaWRiSUpsZDdtVkFQTnptTXgwT2JzSXFB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cbd56224cbe1",
+      "title": "Autism och adhd hos kvinnor: Stödbehoven kvarstår i vuxen ålder - Göteborgs universitet",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Autism och adhd hos kvinnor: Stödbehoven kvarstår i vuxen ålder&nbsp;&nbsp;Göteborgs universitet",
+      "sources": [
+        {
+          "name": "Göteborgs universitet",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "fedb63e24086",
+      "title": "Finansministern om sin adhd-diagnos: ”Man får kämpa väldigt mycket” - TV4 Nyheterna",
+      "published": "2026-12-01T07:09:35+00:00",
+      "summary": "Finansministern om sin adhd-diagnos: ”Man får kämpa väldigt mycket”&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTcyakRpd0oyMTVVRTdtUFlfeVBMZ2FEWU1QZm9yZ2lnVHdQVEhNREhySXh1YlMwU2ZxTUpvWXV2dG4wUTRrTmdOUGQ2UDVmMlY0VEptTXV6SUw2SjJlampWLXFxWkpGY1hZQlBNeGtUOEtlNmNHRmtkQWxSRHd6dWM0M1A4eEtPYlJjb19jLTloV3hEY0ZMOEdDLURkMjd4My16SEFuZVExcTdKeXE1eUo0WQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "736b79b7863f",
+      "title": "Expert kritiserar skolan - 8 Sidor",
+      "published": "2026-12-01T06:48:28+00:00",
+      "summary": "Expert kritiserar skolan&nbsp;&nbsp;8 Sidor",
+      "sources": [
+        {
+          "name": "8 Sidor",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbGgxRjNzVmcxejFrLUlPcHZ2ODdtUkh0MnNRMnJObFpoMW1PSW5rNms4cTM1VlBEMEsyLTNzbUo0Z3VmT1ZjaDdKNW5ZamtPUHQ5SXlIZXZzZUF0VXhCYm5UWU9CSDM3X1RF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2bf918479db1",
+      "title": "JOHAN RUDSTRÖM: Diagnosernas framsida och baksida",
+      "published": "2026-12-01T06:00:00+00:00",
+      "summary": "JOHAN RUDSTRÖM: Diagnosernas framsida och baksida&nbsp;&nbsp;UNT",
+      "sources": [
+        {
+          "name": "UNT",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXBIdHVMc2V5YkFYNHZKMzBPTHFoa0VpTnBTdXRjM29BNUF4QkVKUnBWRGlIVnR1T09aVzRFQVhSeEtwY0I2N1pnTnh1YjdndVVnNFZWeHZSbEx1OWhPd0UtdVVrMFVnV0lMa1V6V3o4Y24zRGNmZDBqQmNlMlBNb29B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f9db30aa079d",
+      "title": "Magknipet var tumör – på 7 kilo",
+      "published": "2026-11-30T23:03:26+00:00",
+      "summary": "Magknipet var tumör – på 7 kilo&nbsp;&nbsp;Aftonbladet",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEOGliX2I2amUtSnJNZE1EekZPbDFZRXVheWl2TXh6RXJkVFhETmNkV3pKWEdqWkt2RUJPOUlqYzYzZUxaX0UybWVVUDktYUpjck9yTzhSRmhqcmxIOGk3QXhhYm92WEItaDFXQUhCZklwblptNjBKRTU1TQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumör"
+        }
+      ]
+    },
+    {
+      "id": "b915886662e8",
+      "title": "Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?",
+      "published": "2026-11-30T19:46:36+00:00",
+      "summary": "Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor"
+        }
+      ]
+    },
+    {
+      "id": "9be6c145d676",
+      "title": "Var försiktig med apkoppor.",
+      "published": "2026-11-30T19:28:34+00:00",
+      "summary": "Var försiktig med apkoppor.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92MDVoSG5Bb2d3U3Z0czZudjQyTW9zQU9QYmhvMVRNOERlbzVoQzJTMzRtamt3ZGFfbFU1Zjk4dXJjQ29ROUNlRm12ak53V0Y5VkdPT0Z4U0haQ1RtS0V0ekNfa1hJWmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b683fe5bd8a0",
+      "title": "Därför vill unga ompröva sina autism- och adhd-diagnoser",
+      "published": "2026-11-30T12:47:34+00:00",
+      "summary": "Därför vill unga ompröva sina autism- och adhd-diagnoser&nbsp;&nbsp;Forskning.se",
+      "sources": [
+        {
+          "name": "Forskning.se",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6RHlIWUdic0hlSmJ2MExEYWR3Y1VRZjdEbHhic3NJX0VISE94T2hpUDE4N2lGci14aDZRN0VTYnRRUkdNS2dlX0x2WTROUl9GeXVPM21rMlNUbUZSODUyVGFyQnZqMG5vM0RzNy1yUXNUVXdKcHlxZE54dnVaQ0NxclNIdmpfTkRfaTFLZ1gwdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "a945af88f456",
+      "title": "Vattkoppor kan orsaka lunginflammation och blodkoagulationsrubbningar hos vuxna.",
+      "published": "2026-11-30T11:45:49+00:00",
+      "summary": "Vattkoppor kan orsaka lunginflammation och blodkoagulationsrubbningar hos vuxna.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2RkZUxhaDJVMlUtdEl0azVLM0xTRnVpS1J6MEJrZ3ZUUGdjUFdTQTVvS0pGa0x6MmY3c3hIcEZTUmNzY3pVVW5NNEZGWHhzT0dYZEJQblRYbzVIM3JLMWpCNWdmbWdGV2Z2WkxIdEY5UFFTVDVvSk9PYXUtaXgycldidjMzV3p3ZExJWEw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor"
+        }
+      ]
+    },
+    {
+      "id": "7f93ab9c32d0",
+      "title": "”Risk att adhd-vård inte blir patientsäker” - Svenska Dagbladet",
+      "published": "2026-11-30T10:15:00+00:00",
+      "summary": "”Risk att adhd-vård inte blir patientsäker”&nbsp;&nbsp;Svenska Dagbladet",
+      "sources": [
+        {
+          "name": "Svenska Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGhYTlZMR2FTVlplS2xQc0dPV0pFcTZ0Qnd5LXVHSkNzWXRVWHZGdzg3YkhDM3A2d2cwX2RFTEFURy1vSFpRSExpUkVZOG5RM3dmSmc2QWFjaEZYQ2dMdk1vbDBaYVV0QmpKM1draUNSUUctcE51MVIzUGNsQUNEaTdwWFFQREtKNTBxUnJmb3g4anRPanF2Wg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "74badf7d204d",
+      "title": "Nova fick hjälp för adhd - 8 Sidor",
+      "published": "2026-11-30T08:45:43+00:00",
+      "summary": "Nova fick hjälp för adhd&nbsp;&nbsp;8 Sidor",
+      "sources": [
+        {
+          "name": "8 Sidor",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45WDJMb3ptTGxRWXQ2SlprYm5vSElja0tvLW1OOERtNzVTRHdwSDREUEs0MnlZSXF0b0x0M2djSmRqdXU0OXd1cG9iS3VDSllQdWY5TmZXZXM5bk1vdHJKRVhiaDFXX1lTOV9Z?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "3f17f14fd77b",
+      "title": "Om man bortser från vattkoppor utvecklade en 44-årig man komplikationer till följd av akut andningssvikt.",
+      "published": "2026-11-30T08:20:53+00:00",
+      "summary": "Om man bortser från vattkoppor utvecklade en 44-årig man komplikationer till följd av akut andningssvikt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "andningssvikt"
+        },
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor"
+        }
+      ]
+    },
+    {
+      "id": "99939630dfe4",
+      "title": "Ihållande synförlust åtföljd av huvudvärk behöver inte orsakas av ett ögonproblem.",
+      "published": "2026-11-29T08:56:56+00:00",
+      "summary": "Ihållande synförlust åtföljd av huvudvärk behöver inte orsakas av ett ögonproblem.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTBnUlBoWXBBT1dNTzRjUDUyWnNUbk5RaTA4bnlFRFk0WFpTamxpNG5GS1JRU1c4UnVlX2xzemwyLVJCX0hrY0otQ3ZicWZEdTZsMkYxTGNBcTFvS0M0eFZyd3B6c3d1a0dXNW5xMG44Y2lvV0tnWGxxRVZBc2lJSThCWG1HcUt4M1pQRjN1aUFLNlo0Q2xRQ1BYeE5sUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "37b18f7afc53",
+      "title": "Missade tumören: ”Jag blev jättearg”",
+      "published": "2026-11-28T23:01:00+00:00",
+      "summary": "Missade tumören: ”Jag blev jättearg”&nbsp;&nbsp;NSD",
+      "sources": [
+        {
+          "name": "NSD",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVRJTm5peExjZ1kwU2RUTktxSi1jUkZvQWkybjVqYlNUZFBwbkM4YXE1QzRfNGxxdVNyYU5Ra1V5TVQ2bFlZanYydWNReTNpVGVKZW5oME5ldkRNTXpNc01OQnB2OEFxR3VZaE5fbXVzcW8wbjhJcjNHTExaUWEyUURFQ0s1MFA1elQxU2dnQ2lJcEV1aXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0c8816b03bd3",
+      "title": "76-årig man med ihållande feber får något \"skrämmande\" borttaget av läkare.",
+      "published": "2026-11-28T20:22:21+00:00",
+      "summary": "76-årig man med ihållande feber får något \"skrämmande\" borttaget av läkare.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObThPWUYxUkpRaUZKVkY3X1ZDckkxNzdGRGFmSVpGc2VoMzI0ekNoRTBpWGwydTdmTXVfMUFtOE0zRkdLdUJzS2ltRG9RR3RSc2ZteFRRLVNreUIwcjVTY3dRSFZBdEtPbFBKQTNraDUzMWlQb1RrZC11QUpSdG42SHlaMVY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bc35d636158e",
+      "title": "En ung pojke med magont gick till läkaren, som blev chockad över att upptäcka något inuti.",
+      "published": "2026-11-28T17:02:49+00:00",
+      "summary": "En ung pojke med magont gick till läkaren, som blev chockad över att upptäcka något inuti.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZk1nSkROTF9fTUNNXzdCbU5ZNGRmR3FfUFpRUEJJczFhVDNXMHFYSUVCMV9WWU15TjZWWV9xV2tFeGtzYl9hekQxMThDVzhSQ2x2bnRhajc1MkxHWVk0TTJGSUxHbjdtanh3MExYcXJzQUc3aEVjaGFfaGMtaURSUEJGNzR5VjNoRkJydGQ3eXdidS0xRUpGRy1n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "07a22feaeaaf",
+      "title": "Utan några ovanliga symtom fick den 55-åriga kvinnan oväntat diagnosen lungcancer.",
+      "published": "2026-11-28T08:54:49+00:00",
+      "summary": "Utan några ovanliga symtom fick den 55-åriga kvinnan oväntat diagnosen lungcancer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTFrenVSemJOMkJES3pVMHdTdUpic05OSjVEWHVMaUVMeEdIeWIwOE4xV3dJWWhzSVBTN29tR01pa0dxOHJKZVdRWVFQd0xZMWpONmdIS1JrZUhmSElvcENUbkU1MXptLXNJZTFremhheEJiX1pzeGVRcUpiMVNGMmU0THRISzQtSmJBZ19UMFJmbkFyRVpLRVhZeE85OXplRTA1OGN2OGxxMG5iRWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3a1122a1bcd2",
+      "title": "Vittnesmål: Franska kvinnor får mensproblem av tårgas - Dagens Nyheter",
+      "published": "2026-11-28T08:11:12+00:00",
+      "summary": "Vittnesmål: Franska kvinnor får mensproblem av tårgas&nbsp;&nbsp;Dagens Nyheter",
+      "sources": [
+        {
+          "name": "Dagens Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU13OThNQXo0VEVHakdhb2psVmk2c2FKWFoyRmhpWWpYMFFCS0FKTDlzWTNfOHVwb1ZTdlBySUQtbUVZTTBrN1Vrem5TSHF5dEV6dno3R05TdGljTzBZT050Rm1WNFRTRHJ6Z2lVUFVlcUt2TTBEVjgwOFFNWFZsa00wNkdNQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5cd6262d1c3c",
+      "title": "En 13-årig pojke fick sitt käkben rekonstruerat med hjälp av ben från skenbenet.",
+      "published": "2026-11-28T01:19:30+00:00",
+      "summary": "En 13-årig pojke fick sitt käkben rekonstruerat med hjälp av ben från skenbenet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTkw2THExOXptMG1kYmV1RVBlMzY4Zkw4b1RhdGVRWEhFcDk4QlNjRU9LNEJKNGZSb1NCSmppTXBLdl93LWdDRXhReDNwWEkzRHhIb09jTDM2cm1lNEQ5cFZkMlhFcVZtQVN0dnRqUjFuQ1Q0NFNiZE0tX3hLbkE5U2xhV0tPRUZwNEN1U1Zn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c72e578feb09",
+      "title": "Sexologen: Sex i medelåldern ska inte göra ont – varannan kvinna över 55 år plågas av underlivsbesvär",
+      "published": "2026-11-27T23:00:17+00:00",
+      "summary": "Sexologen: Sex i medelåldern ska inte göra ont – varannan kvinna över 55 år plågas av underlivsbesvär&nbsp;&nbsp;Aftonbladet",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0ZyM2VBcDFaSmJOblU2X0dNNXFGeWFYOUNpa2ZqTnU1aVBiOHY3WGtXQWRjTFVyQTlaelppRDRKMGpKOVI1MmJrMFBjSVkxTlNIZUROSmNPNmYxN1FMN3NmeHRZU3l6QVUtRE1uWlQ2c3dzMi1kR1ZYamlHR2g3XzljY2k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4c4237dcc0f1",
+      "title": "Fyra timmar av spänd operation för att ta bort ett sällsynt hemangiom i Da Nang.",
+      "published": "2026-11-27T21:16:03+00:00",
+      "summary": "Fyra timmar av spänd operation för att ta bort ett sällsynt hemangiom i Da Nang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNkhsbXZGNDZIYTFhVkJzbDB1b043a2tUWWpUNTc1V2dWTFkzbEdKYmFaWGs2N2pRczQ1MmZrWldqa2poeDM0VWh5cUxwRjFtcVdXemEwMHhWbmdDTUZsVmRUc3pnMTVnMnRwRnpFYXJDbDVsTklFQnp3dE5OVURueGllY2loMzJN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bae124d68b27",
+      "title": "Vaccin mot vattkoppor blir gratis – men inte för alla barn",
+      "published": "2026-11-27T09:59:34+00:00",
+      "summary": "Vaccin mot vattkoppor blir gratis – men inte för alla barn&nbsp;&nbsp;Göteborgs-Posten",
+      "sources": [
+        {
+          "name": "Göteborgs-Posten",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVW9ibFctODV5eWJfOC1KUWN4S0dUT3V5UFdGLU41TFJQZC1UZ1dLajI5X2FyS1pXTjhnT2l4Z3pBdkY3VVRPTER3OFIzOXJMQTN4cVZ0cGJLYlB3WXRnWWxhVTBickNabWhEMzJkQWxvZWhMcXNJRFo0ZnNZMHkyeks4YVhSZTYyNVhYSjRXWHVRN2JoUVU2R3JKTXdET3lXWFdMckUzUlFDdmhZR3dNcUdmM29hMjJ5b3ZGYVhoa1dtbEstRnBpMEhCNA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor"
+        }
+      ]
+    },
+    {
+      "id": "4ad2790f5783",
+      "title": "Företag bryr sig om sina anställdas psykiska hälsa.",
+      "published": "2026-11-27T08:04:02+00:00",
+      "summary": "Företag bryr sig om sina anställdas psykiska hälsa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVMtNkV0SjJRNDVfS0dlYjE5eDVFYmF4QVNvM0ZqclVrcWF1bHB4cmM4N3VpS0hJZXNqdndaNVNwMzhzNFZVOG1wbXg4LXNwaHhyMGhGeU1ncWU2VUlYNTkyZGpzN2NadXg0TGduLWJSdl9EdWVERjQzRkNRcmYxcjlRRU1hSEJl?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9bf3eed0e28a",
+      "title": "30-åring död – efter råd från 1177 - Marcus Oscarsson",
+      "published": "2026-11-27T08:00:00+00:00",
+      "summary": "30-åring död – efter råd från 1177&nbsp;&nbsp;Marcus Oscarsson",
+      "sources": [
+        {
+          "name": "Marcus Oscarsson",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bmk2eTk0YWpVc21qQWxnWHpYOUlkSjhJbXRhLUhnRktZRW5BLW1renUzNFh0QXNWZVFmTmxQZ3NtX2JZWGloT25HWGI5dWtXV2FMSTBEaDNEd3pScnk3NmU3dnZfYW8yMzVKUg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "34b2281906b2",
+      "title": "Beslutet: Barn och unga får gratis vaccin mot vattkoppor - Sveriges Radio",
+      "published": "2026-11-26T14:28:32+00:00",
+      "summary": "Beslutet: Barn och unga får gratis vaccin mot vattkoppor&nbsp;&nbsp;Sveriges Radio",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkUtREFURmRtTlpVZU51dlZsYjE0WlFSVHNQb0cwS1V2Tmc1TmVIdjA4M2lxMXJYenlRVXE0TE1iNzQ5V2tGd3UxRUZDM09iXzZXT24wYzNBUDVHTjhDWXpKTnlvSnFsYWNXeEFlZl9QMzMyS3RQYXNDZVlSUUtLelZqTjJhLWdQdWlZ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor"
+        }
+      ]
+    },
+    {
+      "id": "8b5b5de58ba0",
+      "title": "Beslutet: Gratis vaccin mot vattkoppor åt barn och unga - Sveriges Radio",
+      "published": "2026-11-26T11:35:24+00:00",
+      "summary": "Beslutet: Gratis vaccin mot vattkoppor åt barn och unga&nbsp;&nbsp;Sveriges Radio",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1NkdnVKdjloZnR2RU1ibThRWFJKWFI0bmRGN1JnWExCNlZ3c0N3Sms0VmhVYm5ZOVNyVFQ2SDQ2aVUtQXBLWUxaQXpNYkxITXNsdXk1d3ZXMEJRV04tdmNFa1hXOUphY3RZNVJMMzZHVFVKMld1TFZ0Nk5VT2JkYmJzLWZhT0dYX0F0MnRFLVZMMHJUU2c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor"
+        }
+      ]
+    },
+    {
+      "id": "865e234cbc90",
+      "title": "Vaccination, cancerstöd och ryggmärgsskadevård i fokus | Västra Götalandsregionen - Via TT",
+      "published": "2026-11-26T08:28:23+00:00",
+      "summary": "Vaccination, cancerstöd och ryggmärgsskadevård i fokus | Västra Götalandsregionen&nbsp;&nbsp;Via TT",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbTA3ZUt3VFFCb0hUck5WRkxTWEFxOThId2xnUnRDaDQ2MG04bXNKUGNTRkFaa1lrUUt1R1BELWpUaGctV09Mc0p2Y01aQW40RkJlcWsyYm9mVTFGTS1uMlg5a2VmTWIxTVNKMHZhcmRBNEF5SlJCOHdiYnlsZzg1LXZ4S05wWVR3Y2Q0N2ZBQWg5Z2pOWXdsM0hJOExxTkc1c0Vra0VRQ1puYlk2bTQtMUNSWjNvOGFQajNHUG5YYWo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bdd81809f4ef",
+      "title": "An Giang: Gratis läkarundersökningar och medicinering tillhandahålls människor i svåra omständigheter.",
+      "published": "2026-11-26T08:01:35+00:00",
+      "summary": "An Giang: Gratis läkarundersökningar och medicinering tillhandahålls människor i svåra omständigheter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObDVkT2VtQlV2VHlnd01wX25aOWhUb2xIVmthWFhYR2hrMklTSmg1ZmZaUnVzbzRVX1J5RHJmLTNDeTRoMGZFMFR6VnE1M3lUWVBUMXg3dnlzdDI3U1hFMVlZS3c5Vnp1RlZiR2tfeUdlZHFJaTdVYk1tY2VSU3BoS3FqU0p4dW9yT24tQnBQalo2cEdFRmtpWEln?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    }
+  ]
 }
