@@ -1,7 +1,637 @@
 {
-  "generated": "2026-12-02T23:45:44.354003+00:00",
-  "count": 16,
+  "generated": "2026-12-03T23:26:29.703377+00:00",
+  "count": 30,
   "news": [
+    {
+      "id": "2cdbd5a8b6cc",
+      "title": "Kristerssons regering blir mer beroende av utskotten - Sveriges Radio",
+      "published": "2026-12-03T22:04:18+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6ff0f656ee2",
+      "title": "”Vi behöver bli mindre ekonomiskt beroende av USA” - TV4 Nyheterna",
+      "published": "2026-12-03T20:20:58+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTlrZU1Ia3RtemlsOU9VdHRjYWNnc09tU2FxR0s3UHRxYlYxMk5UR3EyTmJVQUctLWJsUlpWQ3Qydm1BNjhacFlNeW1oSGNVYWJuRzdsVkhkYWFUQzBqc1A4Z0l0N1JrLXlXOHFLV3pkRDlndEl3S09JRDNkZFVNYjQ4RlhoSnRVUGVYakUzNk50QUN1QUY1NENDYU5fUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29bebeffde60",
+      "title": "Sågar regeringen: ”Är helt beroende”",
+      "published": "2026-12-03T18:47:23+00:00",
+      "sources": [
+        {
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUtsd3kxS1V0UWpnU1FXRE92NWoyb2hSckhKZ2ladjlPWGszX2ktY3BXdWtlZXR2UkFmMi1pMkRpbThOY0VUWmY0U2FtXzZKdmswT0I1R0F0c1ZMUDlmbV9QWmxPWDJqMEpCcjl6cUpMNmg4c3ZuazVGTC1GUW9fMi1kWXdGMGhZWHNJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c77e51ed040c",
+      "title": "Tidig upptäckt av cancer utökar behandlingsmöjligheterna.",
+      "published": "2026-12-03T18:35:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRHN5djdKODhMZE5kNHZMYkJtMWZscU9kc0VCUjFYTFNHT3hsUGpQV2Z5cWNmckRTSlBsR0lUYTUtVFVlVV9XNHJ5TDF2bnpiNDZMVFktMlpkTFlNWGRYOTNUeDJnR3hvT25JM3otc0U2dmJRN3JYdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b258c6dd3b65",
+      "title": "Ukraina är inte längre beroende av HIMARS nu när den \"överlägsna\" Vilkha-M är redo.",
+      "published": "2026-12-03T10:02:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkNzakI5aHp5XzVsbzc1eXRLUWhJV0hUX1otektROFkwZzBKRElWNHZNMktwUWl5ZTJlZTNqRjNYMjRXRS1KRFlzeXlZQ0pUV2FWcEdXb0xtVU80YkNyVzdZZF9VbHJ4QkdaMlZhWm55MDRHNGxja3VhRHlvV0NNQWNEcWplZlNtTjQ3S0dRV25NeVJiQnBxNENuaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8cbcd367abd",
+      "title": "Natalie var kriminell: ”Blev beroende av det livet” - TV4 Nyheterna",
+      "published": "2026-12-03T08:56:46+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWFtQmVkWnhmY2V1MENPTmc2N1JFS3Vtd29Ma1EtX0h2T1g3VlRNZ0gxbVhpNGNXRVdNZ0QwOHhCVGVVN3ltOU1wTlhWcmN6SFVuSUI0bFliOUZOWTBUb0JDTWhSRWdUZFVzeUE1Mk9sV3BKOUxiMVlZRXRGQ0F5aE13V1JSVFI5RGhRcUg1bDB5YXAwN056NUdCNmJ1QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87215aa02555",
+      "title": "Trots en obotlig prostata- cancer är Jan optimistisk",
+      "published": "2026-12-03T07:48:21+00:00",
+      "sources": [
+        {
+          "name": "Dalabygden",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHFKTXA4QTJncnpzeTctUUlWZXQ0amxneEotcmUtV294QWdjZ0hGZmFPOTMzRGVOSWduaG41QVhUWjQwS2hTQ0hDR0cwa1BsTHltS0ZZZmxVRmN2YTdxdjVRR3FjVUdFTmFMaGNzUXdGZ2djQUE2S3dZaWF6TzJlaDYtcHlHNjZtTGdnY0Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a6eb32fb59a",
+      "title": "Anders fick borrelia efter bromsbett - TV4 Nyheterna",
+      "published": "2026-12-03T07:36:39+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2I5ZzFLcjRCYTZoRkxxQVVza2drZDJnS3JZbHh6aG1sbGhYN3pSV21OYXJpVVRoV1dBQWZZbEIyMkV6UFdwdmN2dWtWb25oUnpDWlJzenhoNW1lVm00VDZUeWlhT0tkcDhYX0QtbVRSRTRPbUF3R2d2UjhDU0dSaHRBaHRRS1RyQWs5WHln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "borrelia",
+          "related_drugs": [
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e38de2b558a",
+      "title": "INSÄNDARE: Ta ert ansvar innan unga fastnar i livslångt beroende",
+      "published": "2026-12-03T06:30:00+00:00",
+      "sources": [
+        {
+          "name": "VLT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhsZ3VfNVpOSjJRSnlvUlFDdjU2cWZYT3V4QVBVWWhpMnlRR3hMcDZOSFpjSlFkenNvUXFtYmRNT3NEWHBBVkk2Q21qSmdIamhyMDlZakY3ZXNRUnlneTlZUmdDVFhEVDAtWXNBVU15eXNqMEpNQlRZXzZDZE5fTmdxdk92OWU0WjlvbEZlU0VXWXJKWkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf61a88e7062",
+      "title": "INSÄNDARE: Har tagit hand om andra – sedan fick jag cancer - Nerikes Allehanda",
+      "published": "2026-12-03T04:21:00+00:00",
+      "sources": [
+        {
+          "name": "Nerikes Allehanda",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzR6UGNCRlhnd2pjUjM5UDNJRUQ5NktRb0xoazdKaUZVSzloeU1iT3RCYThMTHJSOWk0b2g2bm1vQXFNci1IMmZpV1RoVnVFMlZxQndDTkRybVRxN3JNTWR3Nk10Nk5fU3BzdTFfYVpzN1oxVDNWd3BZT1lCVkZBTjZTemVYdEFueFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "711db1e04048",
+      "title": "Kvinnan hade tecken på cancer i månader men var omedveten om det.",
+      "published": "2026-12-03T03:48:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS1QNG85X3NiSkFpM194WFZfcnlQNlFwLTNsZk5tRFJMSVd2d01mQUFsLTRIcmVDRzlMLWdMbUl3cGh6RUNELVU2b3V1MXlwak50d1gyWHBMOXFEeGdLQkxVSWEzRkhhZW9ydjZVelFDVkh1dEpRbk1hcTNvbENvWGtwVy1wS25FTXFVSUcxS0NZSEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f87002fbd889",
+      "title": "Uppgifter: C-topp planerade SD-beroende redan i våras",
+      "published": "2026-12-02T12:37:01+00:00",
+      "sources": [
+        {
+          "name": "Morgon-Tidningen",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnQxcEFCY1J5QWt3aWtjNUwzR3MxM3RMQnQ4WWxvQjZXTno0OVBQMkZqeEVGOXdUQUktRjN5ZV9UeXRTSUpJd3BGU3hvYnNqZTVyXzdRcE1ENEt1ZkNKd2dkUDREVGI2NU9PV1ZoQ1luemNjdk9vVTgtQzlEOUMxWXA2c2ZrZ2lnSEdmVGlVS1dQUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6617605b028f",
+      "title": "Gustav Mandelmann: ”Jag har bipolär sjukdom” - TV4 Nyheterna",
+      "published": "2026-12-02T08:00:09+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolär sjukdom",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a118ad96074",
+      "title": "Enklaste huskuren mot urinvägsinfektion funkar!",
+      "published": "2026-12-01T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Land.se",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHFBU1p6bEVUTFVHdEJSRTY3ZVQxZ1h6MHZfNE00eXgtRDlJN05TVnZ5VGU2OGlnTzlYbUZqeXdjRDV0Vjhkdm8yN0RmbEIwdnpwVTRDelpRc2xRMnFWM1U3cjR5NGNGUnJYcXVMOHYxcXY2N0JMNDlkaXZpVzNYdnlTczc5ZjZtTWlKbQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinvägsinfektion",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "94e75d6ea2dc",
       "title": "Medan en ung man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.",

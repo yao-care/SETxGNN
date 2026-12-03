@@ -1,17 +1,868 @@
 {
-  "last_updated": "2026-12-02T23:45:44.326280+00:00",
-  "total_count": 38,
-  "matched_count": 16,
+  "last_updated": "2026-12-03T23:26:29.603650+00:00",
+  "total_count": 76,
+  "matched_count": 30,
   "news": [
     {
-      "id": "c7a9570e0a55",
-      "title": "Lao Cai: Proaktiv vaccination i väntan på sjukdomsutbrott.",
-      "published": "2026-12-02T16:50:27+00:00",
-      "summary": "Lao Cai: Proaktiv vaccination i väntan på sjukdomsutbrott.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2cdbd5a8b6cc",
+      "title": "Kristerssons regering blir mer beroende av utskotten - Sveriges Radio",
+      "published": "2026-12-03T22:04:18+00:00",
+      "summary": "Kristerssons regering blir mer beroende av utskotten&nbsp;&nbsp;Sveriges Radio",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende"
+        }
+      ]
+    },
+    {
+      "id": "f6ff0f656ee2",
+      "title": "”Vi behöver bli mindre ekonomiskt beroende av USA” - TV4 Nyheterna",
+      "published": "2026-12-03T20:20:58+00:00",
+      "summary": "”Vi behöver bli mindre ekonomiskt beroende av USA”&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTlrZU1Ia3RtemlsOU9VdHRjYWNnc09tU2FxR0s3UHRxYlYxMk5UR3EyTmJVQUctLWJsUlpWQ3Qydm1BNjhacFlNeW1oSGNVYWJuRzdsVkhkYWFUQzBqc1A4Z0l0N1JrLXlXOHFLV3pkRDlndEl3S09JRDNkZFVNYjQ4RlhoSnRVUGVYakUzNk50QUN1QUY1NENDYU5fUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende"
+        }
+      ]
+    },
+    {
+      "id": "29bebeffde60",
+      "title": "Sågar regeringen: ”Är helt beroende”",
+      "published": "2026-12-03T18:47:23+00:00",
+      "summary": "Sågar regeringen: ”Är helt beroende”&nbsp;&nbsp;Expressen",
+      "sources": [
+        {
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUtsd3kxS1V0UWpnU1FXRE92NWoyb2hSckhKZ2ladjlPWGszX2ktY3BXdWtlZXR2UkFmMi1pMkRpbThOY0VUWmY0U2FtXzZKdmswT0I1R0F0c1ZMUDlmbV9QWmxPWDJqMEpCcjl6cUpMNmg4c3ZuazVGTC1GUW9fMi1kWXdGMGhZWHNJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende"
+        }
+      ]
+    },
+    {
+      "id": "c77e51ed040c",
+      "title": "Tidig upptäckt av cancer utökar behandlingsmöjligheterna.",
+      "published": "2026-12-03T18:35:24+00:00",
+      "summary": "Tidig upptäckt av cancer utökar behandlingsmöjligheterna.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1RHTUpNLWZ3RU1sU1VGTlJxOWR6UGV5UjhZMzVaUTBBVjdLd1hzTUhMQW9Tejd4S2dWRG5qRXUtcHN5UHo2cDFWYzZkTVB5R0QxdmYyVnMtTElaaWROTE90SVNvNmlxZEhiTk93V19nci1NMUJXR1FhdVFBU2hBOUNkYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRHN5djdKODhMZE5kNHZMYkJtMWZscU9kc0VCUjFYTFNHT3hsUGpQV2Z5cWNmckRTSlBsR0lUYTUtVFVlVV9XNHJ5TDF2bnpiNDZMVFktMlpkTFlNWGRYOTNUeDJnR3hvT25JM3otc0U2dmJRN3JYdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "a95bcc47d400",
+      "title": "Fler yngre får tarmcancer - Sveriges Radio",
+      "published": "2026-12-03T15:04:05+00:00",
+      "summary": "Fler yngre får tarmcancer&nbsp;&nbsp;Sveriges Radio",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CZ3BHUnVYSU00UFlodlNzb1BHY2lLUjRvWU9EYW5kLXRiQXBGdGVzVkt0OFZhSmlMZUxaOHVmZEg1ZG1MT3RmT1lsZmZuLS1NaGFxVkRhZWJwT2liTTRnZUFKeTdUcHQtQVJDQkR0Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "58f09570a2a9",
+      "title": "Cancerscreening baserad på den japanska modellen: Resultat efter 5 års implementering.",
+      "published": "2026-12-03T14:00:31+00:00",
+      "summary": "Cancerscreening baserad på den japanska modellen: Resultat efter 5 års implementering.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUJ5NnVUdk84N1R3cHFHVm9fWDlYbVRnYXBLTkp6c1pxeGVvRkpkOGZha0pwRGF6bmViOG83Mnc2QzJHVG1TeW5lTEM5OUdiVWcyaHpFeDV0VE5qOUpNRUQzSWx0dEs3a1N5SmhPblhsckFoNm1wTFdGOUR0LWZWMnhvbElIZGNmRFBfSDlBUUdWQk1lUktPS1F5ZFl6ZkZ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "941d09a833fb",
+      "title": "”E-cigg hindrar en mänsklig rättighet – att andas rent luft”",
+      "published": "2026-12-03T13:31:04+00:00",
+      "summary": "”E-cigg hindrar en mänsklig rättighet – att andas rent luft”&nbsp;&nbsp;Tobaksfakta",
+      "sources": [
+        {
+          "name": "Tobaksfakta",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONklsMG12TVBDUFZnMVNFMVF6U2I2RGlScEllSnFuT0xSVF94OVAxQUxNSjl4QWZfcms1eExQTzk0V1lrbVk0ekVEcGhiYWx2R2sxUE9yelpPbDhZQk5YZDM1aGlLaXE1QXBiRG1zMWRZZktaeW05eGJybTN4Wlo0UXBiRnRjcGM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6352efa51bc6",
+      "title": "Fajr överlevde cancern – nu vill han bryta tystnaden",
+      "published": "2026-12-03T13:15:31+00:00",
+      "summary": "Fajr överlevde cancern – nu vill han bryta tystnaden&nbsp;&nbsp;Cancerfonden",
+      "sources": [
+        {
+          "name": "Cancerfonden",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeUZjZTRXcnRsNmgxOUYtdWphS3dvTXQydlo4Ynczcl91WUpHaTFSZldiTFRqTjk4RFNneFZSc1NIZlJnMkJGbXNFT19WNk51WHlvcV9NNzA3THJuUW1nM0RfVXpMLW44TnJKcVdKSlRiUS1UZWVsOEVCdWd0Nm9YRUxPTzlvOHVYam5zVA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "37a79210ceaf",
+      "title": "Nytt stöd ska underlätta omställningen inom samsjuklighetsreformen",
+      "published": "2026-12-03T11:40:48+00:00",
+      "summary": "Nytt stöd ska underlätta omställningen inom samsjuklighetsreformen&nbsp;&nbsp;Socialstyrelsen",
+      "sources": [
+        {
+          "name": "Socialstyrelsen",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVRwOGYxSEZicVJadUJqeTRwVW9XWm1PVkV2NFJCTUxTVjFEc0tZTUs2UDFpMVZTNHZEeEtLWXVSVy00blBPdkszV3pkZmhnSkdpTTJzRzJsdnROcTdjRkdLQnloTzdoRGxpaXd3WW5vUzNnc2E0UV9uR0FrYzFFYmVrcEpmVi1wa3JaOGtvci02MnNXSTZTTTM0eGJOT2I3OUNqN1paTmQ4bFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b258c6dd3b65",
+      "title": "Ukraina är inte längre beroende av HIMARS nu när den \"överlägsna\" Vilkha-M är redo.",
+      "published": "2026-12-03T10:02:00+00:00",
+      "summary": "Ukraina är inte längre beroende av HIMARS nu när den \"överlägsna\" Vilkha-M är redo.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkNzakI5aHp5XzVsbzc1eXRLUWhJV0hUX1otektROFkwZzBKRElWNHZNMktwUWl5ZTJlZTNqRjNYMjRXRS1KRFlzeXlZQ0pUV2FWcEdXb0xtVU80YkNyVzdZZF9VbHJ4QkdaMlZhWm55MDRHNGxja3VhRHlvV0NNQWNEcWplZlNtTjQ3S0dRV25NeVJiQnBxNENuaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende"
+        }
+      ]
+    },
+    {
+      "id": "46d767c68e88",
+      "title": "Vietnam registrerar fler än 177 000 cancerfall varje år.",
+      "published": "2026-12-03T09:50:18+00:00",
+      "summary": "Vietnam registrerar fler än 177 000 cancerfall varje år.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQemI4azY3YWR0QkE2cHlnamlaSEE3bERvNnNNUWdhTGNHMDFYT3Fjb2phTUFCQXpTQzJ4UnltakxGTXN6d2Q5eEFETE5LeHBfT3Qtdm9MZS1rZlkzNU13Q2VkYklRTV9oVWU1R3BmeFpWS3htRmFPRzJNRWJpdmVGV3lhSVI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "80302df36a29",
+      "title": "400 000 vietnameser behöver cancerbehandling, och vissa måste vänta på en sjukhussäng.",
+      "published": "2026-12-03T09:50:17+00:00",
+      "summary": "400 000 vietnameser behöver cancerbehandling, och vissa måste vänta på en sjukhussäng.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTlPam1Db0VLb2xoQlMzVkIwdUJENGVhcG5uTEdrM19fZ1NabWg1ajB6OHE2YjB4WXVTWkg0QmFQYVBlb2lOR3ByOGlyVjdpQTQyRFRTcG51bmZWcTZ0ZTFZMV9uQjd0TkFrQWNJb21YU0VCZHFRRUd0MkZrLVQ2MTh2aTlsck5iZ0dhUWp2ejV3N2xzeEdlUHdlSQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d8cbcd367abd",
+      "title": "Natalie var kriminell: ”Blev beroende av det livet” - TV4 Nyheterna",
+      "published": "2026-12-03T08:56:46+00:00",
+      "summary": "Natalie var kriminell: ”Blev beroende av det livet”&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWFtQmVkWnhmY2V1MENPTmc2N1JFS3Vtd29Ma1EtX0h2T1g3VlRNZ0gxbVhpNGNXRVdNZ0QwOHhCVGVVN3ltOU1wTlhWcmN6SFVuSUI0bFliOUZOWTBUb0JDTWhSRWdUZFVzeUE1Mk9sV3BKOUxiMVlZRXRGQ0F5aE13V1JSVFI5RGhRcUg1bDB5YXAwN056NUdCNmJ1QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende"
+        }
+      ]
+    },
+    {
+      "id": "3751a8c54f10",
+      "title": "Min tunga har brunnit i 6 månader trots att det inte finns några skador i min mun.",
+      "published": "2026-12-03T08:47:39+00:00",
+      "summary": "Min tunga har brunnit i 6 månader trots att det inte finns några skador i min mun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFlacVg4X2NZNTNkNzFXeW1DVG5Pd1NBWUZxTHNIQk9Eai1zQzkzQlJIY3BMVVFnd1RYRktBMkhXOGdGTEdtb0tGY1c1bjNsR2JrRUpqSnc5VGl6RkNNRk40MjdlWDIzenpMOEx4UHo5TTFuSXV5T2MwdkZjWEt2V0VEbFBnMVpiMlpzdTlfNWp3UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "87e68394c6a8",
+      "title": "Prissättning av läkemedel – så sätts läkemedelspriser i Sverige - Lif – de forskande läkemedelsföretagen",
+      "published": "2026-12-03T08:46:27+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Lif – de forskande läkemedelsföretagen",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzN5QjZZdDhGb0Rzc1dNV0hjX0VDNHRKMS1iNFk4QWVCVnBnUHZlVUl3bHpYWTg3WTVuQlQ5SE43RXRtcUxOeGhyU1g4UFNIa21veWZyakpxQXpWa0x2R05RU01qTEFHdEFnUjZid3YxLWl1Z2FmX1lWUW5MRnppV3NiSTF1MHU4OHRtQjhqdmZtYnVaRXAtclVDclk5ZjRkMkt3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "87215aa02555",
+      "title": "Trots en obotlig prostata- cancer är Jan optimistisk",
+      "published": "2026-12-03T07:48:21+00:00",
+      "summary": "Trots en obotlig prostata- cancer är Jan optimistisk&nbsp;&nbsp;Dalabygden",
+      "sources": [
+        {
+          "name": "Dalabygden",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHFKTXA4QTJncnpzeTctUUlWZXQ0amxneEotcmUtV294QWdjZ0hGZmFPOTMzRGVOSWduaG41QVhUWjQwS2hTQ0hDR0cwa1BsTHltS0ZZZmxVRmN2YTdxdjVRR3FjVUdFTmFMaGNzUXdGZ2djQUE2S3dZaWF6TzJlaDYtcHlHNjZtTGdnY0Zn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "9a6eb32fb59a",
+      "title": "Anders fick borrelia efter bromsbett - TV4 Nyheterna",
+      "published": "2026-12-03T07:36:39+00:00",
+      "summary": "Anders fick borrelia efter bromsbett&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2I5ZzFLcjRCYTZoRkxxQVVza2drZDJnS3JZbHh6aG1sbGhYN3pSV21OYXJpVVRoV1dBQWZZbEIyMkV6UFdwdmN2dWtWb25oUnpDWlJzenhoNW1lVm00VDZUeWlhT0tkcDhYX0QtbVRSRTRPbUF3R2d2UjhDU0dSaHRBaHRRS1RyQWs5WHln?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "borrelia"
+        }
+      ]
+    },
+    {
+      "id": "a7f8818cea32",
+      "title": "Henrik Wahlström – ålder, böcker och karriär",
+      "published": "2026-12-03T07:33:23+00:00",
+      "summary": "Henrik Wahlström – ålder, böcker och karriär&nbsp;&nbsp;HurBra.se",
+      "sources": [
+        {
+          "name": "HurBra.se",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PQjZkNV96SmhrTmVnUWl2N09Mc1JUbzZzRG9Odmd2aDBiVmlZVHpnZ09iUHhRdHM2RWV3ejBWaXY0dEVocjM0RTJZTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9ffaf9c9afc2",
+      "title": "Färre drabbas av livmoderhalscancer – arbetet för att nå fler fortsätter - Via TT",
+      "published": "2026-12-03T07:06:37+00:00",
+      "summary": "Färre drabbas av livmoderhalscancer – arbetet för att nå fler fortsätter&nbsp;&nbsp;Via TT",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQjRZdjhQX2pweXNYSldNc3hkaTA5dzVKU2pCYWc5YVNCX0RuM2tEWEM3R0tWa2FHZWtKbm9KR3VWMXgtQlJrOWJ2T3Qta190V1JkNVU4WXNvVlBCaWpXQVEwU1Z4Z252TE1pOU5rVmFBMWhuVnBYVFJTS0FlUlExSjljNFoyb3N2a2xhV1JMZ3lkTzV6aFlEUEZKUTlnREg2TDBVZ0sta29KdVZ5QTVwOTFCSGN3QTh6WUtpZXI2ZFQ1SHdZLU4xX1pUbnFWNmtYbDN2OEoyTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c1ff5f21c995",
+      "title": "Werlabs tar förebyggande medicin till Hagastaden – etablerar sig i Vecturas Pavia",
+      "published": "2026-12-03T07:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxONEM1b29qZDhKaG5IY2FCcnBxblFtX1JQVFBwWlRaRHhwN3UtZUd3V2sxOVdDcTFqR2Z0aHVpdWJkaWl2bEhlbUotamx1WV9fUi1MRTM0azFpNU5nZWFSN0F5MDF5aXZRa2xSS0l4c3JueURHdHMyNkM2TC1Tc3NsNVhCejFYREpBUndmQ09ZRHl1ZzJkRTc2cFpOVC0yMm5nUzhDM3NuMzBSMTFBMlV4bUdOaGI3UWc1Zkx2VXFqVy01aU4wQjRGY1dweFlVMGd0ZmlnYkRnVWRFdk5DVnBtOTExNVhNeDVVRVFEa0kzTHRKZHBpWEJ6RUZoSjEtMk9JTGR3bUpjUVRGQ2VZdFZlVWtvbXIwRGJjekZOYmFfS19CRjNfVktldGVTRjRfUGktbmhsMlRLWWo5QQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0e38de2b558a",
+      "title": "INSÄNDARE: Ta ert ansvar innan unga fastnar i livslångt beroende",
+      "published": "2026-12-03T06:30:00+00:00",
+      "summary": "INSÄNDARE: Ta ert ansvar innan unga fastnar i livslångt beroende&nbsp;&nbsp;VLT",
+      "sources": [
+        {
+          "name": "VLT",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhsZ3VfNVpOSjJRSnlvUlFDdjU2cWZYT3V4QVBVWWhpMnlRR3hMcDZOSFpjSlFkenNvUXFtYmRNT3NEWHBBVkk2Q21qSmdIamhyMDlZakY3ZXNRUnlneTlZUmdDVFhEVDAtWXNBVU15eXNqMEpNQlRZXzZDZE5fTmdxdk92OWU0WjlvbEZlU0VXWXJKWkE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende"
+        }
+      ]
+    },
+    {
+      "id": "d11d78a0058e",
+      "title": "Så många fick hjärnbiverkningar efter lekanemab i verkliga vården - Dagens Medicin",
+      "published": "2026-12-03T04:26:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVVZTVEdRY0hXVUJRcG9DcGM1eDRPZmpITE1xeTdvSHdXTlZid0JGLV9Dai1mSlpjemFoVk9zaHAxWFFHajRoZWN0VGkwemNOVnJxclNvMDRiQmwyX0N4OTAwYjZaVjR5dEN3dFNCUDAxcXRPOC1NSl9ELTNyTDNTU1NwaVozUmdtRTNqcGFrR29oeDlYWVVTNWpYTWV1djRyWnhfeUVOc3h2QkdhWHZKWDl4UDNlWXlMMGczRVE1UFU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cf61a88e7062",
+      "title": "INSÄNDARE: Har tagit hand om andra – sedan fick jag cancer - Nerikes Allehanda",
+      "published": "2026-12-03T04:21:00+00:00",
+      "summary": "INSÄNDARE: Har tagit hand om andra – sedan fick jag cancer&nbsp;&nbsp;Nerikes Allehanda",
+      "sources": [
+        {
+          "name": "Nerikes Allehanda",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzR6UGNCRlhnd2pjUjM5UDNJRUQ5NktRb0xoazdKaUZVSzloeU1iT3RCYThMTHJSOWk0b2g2bm1vQXFNci1IMmZpV1RoVnVFMlZxQndDTkRybVRxN3JNTWR3Nk10Nk5fU3BzdTFfYVpzN1oxVDNWd3BZT1lCVkZBTjZTemVYdEFueFE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "711db1e04048",
+      "title": "Kvinnan hade tecken på cancer i månader men var omedveten om det.",
+      "published": "2026-12-03T03:48:51+00:00",
+      "summary": "Kvinnan hade tecken på cancer i månader men var omedveten om det.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS1QNG85X3NiSkFpM194WFZfcnlQNlFwLTNsZk5tRFJMSVd2d01mQUFsLTRIcmVDRzlMLWdMbUl3cGh6RUNELVU2b3V1MXlwak50d1gyWHBMOXFEeGdLQkxVSWEzRkhhZW9ydjZVelFDVkh1dEpRbk1hcTNvbENvWGtwVy1wS25FTXFVSUcxS0NZSEE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "7ade8117bf76",
+      "title": "Stefan Melesko: Siffrorna avslöjar – mediestödet löser inte branschens grundproblem - Dagens Media",
+      "published": "2026-12-03T03:38:00+00:00",
+      "summary": "Stefan Melesko: Siffrorna avslöjar – mediestödet löser inte branschens grundproblem&nbsp;&nbsp;Dagens Media",
+      "sources": [
+        {
+          "name": "Dagens Media",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2pJeDV3WUNFQTQ3TWlHMXdSVC1GTGpsU0ZqMGZDZzR1TGlmWmRGdXRkSFBNWjNPMnhjQ0RVQXJhUzVRdHJxNkpQcUtvZzBNOU1PQzBlRW43MkdlR01uVmhFb2d0emktZ2Raal9SMVd1VWxDYXBPV3pMc3FSZHotWVV0MHRoUENlSnN0dGdrYXIzQzc2N2o1M2h6VTNVNktzcENQRm9kWUN2NUpnejBIaGpzMHBPMkFFdm5lU1BCSVNGSXpJUzExdDFzQkMxZUlfU1ZuelB3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f87002fbd889",
+      "title": "Uppgifter: C-topp planerade SD-beroende redan i våras",
+      "published": "2026-12-02T12:37:01+00:00",
+      "summary": "Uppgifter: C-topp planerade SD-beroende redan i våras&nbsp;&nbsp;Morgon-Tidningen",
+      "sources": [
+        {
+          "name": "Morgon-Tidningen",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnQxcEFCY1J5QWt3aWtjNUwzR3MxM3RMQnQ4WWxvQjZXTno0OVBQMkZqeEVGOXdUQUktRjN5ZV9UeXRTSUpJd3BGU3hvYnNqZTVyXzdRcE1ENEt1ZkNKd2dkUDREVGI2NU9PV1ZoQ1luemNjdk9vVTgtQzlEOUMxWXA2c2ZrZ2lnSEdmVGlVS1dQUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende"
+        }
+      ]
+    },
+    {
+      "id": "d70b0ec62817",
+      "title": "Hasse Brontén om pappans självmord: \"Han tog livet av sig\"",
+      "published": "2026-12-02T11:35:10+00:00",
+      "summary": "Hasse Brontén om pappans självmord: \"Han tog livet av sig\"&nbsp;&nbsp;Hänt",
+      "sources": [
+        {
+          "name": "Hänt",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaU5MNGVSUkJodWNoaXU2M01HTmo5Z2Q1cEo1SEFoQVBxdG91R0V3cEdXX2szSlJrSjVubnpKeDZzSHhPUmQ4Q3U4Yjl5ZWtLTTRMREhhVGQtY21BNjdDcHRwdHJ5bkJVS21yRG8yYVYyWHhJQzhGcElIblpvbjRBZkFiM0xtYzhMc3M1MjE1RWlYUUJk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0b2868bd16fd",
+      "title": "Föreläsning – Henrik Wahlström - Helsingborgs stad",
+      "published": "2026-12-02T09:35:28+00:00",
+      "summary": "Föreläsning – Henrik Wahlström&nbsp;&nbsp;Helsingborgs stad",
+      "sources": [
+        {
+          "name": "Helsingborgs stad",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4d2duNGNEdHNoNm9rVUNfMVRGRVdsc3h5Y1lqSUVLX0oxUVJzNjl4U0JxVDRSU0JFRkpBaGNVWndTcGhrRGl5UUtNZ2ozS3I3dlA2dk5xdWhLZnNIc1FNLS05d0JMdTQwRGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "15dec89c705c",
+      "title": "Nära att dö av alkoholen – nu hjälper hon andra",
+      "published": "2026-12-02T09:00:00+00:00",
+      "summary": "Nära att dö av alkoholen – nu hjälper hon andra&nbsp;&nbsp;Sydkusten",
+      "sources": [
+        {
+          "name": "Sydkusten",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGFHRDZLU2dJelFTTEZxaVoydlJlWm5uOWQ0bFVCaE9GRkdCVFhUVWpXeXFxNEpYOXNlV2tzODNNQ0NMTXNkLTBsMTc0RktaNk1IT0FCOEtvWVJNcW45dHM2UEh3NzVTQjlJaF9xWmUzZ1VJbTl3VkVheGVfNzNqZEdOYVV1SHhMSmZJSDJwUElqVGI0ZnlCZkZ6WVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6617605b028f",
+      "title": "Gustav Mandelmann: ”Jag har bipolär sjukdom” - TV4 Nyheterna",
+      "published": "2026-12-02T08:00:09+00:00",
+      "summary": "Gustav Mandelmann: ”Jag har bipolär sjukdom”&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolär sjukdom"
+        }
+      ]
+    },
+    {
+      "id": "24d3b0be881f",
+      "title": "Vem är Dessi Hietala? Bakgrund, karriär och Musikhjälpen",
+      "published": "2026-12-02T06:21:48+00:00",
+      "summary": "Vem är Dessi Hietala? Bakgrund, karriär och Musikhjälpen&nbsp;&nbsp;HurBra.se",
+      "sources": [
+        {
+          "name": "HurBra.se",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55c3JhbEkyNWlFMTBiS3lPcVVaTE9VSkV5V1hQS2pnSHdUSWxWS1lucUNxeERHd2hvc2JaOENsQXZSNEdKbG9n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "abf307732657",
+      "title": "Då kan vårdköerna följas på individnivå - Dagens Medicin",
+      "published": "2026-12-02T02:47:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3FUYVVhazdFS1JsOTFsZVoxWFVpVXlfMzJjeWRDM3F1UGVBUkF3N0E5Qno0SXFzVG83dGp0ZXlfbmNOY2hsOWxadXVfQks3QlJxSzJrQUZ1OWc4Q2ZhTEFqZHBlaDRKNlZ6b0Y3WUl0aXBDS1JvaUNjUkFtSEplc0hrcnN6MmJxczRwQ1VaSkNwc1Jya0pSTmp3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7df04b3acc50",
+      "title": "Sverige kan behöva betala mer för läkemedel - Svenska Dagbladet",
+      "published": "2026-12-01T13:02:30+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Svenska Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43QlVuNjJqREhCdm8wSXJHeEhVclJXNHVLekxvSkVJaUQ2SUlaaVdCYVRrR3JZQ19PMWdkNFFSbnpMX0NWNV9yM0FsVEV6S3ZEN0VsdW10c25VLThwYTBQaGR6TWhFTEZfc0pyekUzbHdkeDF2d1ZqNWxWMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "be4410353d24",
+      "title": "Kan Trumps politik driva upp priserna på läkemedel i Sverige?",
+      "published": "2026-12-01T11:12:01+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "e55.se",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWtNYVNMZ1lnamk5OXRmckZoQTNCX0J0eW1UN0h3cGIyNXYwbDhMZ0ZEV283OG9LWEN3LWpsSEtpMlotRE8yekhmRTVzZ05OV0ZzSkU5Z3d1U0hfeXN0QkV2ZFJIOGR0X195WldYSnpuT1g1M2QyUGM3YTJ6UnFtTkJEcmMxczFjdWRpZmdsZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "274af2f3cfb3",
+      "title": "TLV föreslår åtgärder för att bibehålla god tillgång till läkemedel i Sverige | Tandvårds- och läkemedelsförmånsverket - Via TT",
+      "published": "2026-12-01T10:35:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQnlnaU9CblZhZnZFblNiRjN4blFfM2FTQVZ0a0tHQy1IQXJiVGk5NTVZZEJBb0hjQ01iQWFIR1VTYnVfZ0ZtNTlSWHRpZjJfcG5EWkNnWnVjSm0tVXh5Vm1sa3lfY2lzY3BTbXYzREFwTUR1Q0VjNWEwTFJrVWNYR2lhUldUTTBxYnN3dnlUNzVyTXlwWnV4SGJOQVhSc2xXQTJDOEtYTW4tUE1XUFpCQXhORzNzNGNRTmI1ZDAzdnZ3VkMyc1ZCMEMzTS01UlRsYjE4ckVfUUJKTmJLcThGeg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4a118ad96074",
+      "title": "Enklaste huskuren mot urinvägsinfektion funkar!",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Enklaste huskuren mot urinvägsinfektion funkar!&nbsp;&nbsp;Land.se",
+      "sources": [
+        {
+          "name": "Land.se",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHFBU1p6bEVUTFVHdEJSRTY3ZVQxZ1h6MHZfNE00eXgtRDlJN05TVnZ5VGU2OGlnTzlYbUZqeXdjRDV0Vjhkdm8yN0RmbEIwdnpwVTRDelpRc2xRMnFWM1U3cjR5NGNGUnJYcXVMOHYxcXY2N0JMNDlkaXZpVzNYdnlTczc5ZjZtTWlKbQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinvägsinfektion"
+        }
+      ]
+    },
+    {
+      "id": "9fc801a06383",
+      "title": "Det här är babesia – symtom",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Det här är babesia – symtom&nbsp;&nbsp;Land.se",
+      "sources": [
+        {
+          "name": "Land.se",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDeWJwYVlFdFR5eHlINnBtd0E2V0NFTl9yajk5dDliZU9uRlAyTHI3M3UwQ1o5dzktdUNSeVdsdVR1YXo1MEJ6UHJ3bw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fe0c54e24bdf",
+      "title": "Bortplockad fästing – det gör du med den",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Bortplockad fästing – det gör du med den&nbsp;&nbsp;Land.se",
+      "sources": [
+        {
+          "name": "Land.se",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02eGc0cHpRUkdaRUZrTzVjcERTT09EVVlMa0h2OTh5OHNfNG5wV19HcUpIS21FZzlUQzJlNmNQcjRIUnE4XzB6ajk2d1QwT2VfOERPZQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8c8083ea8a12",
+      "title": "Ny kunskap från Läkemedelsverket ska bidra till att förebygga suicid - Via TT",
+      "published": "2026-12-01T07:03:30+00:00",
+      "summary": "Ny kunskap från Läkemedelsverket ska bidra till att förebygga suicid&nbsp;&nbsp;Via TT",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmZRN05UZUtVYUtBT2t2Yl9VR0stenl4SVVJN28xMUIxUDgzSnlLTUd2d25oQlltdEZzdE5BMk4weDFpZVRPZGNpY1gyYUZvdi1takVmSkxiNnpUZ3ZyWm90bUZmdHFUcG9JVWFZQzU4WE9tZEZNaHdnXzV2alZVZkx1LU13dTRJdGNqT2Z1bWtPZGw1MkhNUm5wZGVMV0VPZGZTVW8yZjNCcVpkcGIyd05TT0FKcjZUVjNGVGVESTM3NUdLZnVsa2ZUeG44V19WdTNXOQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7caf85e1e9ca",
+      "title": "Tvärvändning kring Tyson Fury mot Anthony Joshua",
+      "published": "2026-12-01T06:58:12+00:00",
+      "summary": "Tvärvändning kring Tyson Fury mot Anthony Joshua&nbsp;&nbsp;Kimura",
+      "sources": [
+        {
+          "name": "Kimura",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TV1BiNzF1R1RtSERqQU1DUUpZMDZfOFc0WFRGU3U4V1ZDZ3BHN3RERHVrLWNtOS1pT1p5d3hhbHRjODFmTi1idGVCMVFUdTYwSmdGSmxLSVRLVEdEbXNIcTZXZmRiZzdWemVzZkNvZFZfd3dJSTZSZ01ISGZTZDg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ce49f33a2d66",
+      "title": "Pharmability utvalt till DNB Carnegie och Back Bays Healthcare Investment Access-program - Cision News",
+      "published": "2026-12-01T06:30:00+00:00",
+      "summary": "Pharmability utvalt till DNB Carnegie och Back Bays Healthcare Investment Access-program&nbsp;&nbsp;Cision News",
+      "sources": [
+        {
+          "name": "Cision News",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOUw5NWltdUx5aWhOVngxd3JMQVJGbUVtU2lJb2dYbkNvREJQT2JzTW0wT1NyVDRDMHNtX3pXTTl5a1RlaGF3eGIzbFNkQmVQaDNyb1AtaHVUWnJmaDN3ZHdES0FIMEpvcG42SmE0OVY5VnZRTHVKb3ZYakwtbm5TWnlRelNfYWtiTzlwWF9EeDg0QlNqWjUySTgtNVVQYVZaem42d3I0dWswVkU3dUNNdXp4bDdhUnlncEFpaTU1d0xWMDJYR05IeThRLTZ3eTEzbG5JYi0ySGI3UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2199390cecba",
+      "title": "Diabetesmedicin tas mest för viktnedgång",
+      "published": "2026-11-30T21:33:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Corren",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLS0wWWM0SEN5OFFpMXFZQVp5Mm9QU2NtdlhKWlg1djc0Y0YyZ1Y2UWs1YlVwdXFWQ2t6Yy1JT2JFcDctUlhuRXZfYXlkM2tYSGNsSXMwc05xamF1bWhfaGpwMnFqOUN4RF9uNmswRW93UEpveGkwQUVVRFF4RmRkMkF0MDIxMk92LXFMRGhfeTR2bTlmc3lnRFdLTDFkeUNoUFU4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dfb6b45a37cd",
+      "title": "Novo fälls för reklam om storsäljaren Wegovy - Dagens Medicin",
+      "published": "2026-11-30T04:05:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjZtX2NsSXczTUJHU1p5bDE4ekF0YlpkaVNmcGtYaXJHYVdSM2V0WXp2ZkNTem9zbEd0OFVTc1dKSVBZMW9yUVVqYU9fLVhVUGhJakVrZ1FTMzhKZlNEanF4cVJTTzR2WE51NTMtNFdfVExzUExDa0dMTlpkWjZITTZDRTM4WHFFS3Y2MkhaNndITEo5VVFyb3U3b3h5UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7e98dac3343b",
+      "title": "Hur te kan minska risken för hjärt-kärlsjukdomar.",
+      "published": "2026-11-30T03:47:11+00:00",
+      "summary": "Hur te kan minska risken för hjärt-kärlsjukdomar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVZGp5X2p4QnRpb2NjQjNkQ2s4NHhoRnJhdVRkS0RjVHFFQ2JROTgzRkY3bEFDQW92Q0hDZzlyTnRBUWp5UEFyZ0w5ZEVEZGlKWkQydlFTbGo0Z1J6V2t0R0dsTThQV1V4NWl6X3F3d0RBQ3czQU5MXzZB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1ba5cb45315c",
+      "title": "EU-parlamentet klubbar läkemedelsreform - Dagens Medicin",
+      "published": "2026-11-30T03:23:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMS1BNEZIMEdwcDgzRmJleDVwUlJFRUxPSXpxTkpuN1JEZXBNS1NwdGl0ejJIQ0NUSlVIVkFfT0JOcTN4SDZIZ0xtcFhwcVE0RmZmZElvN2kzdXUzUmZwSU11eVFBbzd4YURMeGY1eWJpY1NlLThXUFNDTXFFQldJVHdDc2xkb0szWVlDdHJ1T09kLWg1QUM4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a0a795e8cf12",
+      "title": "Användare av Wegovy och Ozempic varnas för risken för en allvarlig biverkning",
+      "published": "2026-11-29T12:22:59+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens.se",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWXpuVWVwZUJZOEZ5TXpWdlY1V2RGSzlOdUZ5WDdlNHVHMXhaSTBwanU4ZzFNOUhfZGhMSkNqLWt0bnViMVNuaTFNdXo3TTZyQWxjZDVWT05zRE9mazE5ZHRxUkR4U3JBaXBDeGd1N0FsQXUxV3dadVRYeVBpa0lKcXdESll3dDZmMDZUS0xsSlBmQzl5TElYS0w3QVFMUXBIQmszQlV6dG1Ba2doNloxX1FWbmo4TnlCRDlnOUxfWEdfSHM4cV9EeFFlQmVTcVFORk1n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "382aab2f8a45",
+      "title": "Bella Hadid öppnar upp om pressen med att vara modell och sina hälsoproblem efter sin omslagsfotografering för Harper's Bazaar.",
+      "published": "2026-11-29T08:51:58+00:00",
+      "summary": "Bella Hadid öppnar upp om pressen med att vara modell och sina hälsoproblem efter sin omslagsfotografering för Harper's Bazaar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVkNlRHRWdllFWGVKcVNBbFNPZzVWbUgtWUI3LURtVFJQUlJfQnVhYnFNZ0IzaGt5ZGtJQV9Kd3p5ZzUtRVFNVnU4bS1LS0hjTEpsSEgxUl9odWx4QlF5ZFprd0c3ZkxjTUJRQmRkVmg5WF9nSFlwRjFYMEpFMk1oZzlxdk9vQy1IVkZLdXdnd1pVbDAzZWkwNl9BSUQycnRpenhCdXRxRFFDN0hfTWZ6bXNzRUZHYkNDR3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "416cbf368bb7",
+      "title": "Du gör mig galen! – rollista, handling och streaming",
+      "published": "2026-11-29T07:17:23+00:00",
+      "summary": "Du gör mig galen! – rollista, handling och streaming&nbsp;&nbsp;HurBra.se",
+      "sources": [
+        {
+          "name": "HurBra.se",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92TWFYaHBYNDJ2OWo2UlhWbU5kaVJoVVg1Zm1YRHVCYUI0X0g4UVZLenFBeFgzUXB0SWhfWUk0ZmdaUC1NcU45b0Uxcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e7061821a1bf",
+      "title": "Wegovy som tablett kan köpas i Sverige från och med julafton",
+      "published": "2026-11-27T11:20:26+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzhJUUhLQ1Z3TjJyYnd4Vm9JeFhxLTF3bE9HTFd6aTJHWERIY0UwdTRHQ1Z5S2hKOWMzWW00al9Ba1g0V214Q0JaZGNqNHFxNjA2NnVCS1ZVSlhmZkxuNXcyd2p2Yi1vcmhSS2xVZDlpTlpBR3IwTGVIMFA1YmVOZHZLbjUtMFZmTEdV?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b7a547de48f",
+      "title": "Lyckat med serd som första behandling vid bröstcancer efter kirurgi - Dagens Medicin",
+      "published": "2026-11-27T00:35:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT3dVYjVwdVdJZm9HVVU1U0lBaDlILUxHWU9oSUpHakhUZUZGdFJLczh3R2pMNnhWdmdHWklFcTdUbWphZG5wUlN2TVRQQ2MzTVlJR1ZEeFpqTnI2SUNCTU1pOGpzWVFHdHJRX3dMMU1EWDVFcDVSeV9iS1R2WUFFNlNJSVViUEFpRlZReW5lWE1yaFJ2ekdCSG5rUlF3VlRWSjhBQUxQdmJwVHV2LUFiamh1LWpEcWp1RXA0SjJFTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fbecbb9b8ddc",
+      "title": "Datum är spikat för Novos lansering av Wegovytabletter - Dagens Medicin",
+      "published": "2026-11-26T23:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFVReGota3laRF95dldxQWZGdDZ4dWJXeUkzRU9lUnk2Qk1ucmkxZDVsNW5jMW9Wdl9FWlRWc1BONE40d2VidTlVbU9fWEJwRXh1Slg3NmJKMkxEY3I4S2xqSWVsbXVtckQ4UW5UcEFGRkJ6U0NLMUNvQ3NKQlFESHVxdXZnR01MRl9nYm9ua3N4dTJsWHVIbUtMVEZSVmEzYzZ6bFctQXZTenc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "679c0b81bbcf",
+      "title": "”Med merförsäljning får vården pengarna tillbaka” - Dagens Medicin",
+      "published": "2026-11-26T20:30:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ0ZvcUtoUXAwUkJvWGlpYmJIYld2MXRLS0VKeHZHWXRqbUUtSHUtUjUwNWNXTlJYbzg5b1RYcGt0elkzREduTWdfSVh1WVpibTU0Y1VkT3lvX19yZWdKNnlOcmNTbGh3U3FNLUIxaUpIN1hMT3hNbXZ1QlQzSmdJNEU0T2tXemtPT3FFTk1SbjlhaDVRb1JWdmlwSE4yUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2ae6e84d46fc",
+      "title": "De tar helhetsgrepp kring sjukdomar med koppling till psykisk hälsa och hud - Dagens Medicin",
+      "published": "2026-11-26T20:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkxZMzhQMGx3aVhPVU92ZmFCcWxYZTROOHp5YmJYNS1WaEtKMWVXSEVoZ2pVWkVOTmczRlJWcThVcm04WTJyT0hWOU1heV9WaDVaejlWTExIQUlzalhPU2pFRWlkcXNQSmNWYU8tTnBHMl8zNWhhcTVlejEtTS1LcHRZbnFpVWtfMDNZLTRfMmFtQWZpd2lTQXZOTndwLUV0MURSbXBoY1FsWm5GY3lWbWdlUzUxSS1qSEYyb01pNGR3SFdrTmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "72d9926fde69",
+      "title": "Arbetstidsförkortning blir permanent i Östergötland - Dagens Medicin",
+      "published": "2026-11-26T05:44:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGRFMVI5SnBPTy0zRy1FcmRvZk5weUhUZ2RvRmtJZUwtWkhLamFGMXdEeHFwamRqT1RUQ1BBVjVKcHlMRWVNdkFvU3IzbmFIX0liallRbWM2TGpYcVg2bmlueE1fSUduZEg2UXZxQXZzcGlnT3g1eVpkNlhSbXNRS2pIc0Y5WklwQWdQTVZYZFlvekw0c1J1QVJfcUFqSHdPejdSVWl3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2f0d797ea465",
+      "title": "Varannan svensk föredrar läkemedel framför livsstilsförändringar - ICA Gruppen",
+      "published": "2026-11-25T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "ICA Gruppen",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1N5NnpQa2FrYWp6MEkxVy1ONFA5bVFhcUF0NW01bEJpbTZUV1NiZmk3RkNfMnVPb1pJZF9zSF91LUJkb0pTUkxERkM5UVAxdEdRYm5NQ01vdzVseU1PZFFFbU1kSlFsUzNZLVQyaDkxNVdyVGZ5OEpPX1gwaGE3WnhuOUV1eEpmekVuVTFyZHZYc29mSjRLdzNxeC1Nbm85U256Smd6LVhRTl9sX2VCbFM4aGZFMUQtSFRBeDhpZm4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c39f2560ab14",
+      "title": "Sanofi köper bioteknikbolag i jätteaffär - Dagens Medicin",
+      "published": "2026-11-23T22:42:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTktqb20wTC0yVTlSbGFfVnEteGZZNF96aU5VV0prcm5kbElEUE01d2RRdjRFV3BZSHFObk1uVW05QWFyXzRybDdSQ2NISUhJUmt4a1AtZkFpdGVYc2Y0NmkxR0k1dGVlMHk2N2hSS1kxLUt5RjZ6NzBZLWJzWVR4U1VJbE9pSTNYNG13TkRSa29RcVRZeUZucg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5ac359578132",
+      "title": "Varnar: Kan förlora synen av läkemedlen",
+      "published": "2026-11-23T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS0lYN1NsUXlVTzVoamFuRGJfLUVoOHdxUG9rRXpMeDQ2a0ZLYlotM2cxbjRfTGdBWDlIWi1FS0czZHNic1BCemdOREZlV2xhMFE2cG8zdUtYbld1UVFkNlllVGpDN2hSRjcxVVFkaC1Gc2xvSFNtRU9HeVcwNjVpTzhEczVyN2FhakN1NXZlQkJTUkJ2SlI0MlhiOGZaOHFEaHFKaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d1df9cd5cf8a",
+      "title": "Nya läkemedel för viktminskning på väg",
+      "published": "2026-11-23T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Forskning.se",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpU2NtTVBnR1gyekhwVGdzYldsMzhaS3l6d2FiR3JQVVlDZExMaUhLUzNmeW8xbE1uRkFJVVNxZlM2RG56Z3ZlOFgyc0FScUhSYllOd2RoaEdvNnRsUnA0dE8ySDZpZHRhRy1fN2ZZSnVyUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0f9aafea0a18",
+      "title": "Pappor med högre föräldraersättning har bättre psykisk hälsa",
+      "published": "2026-11-20T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Forskning.se",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTFGOGk5MEdYN29yRHQtTVpDS1JXUXhFN1NwY2JkWUJNaFZmM2RIWFAxeXRPWTE3NGRnN0EtQjJrNlVmZkFpNnhwd0ZFWlhpdndNVFdsMlFaYXFBbzdVdTVSZDd6bWhCTDU0ZmdZRURDOVpkLS10eTc5QWJQaW91cVdzcGVGTW9HcHRVc1Brd0pyaGhaV2VaeQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4b8a4b682325",
+      "title": "Ny forskning: Fetmaläkemedel lindrar artros-smärta",
+      "published": "2026-11-15T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMF9PcUhTbHhQbzNUU2U2RmVPVEVJOEFTbjhmNWtjcFV6U21NdnRZYWRuXzJoa3A1RG9KVm9xaXBtSUNGQnhObnZQXzlaTUpPZTlwUFRGUzhXOWVKQjZJbnJpLWlvdy11REV1RzNWcUVubDZCeU5BdVd6S1pwak14dEFNQldWTzU0cUVZN29nVmlLRjQxT3RHX244aW9jMnV2V3NoYkprOGlKZmRGQzRZ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -74,19 +925,6 @@
       ]
     },
     {
-      "id": "6fc401174789",
-      "title": "Mystiskt hundvirus sprids i Norge – därför sticker dobermann ut - Metro Mode",
-      "published": "2026-12-02T06:39:27+00:00",
-      "summary": "Mystiskt hundvirus sprids i Norge – därför sticker dobermann ut&nbsp;&nbsp;Metro Mode",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhOZ0w4dXNfSk5Rdm9WQS1Ja2Q3QlhaVWpoajVES1FJVGdIM0w4NWxqNVNpa2d0cXk5RjhISWNHMjI1aVJZdlpEUzJ6NVgzUC04aVl0Q0ttVXBYdnFFU3RnWkE0ZFFlWk5keGlkb0FsYUoyR3d3ZWpETWtkMEdHMjRnbHNJRTJfWEl5WmRwdU5sQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "da88ca89d839",
       "title": "ADHD, relationer och jakten på ett meningsfullt liv - Svenska Epoch Times",
       "published": "2026-12-02T06:33:09+00:00",
@@ -104,58 +942,6 @@
           "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "ecca0c0d180f",
-      "title": "Den 45-årige mannen, deprimerad efter att ha förlorat sitt jobb, låtsades gå till jobbet varje dag för att hålla sin fru omedveten.",
-      "published": "2026-12-02T03:49:01+00:00",
-      "summary": "Den 45-årige mannen, deprimerad efter att ha förlorat sitt jobb, låtsades gå till jobbet varje dag för att hålla sin fru omedveten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVhVTG1PdERRcFc3VDVEVGl2c0labFlVZGZlRkxDbnhmUF9PcjZ2SEw1N0hfZG1KUmdGMHphYnZmZm9CTzB5dWxVSlVhOWpkbmtuN0ZIMW1aQkV0WTFNdGlQSGwxaFBPdWZld3RnZUJhVjQwWnN0YlQ0SlRWazZpeXRoQlh4TGw1Q2tiSjJtWGNpTnp4YVB2TGFRZFVqQThFQXB5dzZXeFI3YVRKU1VYanl4Q3VRb2IzME9n?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0e2842c2905d",
-      "title": "Fortsatt fler patienter i barn- och vuxenpsykiatrin - Dagens Medicin",
-      "published": "2026-12-02T03:28:00+00:00",
-      "summary": "Fortsatt fler patienter i barn- och vuxenpsykiatrin&nbsp;&nbsp;Dagens Medicin",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ25IckNRdXN4OE5uNC1sV3pkTF9ubE9mdzdfX2lqODJmTWRQYUJFUHo5cVF0SmY0clpqa0F3YzVRcTdYTEozNDZfSVR2dFVPbjdhbUIzRXVRQ3Rab1Vwc0xqOVNRRXBSdUo4X2F3ZGIwZ05hNURSdDJRYUoyMDBLOGxSQ0lUNExvR2lHSktGclNxYzktT1dCLVpVY3dHZ0JCaUJzRmE0Mi12VHNt?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1d6f9a29a998",
-      "title": "Schema för vitamin A-tillskott i december: Vilka barn kan ta det, och vad bör föräldrar vara medvetna om?",
-      "published": "2026-12-01T11:47:50+00:00",
-      "summary": "Schema för vitamin A-tillskott i december: Vilka barn kan ta det, och vad bör föräldrar vara medvetna om?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd3Y1WmFLb0xyY1VOTEU5TFpwNU1Xbm5IeFpyT2plNl8xSTVyY0pnWkNlTjRTb2txTGs4MEZGdHpIVHYxaC15VlVkV0FLbGpRQzF3OXdXZFlRcGJkYnl5M05ucXZoc0xDTkhQNUdBZ2NSSmFBWml0OVJSRFl5eUtMNUhtYWY0b0QyWkpBbEk3dlZoTXVWSnpLb05lNlc0alE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9bff74c553cd",
-      "title": "”Klokt att invänta utredningarna” - Svenska Dagbladet",
-      "published": "2026-12-01T08:47:36+00:00",
-      "summary": "”Klokt att invänta utredningarna”&nbsp;&nbsp;Svenska Dagbladet",
-      "sources": [
-        {
-          "name": "Svenska Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnpSOTZqd1Yxck54eTd0Q0dqM2ZFZkhhbk95eFVKT3A0MzNQcXVfWW5pVU1samxMV3h2blplaVBTazFqcDhBeFpUZzJvZjdpMEhFUVBFVXMxRnpwWGhCcWlqZThlNUlac283WmtlRlhKNDY0MmxneEJzMTQ4UXN2MHM1Y1d4QkN4aWx6OXFzaWRiSUpsZDdtVkFQTnptTXgwT2JzSXFB?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "cbd56224cbe1",
@@ -196,32 +982,6 @@
       ]
     },
     {
-      "id": "736b79b7863f",
-      "title": "Expert kritiserar skolan - 8 Sidor",
-      "published": "2026-12-01T06:48:28+00:00",
-      "summary": "Expert kritiserar skolan&nbsp;&nbsp;8 Sidor",
-      "sources": [
-        {
-          "name": "8 Sidor",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbGgxRjNzVmcxejFrLUlPcHZ2ODdtUkh0MnNRMnJObFpoMW1PSW5rNms4cTM1VlBEMEsyLTNzbUo0Z3VmT1ZjaDdKNW5ZamtPUHQ5SXlIZXZzZUF0VXhCYm5UWU9CSDM3X1RF?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2bf918479db1",
-      "title": "JOHAN RUDSTRÖM: Diagnosernas framsida och baksida",
-      "published": "2026-12-01T06:00:00+00:00",
-      "summary": "JOHAN RUDSTRÖM: Diagnosernas framsida och baksida&nbsp;&nbsp;UNT",
-      "sources": [
-        {
-          "name": "UNT",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXBIdHVMc2V5YkFYNHZKMzBPTHFoa0VpTnBTdXRjM29BNUF4QkVKUnBWRGlIVnR1T09aVzRFQVhSeEtwY0I2N1pnTnh1YjdndVVnNFZWeHZSbEx1OWhPd0UtdVVrMFVnV0lMa1V6V3o4Y24zRGNmZDBqQmNlMlBNb29B?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f9db30aa079d",
       "title": "Magknipet var tumör – på 7 kilo",
       "published": "2026-11-30T23:03:26+00:00",
@@ -258,19 +1018,6 @@
           "keyword": "vattkoppor"
         }
       ]
-    },
-    {
-      "id": "9be6c145d676",
-      "title": "Var försiktig med apkoppor.",
-      "published": "2026-11-30T19:28:34+00:00",
-      "summary": "Var försiktig med apkoppor.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92MDVoSG5Bb2d3U3Z0czZudjQyTW9zQU9QYmhvMVRNOERlbzVoQzJTMzRtamt3ZGFfbFU1Zjk4dXJjQ29ROUNlRm12ak53V0Y5VkdPT0Z4U0haQ1RtS0V0ekNfa1hJWmc?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "b683fe5bd8a0",
@@ -373,123 +1120,6 @@
       ]
     },
     {
-      "id": "99939630dfe4",
-      "title": "Ihållande synförlust åtföljd av huvudvärk behöver inte orsakas av ett ögonproblem.",
-      "published": "2026-11-29T08:56:56+00:00",
-      "summary": "Ihållande synförlust åtföljd av huvudvärk behöver inte orsakas av ett ögonproblem.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTBnUlBoWXBBT1dNTzRjUDUyWnNUbk5RaTA4bnlFRFk0WFpTamxpNG5GS1JRU1c4UnVlX2xzemwyLVJCX0hrY0otQ3ZicWZEdTZsMkYxTGNBcTFvS0M0eFZyd3B6c3d1a0dXNW5xMG44Y2lvV0tnWGxxRVZBc2lJSThCWG1HcUt4M1pQRjN1aUFLNlo0Q2xRQ1BYeE5sUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "37b18f7afc53",
-      "title": "Missade tumören: ”Jag blev jättearg”",
-      "published": "2026-11-28T23:01:00+00:00",
-      "summary": "Missade tumören: ”Jag blev jättearg”&nbsp;&nbsp;NSD",
-      "sources": [
-        {
-          "name": "NSD",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVRJTm5peExjZ1kwU2RUTktxSi1jUkZvQWkybjVqYlNUZFBwbkM4YXE1QzRfNGxxdVNyYU5Ra1V5TVQ2bFlZanYydWNReTNpVGVKZW5oME5ldkRNTXpNc01OQnB2OEFxR3VZaE5fbXVzcW8wbjhJcjNHTExaUWEyUURFQ0s1MFA1elQxU2dnQ2lJcEV1aXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0c8816b03bd3",
-      "title": "76-årig man med ihållande feber får något \"skrämmande\" borttaget av läkare.",
-      "published": "2026-11-28T20:22:21+00:00",
-      "summary": "76-årig man med ihållande feber får något \"skrämmande\" borttaget av läkare.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObThPWUYxUkpRaUZKVkY3X1ZDckkxNzdGRGFmSVpGc2VoMzI0ekNoRTBpWGwydTdmTXVfMUFtOE0zRkdLdUJzS2ltRG9RR3RSc2ZteFRRLVNreUIwcjVTY3dRSFZBdEtPbFBKQTNraDUzMWlQb1RrZC11QUpSdG42SHlaMVY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bc35d636158e",
-      "title": "En ung pojke med magont gick till läkaren, som blev chockad över att upptäcka något inuti.",
-      "published": "2026-11-28T17:02:49+00:00",
-      "summary": "En ung pojke med magont gick till läkaren, som blev chockad över att upptäcka något inuti.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZk1nSkROTF9fTUNNXzdCbU5ZNGRmR3FfUFpRUEJJczFhVDNXMHFYSUVCMV9WWU15TjZWWV9xV2tFeGtzYl9hekQxMThDVzhSQ2x2bnRhajc1MkxHWVk0TTJGSUxHbjdtanh3MExYcXJzQUc3aEVjaGFfaGMtaURSUEJGNzR5VjNoRkJydGQ3eXdidS0xRUpGRy1n?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "07a22feaeaaf",
-      "title": "Utan några ovanliga symtom fick den 55-åriga kvinnan oväntat diagnosen lungcancer.",
-      "published": "2026-11-28T08:54:49+00:00",
-      "summary": "Utan några ovanliga symtom fick den 55-åriga kvinnan oväntat diagnosen lungcancer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTFrenVSemJOMkJES3pVMHdTdUpic05OSjVEWHVMaUVMeEdIeWIwOE4xV3dJWWhzSVBTN29tR01pa0dxOHJKZVdRWVFQd0xZMWpONmdIS1JrZUhmSElvcENUbkU1MXptLXNJZTFremhheEJiX1pzeGVRcUpiMVNGMmU0THRISzQtSmJBZ19UMFJmbkFyRVpLRVhZeE85OXplRTA1OGN2OGxxMG5iRWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3a1122a1bcd2",
-      "title": "Vittnesmål: Franska kvinnor får mensproblem av tårgas - Dagens Nyheter",
-      "published": "2026-11-28T08:11:12+00:00",
-      "summary": "Vittnesmål: Franska kvinnor får mensproblem av tårgas&nbsp;&nbsp;Dagens Nyheter",
-      "sources": [
-        {
-          "name": "Dagens Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU13OThNQXo0VEVHakdhb2psVmk2c2FKWFoyRmhpWWpYMFFCS0FKTDlzWTNfOHVwb1ZTdlBySUQtbUVZTTBrN1Vrem5TSHF5dEV6dno3R05TdGljTzBZT050Rm1WNFRTRHJ6Z2lVUFVlcUt2TTBEVjgwOFFNWFZsa00wNkdNQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5cd6262d1c3c",
-      "title": "En 13-årig pojke fick sitt käkben rekonstruerat med hjälp av ben från skenbenet.",
-      "published": "2026-11-28T01:19:30+00:00",
-      "summary": "En 13-årig pojke fick sitt käkben rekonstruerat med hjälp av ben från skenbenet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTkw2THExOXptMG1kYmV1RVBlMzY4Zkw4b1RhdGVRWEhFcDk4QlNjRU9LNEJKNGZSb1NCSmppTXBLdl93LWdDRXhReDNwWEkzRHhIb09jTDM2cm1lNEQ5cFZkMlhFcVZtQVN0dnRqUjFuQ1Q0NFNiZE0tX3hLbkE5U2xhV0tPRUZwNEN1U1Zn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c72e578feb09",
-      "title": "Sexologen: Sex i medelåldern ska inte göra ont – varannan kvinna över 55 år plågas av underlivsbesvär",
-      "published": "2026-11-27T23:00:17+00:00",
-      "summary": "Sexologen: Sex i medelåldern ska inte göra ont – varannan kvinna över 55 år plågas av underlivsbesvär&nbsp;&nbsp;Aftonbladet",
-      "sources": [
-        {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0ZyM2VBcDFaSmJOblU2X0dNNXFGeWFYOUNpa2ZqTnU1aVBiOHY3WGtXQWRjTFVyQTlaelppRDRKMGpKOVI1MmJrMFBjSVkxTlNIZUROSmNPNmYxN1FMN3NmeHRZU3l6QVUtRE1uWlQ2c3dzMi1kR1ZYamlHR2g3XzljY2k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4c4237dcc0f1",
-      "title": "Fyra timmar av spänd operation för att ta bort ett sällsynt hemangiom i Da Nang.",
-      "published": "2026-11-27T21:16:03+00:00",
-      "summary": "Fyra timmar av spänd operation för att ta bort ett sällsynt hemangiom i Da Nang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNkhsbXZGNDZIYTFhVkJzbDB1b043a2tUWWpUNTc1V2dWTFkzbEdKYmFaWGs2N2pRczQ1MmZrWldqa2poeDM0VWh5cUxwRjFtcVdXemEwMHhWbmdDTUZsVmRUc3pnMTVnMnRwRnpFYXJDbDVsTklFQnp3dE5OVURueGllY2loMzJN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "bae124d68b27",
       "title": "Vaccin mot vattkoppor blir gratis – men inte för alla barn",
       "published": "2026-11-27T09:59:34+00:00",
@@ -507,32 +1137,6 @@
           "keyword": "vattkoppor"
         }
       ]
-    },
-    {
-      "id": "4ad2790f5783",
-      "title": "Företag bryr sig om sina anställdas psykiska hälsa.",
-      "published": "2026-11-27T08:04:02+00:00",
-      "summary": "Företag bryr sig om sina anställdas psykiska hälsa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVMtNkV0SjJRNDVfS0dlYjE5eDVFYmF4QVNvM0ZqclVrcWF1bHB4cmM4N3VpS0hJZXNqdndaNVNwMzhzNFZVOG1wbXg4LXNwaHhyMGhGeU1ncWU2VUlYNTkyZGpzN2NadXg0TGduLWJSdl9EdWVERjQzRkNRcmYxcjlRRU1hSEJl?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9bf3eed0e28a",
-      "title": "30-åring död – efter råd från 1177 - Marcus Oscarsson",
-      "published": "2026-11-27T08:00:00+00:00",
-      "summary": "30-åring död – efter råd från 1177&nbsp;&nbsp;Marcus Oscarsson",
-      "sources": [
-        {
-          "name": "Marcus Oscarsson",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bmk2eTk0YWpVc21qQWxnWHpYOUlkSjhJbXRhLUhnRktZRW5BLW1renUzNFh0QXNWZVFmTmxQZ3NtX2JZWGloT25HWGI5dWtXV2FMSTBEaDNEd3pScnk3NmU3dnZfYW8yMzVKUg?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "34b2281906b2",
@@ -571,32 +1175,6 @@
           "keyword": "vattkoppor"
         }
       ]
-    },
-    {
-      "id": "865e234cbc90",
-      "title": "Vaccination, cancerstöd och ryggmärgsskadevård i fokus | Västra Götalandsregionen - Via TT",
-      "published": "2026-11-26T08:28:23+00:00",
-      "summary": "Vaccination, cancerstöd och ryggmärgsskadevård i fokus | Västra Götalandsregionen&nbsp;&nbsp;Via TT",
-      "sources": [
-        {
-          "name": "Via TT",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbTA3ZUt3VFFCb0hUck5WRkxTWEFxOThId2xnUnRDaDQ2MG04bXNKUGNTRkFaa1lrUUt1R1BELWpUaGctV09Mc0p2Y01aQW40RkJlcWsyYm9mVTFGTS1uMlg5a2VmTWIxTVNKMHZhcmRBNEF5SlJCOHdiYnlsZzg1LXZ4S05wWVR3Y2Q0N2ZBQWg5Z2pOWXdsM0hJOExxTkc1c0Vra0VRQ1puYlk2bTQtMUNSWjNvOGFQajNHUG5YYWo?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bdd81809f4ef",
-      "title": "An Giang: Gratis läkarundersökningar och medicinering tillhandahålls människor i svåra omständigheter.",
-      "published": "2026-11-26T08:01:35+00:00",
-      "summary": "An Giang: Gratis läkarundersökningar och medicinering tillhandahålls människor i svåra omständigheter.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObDVkT2VtQlV2VHlnd01wX25aOWhUb2xIVmthWFhYR2hrMklTSmg1ZmZaUnVzbzRVX1J5RHJmLTNDeTRoMGZFMFR6VnE1M3lUWVBUMXg3dnlzdDI3U1hFMVlZS3c5Vnp1RlZiR2tfeUdlZHFJaTdVYk1tY2VSU3BoS3FqU0p4dW9yT24tQnBQalo2cEdFRmtpWEln?oc=5"
-        }
-      ],
-      "matched_keywords": []
     }
   ]
 }

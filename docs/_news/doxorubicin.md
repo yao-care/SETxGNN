@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Doxorubicin. 8 förutsagda indikationer."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Nyheter om Doxorubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Doxorubicin?">
-<strong>Doxorubicin</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Doxorubicin</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Doxorubicin med 
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (7)
+
+### [Tidig upptäckt av cancer utökar behandlingsmöjligheterna.](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRHN5djdKODhMZE5kNHZMYkJtMWZscU9kc0VCUjFYTFNHT3hsUGpQV2Z5cWNmckRTSlBsR0lUYTUtVFVlVV9XNHJ5TDF2bnpiNDZMVFktMlpkTFlNWGRYOTNUeDJnR3hvT25JM3otc0U2dmJRN3JYdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRHN5djdKODhMZE5kNHZMYkJtMWZscU9kc0VCUjFYTFNHT3hsUGpQV2Z5cWNmckRTSlBsR0lUYTUtVFVlVV9XNHJ5TDF2bnpiNDZMVFktMlpkTFlNWGRYOTNUeDJnR3hvT25JM3otc0U2dmJRN3JYdw?oc=5)
+
+---
+
+### [Trots en obotlig prostata- cancer är Jan optimistisk](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHFKTXA4QTJncnpzeTctUUlWZXQ0amxneEotcmUtV294QWdjZ0hGZmFPOTMzRGVOSWduaG41QVhUWjQwS2hTQ0hDR0cwa1BsTHltS0ZZZmxVRmN2YTdxdjVRR3FjVUdFTmFMaGNzUXdGZ2djQUE2S3dZaWF6TzJlaDYtcHlHNjZtTGdnY0Zn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Dalabygden](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHFKTXA4QTJncnpzeTctUUlWZXQ0amxneEotcmUtV294QWdjZ0hGZmFPOTMzRGVOSWduaG41QVhUWjQwS2hTQ0hDR0cwa1BsTHltS0ZZZmxVRmN2YTdxdjVRR3FjVUdFTmFMaGNzUXdGZ2djQUE2S3dZaWF6TzJlaDYtcHlHNjZtTGdnY0Zn?oc=5)
+
+---
+
+### [INSÄNDARE: Har tagit hand om andra – sedan fick jag cancer - Nerikes Allehanda](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzR6UGNCRlhnd2pjUjM5UDNJRUQ5NktRb0xoazdKaUZVSzloeU1iT3RCYThMTHJSOWk0b2g2bm1vQXFNci1IMmZpV1RoVnVFMlZxQndDTkRybVRxN3JNTWR3Nk10Nk5fU3BzdTFfYVpzN1oxVDNWd3BZT1lCVkZBTjZTemVYdEFueFE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Nerikes Allehanda](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzR6UGNCRlhnd2pjUjM5UDNJRUQ5NktRb0xoazdKaUZVSzloeU1iT3RCYThMTHJSOWk0b2g2bm1vQXFNci1IMmZpV1RoVnVFMlZxQndDTkRybVRxN3JNTWR3Nk10Nk5fU3BzdTFfYVpzN1oxVDNWd3BZT1lCVkZBTjZTemVYdEFueFE?oc=5)
+
+---
+
+### [Kvinnan hade tecken på cancer i månader men var omedveten om det.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS1QNG85X3NiSkFpM194WFZfcnlQNlFwLTNsZk5tRFJMSVd2d01mQUFsLTRIcmVDRzlMLWdMbUl3cGh6RUNELVU2b3V1MXlwak50d1gyWHBMOXFEeGdLQkxVSWEzRkhhZW9ydjZVelFDVkh1dEpRbk1hcTNvbENvWGtwVy1wS25FTXFVSUcxS0NZSEE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS1QNG85X3NiSkFpM194WFZfcnlQNlFwLTNsZk5tRFJMSVd2d01mQUFsLTRIcmVDRzlMLWdMbUl3cGh6RUNELVU2b3V1MXlwak50d1gyWHBMOXFEeGdLQkxVSWEzRkhhZW9ydjZVelFDVkh1dEpRbk1hcTNvbENvWGtwVy1wS25FTXFVSUcxS0NZSEE?oc=5)
+
+---
 
 ### [Medan en ung man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5)
 

@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Nyheter om bipolär sjukdom (bipolar disorder)"
+parent: Hälsonyheter
+nav_exclude: true
+description: "Hälsonyheter om bipolär sjukdom (bipolar disorder). 1 artiklar, 1 relaterade läkemedel."
+permalink: /news/bipolar-disorder/
+last_modified_at: 2026-12-03
+---
+
+# Nyheter om bipolär sjukdom (bipolar disorder)
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om bipolär sjukdom (bipolar disorder)?">
+<strong>bipolär sjukdom (bipolar disorder)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+</p>
+
+<div class="key-takeaway">
+Den här sidan samlar de senaste hälsonyheterna om ”bipolär sjukdom” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Läkemedel med en relaterad förutsagd indikation</strong>
+<p>De AI-förutsagda indikationerna för följande läkemedel omfattar denna sjukdom. Förutsägelserna är inte kliniskt validerade:</p>
+<ul>
+<li><a href="{{ '/drugs/clozapine/' | relative_url }}">Clozapine</a></li>
+</ul>
+</div>
+
+## Relaterade nyheter (1)
+
+### [Gustav Mandelmann: ”Jag har bipolär sjukdom” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5)
+
+2026-12-02
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
