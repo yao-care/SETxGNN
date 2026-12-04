@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/dimenhydrinate/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Dimenhydrinate"
+parent: Hälsonyheter
 nav_exclude: true
+description: "Hälsonyheter om Dimenhydrinate. 2 förutsagda indikationer."
+permalink: /news/dimenhydrinate/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/dimenhydrinate/">
-<meta http-equiv="refresh" content="0; url=/drugs/dimenhydrinate/">
-<script>location="/drugs/dimenhydrinate/"</script>
-<a href="/drugs/dimenhydrinate/">/drugs/dimenhydrinate/</a>
-</html>
+
+# Nyheter om Dimenhydrinate
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Dimenhydrinate?">
+<strong>Dimenhydrinate</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 2 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Dimenhydrinate med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Förutsagda indikationer (2)</strong>:<ul>
+<li>allergic urticaria</li>
+<li>Köldurtikaria (cold urticaria)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/dimenhydrinate/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (1)
+
+### [”Kan köldallergi uppstå vid löpning på sommaren?” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkNLX3VKakliUHAyalZhNUd4YWh6MmY4cjBmalZMOF85VjhvZW4tMlhlYi1nNzl0cWxrb055ckhsV0Q1b0xmeDY2VEVKbTQ4TFFDazJuQm9pVWNNVWdSSzNabF9mME5DTE5sTzFtajJBaGMzUTVYOEhjUlduT0luNjRYaDdPV2ZrQ2RV?oc=5)
+
+2026-12-01 <span class="news-indication-tag">köldallergi</span>
+
+<span class="news-basis">Koppling: “köldallergi” → förutsagd indikation ”Köldurtikaria (cold urticaria)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkNLX3VKakliUHAyalZhNUd4YWh6MmY4cjBmalZMOF85VjhvZW4tMlhlYi1nNzl0cWxrb055ckhsV0Q1b0xmeDY2VEVKbTQ4TFFDazJuQm9pVWNNVWdSSzNabF9mME5DTE5sTzFtajJBaGMzUTVYOEhjUlduT0luNjRYaDdPV2ZrQ2RV?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

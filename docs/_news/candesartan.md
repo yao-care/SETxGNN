@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Candesartan?">
-<strong>Candesartan</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Candesartan</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,43 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 <li>atrophoderma vermiculata</li>
 <li>ulerythema ophryogenesis</li>
 <li>Benign prostatahyperplasi (benign prostatic hyperplasia (disease))</li>
-<li>alopecia</li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (5)
+
+### [Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
+
+---
+
+### [Så stoppar du håravfall – läkaren reder ut - TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
+
+---
+
+### [Håravfall var alopecia – nu vill Lykke sprida kunskap - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Koppling: “alopecia” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
+
+---
 
 ### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
 

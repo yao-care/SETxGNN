@@ -1,7 +1,547 @@
 {
-  "generated": "2026-12-04T13:44:48.430803+00:00",
-  "count": 48,
+  "generated": "2026-12-04T22:09:39.683014+00:00",
+  "count": 59,
   "news": [
+    {
+      "id": "407075c9e398",
+      "title": "Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna",
+      "published": "2026-12-03T19:15:16+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "håravfall",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f11fb60ab94a",
+      "title": "Så stoppar du håravfall – läkaren reder ut - TV4 Nyheterna",
+      "published": "2026-12-03T14:38:33+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "håravfall",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3112a1a6f75f",
+      "title": "Här är de vanligaste symptomen vid hjärtsvikt - TV4 Nyheterna",
+      "published": "2026-12-03T08:33:55+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUFyTG9hR2ZXX015RjV2NUNYUW96blFHbjk3dTVyaXhRa3ZLZ3gzelFJUGVFMVh5UzIwTXdMZVJfV1ozV2NSdkJ1ZGI4RVpueGV1TTRZaTlfWVF6YV9tbVh1c3FkT1pGaTE0ZDZHSHlHN3N2R0RGeGJxNWZQMkQ2c3RJZno1RjJvcUdpLW02cUEzLThJUDh5eHpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsvikt",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22d64ba0410c",
+      "title": "Professor Alain Carpentier, som räddade livet på många vietnamesiska barn med medfödd hjärtsjukdom, har avlidit vid 93 års ålder.",
+      "published": "2026-12-03T04:05:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsjukdom",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2275d80e4fb",
+      "title": "Sanningen bakom skidstjärnans fall: Kyssjuka - TV4 Nyheterna",
+      "published": "2026-12-02T15:51:13+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDZqRTVnNklqd2NVS2JhYjZ6bXFFMHkwU0VfWkJnMDNWUDJEZ3hqY1dJazVKd0E3RTdRcjVyOXVjbVhxYlpOak5tVTdzSHR6WVNJN2FkMF9EYnRXQ2dvOEdIc3hLdVJ3UXhKMHlWdkY1S2NRQjZ3d2R3OGZ2YlJETWs1ajBDVnlhUTN0em9nUDBoLUU4RkRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "kyssjuka",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1d1ffad4fa2",
+      "title": "Relief Cardiovascular avslutar serie B-finansiering på 62 miljoner dollar för studier av hjärtsvikt",
+      "published": "2026-12-02T14:17:02+00:00",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05uTDRUYXpLcURXalFHZWRQMEZKMVRjM0JUVnBINjNKSmcyN3N0SXEtLW9OdVN5Um9uMlBFNUR2TXJrZHJLcUVJcXppaUxRWEN3c0FTblFKVld3eWRkVHlYUGxNdFlBUm9DOGNLRDZleW0xZzFsbVFocktvMUZRQm1TSmJxZmZNSk9oNVN0MzV3cjI1aHMtbmh3Z1hpM0ZjSzB1a2Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsvikt",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b8497b0171d",
+      "title": "Ångest ökar risken för stroke med 71 %: Hjärtpatienter bör inte vara självbelåtna.",
+      "published": "2026-12-02T11:48:53+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEVvRmVXTkNGaERzMnlIdEx5cWZlaXdZNjNqNW9jZ3VsTXdQZzh2RGlUMHZuS1VEYTFfVlNtUlc2eFZ5VjJ6YWN3TFlGd3pHZzlSTXRsNnJ5RW1ncllyR3hsamFrMXFRQmJLYlVBNDJqd1VGV2wycEp6ZnNOR0pLb3ZYbWlXWEJSMG9aVGk3NmQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d84fd1065249",
+      "title": "Plötslig andnöd, cyanos, höger hjärtsvikt: Se upp för lungemboli.",
+      "published": "2026-12-02T11:48:53+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsvikt",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91fa58ea5d20",
+      "title": "Din kropps form kan avslöja din risk för hjärtsjukdom och diabetes, visar ny studie - Illustrerad Vetenskap",
+      "published": "2026-12-02T04:00:21+00:00",
+      "sources": [
+        {
+          "name": "Illustrerad Vetenskap",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsjukdom",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c8b468741d6",
+      "title": "Håravfall var alopecia – nu vill Lykke sprida kunskap - TV4 Nyheterna",
+      "published": "2026-12-02T03:53:15+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b97f65195ff3",
+      "title": "”Kan köldallergi uppstå vid löpning på sommaren?” - TV4 Nyheterna",
+      "published": "2026-12-01T15:53:29+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkNLX3VKakliUHAyalZhNUd4YWh6MmY4cjBmalZMOF85VjhvZW4tMlhlYi1nNzl0cWxrb055ckhsV0Q1b0xmeDY2VEVKbTQ4TFFDazJuQm9pVWNNVWdSSzNabF9mME5DTE5sTzFtajJBaGMzUTVYOEhjUlduT0luNjRYaDdPV2ZrQ2RV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "köldallergi",
+          "related_drugs": [
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b915886662e8",
+      "title": "Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?",
+      "published": "2026-11-30T19:46:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3530f028b302",
+      "title": "Elisabeth fick hjärtsvikt av sitt schema",
+      "published": "2026-11-30T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Arbetet",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazZXR1pISWJoZk15MFJQSEV5S0FkTzU4b2c1TGdGNmREcERYUjNBOFdQNG5mSXBpT1lMOXcwQklWc29vWjV6YVgxbjl5M09KMmdJamV6S0FGNkIwM2lFSkJuM3JxSkkzMVpacDRqajJablVuc3ZEMnc2M1hCYmJZdURBOGQwVDlDWlpETm52OVdGTzdPbGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsvikt",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "79ed3e69df33",
       "title": "Eddie om sitt missbruk – så tog han sig ur det: ”Då bestämde jag mig för att sluta ljuga” - TV4 Nyheterna",
@@ -883,81 +1423,6 @@
       ]
     },
     {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b86275485b53",
       "title": "(+) Magsår, livrädsla och vemod – så mår Bajenkändisarna",
       "published": "2026-11-28T13:59:57+00:00",
@@ -1618,31 +2083,6 @@
       ]
     },
     {
-      "id": "5b8497b0171d",
-      "title": "Ångest ökar risken för stroke med 71 %: Hjärtpatienter bör inte vara självbelåtna.",
-      "published": "2026-12-02T11:48:53+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEVvRmVXTkNGaERzMnlIdEx5cWZlaXdZNjNqNW9jZ3VsTXdQZzh2RGlUMHZuS1VEYTFfVlNtUlc2eFZ5VjJ6YWN3TFlGd3pHZzlSTXRsNnJ5RW1ncllyR3hsamFrMXFRQmJLYlVBNDJqd1VGV2wycEp6ZnNOR0pLb3ZYbWlXWEJSMG9aVGk3NmQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "dfd9f75b4206",
       "title": "Efter att ha levt med en tumör i nio år på grund av rädsla för operation upptäckte kvinnan oväntat att hon hade ett utomkvedshavandeskap.",
       "published": "2026-12-02T09:44:10+00:00",
@@ -2052,31 +2492,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b915886662e8",
-      "title": "Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?",
-      "published": "2026-11-30T19:46:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "vattkoppor",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }

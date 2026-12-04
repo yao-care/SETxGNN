@@ -1,0 +1,71 @@
+---
+layout: default
+title: "Nyheter om håravfall (alopecia)"
+parent: Hälsonyheter
+nav_exclude: true
+description: "Hälsonyheter om håravfall (alopecia). 3 artiklar, 10 relaterade läkemedel."
+permalink: /news/alopecia/
+last_modified_at: 2026-12-04
+---
+
+# Nyheter om håravfall (alopecia)
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om håravfall (alopecia)?">
+<strong>håravfall (alopecia)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+</p>
+
+<div class="key-takeaway">
+Den här sidan samlar de senaste hälsonyheterna om ”håravfall” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Läkemedel med en relaterad förutsagd indikation</strong>
+<p>De AI-förutsagda indikationerna för följande läkemedel omfattar denna sjukdom. Förutsägelserna är inte kliniskt validerade:</p>
+<ul>
+<li><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Bimatoprost</a></li>
+<li><a href="{{ '/drugs/candesartan/' | relative_url }}">Candesartan</a></li>
+<li><a href="{{ '/drugs/dobutamine/' | relative_url }}">Dobutamine</a></li>
+<li><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Dorzolamide</a></li>
+<li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
+<li><a href="{{ '/drugs/moxonidine/' | relative_url }}">Moxonidine</a></li>
+<li><a href="{{ '/drugs/naphazoline/' | relative_url }}">Naphazoline</a></li>
+<li><a href="{{ '/drugs/olsalazine/' | relative_url }}">Olsalazine</a></li>
+<li><a href="{{ '/drugs/tamsulosin/' | relative_url }}">Tamsulosin</a></li>
+<li><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Tenoxicam</a></li>
+</ul>
+</div>
+
+## Relaterade nyheter (3)
+
+### [Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
+
+2026-12-03
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
+
+---
+
+### [Så stoppar du håravfall – läkaren reder ut - TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
+
+2026-12-03
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
+
+---
+
+### [Håravfall var alopecia – nu vill Lykke sprida kunskap - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
+
+2026-12-02
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>

@@ -1,0 +1,86 @@
+---
+layout: default
+title: "Nyheter om hjärtsvikt (heart disease)"
+parent: Hälsonyheter
+nav_exclude: true
+description: "Hälsonyheter om hjärtsvikt (heart disease). 6 artiklar, 1 relaterade läkemedel."
+permalink: /news/heart-disease/
+last_modified_at: 2026-12-04
+---
+
+# Nyheter om hjärtsvikt (heart disease)
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om hjärtsvikt (heart disease)?">
+<strong>hjärtsvikt (heart disease)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+</p>
+
+<div class="key-takeaway">
+Den här sidan samlar de senaste hälsonyheterna om ”hjärtsvikt” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Läkemedel med en relaterad förutsagd indikation</strong>
+<p>De AI-förutsagda indikationerna för följande läkemedel omfattar denna sjukdom. Förutsägelserna är inte kliniskt validerade:</p>
+<ul>
+<li><a href="{{ '/drugs/niclosamide/' | relative_url }}">Niclosamide</a></li>
+</ul>
+</div>
+
+## Relaterade nyheter (6)
+
+### [Här är de vanligaste symptomen vid hjärtsvikt - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUFyTG9hR2ZXX015RjV2NUNYUW96blFHbjk3dTVyaXhRa3ZLZ3gzelFJUGVFMVh5UzIwTXdMZVJfV1ozV2NSdkJ1ZGI4RVpueGV1TTRZaTlfWVF6YV9tbVh1c3FkT1pGaTE0ZDZHSHlHN3N2R0RGeGJxNWZQMkQ2c3RJZno1RjJvcUdpLW02cUEzLThJUDh5eHpR?oc=5)
+
+2026-12-03
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUFyTG9hR2ZXX015RjV2NUNYUW96blFHbjk3dTVyaXhRa3ZLZ3gzelFJUGVFMVh5UzIwTXdMZVJfV1ozV2NSdkJ1ZGI4RVpueGV1TTRZaTlfWVF6YV9tbVh1c3FkT1pGaTE0ZDZHSHlHN3N2R0RGeGJxNWZQMkQ2c3RJZno1RjJvcUdpLW02cUEzLThJUDh5eHpR?oc=5)
+
+---
+
+### [Professor Alain Carpentier, som räddade livet på många vietnamesiska barn med medfödd hjärtsjukdom, har avlidit vid 93 års ålder.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5)
+
+2026-12-03
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5)
+
+---
+
+### [Relief Cardiovascular avslutar serie B-finansiering på 62 miljoner dollar för studier av hjärtsvikt](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05uTDRUYXpLcURXalFHZWRQMEZKMVRjM0JUVnBINjNKSmcyN3N0SXEtLW9OdVN5Um9uMlBFNUR2TXJrZHJLcUVJcXppaUxRWEN3c0FTblFKVld3eWRkVHlYUGxNdFlBUm9DOGNLRDZleW0xZzFsbVFocktvMUZRQm1TSmJxZmZNSk9oNVN0MzV3cjI1aHMtbmh3Z1hpM0ZjSzB1a2Zn?oc=5)
+
+2026-12-02
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05uTDRUYXpLcURXalFHZWRQMEZKMVRjM0JUVnBINjNKSmcyN3N0SXEtLW9OdVN5Um9uMlBFNUR2TXJrZHJLcUVJcXppaUxRWEN3c0FTblFKVld3eWRkVHlYUGxNdFlBUm9DOGNLRDZleW0xZzFsbVFocktvMUZRQm1TSmJxZmZNSk9oNVN0MzV3cjI1aHMtbmh3Z1hpM0ZjSzB1a2Zn?oc=5)
+
+---
+
+### [Plötslig andnöd, cyanos, höger hjärtsvikt: Se upp för lungemboli.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5)
+
+2026-12-02
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5)
+
+---
+
+### [Din kropps form kan avslöja din risk för hjärtsjukdom och diabetes, visar ny studie - Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5)
+
+2026-12-02
+
+Källa: [Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5)
+
+---
+
+### [Elisabeth fick hjärtsvikt av sitt schema](https://news.google.com/rss/articles/CBMilgFBVV95cUxNazZXR1pISWJoZk15MFJQSEV5S0FkTzU4b2c1TGdGNmREcERYUjNBOFdQNG5mSXBpT1lMOXcwQklWc29vWjV6YVgxbjl5M09KMmdJamV6S0FGNkIwM2lFSkJuM3JxSkkzMVpacDRqajJablVuc3ZEMnc2M1hCYmJZdURBOGQwVDlDWlpETm52OVdGTzdPbGc?oc=5)
+
+2026-11-30
+
+Källa: [Arbetet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNazZXR1pISWJoZk15MFJQSEV5S0FkTzU4b2c1TGdGNmREcERYUjNBOFdQNG5mSXBpT1lMOXcwQklWc29vWjV6YVgxbjl5M09KMmdJamV6S0FGNkIwM2lFSkJuM3JxSkkzMVpacDRqajJablVuc3ZEMnc2M1hCYmJZdURBOGQwVDlDWlpETm52OVdGTzdPbGc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
