@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om tumör (cancer)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om tumör (cancer). 7 artiklar, 15 relaterade läkemedel."
+description: "Hälsonyheter om tumör (cancer). 8 artiklar, 15 relaterade läkemedel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nyheter om tumör (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om tumör (cancer)?">
-<strong>tumör (cancer)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 15 relaterade läkemedel.
+<strong>tumör (cancer)</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 15 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”tumör” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (8)
 
 ### [Tidig upptäckt av cancer utökar behandlingsmöjligheterna.](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRHN5djdKODhMZE5kNHZMYkJtMWZscU9kc0VCUjFYTFNHT3hsUGpQV2Z5cWNmckRTSlBsR0lUYTUtVFVlVV9XNHJ5TDF2bnpiNDZMVFktMlpkTFlNWGRYOTNUeDJnR3hvT25JM3otc0U2dmJRN3JYdw?oc=5)
 
@@ -59,6 +59,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRH
 2026-12-03
 
 Källa: [Dalabygden](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHFKTXA4QTJncnpzeTctUUlWZXQ0amxneEotcmUtV294QWdjZ0hGZmFPOTMzRGVOSWduaG41QVhUWjQwS2hTQ0hDR0cwa1BsTHltS0ZZZmxVRmN2YTdxdjVRR3FjVUdFTmFMaGNzUXdGZ2djQUE2S3dZaWF6TzJlaDYtcHlHNjZtTGdnY0Zn?oc=5)
+
+---
+
+### [Efter fyra dagar hade fackföreningen samlat in 111,5 miljoner dong för att hjälpa barn till arbetare som drabbats av cancer.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFE5T3VzUTFLb05fbF9GVHpOSlF3dWRYQ2ZJOTRZSFRiV0U1aW5UM05EQTdZcHR5RUdSNnpzN0h0eVJxOXo2ZGpKWG9QRkNCNml4YnRWNWUxcnNlZ00wUnQyT0huS1VPbWhKX0lMWjhNd0pxWHRjMUxBeGhsQzRSRlBDVVlPdFM0YVg0QnNZUnNqUlpnYnBuV1V1bURhX3ROQ1hJUVIwUFRnTFhm?oc=5)
+
+2026-12-03
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFE5T3VzUTFLb05fbF9GVHpOSlF3dWRYQ2ZJOTRZSFRiV0U1aW5UM05EQTdZcHR5RUdSNnpzN0h0eVJxOXo2ZGpKWG9QRkNCNml4YnRWNWUxcnNlZ00wUnQyT0huS1VPbWhKX0lMWjhNd0pxWHRjMUxBeGhsQzRSRlBDVVlPdFM0YVg0QnNZUnNqUlpnYnBuV1V1bURhX3ROQ1hJUVIwUFRnTFhm?oc=5)
 
 ---
 

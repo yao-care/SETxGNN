@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nyheter om Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,14 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <li>Tourette syndrome</li>
 <li>Migrän med hjärnstamsaura (migraine with brainstem aura)</li>
 <li>obsolet grenblock (obsolete bundle branch block)</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 beroende</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 missbruk</span></li>
 <li>Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (14)
 
 ### [Kristerssons regering blir mer beroende av utskotten - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
 
@@ -62,6 +62,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxPMTl
 
 ---
 
+### [Eddie om sitt missbruk – så tog han sig ur det: ”Då bestämde jag mig för att sluta ljuga” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFRRU0hQWDlkTFYyd3Z5VGxFcmp2RFR5NWI2TXlGbk5RRlN5QzRZcUhBMU03NVFYRnRHZm03b21hSXI1TE5BQ0NSN25qaVVLMkVTTzVfSkZJOXFkTmZTN2ZRd09VZnRIRlNGcWthUHlJZU03QUtKMzZFbHJUZVFNUVRRSkwwci0yWnU1R0NvMFo0MkVJWG5FNURNSGlUdEtoNkJmeDFnVEZ1TGhIcUxCcld6b29FME9vcGlhaFJJYVVuVW9YUWdhUzVmTXV4Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFRRU0hQWDlkTFYyd3Z5VGxFcmp2RFR5NWI2TXlGbk5RRlN5QzRZcUhBMU03NVFYRnRHZm03b21hSXI1TE5BQ0NSN25qaVVLMkVTTzVfSkZJOXFkTmZTN2ZRd09VZnRIRlNGcWthUHlJZU03QUtKMzZFbHJUZVFNUVRRSkwwci0yWnU1R0NvMFo0MkVJWG5FNURNSGlUdEtoNkJmeDFnVEZ1TGhIcUxCcld6b29FME9vcGlhaFJJYVVuVW9YUWdhUzVmTXV4Zw?oc=5)
+
+---
+
 ### [Sågar regeringen: ”Är helt beroende”](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUtsd3kxS1V0UWpnU1FXRE92NWoyb2hSckhKZ2ladjlPWGszX2ktY3BXdWtlZXR2UkFmMi1pMkRpbThOY0VUWmY0U2FtXzZKdmswT0I1R0F0c1ZMUDlmbV9QWmxPWDJqMEpCcjl6cUpMNmg4c3ZuazVGTC1GUW9fMi1kWXdGMGhZWHNJ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">beroende</span>
@@ -69,6 +79,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxPMTl
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Expressen](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUtsd3kxS1V0UWpnU1FXRE92NWoyb2hSckhKZ2ladjlPWGszX2ktY3BXdWtlZXR2UkFmMi1pMkRpbThOY0VUWmY0U2FtXzZKdmswT0I1R0F0c1ZMUDlmbV9QWmxPWDJqMEpCcjl6cUpMNmg4c3ZuazVGTC1GUW9fMi1kWXdGMGhZWHNJ?oc=5)
+
+---
+
+### [Energidryck ökar risken för missbruk - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
 
 ---
 
@@ -109,6 +129,56 @@ Källa: [VLT](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhsZ3VfNVpOS
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Morgon-Tidningen](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnQxcEFCY1J5QWt3aWtjNUwzR3MxM3RMQnQ4WWxvQjZXTno0OVBQMkZqeEVGOXdUQUktRjN5ZV9UeXRTSUpJd3BGU3hvYnNqZTVyXzdRcE1ENEt1ZkNKd2dkUDREVGI2NU9PV1ZoQ1luemNjdk9vVTgtQzlEOUMxWXA2c2ZrZ2lnSEdmVGlVS1dQUQ?oc=5)
+
+---
+
+### [Kina inför ett ramverk för AI-utbildning i skolor för att förhindra missbruk av teknik.](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
+
+---
+
+### [Drogförsäljning och missbruk gör skolvägen otrygg – Mitt i Stockholm - Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
+
+2026-12-02 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
+
+---
+
+### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
+
+2026-12-01 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
+
+---
+
+### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+---
+
+### [Lustgas förbjuds i Danmark: ”Vi har sett ett ökat missbruk” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
 
 ---
 

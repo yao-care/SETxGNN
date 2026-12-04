@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Everolimus. 8 förutsagda indikationer."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nyheter om Everolimus
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Everolimus?">
-<strong>Everolimus</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Everolimus</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Everolimus med d
 <p><a href="{{ '/drugs/everolimus/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (8)
 
 ### [Tidig upptäckt av cancer utökar behandlingsmöjligheterna.](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRHN5djdKODhMZE5kNHZMYkJtMWZscU9kc0VCUjFYTFNHT3hsUGpQV2Z5cWNmckRTSlBsR0lUYTUtVFVlVV9XNHJ5TDF2bnpiNDZMVFktMlpkTFlNWGRYOTNUeDJnR3hvT25JM3otc0U2dmJRN3JYdw?oc=5)
 
@@ -59,6 +59,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRH
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
 
 Källa: [Dalabygden](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHFKTXA4QTJncnpzeTctUUlWZXQ0amxneEotcmUtV294QWdjZ0hGZmFPOTMzRGVOSWduaG41QVhUWjQwS2hTQ0hDR0cwa1BsTHltS0ZZZmxVRmN2YTdxdjVRR3FjVUdFTmFMaGNzUXdGZ2djQUE2S3dZaWF6TzJlaDYtcHlHNjZtTGdnY0Zn?oc=5)
+
+---
+
+### [Efter fyra dagar hade fackföreningen samlat in 111,5 miljoner dong för att hjälpa barn till arbetare som drabbats av cancer.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFE5T3VzUTFLb05fbF9GVHpOSlF3dWRYQ2ZJOTRZSFRiV0U1aW5UM05EQTdZcHR5RUdSNnpzN0h0eVJxOXo2ZGpKWG9QRkNCNml4YnRWNWUxcnNlZ00wUnQyT0huS1VPbWhKX0lMWjhNd0pxWHRjMUxBeGhsQzRSRlBDVVlPdFM0YVg0QnNZUnNqUlpnYnBuV1V1bURhX3ROQ1hJUVIwUFRnTFhm?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFE5T3VzUTFLb05fbF9GVHpOSlF3dWRYQ2ZJOTRZSFRiV0U1aW5UM05EQTdZcHR5RUdSNnpzN0h0eVJxOXo2ZGpKWG9QRkNCNml4YnRWNWUxcnNlZ00wUnQyT0huS1VPbWhKX0lMWjhNd0pxWHRjMUxBeGhsQzRSRlBDVVlPdFM0YVg0QnNZUnNqUlpnYnBuV1V1bURhX3ROQ1hJUVIwUFRnTFhm?oc=5)
 
 ---
 

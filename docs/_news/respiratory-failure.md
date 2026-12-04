@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om andningssvikt (respiratory failure)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om andningssvikt (respiratory failure). 1 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om andningssvikt (respiratory failure). 2 artiklar, 1 relaterade läkemedel."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # Nyheter om andningssvikt (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om andningssvikt (respiratory failure)?">
-<strong>andningssvikt (respiratory failure)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>andningssvikt (respiratory failure)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”andningssvikt” och list
 </ul>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Nästan två månader i en kapplöpning mot klockan för att rädda en pojke som lider av septisk chock och kritisk andningssvikt.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWpINXhoVXZPaGE5N29NVXdxb0t0VjJHM2JrbVRkOFZoQm1GZnVqTG5Nc0JzeW83VHNMY0tVbVZuM2gzcmVCcDZHd0ZyQmIyY3BKYXduajJPSmJZLTBNc3RBYnAyOGZVY19qYXIzTkZabFd1bW9IeTVQRzRSYWxNRUpqU205TzV6OU9xWDRzUThmQzNzcUhkUzdQNA?oc=5)
+
+2026-11-30
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWpINXhoVXZPaGE5N29NVXdxb0t0VjJHM2JrbVRkOFZoQm1GZnVqTG5Nc0JzeW83VHNMY0tVbVZuM2gzcmVCcDZHd0ZyQmIyY3BKYXduajJPSmJZLTBNc3RBYnAyOGZVY19qYXIzTkZabFd1bW9IeTVQRzRSYWxNRUpqU205TzV6OU9xWDRzUThmQzNzcUhkUzdQNA?oc=5)
+
+---
 
 ### [Om man bortser från vattkoppor utvecklade en 44-årig man komplikationer till följd av akut andningssvikt.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5)
 

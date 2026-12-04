@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/dobutamine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Dobutamine"
+parent: Hälsonyheter
 nav_exclude: true
+description: "Hälsonyheter om Dobutamine. 10 förutsagda indikationer."
+permalink: /news/dobutamine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/dobutamine/">
-<meta http-equiv="refresh" content="0; url=/drugs/dobutamine/">
-<script>location="/drugs/dobutamine/"</script>
-<a href="/drugs/dobutamine/">/drugs/dobutamine/</a>
-</html>
+
+# Nyheter om Dobutamine
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Dobutamine?">
+<strong>Dobutamine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Dobutamine med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Förutsagda indikationer (10)</strong>:<ul>
+<li>alopecia</li>
+<li>hypotrichosis simplex of the scalp</li>
+<li>congenital hypotrichosis milia</li>
+<li>diffuse alopecia areata</li>
+<li>open-angle glaucoma</li>
+<li>Raynaud disease</li>
+<li>primär ärftlig glaukom (primary hereditary glaucoma)</li>
+<li>Huvudvärkssjukdom (headache disorder)</li>
+<li>Hypertrikos (hypertrichosis (disease))</li>
+<li>Migrän (migraine disorder)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/dobutamine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (2)
+
+### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
+
+2026-12-01 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
+
+---
+
+### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

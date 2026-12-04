@@ -1,74 +1,163 @@
 {
+  "/drugs/apixaban/": [
+    {
+      "url": "/news/apixaban/",
+      "title": "Nyheter om Apixaban",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/atropine/": [
+    {
+      "url": "/news/atropine/",
+      "title": "Nyheter om Atropine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
   "/drugs/baclofen/": [
     {
       "url": "/news/baclofen/",
       "title": "Nyheter om Baclofen",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "Nyheter om nikotinberoende (nicotine dependence)",
+      "count": 1
     }
   ],
   "/drugs/bendamustine/": [
     {
       "url": "/news/bendamustine/",
       "title": "Nyheter om Bendamustine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/biperiden/": [
     {
       "url": "/news/biperiden/",
       "title": "Nyheter om Biperiden",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/bupropion/": [
     {
       "url": "/news/bupropion/",
       "title": "Nyheter om Bupropion",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/candesartan/": [
+    {
+      "url": "/news/candesartan/",
+      "title": "Nyheter om Candesartan",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/chlorzoxazone/": [
+    {
+      "url": "/news/chlorzoxazone/",
+      "title": "Nyheter om Chlorzoxazone",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/cisatracurium/": [
+    {
+      "url": "/news/cisatracurium/",
+      "title": "Nyheter om Cisatracurium",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/clomipramine/": [
     {
       "url": "/news/clomipramine/",
       "title": "Nyheter om Clomipramine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/clonidine/": [
+    {
+      "url": "/news/clonidine/",
+      "title": "Nyheter om Clonidine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/clopidogrel/": [
+    {
+      "url": "/news/clopidogrel/",
+      "title": "Nyheter om Clopidogrel",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
       "title": "Nyheter om Clozapine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -80,72 +169,120 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/dapoxetine/": [
+    {
+      "url": "/news/dapoxetine/",
+      "title": "Nyheter om Dapoxetine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Nyheter om Dasatinib",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/dexketoprofen/": [
+    {
+      "url": "/news/dexketoprofen/",
+      "title": "Nyheter om Dexketoprofen",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/dexmedetomidine/": [
+    {
+      "url": "/news/dexmedetomidine/",
+      "title": "Nyheter om Dexmedetomidine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/diazepam/": [
     {
       "url": "/news/diazepam/",
       "title": "Nyheter om Diazepam",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/dobutamine/": [
+    {
+      "url": "/news/dobutamine/",
+      "title": "Nyheter om Dobutamine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Nyheter om Docetaxel",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/dorzolamide/": [
     {
       "url": "/news/dorzolamide/",
       "title": "Nyheter om Dorzolamide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/respiratory-failure/",
       "title": "Nyheter om andningssvikt (respiratory failure)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nyheter om Doxorubicin",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/dronedarone/": [
@@ -164,24 +301,96 @@
     {
       "url": "/news/droperidol/",
       "title": "Nyheter om Droperidol",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/ebastine/": [
+    {
+      "url": "/news/ebastine/",
+      "title": "Nyheter om Ebastine",
+      "count": 1
+    },
+    {
+      "url": "/news/myocardial-ischemia/",
+      "title": "Nyheter om myokardischemi (myocardial ischemia)",
+      "count": 1
+    }
+  ],
+  "/drugs/epinephrine/": [
+    {
+      "url": "/news/epinephrine/",
+      "title": "Nyheter om Epinephrine",
+      "count": 2
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "Nyheter om obstruktiv lungsjukdom (obstructive lung disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/ethambutol/": [
+    {
+      "url": "/news/ethambutol/",
+      "title": "Nyheter om Ethambutol",
+      "count": 1
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Nyheter om meningokocker (meningococcal infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/ethanol/": [
+    {
+      "url": "/news/ethanol/",
+      "title": "Nyheter om Ethanol",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/etoricoxib/": [
+    {
+      "url": "/news/etoricoxib/",
+      "title": "Nyheter om Etoricoxib",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Nyheter om Everolimus",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/exemestane/": [
+    {
+      "url": "/news/exemestane/",
+      "title": "Nyheter om Exemestane",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/famciclovir/": [
@@ -200,60 +409,144 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nyheter om Fludarabine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/isoflurane/": [
+    {
+      "url": "/news/isoflurane/",
+      "title": "Nyheter om Isoflurane",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/lacosamide/": [
+    {
+      "url": "/news/lacosamide/",
+      "title": "Nyheter om Lacosamide",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Nyheter om Lenalidomide",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nyheter om Lenvatinib",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/lisdexamfetamine/": [
+    {
+      "url": "/news/lisdexamfetamine/",
+      "title": "Nyheter om Lisdexamfetamine",
+      "count": 2
+    },
+    {
+      "url": "/news/narcolepsy/",
+      "title": "Nyheter om narkolepsi (narcolepsy)",
+      "count": 2
     }
   ],
   "/drugs/lomustine/": [
     {
       "url": "/news/lomustine/",
       "title": "Nyheter om Lomustine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/lynestrenol/": [
+    {
+      "url": "/news/lynestrenol/",
+      "title": "Nyheter om Lynestrenol",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/memantine/": [
+    {
+      "url": "/news/memantine/",
+      "title": "Nyheter om Memantine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/mepivacaine/": [
+    {
+      "url": "/news/mepivacaine/",
+      "title": "Nyheter om Mepivacaine",
+      "count": 1
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Nyheter om magsår (peptic ulcer disease)",
+      "count": 1
     }
   ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/mexiletine/": [
+    {
+      "url": "/news/mexiletine/",
+      "title": "Nyheter om Mexiletine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/micafungin/": [
@@ -272,48 +565,144 @@
     {
       "url": "/news/midodrine/",
       "title": "Nyheter om Midodrine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/milrinone/": [
+    {
+      "url": "/news/milrinone/",
+      "title": "Nyheter om Milrinone",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/nortriptyline/": [
     {
       "url": "/news/nortriptyline/",
       "title": "Nyheter om Nortriptyline",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Nyheter om Oxaliplatin",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/oxybutynin/": [
+    {
+      "url": "/news/oxybutynin/",
+      "title": "Nyheter om Oxybutynin",
+      "count": 1
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Nyheter om magsår (peptic ulcer disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/palonosetron/": [
+    {
+      "url": "/news/palonosetron/",
+      "title": "Nyheter om Palonosetron",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/parecoxib/": [
+    {
+      "url": "/news/parecoxib/",
+      "title": "Nyheter om Parecoxib",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nyheter om Pazopanib",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/prasugrel/": [
+    {
+      "url": "/news/prasugrel/",
+      "title": "Nyheter om Prasugrel",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/pregabalin/": [
+    {
+      "url": "/news/pregabalin/",
+      "title": "Nyheter om Pregabalin",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/prilocaine/": [
+    {
+      "url": "/news/prilocaine/",
+      "title": "Nyheter om Prilocaine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/propofol/": [
+    {
+      "url": "/news/propofol/",
+      "title": "Nyheter om Propofol",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/pyrazinamide/": [
@@ -328,64 +717,141 @@
       "count": 1
     }
   ],
+  "/drugs/rocuronium/": [
+    {
+      "url": "/news/rocuronium/",
+      "title": "Nyheter om Rocuronium",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
       "title": "Nyheter om Ropinirole",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/ropivacaine/": [
+    {
+      "url": "/news/ropivacaine/",
+      "title": "Nyheter om Ropivacaine",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 7
+    }
+  ],
+  "/drugs/sevoflurane/": [
+    {
+      "url": "/news/sevoflurane/",
+      "title": "Nyheter om Sevoflurane",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
       "title": "Nyheter om Sunitinib",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/tapentadol/": [
+    {
+      "url": "/news/tapentadol/",
+      "title": "Nyheter om Tapentadol",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/thiopental/": [
     {
       "url": "/news/thiopental/",
       "title": "Nyheter om Thiopental",
-      "count": 7
+      "count": 14
     },
     {
       "url": "/news/substance-abusedependence/",
       "title": "Nyheter om beroende (substance abuse/dependence)",
-      "count": 7
+      "count": 12
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/urofollitropin/": [
+    {
+      "url": "/news/urofollitropin/",
+      "title": "Nyheter om Urofollitropin",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrän (migraine disorder)",
+      "count": 2
     }
   ],
   "/drugs/vinblastine/": [
     {
       "url": "/news/vinblastine/",
       "title": "Nyheter om Vinblastine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/xylitol/": [
+    {
+      "url": "/news/xylitol/",
+      "title": "Nyheter om Xylitol",
+      "count": 1
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Nyheter om meningokocker (meningococcal infection)",
+      "count": 1
     }
   ]
 }

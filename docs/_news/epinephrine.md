@@ -1,16 +1,104 @@
 ---
-layout: id_redirect
-permalink: /news/epinephrine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Epinephrine"
+parent: Hälsonyheter
 nav_exclude: true
+description: "Hälsonyheter om Epinephrine. 3 förutsagda indikationer."
+permalink: /news/epinephrine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/epinephrine/">
-<meta http-equiv="refresh" content="0; url=/drugs/epinephrine/">
-<script>location="/drugs/epinephrine/"</script>
-<a href="/drugs/epinephrine/">/drugs/epinephrine/</a>
-</html>
+
+# Nyheter om Epinephrine
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Epinephrine?">
+<strong>Epinephrine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Epinephrine med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Förutsagda indikationer (3)</strong>:<ul>
+<li class="indication-matched">obstructive lung disease<span class="indication-tag">📰 obstruktiv lungsjukdom</span></li>
+<li>Rienhoff syndrome</li>
+<li>respiratory malformation</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (2)
+
+### [Farliga komplikationer för personer med kronisk obstruktiv lungsjukdom.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZU0zX3VJS0tzRC0wRFdnal9qWkl3bTQ5VXpPZGxSd09oal80dVR1V0w3WHNua1NieFBGZ2lUdDNqZkZpMzhQT3kxTWRCMWFBeVkwY09aQXN0UWN3ZjA0TXlJZFBuMEp1c1UtcXFrSEJOMVp1U0hOMHlIUHJqUlJOdjBocUpFT1lJQUhybEduSGkxd21oYTRjYg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">obstruktiv lungsjukdom</span>
+
+<span class="news-basis">Koppling: “obstruktiv lungsjukdom” → förutsagd indikation ”obstructive lung disease” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZU0zX3VJS0tzRC0wRFdnal9qWkl3bTQ5VXpPZGxSd09oal80dVR1V0w3WHNua1NieFBGZ2lUdDNqZkZpMzhQT3kxTWRCMWFBeVkwY09aQXN0UWN3ZjA0TXlJZFBuMEp1c1UtcXFrSEJOMVp1U0hOMHlIUHJqUlJOdjBocUpFT1lJQUhybEduSGkxd21oYTRjYg?oc=5)
+
+---
+
+### [UIT-studenter publicerar en AI-modell som stöder screening för kroniskt obstruktiv lungsjukdom (KOL) med 92,2 % noggrannhet i en SCIE Q1-tidskrift.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRmlxME1iallTYUV5eExGYkNDRkZpeWs1RUtaQ3hBLXpLblJQV0xuYzVOZXJDZFEtbnR0VW9OZkxuUTg5M2EzZ09KQ2xna2RaMk03V0l2cHVGNjhDZmRKRjM5dmNUVTBRUlZPZnZONnQ1azlaTFE1Q2EtME9qbS1TVWV6enoySjRJU1V0US1JV21MemJkaWREb3FKckthajU5bThsZXFpNmNsak5rTE45T1VZWE1ldXE2TkNxZTNpdHppOFJmVlhDV2tpZ0ZUU0JieGZPY3V2NE5WQlpOZlY4?oc=5)
+
+2026-11-30 <span class="news-indication-tag">obstruktiv lungsjukdom</span>
+
+<span class="news-basis">Koppling: “obstruktiv lungsjukdom” → förutsagd indikation ”obstructive lung disease” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRmlxME1iallTYUV5eExGYkNDRkZpeWs1RUtaQ3hBLXpLblJQV0xuYzVOZXJDZFEtbnR0VW9OZkxuUTg5M2EzZ09KQ2xna2RaMk03V0l2cHVGNjhDZmRKRjM5dmNUVTBRUlZPZnZONnQ1azlaTFE1Q2EtME9qbS1TVWV6enoySjRJU1V0US1JV21MemJkaWREb3FKckthajU5bThsZXFpNmNsak5rTE45T1VZWE1ldXE2TkNxZTNpdHppOFJmVlhDV2tpZ0ZUU0JieGZPY3V2NE5WQlpOZlY4?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

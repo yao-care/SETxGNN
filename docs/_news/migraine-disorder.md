@@ -1,0 +1,85 @@
+---
+layout: default
+title: "Nyheter om migrän (migraine disorder)"
+parent: Hälsonyheter
+nav_exclude: true
+description: "Hälsonyheter om migrän (migraine disorder). 2 artiklar, 32 relaterade läkemedel."
+permalink: /news/migraine-disorder/
+last_modified_at: 2026-12-04
+---
+
+# Nyheter om migrän (migraine disorder)
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om migrän (migraine disorder)?">
+<strong>migrän (migraine disorder)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 32 relaterade läkemedel.
+</p>
+
+<div class="key-takeaway">
+Den här sidan samlar de senaste hälsonyheterna om ”migrän” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Läkemedel med en relaterad förutsagd indikation</strong>
+<p>De AI-förutsagda indikationerna för följande läkemedel omfattar denna sjukdom. Förutsägelserna är inte kliniskt validerade:</p>
+<ul>
+<li><a href="{{ '/drugs/apixaban/' | relative_url }}">Apixaban</a></li>
+<li><a href="{{ '/drugs/atropine/' | relative_url }}">Atropine</a></li>
+<li><a href="{{ '/drugs/candesartan/' | relative_url }}">Candesartan</a></li>
+<li><a href="{{ '/drugs/chlorzoxazone/' | relative_url }}">Chlorzoxazone</a></li>
+<li><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Cisatracurium</a></li>
+<li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/dapoxetine/' | relative_url }}">Dapoxetine</a></li>
+<li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
+<li><a href="{{ '/drugs/dexmedetomidine/' | relative_url }}">Dexmedetomidine</a></li>
+<li><a href="{{ '/drugs/dobutamine/' | relative_url }}">Dobutamine</a></li>
+<li><a href="{{ '/drugs/ethanol/' | relative_url }}">Ethanol</a></li>
+<li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
+<li><a href="{{ '/drugs/exemestane/' | relative_url }}">Exemestane</a></li>
+<li><a href="{{ '/drugs/isoflurane/' | relative_url }}">Isoflurane</a></li>
+<li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
+<li><a href="{{ '/drugs/lynestrenol/' | relative_url }}">Lynestrenol</a></li>
+<li><a href="{{ '/drugs/memantine/' | relative_url }}">Memantine</a></li>
+<li><a href="{{ '/drugs/mexiletine/' | relative_url }}">Mexiletine</a></li>
+<li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
+<li><a href="{{ '/drugs/palonosetron/' | relative_url }}">Palonosetron</a></li>
+<li><a href="{{ '/drugs/parecoxib/' | relative_url }}">Parecoxib</a></li>
+<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
+<li><a href="{{ '/drugs/pregabalin/' | relative_url }}">Pregabalin</a></li>
+<li><a href="{{ '/drugs/prilocaine/' | relative_url }}">Prilocaine</a></li>
+<li><a href="{{ '/drugs/propofol/' | relative_url }}">Propofol</a></li>
+<li><a href="{{ '/drugs/rocuronium/' | relative_url }}">Rocuronium</a></li>
+<li><a href="{{ '/drugs/ropivacaine/' | relative_url }}">Ropivacaine</a></li>
+<li><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Sevoflurane</a></li>
+<li><a href="{{ '/drugs/tapentadol/' | relative_url }}">Tapentadol</a></li>
+<li><a href="{{ '/drugs/thiopental/' | relative_url }}">Thiopental</a></li>
+<li><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Urofollitropin</a></li>
+</ul>
+</div>
+
+## Relaterade nyheter (2)
+
+### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
+
+2026-12-01
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
+
+---
+
+### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+2026-12-01
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
