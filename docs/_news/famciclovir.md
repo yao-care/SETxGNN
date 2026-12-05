@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (9)
+
+### [Ger råd vid PEM i ny vägledning om postcovid](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5)
+
+---
+
+### [Ny svensk studie om postcovid - TV4 Nyheterna](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXhBZGF3aTE0aUo2M002OWxvUzhYdDZRcm14dDM0VDRhcU1kamdBSl9ydnlwVTBHRHZqbEJ5c1BRdjlYc0JNMS1xdGkzYk1YaGZZUk1kZWRSTEtpN3ZMV1NpUWJpdHlYdHphZWxPb1F1VGpPcnZULVpTWVp5Zmg5dk1Bbkw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXhBZGF3aTE0aUo2M002OWxvUzhYdDZRcm14dDM0VDRhcU1kamdBSl9ydnlwVTBHRHZqbEJ5c1BRdjlYc0JNMS1xdGkzYk1YaGZZUk1kZWRSTEtpN3ZMV1NpUWJpdHlYdHphZWxPb1F1VGpPcnZULVpTWVp5Zmg5dk1Bbkw?oc=5)
+
+---
 
 ### [Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5)
 
@@ -70,6 +90,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5)
+
+---
+
+### [Nytt stöd ska vägleda vårdpersonal kring postcovid - Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU1KeHE4OUlTdWNDUTFrZVJBSkVNMEhwQ1k4OWRNX2pXQmxqQ3JfRy1kb0tTdlNvR0dBVUotME9fQ1FYRXp2T3N1Y2w2YkhlTm5TRUlsU2RwejhYeDluSmUxbXN2WXZXWHVVcUFRRE4yak1JWWFhYzFiNjJTLWJOLVZ5MV9fM1JSU3FEcjlQZHNfdzAzMDBvZ0ZjRHpOdzNUaEpYUC1vRzcwR0g1?oc=5)
+
+2026-11-29 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU1KeHE4OUlTdWNDUTFrZVJBSkVNMEhwQ1k4OWRNX2pXQmxqQ3JfRy1kb0tTdlNvR0dBVUotME9fQ1FYRXp2T3N1Y2w2YkhlTm5TRUlsU2RwejhYeDluSmUxbXN2WXZXWHVVcUFRRE4yak1JWWFhYzFiNjJTLWJOLVZ5MV9fM1JSU3FEcjlQZHNfdzAzMDBvZ0ZjRHpOdzNUaEpYUC1vRzcwR0g1?oc=5)
 
 ---
 

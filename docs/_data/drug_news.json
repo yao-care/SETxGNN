@@ -1,4 +1,16 @@
 {
+  "/drugs/amikacin/": [
+    {
+      "url": "/news/amikacin/",
+      "title": "Nyheter om Amikacin",
+      "count": 7
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheter om salmonella (salmonellosis)",
+      "count": 7
+    }
+  ],
   "/drugs/apixaban/": [
     {
       "url": "/news/apixaban/",
@@ -115,6 +127,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/cilastatin/": [
+    {
+      "url": "/news/cilastatin/",
+      "title": "Nyheter om Cilastatin",
+      "count": 7
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheter om salmonella (salmonellosis)",
+      "count": 7
     }
   ],
   "/drugs/cisatracurium/": [
@@ -448,12 +472,17 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nyheter om Famciclovir",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/chickenpox/",
       "title": "Nyheter om vattkoppor (chickenpox)",
       "count": 6
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Nyheter om postcovid (sequela of covid-19)",
+      "count": 3
     }
   ],
   "/drugs/fludarabine/": [
@@ -478,6 +507,18 @@
       "url": "/news/cold-urticaria/",
       "title": "Nyheter om köldallergi (cold urticaria)",
       "count": 1
+    }
+  ],
+  "/drugs/imipenem/": [
+    {
+      "url": "/news/imipenem/",
+      "title": "Nyheter om Imipenem",
+      "count": 7
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheter om salmonella (salmonellosis)",
+      "count": 7
     }
   ],
   "/drugs/isoflurane/": [
@@ -849,12 +890,17 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nyheter om Ropinirole",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
       "count": 15
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
+      "count": 1
     }
   ],
   "/drugs/ropivacaine/": [
@@ -873,12 +919,29 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
       "count": 15
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
+      "count": 1
+    }
+  ],
+  "/drugs/selegiline/": [
+    {
+      "url": "/news/selegiline/",
+      "title": "Nyheter om Selegiline",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
+      "count": 1
     }
   ],
   "/drugs/sevoflurane/": [
@@ -968,6 +1031,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/vancomycin/": [
+    {
+      "url": "/news/vancomycin/",
+      "title": "Nyheter om Vancomycin",
+      "count": 7
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheter om salmonella (salmonellosis)",
+      "count": 7
     }
   ],
   "/drugs/vinblastine/": [

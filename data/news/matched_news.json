@@ -1,8 +1,632 @@
 {
-  "last_updated": "2026-12-05T13:50:00.225566+00:00",
-  "total_count": 67,
-  "matched_count": 67,
+  "last_updated": "2026-12-05T21:59:59.941975+00:00",
+  "total_count": 107,
+  "matched_count": 78,
   "news": [
+    {
+      "id": "f4e1630b6647",
+      "title": "DIREKT: ”Granen” skriver långt kontrakt med Trelleborgs FF",
+      "published": "2026-12-05T14:51:08+00:00",
+      "summary": "DIREKT: ”Granen” skriver långt kontrakt med Trelleborgs FF&nbsp;&nbsp;Sydsvenskan",
+      "sources": [
+        {
+          "name": "Sydsvenskan",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDM1TTRZdnFjaHRkaWNscWxKRGY2SEdSV2dUSlhLMlpQSC1VX0J5c2pfMV8ySm9LSl9WZmMwZHAtZTZqczlpRjJtVV9DUU9wcXh2MHRzVFRoZjdad3I2N3VMUU1ELTZ0LTFmMmNFUm5PbDlJRVhxZWs0V2wyWXlIeEhjN2RwSEdtUW5uQUFjckM0LTBNQmpFSUNGbUJiU2tTbmgxeU1veDdaMW1XdkxJZlljTjBlQkFtaGtjZXdzVHFSUmZHaEhlY0tRVQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7782113c4f54",
+      "title": "Vidta proaktiva åtgärder för att förebygga sjukdom under dagar med luftföroreningar.",
+      "published": "2026-12-05T06:09:25+00:00",
+      "summary": "Vidta proaktiva åtgärder för att förebygga sjukdom under dagar med luftföroreningar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWw1UDVZYU5TOWEzdVNlQy1laVBaRGZ5OTFMTDFYWFhqUWUtX0xZSEJKRVRPM3Q2VmZ3SGgzQzI4RTNOSlFQc1RqaTRKN0tjb0tOZjllR0tyODlDYk9YRnBQb2trdVZwRjc2cUt5ajNRQXpGa2pNTFZJZ1hSbFpPSlBaM2VocTg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7f34ed34d336",
+      "title": "Den 42-årige mannen återfick sin hälsa genom att springa barfota.",
+      "published": "2026-12-05T00:58:40+00:00",
+      "summary": "Den 42-årige mannen återfick sin hälsa genom att springa barfota.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWhjNm8weV9oUkJRWGlkMGhXOTZBSXk5ZEFhcTFuRVlKTGZCMzJzMC1UZ29XV3RNMElnQkJpaWpXTGpRLWRpN2pNenh6X2NXZzJvczhRbzk3M2h6ckZXV081aUtvVjhPWG1NekNlUmxkVm5sZWpKc3Y5N0h1U01yanR1dTBKMDg4aE0yWklLNHZncXoyYWxXYmxLcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3c2b286da233",
+      "title": "Coop återkallar ägg – misstänkt salmonella - TV4 Nyheterna",
+      "published": "2026-12-04T10:45:35+00:00",
+      "summary": "Coop återkallar ägg – misstänkt salmonella&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "d00110259151",
+      "title": "Nya socialministern: ”Back to the roots” - Dagens Medicin",
+      "published": "2026-12-04T03:24:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUElDUFpwZ1FOM2hVaTB3c3JTMDBMTG8tMm9oX0FUQTItZ3o1eUJpekZYc3ZTSklKVl9WM1ROSnlhVFZ1bWZxSmg0MTRPWk96Ri00cXlIU1hIN0hrMDRzZDIxT0NtUEpfcHlyOVhMZno1NHk3VzFUa3ktQXF5dEJWelFJNmJEdlB3clNGUHd4TnJjVkVUV0lV?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "643c1fc4d0f1",
+      "title": "MIT-studie visar var AI-baserade riskprognoser under graviditeten kan göra nytta",
+      "published": "2026-12-03T22:32:04+00:00",
+      "summary": "MIT-studie visar var AI-baserade riskprognoser under graviditeten kan göra nytta&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHVkb2Foanp5bUR1SmxzUHFoc1FpbXpKbkdfQm1ZZDd6V3lGTUFIYTdJeUJtZWlhZ0dsUWszdXRTY0tjc2t6TElHV1UwSUtQSExRYnM1R2ozVEs5b3JoUk9oT0tsOHJYeUhNQWNieU5IT0dON3ctcGRxNmxCeVpYWFJDVHpYTzdXN0FjaFJmemJUNnlrZmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b41d3c521ade",
+      "title": "Ger råd vid PEM i ny vägledning om postcovid",
+      "published": "2026-12-03T15:01:32+00:00",
+      "summary": "Ger råd vid PEM i ny vägledning om postcovid&nbsp;&nbsp;Läkartidningen",
+      "sources": [
+        {
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid"
+        }
+      ]
+    },
+    {
+      "id": "a213a4e4bda7",
+      "title": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna",
+      "published": "2026-12-03T13:19:08+00:00",
+      "summary": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts.&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "87e68394c6a8",
+      "title": "Prissättning av läkemedel – så sätts läkemedelspriser i Sverige - Lif – de forskande läkemedelsföretagen",
+      "published": "2026-12-03T08:46:27+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Lif – de forskande läkemedelsföretagen",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzN5QjZZdDhGb0Rzc1dNV0hjX0VDNHRKMS1iNFk4QWVCVnBnUHZlVUl3bHpYWTg3WTVuQlQ5SE43RXRtcUxOeGhyU1g4UFNIa21veWZyakpxQXpWa0x2R05RU01qTEFHdEFnUjZid3YxLWl1Z2FmX1lWUW5MRnppV3NiSTF1MHU4OHRtQjhqdmZtYnVaRXAtclVDclk5ZjRkMkt3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4e47eb936e59",
+      "title": "Docent Nguyen Lan Hieu delade med sig av sina tankar om att tilldela läkare nyckeltal.",
+      "published": "2026-12-03T00:53:08+00:00",
+      "summary": "Docent Nguyen Lan Hieu delade med sig av sina tankar om att tilldela läkare nyckeltal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFFpLTRwX0t3cWtmTTNwLTd6cUZXdEtYSEZyeThlTEZTcU9zZmtUYkJ0aV9RVFJZTFRlUFRwN0o5TDNCaGVyVmRYS2pBQnFrM1ozN0FBN1o5dXpvaVhzdHVaMndSM2JtSmFvcjczaTBoeDV5c1loS1otZmZOcmJrWjFn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "852b03a9ac49",
+      "title": "Den unge mannen diagnostiserades med två sjukdomar samtidigt vid 28 års ålder.",
+      "published": "2026-12-03T00:25:18+00:00",
+      "summary": "Den unge mannen diagnostiserades med två sjukdomar samtidigt vid 28 års ålder.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tYnAxVTE5N3hpdzZES1ZnNUR6V004VTNKVXNMMEJJcWZjaHdZd29LT2xLOXFoUF9DVkhJa3VWY0Zjbkd0RnA1ZzZmN0NvTXZleXFpM0hhVFo5REJYNmhBbi1jNi1VT2NwSXlVdWptTkNDWTFQb3VmVWc4QkE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "12fe1c432bb1",
+      "title": "Helmimi me ushqim: Salmonella në sallatë, i çoi 23 veta në spital - Bota Sot",
+      "published": "2026-12-02T19:14:07+00:00",
+      "summary": "Helmimi me ushqim: Salmonella në sallatë, i çoi 23 veta në spital&nbsp;&nbsp;Bota Sot",
+      "sources": [
+        {
+          "name": "Bota Sot",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMF85UThIMVRrQUNDS2l0NXV3RE51VlVzVll5RkMxRDRCUW1PNE1jbTZMdmZacFcwSEFydXEzYkY1SklUM1BVcVJlTjZmZlp2Q2hqZHEzQWpVYVFjcy1TNjFCR2h3RWxxQUNlWjdhbXdFTnZDNVBzZmtOc2xfZTBLa3psYlJxR3k1MnFaOE0tTUE4TmNiaU8zTWVCREp4ZF9FUTVRTFVJTW1EdlU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "c8caa86ba598",
+      "title": "Flera sorters köttfärs återkallas – kan innehålla salmonella",
+      "published": "2026-12-02T14:47:00+00:00",
+      "summary": "Flera sorters köttfärs återkallas – kan innehålla salmonella&nbsp;&nbsp;Nyheter24",
+      "sources": [
+        {
+          "name": "Nyheter24",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlY2Y0V3REgwY3c4OU4wQ3RIVWYtc3lsLWJvMl9SSGotRXFwOUFhdFoyMS1lRzlXX3VqRWY0c1FSRWIxaW9jV3hSWlBBd0ZfODdrbkdFRTdWaXJudFdFOFVMX0FXdEVKeDlnbWV0cnhEcWRFdnpEdDBsMXZVMVNId0ZyQkJJSUdWeXlNOHlTcXB5UF80X25UeDlqZEpMdVctVmpXMks5a0s?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "d84fd1065249",
+      "title": "Plötslig andnöd, cyanos, höger hjärtsvikt: Se upp för lungemboli.",
+      "published": "2026-12-02T11:48:53+00:00",
+      "summary": "Plötslig andnöd, cyanos, höger hjärtsvikt: Se upp för lungemboli.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsvikt"
+        }
+      ]
+    },
+    {
+      "id": "b39fbd86e76a",
+      "title": "Ny svensk studie om postcovid - TV4 Nyheterna",
+      "published": "2026-12-02T05:43:27+00:00",
+      "summary": "Ny svensk studie om postcovid&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXhBZGF3aTE0aUo2M002OWxvUzhYdDZRcm14dDM0VDRhcU1kamdBSl9ydnlwVTBHRHZqbEJ5c1BRdjlYc0JNMS1xdGkzYk1YaGZZUk1kZWRSTEtpN3ZMV1NpUWJpdHlYdHphZWxPb1F1VGpPcnZULVpTWVp5Zmg5dk1Bbkw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid"
+        }
+      ]
+    },
+    {
+      "id": "af5362bec7e9",
+      "title": "Eurocash återkallar köttfärs efter salmonellafynd - Sveriges Radio",
+      "published": "2026-12-01T16:18:07+00:00",
+      "summary": "Eurocash återkallar köttfärs efter salmonellafynd&nbsp;&nbsp;Sveriges Radio",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDEwMUN3ajdTV2pXby1wSHJVd01YdUxxRWpLNGZzd2NNY1RZOGJVdWl3VTUxT1lUdzRNeEpzNFBoTDhjOGt5YXVXX29xaUFray04OVpIUjlGMUwwMEVEMmt3SW1HTE1QUU5hVy1qZmFOYmVaWjdLNF9xNElkSi1RMDJaaHhQR0VWdTZuWG9Eaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c596cbb48eec",
+      "title": "Healer förbjuds sälja ”hälsobringande” nikotinplåster",
+      "published": "2026-12-01T15:00:00+00:00",
+      "summary": "Healer förbjuds sälja ”hälsobringande” nikotinplåster&nbsp;&nbsp;Sydsvenskan",
+      "sources": [
+        {
+          "name": "Sydsvenskan",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMmZVZzRXSUdsZmo1M185WUNQVEtwQzNxOHI4NDBZcEltSjZSYmNLNjFuMEVWQ284cVBLWkVkREYwSGJDZGM4M2hsVnNWaDA1WlU5UTlnR3RLbUdkYlZ4NzliTzlzNDJ6R19yTHRwb09vanhSUzZNNzVab1VjX0lENzRBTmlNbUZVeTBpQjZ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b627482d03e",
+      "title": "Återkallar butiksmald färs – kan bära på salmonella",
+      "published": "2026-12-01T14:28:27+00:00",
+      "summary": "Återkallar butiksmald färs – kan bära på salmonella&nbsp;&nbsp;Östersunds-Posten",
+      "sources": [
+        {
+          "name": "Östersunds-Posten",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6OVF3SnNkRVBiQWVKczBXaTNoaklxcTlmalA5UVp6LWFJbW1kOEoycjM5ZU9sZlpldkptcHdSUXBpdU8xaUprS0R1bnR0UExsdzJGMGE0S05QREgxdWhFc0FiMjI4bXFsblZlVHEyQWdWRzVZM0FIUFBYTlc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "8cdb4a157349",
+      "title": "Eurocash i Storlien och Svinesund återkallar butiksmald färs efter påvisad salmonella - Cision News",
+      "published": "2026-12-01T13:59:53+00:00",
+      "summary": "Eurocash i Storlien och Svinesund återkallar butiksmald färs efter påvisad salmonella&nbsp;&nbsp;Cision News",
+      "sources": [
+        {
+          "name": "Cision News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQck9YZzFueHM5WjhoMjhXQm9OUVlnTU1mbjlZTnlVNklQWkgxZEFkUjhhejhCRnFaekZ6RzFfUXpZOVkxUE41NzJKWXJmQURVV21jcENyN1FoblBCaEtDQU9xS1pkU1c5NGFWT2RIOWhTaWRWVmdQSTVsTXFTOFJfVk1QMUJuUUFuSThIZmFLMFVmUTRQOTlmb3NYZmpWTXJaeWVDUVJnTk9VUlFtTmNhZFNLRWRjYkN4N2h2clJuUS11NzQtdFlNMnctNlY?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "7df04b3acc50",
+      "title": "Sverige kan behöva betala mer för läkemedel - Svenska Dagbladet",
+      "published": "2026-12-01T13:02:30+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Svenska Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43QlVuNjJqREhCdm8wSXJHeEhVclJXNHVLekxvSkVJaUQ2SUlaaVdCYVRrR3JZQ19PMWdkNFFSbnpMX0NWNV9yM0FsVEV6S3ZEN0VsdW10c25VLThwYTBQaGR6TWhFTEZfc0pyekUzbHdkeDF2d1ZqNWxWMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "59c15bee4320",
+      "title": "Tre barn med talassemi har klarat sig undan blodtransfusioner tack vare stamcellstransplantation.",
+      "published": "2026-12-01T11:47:50+00:00",
+      "summary": "Tre barn med talassemi har klarat sig undan blodtransfusioner tack vare stamcellstransplantation.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkVhTG5FN2YyY01jVVVkamNuVjE1UkZSaWZLVk5PaFhaZGF4Vm5ybDduNG5DTkNEMDJtZ1ZNOXZlYm5hQS1PUTJwRlI4aEh1U1E3SDhBRVd2WnVqbUhjVXdjQ3dfMVkwT0c0bTZ3czJCa0dYbTVFajl1b1UwRm8yZDJaNlhOZHJSNFVyVk5TTFdhaDFIQjRtNE5FZmE3cmRrZ29R?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "709379a5acea",
+      "title": "Qureight väljer CoreWeave för grundmodell för 3D-bilddiagnostik av bröstkorgen",
+      "published": "2026-12-01T10:15:05+00:00",
+      "summary": "Qureight väljer CoreWeave för grundmodell för 3D-bilddiagnostik av bröstkorgen&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWTljZ1NZQWtLWENvQ1JnUUhXUC1aUTJ6WGdKbEI0dC1wVVlhc0k4NDYtOXJodXh2ZGxaN2xkLUlidWlud1RvX2xaNGFtWmtMZExrbmh4Y2RPNWdZZTJ5bnNlOGVORWV4cUdjd1dTdm8wTDBwNURrWmFicm9OWHZOZmRIWGM0VUxNVS13Q3kzUmdLaG8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a623ae7e2f02",
+      "title": "JUST NU: Köttfärs återkallas – risk för salmonella - Marcus Oscarsson",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "JUST NU: Köttfärs återkallas – risk för salmonella&nbsp;&nbsp;Marcus Oscarsson",
+      "sources": [
+        {
+          "name": "Marcus Oscarsson",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEpyQXdNZkhLVXRNZDNFUm5KYXZ4QVNZdHRzUW1UVFpmQks1eTQzUm1ZNC1lX3pEMTVOZDhMX3A3a0ZGOHJ2dllyU3JnX1dBSWJna1BjTkdnbWU1MGJxUHI1bU9ad1FZSU1QNWZhdjJmcTZSa09NclRBcEZadmduQXdR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "c493833a1784",
+      "title": "Visst vågar du mata fåglarna – så håller du dem friska",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Visst vågar du mata fåglarna – så håller du dem friska&nbsp;&nbsp;Land.se",
+      "sources": [
+        {
+          "name": "Land.se",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1hjUEVnOFhtcGRYQkl2TFV3ZVVLNTUwby1fbDVHMjVsN28tLXZFTlZDak16YkJScEdoWVpsZE1weFpadnJyQk1ic2NUbWJLUnZfamtaMW9nOTNNc0NfaS1fSTVCb2ZTZENJOC1mbUZrOG04XzdfRXpOMWktSWhZREZhR1R2N3JtWWtmVDRB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a5b7d5c2b894",
+      "title": "Ridterapi kan hjälpa personer med schizofreni",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Ridterapi kan hjälpa personer med schizofreni&nbsp;&nbsp;Land.se",
+      "sources": [
+        {
+          "name": "Land.se",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tazhlUGpXR0VDTGRDVVlKX0w1Um1FMWpRVEpkdDhiZ2JXVTgtQVJvNkdpR2l0UkRzZUpfSTBySW9UUFZ3WTIzZWYtRC1QNWp3UlZHT1lmdmFQYVhvWlBiZU9ZZWdpMjR0QkI2ZktLcDI1QjgxMW5YMHpZUHhPUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni"
+        }
+      ]
+    },
+    {
+      "id": "2199390cecba",
+      "title": "Diabetesmedicin tas mest för viktnedgång",
+      "published": "2026-11-30T21:33:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Corren",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLS0wWWM0SEN5OFFpMXFZQVp5Mm9QU2NtdlhKWlg1djc0Y0YyZ1Y2UWs1YlVwdXFWQ2t6Yy1JT2JFcDctUlhuRXZfYXlkM2tYSGNsSXMwc05xamF1bWhfaGpwMnFqOUN4RF9uNmswRW93UEpveGkwQUVVRFF4RmRkMkF0MDIxMk92LXFMRGhfeTR2bTlmc3lnRFdLTDFkeUNoUFU4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "759b7e8be408",
+      "title": "Här lirar AI med registerdata för att förutspå hudcancer - Dagens Medicin",
+      "published": "2026-11-30T20:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVhUT01SbXFNbWE4YmswZjUtc3lYR2J1OUk5YmRMb0dQUE11M3JzV25BY0JSc3E4Zm9HYlJ6RXhNRmxmYzRobXZCLUtUUXh0WVZNbWk4Vno3QVpRZl9QQThLOTJyalBFeU1HOTNKVWR6eXdSbDRsbjB3cHAwTGNIMUFrWW9tcDFqSmJoTV9OLVByRWxGMjRwVHFGWE02UHpweHNnc1k1OVJxVkpR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dcf09a638dc3",
+      "title": "Nytt stöd ska vägleda vårdpersonal kring postcovid - Dagens Medicin",
+      "published": "2026-11-29T23:00:00+00:00",
+      "summary": "Nytt stöd ska vägleda vårdpersonal kring postcovid&nbsp;&nbsp;Dagens Medicin",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU1KeHE4OUlTdWNDUTFrZVJBSkVNMEhwQ1k4OWRNX2pXQmxqQ3JfRy1kb0tTdlNvR0dBVUotME9fQ1FYRXp2T3N1Y2w2YkhlTm5TRUlsU2RwejhYeDluSmUxbXN2WXZXWHVVcUFRRE4yak1JWWFhYzFiNjJTLWJOLVZ5MV9fM1JSU3FEcjlQZHNfdzAzMDBvZ0ZjRHpOdzNUaEpYUC1vRzcwR0g1?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid"
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T18:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "47c1af386ee9",
+      "title": "Nya regler på apoteket – det här behöver du veta inför 2027",
+      "published": "2026-11-28T13:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0VQN3U5NkhrNWlDVWEzWENUNjdnVG9WQVFtLWFYb1BCRk42WkI0RVhyMjVkMlFhTFYwY2J1TzdGYUEzTENySGowQWpSTmxNRjhLZjJJZDUxMThnVFNBSWNxeml2bjhHMldCMVdxREl3WjdjVE9tbnVtcGUwX3JCb1JtUzd4MTZsa2Z1ZlNDTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "69da0188fa11",
+      "title": "Nya lagen absurd: Äldre blir utan livsviktiga mediciner",
+      "published": "2026-11-28T08:31:17+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "e55.se",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWxJY2pySHBwM3R5R2ZsVlEwZUFIQjhqSkRSNThESFBiUlNWRW44Q1FEalY3cm1IS1gxWVZlaHFJd210REdQd1BEcVRxcUhRT0lNdUNKOXUwODJHZW9YV1U4VUszcFBaQ3R0ejhGdEJ4U2VRakFDNjNudXNmNjNvek55S1Q3LU0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2ae6e84d46fc",
+      "title": "De tar helhetsgrepp kring sjukdomar med koppling till psykisk hälsa och hud - Dagens Medicin",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkxZMzhQMGx3aVhPVU92ZmFCcWxYZTROOHp5YmJYNS1WaEtKMWVXSEVoZ2pVWkVOTmczRlJWcThVcm04WTJyT0hWOU1heV9WaDVaejlWTExIQUlzalhPU2pFRWlkcXNQSmNWYU8tTnBHMl8zNWhhcTVlejEtTS1LcHRZbnFpVWtfMDNZLTRfMmFtQWZpd2lTQXZOTndwLUV0MURSbXBoY1FsWm5GY3lWbWdlUzUxSS1qSEYyb01pNGR3SFdrTmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "72d9926fde69",
+      "title": "Arbetstidsförkortning blir permanent i Östergötland - Dagens Medicin",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGRFMVI5SnBPTy0zRy1FcmRvZk5weUhUZ2RvRmtJZUwtWkhLamFGMXdEeHFwamRqT1RUQ1BBVjVKcHlMRWVNdkFvU3IzbmFIX0liallRbWM2TGpYcVg2bmlueE1fSUduZEg2UXZxQXZzcGlnT3g1eVpkNlhSbXNRS2pIc0Y5WklwQWdQTVZYZFlvekw0c1J1QVJfcUFqSHdPejdSVWl3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a013038009dd",
+      "title": "Ozempic var bara början – så ser framtidens viktminskning ut",
+      "published": "2026-11-25T21:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjUyTlQ2VE1yMjRsQ0VvUkx1c05EWDFTenc0a0ZMcHlxR2FDd0V1aU16ZTB0NlQzS09RSXhLNUVjaWFxdW1UaW9MNHdVXzlGUUpfWHdyRWs2bC1uRE5kakE5UFBMRUdYYzY1a1NMY00zZlQzTF8xTHExUDVyMlhaUzRRSVZfdTFDMUs1RGFvV1o?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2f0d797ea465",
+      "title": "Varannan svensk föredrar läkemedel framför livsstilsförändringar - ICA Gruppen",
+      "published": "2026-11-25T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "ICA Gruppen",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1N5NnpQa2FrYWp6MEkxVy1ONFA5bVFhcUF0NW01bEJpbTZUV1NiZmk3RkNfMnVPb1pJZF9zSF91LUJkb0pTUkxERkM5UVAxdEdRYm5NQ01vdzVseU1PZFFFbU1kSlFsUzNZLVQyaDkxNVdyVGZ5OEpPX1gwaGE3WnhuOUV1eEpmekVuVTFyZHZYc29mSjRLdzNxeC1Nbm85U256Smd6LVhRTl9sX2VCbFM4aGZFMUQtSFRBeDhpZm4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c4b0d32367b3",
+      "title": "Ny kategori av receptfria läkemedel införs den 1 januari | Läkemedelsverket - Via TT",
+      "published": "2026-11-25T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObWRsRFNsUFJRSzlmaFJfNHhSWnd4SHpFQXIzQUNIWjd3aVpKbjd2WW50M3IzUFc5M0puMjNuZkJFTmpORlNjTnd6MTJHcWFIX2ZXYWJmbThpS0xkY2t3cXgwcUY5cHlOV0hwTUZkVmU0ek5CYzZTTXRCZW8tOVdsNVg0N2NUSkZEdVhTSkNrZE9tRkFETE9XNl9LTC1YMzc3eUdPVHJhS1h3dVlGM2plN2ZMTFpnZVpOUWNDbExNeHJYVjRi?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "caf4456f6143",
+      "title": "LISTA: Då är ditt läkemedel tillbaka",
+      "published": "2026-11-24T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDFteDl6eUo1TVZyWWJPUzgyQ095ZzF4TUdXYVlXM1A0M1o4WFVhOU9ZazVzeXJDUEJVaFFzWm4yUlNmVHpqdjFDR1RTZjJvNWJKb2tncUc3bFJvcVJaTlJETXNOTlFzTGVrY0JwbVAtdWlQMFRhNnBtSWFQODVmZ25vSEk4M3VFM1JPc3liOVJOTG1TRk8zQmw1RmJYNzA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d1df9cd5cf8a",
+      "title": "Nya läkemedel för viktminskning på väg",
+      "published": "2026-11-23T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Forskning.se",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpU2NtTVBnR1gyekhwVGdzYldsMzhaS3l6d2FiR3JQVVlDZExMaUhLUzNmeW8xbE1uRkFJVVNxZlM2RG56Z3ZlOFgyc0FScUhSYllOd2RoaEdvNnRsUnA0dE8ySDZpZHRhRy1fN2ZZSnVyUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0f9aafea0a18",
+      "title": "Pappor med högre föräldraersättning har bättre psykisk hälsa",
+      "published": "2026-11-20T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Forskning.se",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTFGOGk5MEdYN29yRHQtTVpDS1JXUXhFN1NwY2JkWUJNaFZmM2RIWFAxeXRPWTE3NGRnN0EtQjJrNlVmZkFpNnhwd0ZFWlhpdndNVFdsMlFaYXFBbzdVdTVSZDd6bWhCTDU0ZmdZRURDOVpkLS10eTc5QWJQaW91cVdzcGVGTW9HcHRVc1Brd0pyaGhaV2VaeQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bac2ad54cd99",
+      "title": "Över 5 200 rapporterade biverkningar själva – så gör du om du får besvär - Metro Mode",
+      "published": "2026-11-16T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdE81REtodW1VN01VejFEakxGd0NxNFp4MWNBb0dlendLUlJHWGdKd2RDelQ0aUVuSTRGcERWampkSDBnM2cyQmUyemR6Qlh5NUQ3OFRpRHJpNmMwR284N0plWjdockpoUHgyRUZLcmw0X1c5alV5MGVWREE0eW9oM1BIX2pjMk9RNGhhb09CeXN6YXNTUENqZXBBczc4ZFk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dd2a1cddd484",
+      "title": "Ny rapport: Global hälsa under attack | Läkare Utan Gränser - Via TT",
+      "published": "2026-11-12T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUJuMWxLcEFpa3dNbkNGaF9XNTFIcjlvMXRnLUl2azRrNlhOUEoxLWtSX0FaWV9nZzV2SDMtelFpRWFiMV9EMC1xc09Gc2p4NnJZN19rTWlWWURFV0pvNml3UDFiZktWbEswNjUtQTJDV2ZwWllBWm83TzZRU0NjNHVPV3ZqaVpLR2pDY2lzTXF6WnM3NGdPb2wzTjVIYUN0TWR4WGR2ZVFPUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "62517de58d2d",
+      "title": "Sjukhusen odlar resistenta bakterier i avloppet – två läkemedel ut",
+      "published": "2026-11-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVS1xRHp4c0w3LU0xaW50N3lha3NPY3hzWjc3aml3ZmtaYVl4TGRhQUFnNlVRSFRhTUItOGhpWkZYUzBtMW9LVEprR0JxQ1l2SDdsNVdjSmhRRGw4NFRLT2NYYTdSQXEwOHZ3d2M4aEo3TTkwbDY1WmUzeUpVX3o4bFBRZ1M1UDFWMk9SNUZYSHN4MERqcloxYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "fd2a04c20951",
       "title": "Får inte smärtstillande – på grund av adhd-diagnos - Värnamo Nyheter",
@@ -156,25 +780,6 @@
       ]
     },
     {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T18:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
-        }
-      ]
-    },
-    {
       "id": "407075c9e398",
       "title": "Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna",
       "published": "2026-12-03T19:15:16+00:00",
@@ -304,25 +909,6 @@
           "type": "indication",
           "name": "stroke",
           "keyword": "stroke"
-        }
-      ]
-    },
-    {
-      "id": "d84fd1065249",
-      "title": "Plötslig andnöd, cyanos, höger hjärtsvikt: Se upp för lungemboli.",
-      "published": "2026-12-02T11:48:53+00:00",
-      "summary": "Plötslig andnöd, cyanos, höger hjärtsvikt: Se upp för lungemboli.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärtsvikt"
         }
       ]
     },

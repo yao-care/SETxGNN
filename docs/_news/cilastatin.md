@@ -1,16 +1,160 @@
 ---
-layout: id_redirect
-permalink: /news/cilastatin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Cilastatin"
+parent: Hälsonyheter
 nav_exclude: true
+description: "Hälsonyheter om Cilastatin. 9 förutsagda indikationer."
+permalink: /news/cilastatin/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cilastatin/">
-<meta http-equiv="refresh" content="0; url=/drugs/cilastatin/">
-<script>location="/drugs/cilastatin/"</script>
-<a href="/drugs/cilastatin/">/drugs/cilastatin/</a>
-</html>
+
+# Nyheter om Cilastatin
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Cilastatin?">
+<strong>Cilastatin</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Cilastatin med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L3</li>
+<li><strong>Förutsagda indikationer (9)</strong>:<ul>
+<li>Staphylococcus aureus-infektion (staphylococcus aureus infection)</li>
+<li>chronic rhinosinusitis</li>
+<li>chronic ethmoidal sinusitis</li>
+<li>sinusitis</li>
+<li>paranasal sinus neoplasm (disease)</li>
+<li>Paratyfoidfeber (paratyphoid fever)</li>
+<li>bronkit (bronchitis)</li>
+<li>Diffus skleroderma (diffuse scleroderma)</li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (7)
+
+### [Coop återkallar ägg – misstänkt salmonella - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
+
+2026-12-04 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
+
+---
+
+### [Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
+
+---
+
+### [Helmimi me ushqim: Salmonella në sallatë, i çoi 23 veta në spital - Bota Sot](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMF85UThIMVRrQUNDS2l0NXV3RE51VlVzVll5RkMxRDRCUW1PNE1jbTZMdmZacFcwSEFydXEzYkY1SklUM1BVcVJlTjZmZlp2Q2hqZHEzQWpVYVFjcy1TNjFCR2h3RWxxQUNlWjdhbXdFTnZDNVBzZmtOc2xfZTBLa3psYlJxR3k1MnFaOE0tTUE4TmNiaU8zTWVCREp4ZF9FUTVRTFVJTW1EdlU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
+
+Källa: [Bota Sot](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMF85UThIMVRrQUNDS2l0NXV3RE51VlVzVll5RkMxRDRCUW1PNE1jbTZMdmZacFcwSEFydXEzYkY1SklUM1BVcVJlTjZmZlp2Q2hqZHEzQWpVYVFjcy1TNjFCR2h3RWxxQUNlWjdhbXdFTnZDNVBzZmtOc2xfZTBLa3psYlJxR3k1MnFaOE0tTUE4TmNiaU8zTWVCREp4ZF9FUTVRTFVJTW1EdlU?oc=5)
+
+---
+
+### [Flera sorters köttfärs återkallas – kan innehålla salmonella](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlY2Y0V3REgwY3c4OU4wQ3RIVWYtc3lsLWJvMl9SSGotRXFwOUFhdFoyMS1lRzlXX3VqRWY0c1FSRWIxaW9jV3hSWlBBd0ZfODdrbkdFRTdWaXJudFdFOFVMX0FXdEVKeDlnbWV0cnhEcWRFdnpEdDBsMXZVMVNId0ZyQkJJSUdWeXlNOHlTcXB5UF80X25UeDlqZEpMdVctVmpXMks5a0s?oc=5)
+
+2026-12-02 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
+
+Källa: [Nyheter24](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlY2Y0V3REgwY3c4OU4wQ3RIVWYtc3lsLWJvMl9SSGotRXFwOUFhdFoyMS1lRzlXX3VqRWY0c1FSRWIxaW9jV3hSWlBBd0ZfODdrbkdFRTdWaXJudFdFOFVMX0FXdEVKeDlnbWV0cnhEcWRFdnpEdDBsMXZVMVNId0ZyQkJJSUdWeXlNOHlTcXB5UF80X25UeDlqZEpMdVctVmpXMks5a0s?oc=5)
+
+---
+
+### [Återkallar butiksmald färs – kan bära på salmonella](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6OVF3SnNkRVBiQWVKczBXaTNoaklxcTlmalA5UVp6LWFJbW1kOEoycjM5ZU9sZlpldkptcHdSUXBpdU8xaUprS0R1bnR0UExsdzJGMGE0S05QREgxdWhFc0FiMjI4bXFsblZlVHEyQWdWRzVZM0FIUFBYTlc?oc=5)
+
+2026-12-01 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
+
+Källa: [Östersunds-Posten](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6OVF3SnNkRVBiQWVKczBXaTNoaklxcTlmalA5UVp6LWFJbW1kOEoycjM5ZU9sZlpldkptcHdSUXBpdU8xaUprS0R1bnR0UExsdzJGMGE0S05QREgxdWhFc0FiMjI4bXFsblZlVHEyQWdWRzVZM0FIUFBYTlc?oc=5)
+
+---
+
+### [Eurocash i Storlien och Svinesund återkallar butiksmald färs efter påvisad salmonella - Cision News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQck9YZzFueHM5WjhoMjhXQm9OUVlnTU1mbjlZTnlVNklQWkgxZEFkUjhhejhCRnFaekZ6RzFfUXpZOVkxUE41NzJKWXJmQURVV21jcENyN1FoblBCaEtDQU9xS1pkU1c5NGFWT2RIOWhTaWRWVmdQSTVsTXFTOFJfVk1QMUJuUUFuSThIZmFLMFVmUTRQOTlmb3NYZmpWTXJaeWVDUVJnTk9VUlFtTmNhZFNLRWRjYkN4N2h2clJuUS11NzQtdFlNMnctNlY?oc=5)
+
+2026-12-01 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
+
+Källa: [Cision News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQck9YZzFueHM5WjhoMjhXQm9OUVlnTU1mbjlZTnlVNklQWkgxZEFkUjhhejhCRnFaekZ6RzFfUXpZOVkxUE41NzJKWXJmQURVV21jcENyN1FoblBCaEtDQU9xS1pkU1c5NGFWT2RIOWhTaWRWVmdQSTVsTXFTOFJfVk1QMUJuUUFuSThIZmFLMFVmUTRQOTlmb3NYZmpWTXJaeWVDUVJnTk9VUlFtTmNhZFNLRWRjYkN4N2h2clJuUS11NzQtdFlNMnctNlY?oc=5)
+
+---
+
+### [JUST NU: Köttfärs återkallas – risk för salmonella - Marcus Oscarsson](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEpyQXdNZkhLVXRNZDNFUm5KYXZ4QVNZdHRzUW1UVFpmQks1eTQzUm1ZNC1lX3pEMTVOZDhMX3A3a0ZGOHJ2dllyU3JnX1dBSWJna1BjTkdnbWU1MGJxUHI1bU9ad1FZSU1QNWZhdjJmcTZSa09NclRBcEZadmduQXdR?oc=5)
+
+2026-12-01 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
+
+Källa: [Marcus Oscarsson](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEpyQXdNZkhLVXRNZDNFUm5KYXZ4QVNZdHRzUW1UVFpmQks1eTQzUm1ZNC1lX3pEMTVOZDhMX3A3a0ZGOHJ2dllyU3JnX1dBSWJna1BjTkdnbWU1MGJxUHI1bU9ad1FZSU1QNWZhdjJmcTZSa09NclRBcEZadmduQXdR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
