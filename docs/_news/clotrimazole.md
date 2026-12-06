@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/clotrimazole/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Clotrimazole"
+parent: Hälsonyheter
 nav_exclude: true
+description: "Hälsonyheter om Clotrimazole. 2 förutsagda indikationer."
+permalink: /news/clotrimazole/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/clotrimazole/">
-<meta http-equiv="refresh" content="0; url=/drugs/clotrimazole/">
-<script>location="/drugs/clotrimazole/"</script>
-<a href="/drugs/clotrimazole/">/drugs/clotrimazole/</a>
-</html>
+
+# Nyheter om Clotrimazole
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Clotrimazole?">
+<strong>Clotrimazole</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 2 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Clotrimazole med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Förutsagda indikationer (2)</strong>:<ul>
+<li>akne (acne (disease))</li>
+<li>postmenopausal atrophic vaginitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (1)
+
+### [15 minuter från Uutiset – Fashionabla finnar finnes - SVT Play](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5)
+
+2026-11-29 <span class="news-indication-tag">finnar</span>
+
+<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [SVT Play](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

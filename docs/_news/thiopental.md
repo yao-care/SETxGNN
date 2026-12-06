@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (14)
+## Relaterade nyheter (15)
 
 ### [Kristerssons regering blir mer beroende av utskotten - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
 
@@ -119,6 +119,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxQeWF
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [VLT](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhsZ3VfNVpOSjJRSnlvUlFDdjU2cWZYT3V4QVBVWWhpMnlRR3hMcDZOSFpjSlFkenNvUXFtYmRNT3NEWHBBVkk2Q21qSmdIamhyMDlZakY3ZXNRUnlneTlZUmdDVFhEVDAtWXNBVU15eXNqMEpNQlRZXzZDZE5fTmdxdk92OWU0WjlvbEZlU0VXWXJKWkE?oc=5)
+
+---
+
+### [Låt oss arbeta tillsammans för att förebygga drogmissbruk.](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVzVzM2UyMTY3SUlvQnVHaEEzZE1NMElFX3VaOWItcXEzQ1E1a1JWR0FWbTBPejhHeHI1UnZLUnNpRzFDbWpmYTZMM3ZuUEVrN2VlbkFRZTVEQlR1aDRkeVduUlJzZXZ6bTRz?oc=5)
+
+2026-12-02 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVzVzM2UyMTY3SUlvQnVHaEEzZE1NMElFX3VaOWItcXEzQ1E1a1JWR0FWbTBPejhHeHI1UnZLUnNpRzFDbWpmYTZMM3ZuUEVrN2VlbkFRZTVEQlR1aDRkeVduUlJzZXZ6bTRz?oc=5)
 
 ---
 

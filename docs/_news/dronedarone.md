@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dronedarone. 9 förutsagda indikationer."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dronedarone?">
-<strong>Dronedarone</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Dronedarone</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dronedarone med 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
 
 ### [Ångest ökar risken för stroke med 71 %: Hjärtpatienter bör inte vara självbelåtna.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEVvRmVXTkNGaERzMnlIdEx5cWZlaXdZNjNqNW9jZ3VsTXdQZzh2RGlUMHZuS1VEYTFfVlNtUlc2eFZ5VjJ6YWN3TFlGd3pHZzlSTXRsNnJ5RW1ncllyR3hsamFrMXFRQmJLYlVBNDJqd1VGV2wycEp6ZnNOR0pLb3ZYbWlXWEJSMG9aVGk3NmQ?oc=5)
 
@@ -50,6 +50,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dronedarone med 
 <span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEVvRmVXTkNGaERzMnlIdEx5cWZlaXdZNjNqNW9jZ3VsTXdQZzh2RGlUMHZuS1VEYTFfVlNtUlc2eFZ5VjJ6YWN3TFlGd3pHZzlSTXRsNnJ5RW1ncllyR3hsamFrMXFRQmJLYlVBNDJqd1VGV2wycEp6ZnNOR0pLb3ZYbWlXWEJSMG9aVGk3NmQ?oc=5)
+
+---
+
+### [Förebygga stroke under kallt väder: Ignorera inte tidiga tecken.](https://news.google.com/rss/articles/CBMingFBVV95cUxPOGpOYXhXTUYzSkhmdklIelB2d3NRa3NZLXpmaTR1TE5NckhCYy1GOTRUNUVFYlg2RDlhamVzbG5FSV9SVXVZYjlYS3ZMdUVJQ1Npc0NfLUpWMWRUNjRiSFk3eUNpN08zaEdDX1lYWVpSbnM3bWFGNmxUQlZDVkJxQW5hWWc1M25McGFqOGxkaXlHZUR1N2l3U2piR3VvUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPOGpOYXhXTUYzSkhmdklIelB2d3NRa3NZLXpmaTR1TE5NckhCYy1GOTRUNUVFYlg2RDlhamVzbG5FSV9SVXVZYjlYS3ZMdUVJQ1Npc0NfLUpWMWRUNjRiSFk3eUNpN08zaEdDX1lYWVpSbnM3bWFGNmxUQlZDVkJxQW5hWWc1M25McGFqOGxkaXlHZUR1N2l3U2piR3VvUQ?oc=5)
 
 ---
 

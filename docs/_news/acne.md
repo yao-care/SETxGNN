@@ -1,0 +1,55 @@
+---
+layout: default
+title: "Nyheter om finnar (acne)"
+parent: Hälsonyheter
+nav_exclude: true
+description: "Hälsonyheter om finnar (acne). 1 artiklar, 10 relaterade läkemedel."
+permalink: /news/acne/
+last_modified_at: 2026-12-06
+---
+
+# Nyheter om finnar (acne)
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om finnar (acne)?">
+<strong>finnar (acne)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+</p>
+
+<div class="key-takeaway">
+Den här sidan samlar de senaste hälsonyheterna om ”finnar” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Läkemedel med en relaterad förutsagd indikation</strong>
+<p>De AI-förutsagda indikationerna för följande läkemedel omfattar denna sjukdom. Förutsägelserna är inte kliniskt validerade:</p>
+<ul>
+<li><a href="{{ '/drugs/acitretin/' | relative_url }}">Acitretin</a></li>
+<li><a href="{{ '/drugs/alitretinoin/' | relative_url }}">Alitretinoin</a></li>
+<li><a href="{{ '/drugs/clotrimazole/' | relative_url }}">Clotrimazole</a></li>
+<li><a href="{{ '/drugs/desogestrel/' | relative_url }}">Desogestrel</a></li>
+<li><a href="{{ '/drugs/famotidine/' | relative_url }}">Famotidine</a></li>
+<li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
+<li><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ketoconazole</a></li>
+<li><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Levonorgestrel</a></li>
+<li><a href="{{ '/drugs/mebendazol/' | relative_url }}">Mebendazol</a></li>
+<li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+</ul>
+</div>
+
+## Relaterade nyheter (1)
+
+### [15 minuter från Uutiset – Fashionabla finnar finnes - SVT Play](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5)
+
+2026-11-29
+
+Källa: [SVT Play](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>

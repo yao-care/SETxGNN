@@ -1,0 +1,70 @@
+---
+layout: default
+title: "Nyheter om fobi (phobic disorder)"
+parent: Hälsonyheter
+nav_exclude: true
+description: "Hälsonyheter om fobi (phobic disorder). 4 artiklar, 1 relaterade läkemedel."
+permalink: /news/phobic-disorder/
+last_modified_at: 2026-12-06
+---
+
+# Nyheter om fobi (phobic disorder)
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om fobi (phobic disorder)?">
+<strong>fobi (phobic disorder)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+</p>
+
+<div class="key-takeaway">
+Den här sidan samlar de senaste hälsonyheterna om ”fobi” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Läkemedel med en relaterad förutsagd indikation</strong>
+<p>De AI-förutsagda indikationerna för följande läkemedel omfattar denna sjukdom. Förutsägelserna är inte kliniskt validerade:</p>
+<ul>
+<li><a href="{{ '/drugs/fluoxetine/' | relative_url }}">Fluoxetine</a></li>
+</ul>
+</div>
+
+## Relaterade nyheter (4)
+
+### [David Lindgren utmanar sin orm-fobi i Fortet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVprTWNXdHJPMU9KdDdwYV9ZZXd5aU14dGpsWG5SUjhUYmFCcW9nQXNxdlNoWl9MOUNoMGZLN2dLSVRHMnBRQVhLTDR4dXV6bUZKUnpUamlfUE5UYXJlLU5wNWl3UERYOVNiTVBMdXVFX3A1X0ZBOFAwM2JnM1RpSWh5TzFCYUlFYW9HSWRTbHktOG93clI4cQ?oc=5)
+
+2026-12-03
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVprTWNXdHJPMU9KdDdwYV9ZZXd5aU14dGpsWG5SUjhUYmFCcW9nQXNxdlNoWl9MOUNoMGZLN2dLSVRHMnBRQVhLTDR4dXV6bUZKUnpUamlfUE5UYXJlLU5wNWl3UERYOVNiTVBMdXVFX3A1X0ZBOFAwM2JnM1RpSWh5TzFCYUlFYW9HSWRTbHktOG93clI4cQ?oc=5)
+
+---
+
+### [Så bor humorduon Dilan & Moa ihop med barn och partners: "Fobi mot kärnfamiljen" - Hem & Hyra](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXBUY3pXUlhhd0JzbnhZUG5IaE41UTZxdGdzaFpadEFWb2VRUmRObnZWTnBUZE1HbURvYVJxZlpsSGwtLVp5bzlVZXFfR0VPbVVGY2VFNkR6Z3hYNzNuSm8yX1h5aTNNdE5MS29zVmFmNnQ4NFpKNnlqbjEwLVlYSDdmRkF1WnJpalE5TjB4Nk1DUHlyakZmNVRyY2kwelpDVnhYR2RJNlJucFpiUlE?oc=5)
+
+2026-12-03
+
+Källa: [Hem & Hyra](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXBUY3pXUlhhd0JzbnhZUG5IaE41UTZxdGdzaFpadEFWb2VRUmRObnZWTnBUZE1HbURvYVJxZlpsSGwtLVp5bzlVZXFfR0VPbVVGY2VFNkR6Z3hYNzNuSm8yX1h5aTNNdE5MS29zVmFmNnQ4NFpKNnlqbjEwLVlYSDdmRkF1WnJpalE5TjB4Nk1DUHlyakZmNVRyY2kwelpDVnhYR2RJNlJucFpiUlE?oc=5)
+
+---
+
+### [’Toni Erdmann’ har botat min fobi mot långa filmer](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHhPWUFrR1gyWlpKQ3EtdjljaGI4TVVvQy1va1p1LXB5N25TeldrZTBMVEVObjhyMXRjWEdOMC11NEJHTm5FV3lRWWJUcmRWQnoyckwtLURER1BkLUxnR3BOdE1OU0sycDkxX3hPSFNxMHg5WXNKLVZzOUZId09MX0tfRjJTMFluVG13cVI1dmU0MFdzS3pZMzZ6STY?oc=5)
+
+2026-11-29
+
+Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHhPWUFrR1gyWlpKQ3EtdjljaGI4TVVvQy1va1p1LXB5N25TeldrZTBMVEVObjhyMXRjWEdOMC11NEJHTm5FV3lRWWJUcmRWQnoyckwtLURER1BkLUxnR3BOdE1OU0sycDkxX3hPSFNxMHg5WXNKLVZzOUZId09MX0tfRjJTMFluVG13cVI1dmU0MFdzS3pZMzZ6STY?oc=5)
+
+---
+
+### [Försvann i depression och social fobi – hittade tillbaka i SAIK - Gefle Dagblad](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVXVDWDdlTGhVaGR0Mm5XWnVqTVlBLTJPR2pxM1F5bDVlakY1eEZ3cXBwa1VjRVpQQWptZDkzR0V5elRvaFB5d3JHYUw5RHRQcS1aWEtsdDFnM0RSc1BJajMyVjE2VDdwTmpXRWRLdk8tbFZnUUJmZl9zb0VxZmxMSEhwcTVqLW1qR2FRUTFjT0NobDJZeFE?oc=5)
+
+2026-11-29
+
+Källa: [Gefle Dagblad](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVXVDWDdlTGhVaGR0Mm5XWnVqTVlBLTJPR2pxM1F5bDVlakY1eEZ3cXBwa1VjRVpQQWptZDkzR0V5elRvaFB5d3JHYUw5RHRQcS1aWEtsdDFnM0RSc1BJajMyVjE2VDdwTmpXRWRLdk8tbFZnUUJmZl9zb0VxZmxMSEhwcTVqLW1qR2FRUTFjT0NobDJZeFE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>

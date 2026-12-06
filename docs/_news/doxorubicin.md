@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Doxorubicin. 8 förutsagda indikationer."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om Doxorubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Doxorubicin?">
-<strong>Doxorubicin</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Doxorubicin</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Doxorubicin med 
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (8)
+## Relaterade nyheter (13)
+
+### [En 34-årig man fick diagnosen kolorektal cancer eftersom han ignorerade varningssignaler.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cVJMX3dHbkF3NEVPSFZfYWlBNlpfaUFJTWNCUDNFXzdyQXFpMXVpZlp5ZlplY2taN3JBRVpMbWV0VXBuZVhQeTBNc3NFZXBTZmZYLXExMnlieGV5UGpQNlFqRW5rNVBfX1hwV3hjOFprdEE2bE1OMnZYZkhaaDZMSlhkZ01BYjIxMDBFaFZTQQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cVJMX3dHbkF3NEVPSFZfYWlBNlpfaUFJTWNCUDNFXzdyQXFpMXVpZlp5ZlplY2taN3JBRVpMbWV0VXBuZVhQeTBNc3NFZXBTZmZYLXExMnlieGV5UGpQNlFqRW5rNVBfX1hwV3hjOFprdEE2bE1OMnZYZkhaaDZMSlhkZ01BYjIxMDBFaFZTQQ?oc=5)
+
+---
+
+### [Lucas, 11 år, dog i cancer - hedrades av favoritlaget - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMjRYM2lFRmg2SHFmRENnMkdjTUtGclRSUHViZFRjOUF3enk1aXpnQ2lhTXFIa3NVMVMxZUJSZkhZeC1RWDNWU0dZZDN3Tm5ySUpIY1VubHo2dV9Ob19vb1BSSzZYU3IzalpsaWdrdEVXeVkyc2ROc1ZueVZvMmxSY1JNdkgxRjZEbXNpZnJSVUdub2lOMzl2TGtyTy1td2M?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMjRYM2lFRmg2SHFmRENnMkdjTUtGclRSUHViZFRjOUF3enk1aXpnQ2lhTXFIa3NVMVMxZUJSZkhZeC1RWDNWU0dZZDN3Tm5ySUpIY1VubHo2dV9Ob19vb1BSSzZYU3IzalpsaWdrdEVXeVkyc2ROc1ZueVZvMmxSY1JNdkgxRjZEbXNpZnJSVUdub2lOMzl2TGtyTy1td2M?oc=5)
+
+---
+
+### [DN Debatt. ”Ge oss män samma chans till att överleva cancer som kvinnor” - Dagens Nyheter](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZi1HQ0ZsMUttZDdBSU1YeEgwd0VCYzA2Zi0zWEktRGd4UlU3N1dXZnZRb29TbGpUdWdRa29ERHpoR0RTRW5MMXpSNkhXMXVkdldEaXhORS1wRkcyV1FjYVVNenViRHUwdGoyVmphQ1hpd1pSOHdHN1E4alhsa19LSnNZdUpCLTg0Nm5hRmdTNy1pd2s?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZi1HQ0ZsMUttZDdBSU1YeEgwd0VCYzA2Zi0zWEktRGd4UlU3N1dXZnZRb29TbGpUdWdRa29ERHpoR0RTRW5MMXpSNkhXMXVkdldEaXhORS1wRkcyV1FjYVVNenViRHUwdGoyVmphQ1hpd1pSOHdHN1E4alhsa19LSnNZdUpCLTg0Nm5hRmdTNy1pd2s?oc=5)
+
+---
+
+### [Sport: Albert Svanberg obotligt sjuk i cancer - SVT Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTE9KWkpxakk4RklLaXFzVFVOQUYwaUxPd2h5YWROOV9vR196SHFVd0JrdFd6R216TjBBc0dIT1h0VHBRMUQtRGlQQWdwWWtnSjJrWXppanZpTWUyU2tFSEFVSUNyRWxId3AxOUs0bzl1V3ctQUI4SXhMWXdvNA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTE9KWkpxakk4RklLaXFzVFVOQUYwaUxPd2h5YWROOV9vR196SHFVd0JrdFd6R216TjBBc0dIT1h0VHBRMUQtRGlQQWdwWWtnSjJrWXppanZpTWUyU2tFSEFVSUNyRWxId3AxOUs0bzl1V3ctQUI4SXhMWXdvNA?oc=5)
+
+---
+
+### [Med bara avföring var tredje dag, visade en läkarundersökning cancer vid 32 års ålder.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tLYlNrb0xMM3FiaktSRlhkeUFQVmtfcEFpNkQwVXgzUXRXaWtyc0lJY08xUHF3a0V5SkNlWi1fZGE1QW96WDVySVUzdkp2dUtLRklxeFBaM1l5Tmh5TGwwUVI2YzdKNUxjZnl0d3J3aC1uSHVBOW5jR0FtdzE5N3VfWFFqMFZOVTh6Wkp3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tLYlNrb0xMM3FiaktSRlhkeUFQVmtfcEFpNkQwVXgzUXRXaWtyc0lJY08xUHF3a0V5SkNlWi1fZGE1QW96WDVySVUzdkp2dUtLRklxeFBaM1l5Tmh5TGwwUVI2YzdKNUxjZnl0d3J3aC1uSHVBOW5jR0FtdzE5N3VfWFFqMFZOVTh6Wkp3?oc=5)
+
+---
 
 ### [Tidig upptäckt av cancer utökar behandlingsmöjligheterna.](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRHN5djdKODhMZE5kNHZMYkJtMWZscU9kc0VCUjFYTFNHT3hsUGpQV2Z5cWNmckRTSlBsR0lUYTUtVFVlVV9XNHJ5TDF2bnpiNDZMVFktMlpkTFlNWGRYOTNUeDJnR3hvT25JM3otc0U2dmJRN3JYdw?oc=5)
 
