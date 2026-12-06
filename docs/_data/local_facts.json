@@ -204,6 +204,12 @@
  },
  "recent_reviews": [
   {
+   "t": "Pioglitazone",
+   "u": "/drugs/pioglitazone/",
+   "s": "Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade",
+   "d": "2026-12-06"
+  },
+  {
    "t": "Xylometazoline",
    "u": "/drugs/xylometazoline/",
    "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
@@ -340,15 +346,15 @@
    "u": "/drugs/lansoprazol/",
    "s": "„marknadsfört, samtliga 14 giltiga“ → enkomponents + hänvisning",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Ketorolac",
-   "u": "/drugs/ketorolac/",
-   "s": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Pioglitazone",
+   "u": "/drugs/pioglitazone/",
+   "s": "Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade",
+   "d": "2026-12-06"
+  },
   {
    "t": "Xylometazoline",
    "u": "/drugs/xylometazoline/",
@@ -389,12 +395,6 @@
    "t": "Tenoxicam",
    "u": "/drugs/tenoxicam/",
    "s": "„enkel substans och giltigt“ → „enkomponentsprodukt“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sapropterin",
-   "u": "/drugs/sapropterin/",
-   "s": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
    "d": "2026-12-01"
   }
  ],

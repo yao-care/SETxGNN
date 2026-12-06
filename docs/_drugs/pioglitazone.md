@@ -84,11 +84,11 @@ Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform,
 
 <!-- licenses:end -->
 
-Aktuell status för godkännandena finns i tabellen ovan.
+Aktuell status för de nationella godkännandena finns i tabellen ovan. Pioglitazon finns därutöver i läkemedel som godkänts centralt för hela EU via EMA (Actos, Pioglitazone Accord och Pioglitazone Actavis samt kombinationerna Competact, Tandemact och Incresync, enligt EMA:s läkemedelsdata 2026-12-06); centralt godkända läkemedel ingår inte i Läkemedelsverkets data som tabellen bygger på.
 
 <!-- review:begin se-lic-20261106-pioglitazone-1 -->
 
-> **Granskningsrättelse (2026-11-24)**: Ursprungligen stod det: ”Alla tre godkännandena tillhör Holsten Pharma GmbH och är återkallade. Det finns därför för närvarande ingen giltig marknadsförd produkt i Sverige.” Borttaget: uppgiften att godkännandena är återkallade och att det inte finns någon giltig marknadsförd produkt stämde inte med Läkemedelsverkets uppgifter; alla tre godkännanden (Pioglitazone Holsten 57712–57714) har registreringsstatus Godkänd. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/).
+> **Granskningsrättelse (2026-12-06)**: Ursprungligen stod det: ”Alla tre godkännandena tillhör Holsten Pharma GmbH och är återkallade. Det finns därför för närvarande ingen giltig marknadsförd produkt i Sverige.” Rättat: meningen sade att det inte finns någon giltig marknadsförd produkt i Sverige. De tre nationella godkännandena (Pioglitazone Holsten 57712–57714) är avregistrerade, men pioglitazon finns i centralt godkända EU-läkemedel som gäller även i Sverige och som inte ingår i Läkemedelsverkets export. Status för de nationella godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/); [EMA – Medicines (download medicine data)](https://www.ema.europa.eu/en/medicines/download-medicine-data); [EMA – Actos (EMEA/H/C/000285)](https://www.ema.europa.eu/en/medicines/human/EPAR/actos).
 
 <!-- review:end se-lic-20261106-pioglitazone-1 -->
 
@@ -138,7 +138,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
-| 2026-11-24 | Rättat: godkännandena är inte återkallade | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-06 | Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade | Rättad (reviderad 2026-12-06; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/); [EMA – Medicines (download medicine data)](https://www.ema.europa.eu/en/medicines/download-medicine-data); [EMA – Actos (EMEA/H/C/000285)](https://www.ema.europa.eu/en/medicines/human/EPAR/actos) |
 | 2026-11-06 | Borttaget: ”Dessutom saknar pioglitazon giltiga godkännanden i Sverige, och p” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”eftersom godkännandena i Sverige är återkallade” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 

@@ -193,3 +193,11 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 23 則、對到 12 則；新聞頁 藥物 24、適應症 3；關鍵字 801 個（有預測藥物 800、有原適應症藥物 2；太寬的詞 12 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/fetchers/google_rss.py` 加 `parse_with_retry`（Google News 偶爾整次回空或錯誤頁，最多試 3 次、間隔 20 秒）。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## EU 集中許可藥品不在本站許可證資料（2026-12-06）
+
+本站許可證來源 Läkemedelsverket exportmedprodcsv（`scripts/license_adapter.py`）與 2026-03 的 se_fda_drugs.json 只收國家程序（MT 號）：2026-03 那份 29,633 筆裡集中程序（Central）只有 1 筆，現行狀態檔也沒有 EU/1/… 號，所以 EMA 集中許可的藥品（在瑞典同樣有效）整站都不在證據包與程式許可證表裡。
+- 2026-12-06 量測（EuTxGNN data/raw/ema_medicines.json，人用 Authorised，依 monitor_inn 整字比對成分）：公開頁 459 頁中 168 頁有 EMA 集中許可產品，其中 167 頁另有有效的國家許可，狀態列「Marknadsförd」成立，只是張數沒算到集中許可；只有 pioglitazone 國家許可全部 Avregistrerad、狀態列寫 Inte marknadsförd，而 Actos、Pioglitazone Accord／Actavis、Competact、Tandemact、Incresync 是 EMA Authorised。
+- pioglitazone 以 `se-lic-20261106-pioglitazone-1` 同 id 重發（前版存 history；說明原寫三張 Holsten 為 Godkänd，11-30 排程起已 Avregistrerad）：程式表下一句寫明另有集中許可藥品、不在 Läkemedelsverket 國家資料。狀態列與張數列照舊由程式依國家資料維護。SETxGNN #176 結案。
+- 程式表與張數照舊只算國家許可；要把 EMA 集中許可收進證據包（全站張數會變）是另一個決定，還沒做。
+
