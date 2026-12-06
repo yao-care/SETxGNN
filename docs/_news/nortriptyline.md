@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Nortriptyline. 2 förutsagda indikationer."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om Nortriptyline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Nortriptyline?">
-<strong>Nortriptyline</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 2 förutsagda indikationer.
+<strong>Nortriptyline</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 2 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Nortriptyline me
 <p><a href="{{ '/drugs/nortriptyline/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (16)
+
+### [Efter drygt 3 000 hjärnavbildningar: Forskare gör häpnadsväckande upptäckt om orsaken till adhd och autism - Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckw4bXplUlhwVHFibmJiejdQdTEzTzlSSXZ0bVVyS1d4ZzRkdTljYmlSRmE4UGRWWmNUZDlMU3RfeHR6UHNLcEdNUFpaVUkwTjVaOXRIbXNXT2FfUXlCdXhIMHRPN3ZzUy1wTXJIN1A2ZWlvSDhiR3hpQzY3a1Y2TEQtenRHTVFGcFF5ZFdrOUV3Q0pFdFhLWTFDUmloZlVVUWVkM1M3S1hxTVAyYUxpNTBkYkdSRFlJNE9MZkxnREwxWjE0bExlTk9xSUMwdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Källa: [Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckw4bXplUlhwVHFibmJiejdQdTEzTzlSSXZ0bVVyS1d4ZzRkdTljYmlSRmE4UGRWWmNUZDlMU3RfeHR6UHNLcEdNUFpaVUkwTjVaOXRIbXNXT2FfUXlCdXhIMHRPN3ZzUy1wTXJIN1A2ZWlvSDhiR3hpQzY3a1Y2TEQtenRHTVFGcFF5ZFdrOUV3Q0pFdFhLWTFDUmloZlVVUWVkM1M3S1hxTVAyYUxpNTBkYkdSRFlJNE9MZkxnREwxWjE0bExlTk9xSUMwdw?oc=5)
+
+---
 
 ### [Får inte smärtstillande – på grund av adhd-diagnos - Värnamo Nyheter](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTDF5QjQ4amxvSnl2RWI1YUZVUkZPeGxnMUV4NjZMYkdpdGlHbEg0VWxUblc1emZLb2lGV2FfNlZWOHkwcnQweFhjSlZXZEZFdFFodzEtbkpTLXVKZ1JWUDBWdDM0bTNPQTBnWmFRTzd2blA0WFRUZk0tc2t5eFBMb1pB?oc=5)
 
@@ -43,16 +53,6 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Nortriptyline me
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
 
 Källa: [Värnamo Nyheter](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTDF5QjQ4amxvSnl2RWI1YUZVUkZPeGxnMUV4NjZMYkdpdGlHbEg0VWxUblc1emZLb2lGV2FfNlZWOHkwcnQweFhjSlZXZEZFdFFodzEtbkpTLXVKZ1JWUDBWdDM0bTNPQTBnWmFRTzd2blA0WFRUZk0tc2t5eFBMb1pB?oc=5)
-
----
-
-### [Allt fler unga vill ompröva autism- och adhd-diagnoser - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEN3EyQlVKdU9PTnZvTi1vWWtJR0RaSTBFZWh0RDdYcUdNNklZQ0Vudmx4OGZJeG5NTGVKcVNQMWs4VmF5SFc4Y3Jn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
-
-Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEN3EyQlVKdU9PTnZvTi1vWWtJR0RaSTBFZWh0RDdYcUdNNklZQ0Vudmx4OGZJeG5NTGVKcVNQMWs4VmF5SFc4Y3Jn?oc=5)
 
 ---
 
@@ -73,6 +73,16 @@ Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
 
 Källa: [Kvartal](https://news.google.com/rss/articles/CBMijAFBVV95cUxObm1ReG14aGtnWmc2cFpZZUl4cWwyTVIyaGZtUzRXdmY1dzYxcUU2VzFjcV9kWGJmYU01UUk1YXlJdlFoNmotLTBsTXpsbmhHZlhhbGhqeGp4SVVtZ0Rwb1Q3cW9zSFhGZTRKeU82a3V3YlV3bVJuQ1hkZmdNNFM2Q2UxZ0VZRUNyVWFBMg?oc=5)
+
+---
+
+### [Allt fler unga vill ompröva autism- och adhd-diagnoser - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEN3EyQlVKdU9PTnZvTi1vWWtJR0RaSTBFZWh0RDdYcUdNNklZQ0Vudmx4OGZJeG5NTGVKcVNQMWs4VmF5SFc4Y3Jn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L2)</span>
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEN3EyQlVKdU9PTnZvTi1vWWtJR0RaSTBFZWh0RDdYcUdNNklZQ0Vudmx4OGZJeG5NTGVKcVNQMWs4VmF5SFc4Y3Jn?oc=5)
 
 ---
 
