@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (19)
+
+### [SK Hynix och TSMC ska minska sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [DI](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
+
+---
+
+### [FORSKARKRÖNIKAN: Sociala medieföretagen gör dig medvetet beroende](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZUlZsUzV4aFJrTEQ0Q01yVXBTRU8xODF1SDdoSzhwOW9JYzNHOWgtN3lmOUNIT3lOLUczcWY2cXE0TU5DRHZqQUFkbFhVWk9jZ1JiNENQV0JoMy1FR0Z3eW0zck9NaU93YUlkWUJYeE41eU01TExHRjF3V2xFTFNIYXZUUGpBN21JdjFUWk93cUVkRHRCSW9ZamczMnlYZXpJU3pFWE5zVUxITEtn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Ekuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZUlZsUzV4aFJrTEQ0Q01yVXBTRU8xODF1SDdoSzhwOW9JYzNHOWgtN3lmOUNIT3lOLUczcWY2cXE0TU5DRHZqQUFkbFhVWk9jZ1JiNENQV0JoMy1FR0Z3eW0zck9NaU93YUlkWUJYeE41eU01TExHRjF3V2xFTFNIYXZUUGpBN21JdjFUWk93cUVkRHRCSW9ZamczMnlYZXpJU3pFWE5zVUxITEtn?oc=5)
+
+---
+
+### [Doktor, jag är orolig över den ökande andelen tonårsdepressioner som härrör från sociala medier och AI-beroende.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
+
+2026-12-05 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
+
+---
+
+### [Washingtonmedia: Europas och Indo-Stillahavsområdets säkerhet är oskiljaktig, strategiskt beroende av Kina äventyrar demokratiernas suveränitet - Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
+
+---
 
 ### [Kristerssons regering blir mer beroende av utskotten - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
 

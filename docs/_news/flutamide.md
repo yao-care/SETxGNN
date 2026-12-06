@@ -1,16 +1,139 @@
 ---
-layout: id_redirect
-permalink: /news/flutamide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Flutamide"
+parent: Hälsonyheter
 nav_exclude: true
+description: "Hälsonyheter om Flutamide. 8 förutsagda indikationer."
+permalink: /news/flutamide/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/flutamide/">
-<meta http-equiv="refresh" content="0; url=/drugs/flutamide/">
-<script>location="/drugs/flutamide/"</script>
-<a href="/drugs/flutamide/">/drugs/flutamide/</a>
-</html>
+
+# Nyheter om Flutamide
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Flutamide?">
+<strong>Flutamide</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Flutamide med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Förutsagda indikationer (8)</strong>:<ul>
+<li>fibroma of prostate</li>
+<li>Brenner tumor</li>
+<li>benign reproductive system neoplasm</li>
+<li>prostate leiomyoma</li>
+<li>benign prostate phyllodes tumor</li>
+<li>HIV-sjukdom (HIV infectious disease)</li>
+<li>Simian immunbristvirusinfektion (simian immunodeficiency virus infection)</li>
+<li>Felint immunbristsyndrom hos katt (feline acquired immunodeficiency syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/flutamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (5)
+
+### [Hung Yen samarbetar mot målet att få ett slut på aids-epidemin senast 2030.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2prS3owM3prWTlmVFJ1Wjd3RHFnTzhJSm5iMmtPUzRlYTNxTEg0a0U3aUdSYUdQQ1FFckstV0tnOWNFbGtMX3pBZ2hQbmVtYTlpRjc5ZGZMRXlNWjZTYlJEaFMyT3VYbjdibG40RVlqRVhRMGx2bml3RHFDejZzbmJqQWROM2MxN3FjS21WNUdGMVc0cFo1eDE5YnZsRDg4SkE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2prS3owM3prWTlmVFJ1Wjd3RHFnTzhJSm5iMmtPUzRlYTNxTEg0a0U3aUdSYUdQQ1FFckstV0tnOWNFbGtMX3pBZ2hQbmVtYTlpRjc5ZGZMRXlNWjZTYlJEaFMyT3VYbjdibG40RVlqRVhRMGx2bml3RHFDejZzbmJqQWROM2MxN3FjS21WNUdGMVc0cFo1eDE5YnZsRDg4SkE?oc=5)
+
+---
+
+### [Att förstå hiv/aids på rätt sätt och eliminera stigma i skolor.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZ1pSMnVmSTVMVEZVWVhjRmliMmpGOTRCSzdYMkpXUDRIMVExZHJhRlA3SXlGeHZUak44TExJM1kweC1DUG9uZUdVQ2hQdWg0d01Iak9kcmE2cERtYTlDQ3FqUFJlRWlIR2xZRjZidUZvOTNhREo1ZnZ4WDN6MHc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZ1pSMnVmSTVMVEZVWVhjRmliMmpGOTRCSzdYMkpXUDRIMVExZHJhRlA3SXlGeHZUak44TExJM1kweC1DUG9uZUdVQ2hQdWg0d01Iak9kcmE2cERtYTlDQ3FqUFJlRWlIR2xZRjZidUZvOTNhREo1ZnZ4WDN6MHc?oc=5)
+
+---
+
+### [HIV/AIDS tenderar att drabba yngre människor, med en ökning av sexuellt överförbara infektioner | Inrikesfrågor och samhälle](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY19aOEc1bzl1ZkMxWHoxVVRfNjlzZ3ppSVNjeDJadmlmRTd1UDRIOUh6bi1iWXpidmRkNzFuYWM3Z28wLU5wdk9iLUpZdENKSkE3N2NBYUJCUW5wcVU3NF9JYVR6dzRJU0ZJQVZxM0puRkdVX3hteVlGTFRHQVZKMTBRZ0VINzFVMkl4eVRpQS00ZmE4UGN2ejNxMmlsa3FJZlZaeVdRNHRmUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY19aOEc1bzl1ZkMxWHoxVVRfNjlzZ3ppSVNjeDJadmlmRTd1UDRIOUh6bi1iWXpidmRkNzFuYWM3Z28wLU5wdk9iLUpZdENKSkE3N2NBYUJCUW5wcVU3NF9JYVR6dzRJU0ZJQVZxM0puRkdVX3hteVlGTFRHQVZKMTBRZ0VINzFVMkl4eVRpQS00ZmE4UGN2ejNxMmlsa3FJZlZaeVdRNHRmUQ?oc=5)
+
+---
+
+### [Cam Lam kommun lanserar den nationella aktionsmånaden för förebyggande och kontroll av hiv/aids år 2026.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYll0R1BDNlNFdmhkTWVJT1dYTnhGRTlnVXBROXFVQVZVRkZoVElEMUFYenNPTDAwZWtVbEpURzNSMnllUVNfY0I2ejA3ZGNCVWRvakpBUnY0bG9IV3NEa3gxUnQ2bWxSbmUzMDhhb1Y5d2x5SVRSNTRJbG1qRmViUmc5UTI2a2JCRF9CY2lzeVVaaFNyQ190VHpOTXNZSHFaakZlTHRsZzZRUQ?oc=5)
+
+---
+
+### [HIV/AIDS: Kampen är inte över.](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWjROa0p1UnFQVjNtSFdRZ3lMajN3RWZpaFhpLXVVd0lROEZlWlFCeEJUTl9KaGEtRFZyeVduak12V2dRQ3N2ZHBnQTR0YlRjN3JPY09naVozMVZWUS00cWdHTmVEWEh1a1Fr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWjROa0p1UnFQVjNtSFdRZ3lMajN3RWZpaFhpLXVVd0lROEZlWlFCeEJUTl9KaGEtRFZyeVduak12V2dRQ3N2ZHBnQTR0YlRjN3JPY09naVozMVZWUS00cWdHTmVEWEh1a1Fr?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

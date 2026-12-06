@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 6 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 7 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om vattkoppor (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (7)
+
+### [Vattkoppor hos vuxna: Underskatta inte risken för allvarliga komplikationer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWmxhWlBCSzU2ZndFb3pwaE01RmlIUkpQT3R4WHQ4V1lpMEhScmE5VDNvNE9ubEdpUktzQndvRFdoUkliRkZjd0RMVVp0UDNYVm41U1VSTXJvNVZ3MDdXRjE5NEN4cFZ1QzlYQU82Yk1KZ0FtNVJVVEdhekhKVEVIRnVZTFc1ZFptODgtVjQxU3M?oc=5)
+
+2026-12-03
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWmxhWlBCSzU2ZndFb3pwaE01RmlIUkpQT3R4WHQ4V1lpMEhScmE5VDNvNE9ubEdpUktzQndvRFdoUkliRkZjd0RMVVp0UDNYVm41U1VSTXJvNVZ3MDdXRjE5NEN4cFZ1QzlYQU82Yk1KZ0FtNVJVVEdhekhKVEVIRnVZTFc1ZFptODgtVjQxU3M?oc=5)
+
+---
 
 ### [Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dorzolamide. 7 förutsagda indikationer."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (6)
 
 ### [Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
 
@@ -58,6 +58,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd
 <span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
+
+---
+
+### [Att rädda ett barn med kritisk andningssvikt på grund av septisk chock.](https://news.google.com/rss/articles/CBMifkFVX3lxTFB0c0ViYmN0M0tLSTFwNm9qRGRER3ZWY0R4MjZQdmFkV25ZMWZDTVB3bkNLS3FCNmJtTE1LOHY5elY1aG15MVFwNVI3U3psYmM5UkJKa05SSzJWUnFGOFI2ODdNN29xdUlVOVJPWHA1M2tGTk5aSFktVGtfblAwZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">andningssvikt</span>
+
+<span class="news-basis">Koppling: “andningssvikt” → förutsagd indikation ”respiratory failure” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFB0c0ViYmN0M0tLSTFwNm9qRGRER3ZWY0R4MjZQdmFkV25ZMWZDTVB3bkNLS3FCNmJtTE1LOHY5elY1aG15MVFwNVI3U3psYmM5UkJKa05SSzJWUnFGOFI2ODdNN29xdUlVOVJPWHA1M2tGTk5aSFktVGtfblAwZw?oc=5)
 
 ---
 

@@ -1,7 +1,723 @@
 {
-  "generated": "2026-12-06T03:27:46.240093+00:00",
-  "count": 91,
+  "generated": "2026-12-06T12:31:39.007632+00:00",
+  "count": 102,
   "news": [
+    {
+      "id": "b0c5a4718b99",
+      "title": "Hung Yen samarbetar mot målet att få ett slut på aids-epidemin senast 2030.",
+      "published": "2026-12-06T12:12:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2prS3owM3prWTlmVFJ1Wjd3RHFnTzhJSm5iMmtPUzRlYTNxTEg0a0U3aUdSYUdQQ1FFckstV0tnOWNFbGtMX3pBZ2hQbmVtYTlpRjc5ZGZMRXlNWjZTYlJEaFMyT3VYbjdibG40RVlqRVhRMGx2bml3RHFDejZzbmJqQWROM2MxN3FjS21WNUdGMVc0cFo1eDE5YnZsRDg4SkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dcdb60515243",
+      "title": "SK Hynix och TSMC ska minska sitt beroende av Nvidia",
+      "published": "2026-12-06T09:41:36+00:00",
+      "sources": [
+        {
+          "name": "DI",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aeea54b78b83",
+      "title": "FORSKARKRÖNIKAN: Sociala medieföretagen gör dig medvetet beroende",
+      "published": "2026-12-06T05:15:48+00:00",
+      "sources": [
+        {
+          "name": "Ekuriren",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZUlZsUzV4aFJrTEQ0Q01yVXBTRU8xODF1SDdoSzhwOW9JYzNHOWgtN3lmOUNIT3lOLUczcWY2cXE0TU5DRHZqQUFkbFhVWk9jZ1JiNENQV0JoMy1FR0Z3eW0zck9NaU93YUlkWUJYeE41eU01TExHRjF3V2xFTFNIYXZUUGpBN21JdjFUWk93cUVkRHRCSW9ZamczMnlYZXpJU3pFWE5zVUxITEtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1be5c13853f2",
+      "title": "Doktor, jag är orolig över den ökande andelen tonårsdepressioner som härrör från sociala medier och AI-beroende.",
+      "published": "2026-12-05T23:25:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1b379bd3801",
+      "title": "Washingtonmedia: Europas och Indo-Stillahavsområdets säkerhet är oskiljaktig, strategiskt beroende av Kina äventyrar demokratiernas suveränitet - Bota Sot",
+      "published": "2026-12-05T22:01:16+00:00",
+      "sources": [
+        {
+          "name": "Bota Sot",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5caa127e7a1e",
+      "title": "Att förstå hiv/aids på rätt sätt och eliminera stigma i skolor.",
+      "published": "2026-12-05T07:46:03+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZ1pSMnVmSTVMVEZVWVhjRmliMmpGOTRCSzdYMkpXUDRIMVExZHJhRlA3SXlGeHZUak44TExJM1kweC1DUG9uZUdVQ2hQdWg0d01Iak9kcmE2cERtYTlDQ3FqUFJlRWlIR2xZRjZidUZvOTNhREo1ZnZ4WDN6MHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cccfc27eabf9",
+      "title": "HIV/AIDS tenderar att drabba yngre människor, med en ökning av sexuellt överförbara infektioner | Inrikesfrågor och samhälle",
+      "published": "2026-12-04T05:12:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY19aOEc1bzl1ZkMxWHoxVVRfNjlzZ3ppSVNjeDJadmlmRTd1UDRIOUh6bi1iWXpidmRkNzFuYWM3Z28wLU5wdk9iLUpZdENKSkE3N2NBYUJCUW5wcVU3NF9JYVR6dzRJU0ZJQVZxM0puRkdVX3hteVlGTFRHQVZKMTBRZ0VINzFVMkl4eVRpQS00ZmE4UGN2ejNxMmlsa3FJZlZaeVdRNHRmUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e21c220cc7e2",
+      "title": "Vattkoppor hos vuxna: Underskatta inte risken för allvarliga komplikationer.",
+      "published": "2026-12-03T18:35:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWmxhWlBCSzU2ZndFb3pwaE01RmlIUkpQT3R4WHQ4V1lpMEhScmE5VDNvNE9ubEdpUktzQndvRFdoUkliRkZjd0RMVVp0UDNYVm41U1VSTXJvNVZ3MDdXRjE5NEN4cFZ1QzlYQU82Yk1KZ0FtNVJVVEdhekhKVEVIRnVZTFc1ZFptODgtVjQxU3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc022dde0b17",
+      "title": "Cam Lam kommun lanserar den nationella aktionsmånaden för förebyggande och kontroll av hiv/aids år 2026.",
+      "published": "2026-12-03T11:46:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5"
+        },
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYll0R1BDNlNFdmhkTWVJT1dYTnhGRTlnVXBROXFVQVZVRkZoVElEMUFYenNPTDAwZWtVbEpURzNSMnllUVNfY0I2ejA3ZGNCVWRvakpBUnY0bG9IV3NEa3gxUnQ2bWxSbmUzMDhhb1Y5d2x5SVRSNTRJbG1qRmViUmc5UTI2a2JCRF9CY2lzeVVaaFNyQ190VHpOTXNZSHFaakZlTHRsZzZRUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28baa157fa2c",
+      "title": "HIV/AIDS: Kampen är inte över.",
+      "published": "2026-12-03T01:11:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWjROa0p1UnFQVjNtSFdRZ3lMajN3RWZpaFhpLXVVd0lROEZlWlFCeEJUTl9KaGEtRFZyeVduak12V2dRQ3N2ZHBnQTR0YlRjN3JPY09naVozMVZWUS00cWdHTmVEWEh1a1Fr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6617605b028f",
+      "title": "Gustav Mandelmann: ”Jag har bipolär sjukdom” - TV4 Nyheterna",
+      "published": "2026-12-02T08:00:09+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolär sjukdom",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70dc8661ef83",
+      "title": "Att rädda ett barn med kritisk andningssvikt på grund av septisk chock.",
+      "published": "2026-12-02T06:01:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0c0ViYmN0M0tLSTFwNm9qRGRER3ZWY0R4MjZQdmFkV25ZMWZDTVB3bkNLS3FCNmJtTE1LOHY5elY1aG15MVFwNVI3U3psYmM5UkJKa05SSzJWUnFGOFI2ODdNN29xdUlVOVJPWHA1M2tGTk5aSFktVGtfblAwZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "andningssvikt",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fd3f2a366d2",
+      "title": "Farliga komplikationer för personer med kronisk obstruktiv lungsjukdom.",
+      "published": "2026-12-01T17:58:08+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZU0zX3VJS0tzRC0wRFdnal9qWkl3bTQ5VXpPZGxSd09oal80dVR1V0w3WHNua1NieFBGZ2lUdDNqZkZpMzhQT3kxTWRCMWFBeVkwY09aQXN0UWN3ZjA0TXlJZFBuMEp1c1UtcXFrSEJOMVp1U0hOMHlIUHJqUlJOdjBocUpFT1lJQUhybEduSGkxd21oYTRjYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "obstruktiv lungsjukdom",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b915886662e8",
+      "title": "Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?",
+      "published": "2026-11-30T19:46:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f17f14fd77b",
+      "title": "Om man bortser från vattkoppor utvecklade en 44-årig man komplikationer till följd av akut andningssvikt.",
+      "published": "2026-11-30T08:20:53+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "andningssvikt",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b490d82a6973",
       "title": "En 34-årig man fick diagnosen kolorektal cancer eftersom han ignorerade varningssignaler.",
@@ -717,81 +1433,6 @@
               "slug": "fluoxetine",
               "name": "Fluoxetine",
               "url": "/drugs/fluoxetine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -2203,31 +2844,6 @@
       ]
     },
     {
-      "id": "b915886662e8",
-      "title": "Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?",
-      "published": "2026-11-30T19:46:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "vattkoppor",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3530f028b302",
       "title": "Elisabeth fick hjärtsvikt av sitt schema",
       "published": "2026-11-30T05:00:00+00:00",
@@ -2642,31 +3258,6 @@
               "slug": "baclofen",
               "name": "Baclofen",
               "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5fd3f2a366d2",
-      "title": "Farliga komplikationer för personer med kronisk obstruktiv lungsjukdom.",
-      "published": "2026-12-01T17:58:08+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZU0zX3VJS0tzRC0wRFdnal9qWkl3bTQ5VXpPZGxSd09oal80dVR1V0w3WHNua1NieFBGZ2lUdDNqZkZpMzhQT3kxTWRCMWFBeVkwY09aQXN0UWN3ZjA0TXlJZFBuMEp1c1UtcXFrSEJOMVp1U0hOMHlIUHJqUlJOdjBocUpFT1lJQUhybEduSGkxd21oYTRjYg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "obstruktiv lungsjukdom",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
             }
           ]
         }
@@ -3648,31 +4239,6 @@
       ]
     },
     {
-      "id": "6617605b028f",
-      "title": "Gustav Mandelmann: ”Jag har bipolär sjukdom” - TV4 Nyheterna",
-      "published": "2026-12-02T08:00:09+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolär sjukdom",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4a118ad96074",
       "title": "Enklaste huskuren mot urinvägsinfektion funkar!",
       "published": "2026-12-01T08:00:00+00:00",
@@ -4452,43 +5018,6 @@
               "slug": "rotigotine",
               "name": "Rotigotine",
               "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3f17f14fd77b",
-      "title": "Om man bortser från vattkoppor utvecklade en 44-årig man komplikationer till följd av akut andningssvikt.",
-      "published": "2026-11-30T08:20:53+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "andningssvikt",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "vattkoppor",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }

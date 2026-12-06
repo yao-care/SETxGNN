@@ -124,6 +124,30 @@
       "count": 15
     }
   ],
+  "/drugs/busulfan/": [
+    {
+      "url": "/news/busulfan/",
+      "title": "Nyheter om Busulfan",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
+    }
+  ],
+  "/drugs/cabazitaxel/": [
+    {
+      "url": "/news/cabazitaxel/",
+      "title": "Nyheter om Cabazitaxel",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
+    }
+  ],
   "/drugs/candesartan/": [
     {
       "url": "/news/candesartan/",
@@ -290,6 +314,18 @@
       "count": 13
     }
   ],
+  "/drugs/deferasirox/": [
+    {
+      "url": "/news/deferasirox/",
+      "title": "Nyheter om Deferasirox",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
+    }
+  ],
   "/drugs/desogestrel/": [
     {
       "url": "/news/desogestrel/",
@@ -383,17 +419,17 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nyheter om Dorzolamide",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Nyheter om andningssvikt (respiratory failure)",
+      "count": 3
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
       "count": 3
-    },
-    {
-      "url": "/news/respiratory-failure/",
-      "title": "Nyheter om andningssvikt (respiratory failure)",
-      "count": 2
     }
   ],
   "/drugs/doxorubicin/": [
@@ -442,6 +478,18 @@
       "url": "/news/myocardial-ischemia/",
       "title": "Nyheter om myokardischemi (myocardial ischemia)",
       "count": 1
+    }
+  ],
+  "/drugs/entecavir/": [
+    {
+      "url": "/news/entecavir/",
+      "title": "Nyheter om Entecavir",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
     }
   ],
   "/drugs/epinephrine/": [
@@ -520,12 +568,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nyheter om Famciclovir",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/chickenpox/",
       "title": "Nyheter om vattkoppor (chickenpox)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -581,11 +629,28 @@
       "count": 4
     }
   ],
+  "/drugs/flutamide/": [
+    {
+      "url": "/news/flutamide/",
+      "title": "Nyheter om Flutamide",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
+    }
+  ],
   "/drugs/fulvestrant/": [
     {
       "url": "/news/fulvestrant/",
       "title": "Nyheter om Fulvestrant",
-      "count": 1
+      "count": 6
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
     },
     {
       "url": "/news/acne/",
@@ -958,6 +1023,18 @@
       "count": 2
     }
   ],
+  "/drugs/pravastatin/": [
+    {
+      "url": "/news/pravastatin/",
+      "title": "Nyheter om Pravastatin",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
+    }
+  ],
   "/drugs/pregabalin/": [
     {
       "url": "/news/pregabalin/",
@@ -1006,16 +1083,45 @@
       "count": 1
     }
   ],
+  "/drugs/rifabutin/": [
+    {
+      "url": "/news/rifabutin/",
+      "title": "Nyheter om Rifabutin",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
+    }
+  ],
   "/drugs/rifampicin/": [
     {
       "url": "/news/rifampicin/",
       "title": "Nyheter om Rifampicin",
-      "count": 1
+      "count": 6
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nyheter om finnar (acne)",
       "count": 1
+    }
+  ],
+  "/drugs/rivaroxaban/": [
+    {
+      "url": "/news/rivaroxaban/",
+      "title": "Nyheter om Rivaroxaban",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
     }
   ],
   "/drugs/rocuronium/": [
@@ -1100,6 +1206,18 @@
       "count": 2
     }
   ],
+  "/drugs/simvastatin/": [
+    {
+      "url": "/news/simvastatin/",
+      "title": "Nyheter om Simvastatin",
+      "count": 5
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nyheter om aids (hiv infectious disease)",
+      "count": 5
+    }
+  ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
@@ -1152,12 +1270,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Nyheter om Thiopental",
-      "count": 15
+      "count": 19
     },
     {
       "url": "/news/substance-abusedependence/",
       "title": "Nyheter om beroende (substance abuse/dependence)",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/migraine-disorder/",

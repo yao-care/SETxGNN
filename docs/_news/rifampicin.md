@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rifampicin?">
-<strong>Rifampicin</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Rifampicin</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rifampicin med d
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (6)
+
+### [Hung Yen samarbetar mot målet att få ett slut på aids-epidemin senast 2030.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2prS3owM3prWTlmVFJ1Wjd3RHFnTzhJSm5iMmtPUzRlYTNxTEg0a0U3aUdSYUdQQ1FFckstV0tnOWNFbGtMX3pBZ2hQbmVtYTlpRjc5ZGZMRXlNWjZTYlJEaFMyT3VYbjdibG40RVlqRVhRMGx2bml3RHFDejZzbmJqQWROM2MxN3FjS21WNUdGMVc0cFo1eDE5YnZsRDg4SkE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2prS3owM3prWTlmVFJ1Wjd3RHFnTzhJSm5iMmtPUzRlYTNxTEg0a0U3aUdSYUdQQ1FFckstV0tnOWNFbGtMX3pBZ2hQbmVtYTlpRjc5ZGZMRXlNWjZTYlJEaFMyT3VYbjdibG40RVlqRVhRMGx2bml3RHFDejZzbmJqQWROM2MxN3FjS21WNUdGMVc0cFo1eDE5YnZsRDg4SkE?oc=5)
+
+---
+
+### [Att förstå hiv/aids på rätt sätt och eliminera stigma i skolor.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZ1pSMnVmSTVMVEZVWVhjRmliMmpGOTRCSzdYMkpXUDRIMVExZHJhRlA3SXlGeHZUak44TExJM1kweC1DUG9uZUdVQ2hQdWg0d01Iak9kcmE2cERtYTlDQ3FqUFJlRWlIR2xZRjZidUZvOTNhREo1ZnZ4WDN6MHc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZ1pSMnVmSTVMVEZVWVhjRmliMmpGOTRCSzdYMkpXUDRIMVExZHJhRlA3SXlGeHZUak44TExJM1kweC1DUG9uZUdVQ2hQdWg0d01Iak9kcmE2cERtYTlDQ3FqUFJlRWlIR2xZRjZidUZvOTNhREo1ZnZ4WDN6MHc?oc=5)
+
+---
+
+### [HIV/AIDS tenderar att drabba yngre människor, med en ökning av sexuellt överförbara infektioner | Inrikesfrågor och samhälle](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY19aOEc1bzl1ZkMxWHoxVVRfNjlzZ3ppSVNjeDJadmlmRTd1UDRIOUh6bi1iWXpidmRkNzFuYWM3Z28wLU5wdk9iLUpZdENKSkE3N2NBYUJCUW5wcVU3NF9JYVR6dzRJU0ZJQVZxM0puRkdVX3hteVlGTFRHQVZKMTBRZ0VINzFVMkl4eVRpQS00ZmE4UGN2ejNxMmlsa3FJZlZaeVdRNHRmUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY19aOEc1bzl1ZkMxWHoxVVRfNjlzZ3ppSVNjeDJadmlmRTd1UDRIOUh6bi1iWXpidmRkNzFuYWM3Z28wLU5wdk9iLUpZdENKSkE3N2NBYUJCUW5wcVU3NF9JYVR6dzRJU0ZJQVZxM0puRkdVX3hteVlGTFRHQVZKMTBRZ0VINzFVMkl4eVRpQS00ZmE4UGN2ejNxMmlsa3FJZlZaeVdRNHRmUQ?oc=5)
+
+---
+
+### [Cam Lam kommun lanserar den nationella aktionsmånaden för förebyggande och kontroll av hiv/aids år 2026.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYll0R1BDNlNFdmhkTWVJT1dYTnhGRTlnVXBROXFVQVZVRkZoVElEMUFYenNPTDAwZWtVbEpURzNSMnllUVNfY0I2ejA3ZGNCVWRvakpBUnY0bG9IV3NEa3gxUnQ2bWxSbmUzMDhhb1Y5d2x5SVRSNTRJbG1qRmViUmc5UTI2a2JCRF9CY2lzeVVaaFNyQ190VHpOTXNZSHFaakZlTHRsZzZRUQ?oc=5)
+
+---
+
+### [HIV/AIDS: Kampen är inte över.](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWjROa0p1UnFQVjNtSFdRZ3lMajN3RWZpaFhpLXVVd0lROEZlWlFCeEJUTl9KaGEtRFZyeVduak12V2dRQ3N2ZHBnQTR0YlRjN3JPY09naVozMVZWUS00cWdHTmVEWEh1a1Fr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWjROa0p1UnFQVjNtSFdRZ3lMajN3RWZpaFhpLXVVd0lROEZlWlFCeEJUTl9KaGEtRFZyeVduak12V2dRQ3N2ZHBnQTR0YlRjN3JPY09naVozMVZWUS00cWdHTmVEWEh1a1Fr?oc=5)
+
+---
 
 ### [15 minuter från Uutiset – Fashionabla finnar finnes - SVT Play](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5)
 
