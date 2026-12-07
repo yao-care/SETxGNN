@@ -1487,7 +1487,7 @@
       "date": "2026-11-25"
     },
     "plerixafor": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
       "date": "2026-12-07"
     },
@@ -5701,6 +5701,13 @@
       "date": "2026-12-07",
       "from": "\"Zonisamide: predikterad ny indikation Tourette syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
       "to": "\"Zonisamide: predikterad ny indikation Tourette syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/plerixafor.md",
+      "date": "2026-12-07",
+      "from": "\"Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)\"",
+      "to": "\"Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

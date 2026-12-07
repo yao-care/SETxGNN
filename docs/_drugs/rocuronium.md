@@ -5,7 +5,7 @@ parent: Endast modellprediktion (L5)
 nav_order: 385
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Rocuronium: predikterad ny indikation Migrän (migraine disorder) (evidensnivå L5). Ursprunglig indikation: Uppgift saknas i licensdata (neuromuskulär blockad vid anestesi är de…"
 monitor_inn: "rocuronium"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "cauda equina syndrome", "atrophoderma vermiculata", "ulerythema ophryogenesis", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome", "sciatic neuropathy", "headache disorder"]
@@ -52,8 +52,8 @@ Rocuronium är ett muskelrelaxerande läkemedel (icke-depolariserande neuromusku
 | Förutsagd ny indikation | Migrän (migraine disorder) |
 | TxGNN-förutsägelsepoäng | 0,9990 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
-| Antal godkännanden | 6 (giltiga: 6) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
+| Antal godkännanden | 7 (giltiga: 7) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -88,7 +88,7 @@ Något rimligt samband mellan denna mekanism och migrän har inte identifierats.
 | 25535 | Rocuronium hameln | Injektions-/infusionsvätska, lösning | Hameln Pharma gmbh | Godkänd |
 | 25537 | Rocuronium B. Braun | Injektions-/infusionsvätska, lösning | B. Braun Melsungen AG | Godkänd |
 
-Tabellen visar 5 av 6 godkännanden i uppgifterna.
+Tabellen visar 5 av 7 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
 

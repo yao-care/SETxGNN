@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 355
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 monitor_inn: "PLERIXAFOR"
 predicted_indications: ["CMM7", "pediatric leptomeningeal melanoma", "epithelioid cell uveal melanoma", "bronchitis", "vulvar melanoma (disease)", "myeloid leukemia"]
-description: "Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)"
+description: "Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)"
 ---
 
 # Plerixafor
@@ -52,8 +52,8 @@ Plerixafor används som stamcellsmobiliserande läkemedel hos patienter med plas
 | Förutsagd ny indikation | CMM7 |
 | TxGNN-förutsägelsepoäng | 0.9934 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 6) |
-| Antal godkännanden | 6 (giltiga: 5) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 7) |
+| Antal godkännanden | 7 (giltiga: 6) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -98,6 +98,8 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 | 62431 | Plerixafor Seacross | Injektionsvätska, lösning | Seacross Pharma (Europe) Limited | Godkänd |
 | EMEA/H/C/001030 | Mozobil | – | Sanofi B.V. | Godkänd (centralt EU-godkännande, EMA) |
 | EMEA/H/C/005943 | Plerixafor Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
+
+Tabellen visar 6 av 7 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 

@@ -3080,6 +3080,17 @@
     "x": 0
    },
    {
+    "t": "Rocuronium",
+    "u": "/drugs/rocuronium/",
+    "l": "L5",
+    "i": "Migrän",
+    "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "x": 0
+   },
+   {
     "t": "Ziprasidone",
     "u": "/drugs/ziprasidone/",
     "l": "L5",
@@ -3278,14 +3289,14 @@
     "x": 0
    },
    {
-    "t": "Rocuronium",
-    "u": "/drugs/rocuronium/",
+    "t": "Plerixafor",
+    "u": "/drugs/plerixafor/",
     "l": "L5",
-    "i": "Migrän",
-    "lt": 6,
+    "i": "CMM7",
+    "lt": 7,
     "lv": 6,
-    "r": 1,
-    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "r": 3,
+    "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
     "x": 0
    },
    {
@@ -3429,17 +3440,6 @@
     "lv": 5,
     "r": 4,
     "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna, och v”",
-    "x": 0
-   },
-   {
-    "t": "Plerixafor",
-    "u": "/drugs/plerixafor/",
-    "l": "L5",
-    "i": "CMM7",
-    "lt": 6,
-    "lv": 5,
-    "r": 3,
-    "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
     "x": 0
    },
    {
