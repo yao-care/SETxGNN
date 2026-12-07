@@ -1,7 +1,167 @@
 {
-  "generated": "2026-12-07T02:51:01.519228+00:00",
+  "generated": "2026-12-07T12:06:16.973997+00:00",
   "count": 106,
   "news": [
+    {
+      "id": "9754ec9487e7",
+      "title": "Christines son dog i ovanliga sjukdomen meningokocker: ”Tragiskt” - TV4 Nyheterna",
+      "published": "2026-12-03T15:21:56+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlZLZjYyWUN3dEwxUVh5SWdfendEWHVvQWZncktXRk9YcWlBV1VFNHNFMjdHRmtFbFFqZXY1SURteVpoTktSWFIxaFQyMXl4b3k3TnhkTXY1VnowRFBJZjlQUFYxckRqZVBPN0VlTGpVRURMRS00cnY0TkwwcmYxeVFCV2lLXzJwNDl6aUZfbEd2SXVaMmJyTy1FS3hJend3S1kzeDF0cU92MzRCSU9idA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningokocker",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2275d80e4fb",
+      "title": "Sanningen bakom skidstjärnans fall: Kyssjuka - TV4 Nyheterna",
+      "published": "2026-12-02T15:51:13+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDZqRTVnNklqd2NVS2JhYjZ6bXFFMHkwU0VfWkJnMDNWUDJEZ3hqY1dJazVKd0E3RTdRcjVyOXVjbVhxYlpOak5tVTdzSHR6WVNJN2FkMF9EYnRXQ2dvOEdIc3hLdVJ3UXhKMHlWdkY1S2NRQjZ3d2R3OGZ2YlJETWs1ajBDVnlhUTN0em9nUDBoLUU4RkRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "kyssjuka",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b97f65195ff3",
+      "title": "”Kan köldallergi uppstå vid löpning på sommaren?” - TV4 Nyheterna",
+      "published": "2026-12-01T15:53:29+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkNLX3VKakliUHAyalZhNUd4YWh6MmY4cjBmalZMOF85VjhvZW4tMlhlYi1nNzl0cWxrb055ckhsV0Q1b0xmeDY2VEVKbTQ4TFFDazJuQm9pVWNNVWdSSzNabF9mME5DTE5sTzFtajJBaGMzUTVYOEhjUlduT0luNjRYaDdPV2ZrQ2RV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "köldallergi",
+          "related_drugs": [
+            {
+              "slug": "dimenhydrinate",
+              "name": "Dimenhydrinate",
+              "url": "/drugs/dimenhydrinate/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "08af0ae9c3c4",
       "title": "Energidryck ökar risken för missbruk - TV4 Nyheterna",
@@ -283,36 +443,6 @@
       ]
     },
     {
-      "id": "9754ec9487e7",
-      "title": "Christines son dog i ovanliga sjukdomen meningokocker: ”Tragiskt” - TV4 Nyheterna",
-      "published": "2026-12-03T15:21:56+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlZLZjYyWUN3dEwxUVh5SWdfendEWHVvQWZncktXRk9YcWlBV1VFNHNFMjdHRmtFbFFqZXY1SURteVpoTktSWFIxaFQyMXl4b3k3TnhkTXY1VnowRFBJZjlQUFYxckRqZVBPN0VlTGpVRURMRS00cnY0TkwwcmYxeVFCV2lLXzJwNDl6aUZfbEd2SXVaMmJyTy1FS3hJend3S1kzeDF0cU92MzRCSU9idA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningokocker",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "711db1e04048",
       "title": "Kvinnan hade tecken på cancer i månader men var omedveten om det.",
       "published": "2026-12-03T03:48:51+00:00",
@@ -402,136 +532,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b2275d80e4fb",
-      "title": "Sanningen bakom skidstjärnans fall: Kyssjuka - TV4 Nyheterna",
-      "published": "2026-12-02T15:51:13+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDZqRTVnNklqd2NVS2JhYjZ6bXFFMHkwU0VfWkJnMDNWUDJEZ3hqY1dJazVKd0E3RTdRcjVyOXVjbVhxYlpOak5tVTdzSHR6WVNJN2FkMF9EYnRXQ2dvOEdIc3hLdVJ3UXhKMHlWdkY1S2NRQjZ3d2R3OGZ2YlJETWs1ajBDVnlhUTN0em9nUDBoLUU4RkRR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "infectious mononucleosis",
-          "keyword": "kyssjuka",
-          "related_drugs": [
-            {
-              "slug": "dalbavancin",
-              "name": "Dalbavancin",
-              "url": "/drugs/dalbavancin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b97f65195ff3",
-      "title": "”Kan köldallergi uppstå vid löpning på sommaren?” - TV4 Nyheterna",
-      "published": "2026-12-01T15:53:29+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkNLX3VKakliUHAyalZhNUd4YWh6MmY4cjBmalZMOF85VjhvZW4tMlhlYi1nNzl0cWxrb055ckhsV0Q1b0xmeDY2VEVKbTQ4TFFDazJuQm9pVWNNVWdSSzNabF9mME5DTE5sTzFtajJBaGMzUTVYOEhjUlduT0luNjRYaDdPV2ZrQ2RV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cold urticaria",
-          "keyword": "köldallergi",
-          "related_drugs": [
-            {
-              "slug": "dimenhydrinate",
-              "name": "Dimenhydrinate",
-              "url": "/drugs/dimenhydrinate/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }
