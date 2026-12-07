@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lacosamide. 10 förutsagda indikationer."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lacosamide?">
-<strong>Lacosamide</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Lacosamide</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lacosamide med d
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
+
+---
 
 ### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
 

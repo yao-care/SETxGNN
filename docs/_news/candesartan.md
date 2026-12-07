@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Candesartan. 9 förutsagda indikationer."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om Candesartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Candesartan?">
-<strong>Candesartan</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Candesartan</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (6)
+
+### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
+
+---
 
 ### [Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
 

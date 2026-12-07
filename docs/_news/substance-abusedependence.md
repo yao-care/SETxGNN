@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om beroende (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 17 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om beroende (substance abuse/dependence). 19 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om beroende (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (19)
 
 ### [SK Hynix och TSMC ska minska sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
 
@@ -48,6 +48,14 @@ Källa: [Ekuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZ
 
 ---
 
+### [Energidryck ökar risken för missbruk - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
+
+2026-12-06
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
+
+---
+
 ### [Doktor, jag är orolig över den ökande andelen tonårsdepressioner som härrör från sociala medier och AI-beroende.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
 
 2026-12-05
@@ -61,6 +69,30 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2
 2026-12-05
 
 Källa: [Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
+
+---
+
+### [Vinnaren av VinFuture 2026 Grand Prize varnar för "intellektuell atrofi" till följd av missbruk av AI.](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
+
+2026-12-05
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
+
+---
+
+### [Lustgas förbjuds i Danmark: ”Vi har sett ett ökat missbruk” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
+
+2026-12-05
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
+
+---
+
+### [Stort tryck på stöd till unga med missbruk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNzMjJudjA5cC11dEhqclhsSkdqVFZvdWJma2trOUtmaUZIS0N2MXJyNmpLX1QtRG04dVJhX0NsZ3hzT2VuV0dxWlpZejJnVk9JajB3eDNHM29WNFpvOWl0aVlDWW4zZFg2eG0zZndKR0g0V2pRTjdUNURDZnBaRXdGMXRSaXYzR3c?oc=5)
+
+2026-12-05
+
+Källa: [Arbetarbladet](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNzMjJudjA5cC11dEhqclhsSkdqVFZvdWJma2trOUtmaUZIS0N2MXJyNmpLX1QtRG04dVJhX0NsZ3hzT2VuV0dxWlpZejJnVk9JajB3eDNHM29WNFpvOWl0aVlDWW4zZFg2eG0zZndKR0g0V2pRTjdUNURDZnBaRXdGMXRSaXYzR3c?oc=5)
 
 ---
 
@@ -93,14 +125,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFR
 2026-12-03
 
 Källa: [Expressen](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUtsd3kxS1V0UWpnU1FXRE92NWoyb2hSckhKZ2ladjlPWGszX2ktY3BXdWtlZXR2UkFmMi1pMkRpbThOY0VUWmY0U2FtXzZKdmswT0I1R0F0c1ZMUDlmbV9QWmxPWDJqMEpCcjl6cUpMNmg4c3ZuazVGTC1GUW9fMi1kWXdGMGhZWHNJ?oc=5)
-
----
-
-### [Energidryck ökar risken för missbruk - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
-
-2026-12-03
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
 
 ---
 
@@ -157,14 +181,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRj
 2026-12-02
 
 Källa: [Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
-
----
-
-### [Lustgas förbjuds i Danmark: ”Vi har sett ett ökat missbruk” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
-
-2026-11-29
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
 
 ---
 
