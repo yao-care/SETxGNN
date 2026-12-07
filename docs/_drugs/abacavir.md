@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "abacavir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
-description: "Abacavir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 4)"
+last_modified_at: 2026-12-07
+description: "Abacavir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 7)"
 ---
 
 # Abacavir
@@ -52,8 +52,8 @@ Abakavir är en nukleosidanalog som hämmar omvänt transkriptas och används mo
 | Förutsagd ny indikation | Simian immunbristvirusinfektion (simian immunodeficiency virus infection) |
 | TxGNN-förutsägelsepoäng | 0,9979 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 5) |
-| Antal godkännanden | 5 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 8) |
+| Antal godkännanden | 8 (giltiga: 7) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -89,10 +89,13 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 64835 | Abacavir 2care4 | Filmdragerad tablett | 2care4 ApS | Avregistrerad |
+| EMEA/H/C/000252 | Ziagen | – | ViiV Healthcare B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000581 | Kivexa | – | ViiV Healthcare BV | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002754 | Triumeq | – | ViiV Healthcare B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 1 av 5 godkännanden i uppgifterna.
+Tabellen visar 4 av 8 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

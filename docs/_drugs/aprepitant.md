@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "APREPITANT"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "hypertrichosis (disease)", "pulmonary hypertension", "leprosy", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "kyphoscoliotic heart disease", "syndrome with a Dandy-Walker malformation as major feature", "subarachnoid hemorrhage (disease)", "isolated genetic hair shaft abnormality"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Aprepitant: predikterad ny indikation Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis) (evidensnivå L5). Ursprunglig indikation: Inte angiven i de lokal…"
 ---
 
@@ -52,8 +52,8 @@ Aprepitant är en receptorantagonist mot neurokinin-1 (NK1). TxGNN-modellen för
 | Förutsagd ny indikation | Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis) |
 | TxGNN-förutsägelsepoäng | 0,9997 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
-| Antal godkännanden | 6 (giltiga: 6) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
+| Antal godkännanden | 7 (giltiga: 7) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -91,10 +91,11 @@ Marknadsstatus i Sverige är enligt de lokala uppgifterna **marknadsförd**. Ned
 | 56650 | Aprepitant Medical Valley | Kapsel, hård | Medical Valley Invest AB | Godkänd |
 | 56642 | Aprepitant Medical Valley | Kapsel, hård | Medical Valley Invest AB | Godkänd |
 | 56638 | Aprepitant STADA | Kapsel, hård | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/000527 | Emend | – | Merck Sharp & Dohme B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 6 godkännanden i uppgifterna.
+Tabellen visar 6 av 7 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 375
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "raltegravir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Raltegravir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)"
+description: "Raltegravir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
 ---
 
 # Raltegravir
@@ -52,8 +52,8 @@ Raltegravir är en integrashämmare (INSTI) som ursprungligen används för att 
 | Förutsagd ny indikation | Simian immunbristvirusinfektion (simian immunodeficiency virus infection) |
 | TxGNN-förutsägelsepoäng | 0.9978 |
 | Evidensnivå | L4 (endast prekliniska studier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 1 av 1) |
-| Antal godkännanden | 1 (giltiga: 1) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
+| Antal godkännanden | 2 (giltiga: 2) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -94,8 +94,9 @@ Inga kliniska prövningar är registrerade för denna förutsägelse. Nedan visa
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 67482 | Raltegravir Zentiva | Filmdragerad tablett | Zentiva k.s. | Godkänd |
+| EMEA/H/C/000860 | Isentress | – | Merck Sharp & Dohme B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

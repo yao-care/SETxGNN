@@ -12,20 +12,20 @@
  "public_pages": 459,
  "licence_snapshot": "se_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 362,
-  "drugs_with_current": 359,
-  "drugs_none_current": 3,
-  "drugs_without_data": 97,
+  "drugs_with_data": 354,
+  "drugs_with_current": 352,
+  "drugs_none_current": 2,
+  "drugs_without_data": 105,
   "drugs_partial": 0,
-  "items_total": 2281,
-  "items_current": 2244
+  "items_total": 2368,
+  "items_current": 2334
  },
  "reviews": {
-  "records": 798,
+  "records": 800,
   "pages": 359,
   "public_pages_with_records": 356,
   "by_action": {
-   "correct": 735,
+   "correct": 737,
    "mechanism": 63
   }
  },
@@ -35,22 +35,22 @@
  },
  "top_licensed": [
   {
-   "t": "Lurasidone",
-   "u": "/drugs/lurasidone/",
+   "t": "Clopidogrel",
+   "u": "/drugs/clopidogrel/",
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 3,
-   "i": "retinal dystrophy with or without extraocular anomalies"
+   "r": 0,
+   "i": "Migrän med hjärnstamsaura"
   },
   {
-   "t": "Vortioxetine",
-   "u": "/drugs/vortioxetine/",
-   "l": "L4",
+   "t": "Esomeprazole",
+   "u": "/drugs/esomeprazole/",
+   "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 3,
-   "i": "Neurotiskt tillstånd"
+   "r": 2,
+   "i": "duodenal obstruction"
   },
   {
    "t": "Carbamazepine",
@@ -62,22 +62,22 @@
    "i": "Trigeminusnervtumör"
   },
   {
-   "t": "Dexamethasone",
-   "u": "/drugs/dexamethasone/",
+   "t": "Daptomycin",
+   "u": "/drugs/daptomycin/",
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 1,
-   "i": "alopecia mucinosa"
+   "r": 3,
+   "i": "osteoarthritis"
   },
   {
-   "t": "Esomeprazole",
-   "u": "/drugs/esomeprazole/",
+   "t": "Empagliflozin",
+   "u": "/drugs/empagliflozin/",
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 2,
-   "i": "duodenal obstruction"
+   "r": 4,
+   "i": "Fokalt stelbensyndrom"
   },
   {
    "t": "Naproxen",
@@ -89,15 +89,6 @@
    "i": "brachydactyly-syndactyly syndrome"
   },
   {
-   "t": "Vildagliptin",
-   "u": "/drugs/vildagliptin/",
-   "l": "L5",
-   "lt": 19,
-   "lv": 19,
-   "r": 2,
-   "i": "Klassiskt stelmanssyndrom"
-  },
-  {
    "t": "Azithromycin",
    "u": "/drugs/azithromycin/",
    "l": "L5",
@@ -105,6 +96,15 @@
    "lv": 18,
    "r": 0,
    "i": "Polyklonalt hyperviskositetssyndrom"
+  },
+  {
+   "t": "Bimatoprost",
+   "u": "/drugs/bimatoprost/",
+   "l": "L5",
+   "lt": 18,
+   "lv": 18,
+   "r": 0,
+   "i": "malformation syndrome with odontal and/or periodontal component"
   }
  ],
  "no_current": [
@@ -125,15 +125,6 @@
    "lv": 0,
    "r": 3,
    "i": "Reumatoid artrit"
-  },
-  {
-   "t": "Pioglitazone",
-   "u": "/drugs/pioglitazone/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 0,
-   "r": 3,
-   "i": "opsismodysplasia"
   }
  ],
  "no_current_more": 0,
@@ -142,8 +133,8 @@
    "t": "Deferiprone",
    "u": "/drugs/deferiprone/",
    "l": "L4",
-   "lt": 5,
-   "lv": 5,
+   "lt": 7,
+   "lv": 7,
    "r": 5,
    "i": "Hepatisk porfyri"
   },
@@ -204,10 +195,34 @@
  },
  "recent_reviews": [
   {
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "„ett godkännande“ → nationellt godkännande + centralt EU-godkända läkemedel",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "Atazanavir",
+   "u": "/drugs/atazanavir/",
+   "s": "„båda godkännandena“ → nationella godkännanden + centralt EU-godkända läkemedel",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "Ivabradine",
+   "u": "/drugs/ivabradine/",
+   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "Imipenem",
+   "u": "/drugs/imipenem/",
+   "s": "Imipenem: godkännandena gäller kombinationen imipenem/cilastatin, inte enkomponentsprodukter",
+   "d": "2026-12-07"
+  },
+  {
    "t": "Pioglitazone",
    "u": "/drugs/pioglitazone/",
    "s": "Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade",
-   "d": "2026-12-06"
+   "d": "2026-12-07"
   },
   {
    "t": "Xylometazoline",
@@ -322,38 +337,38 @@
    "u": "/drugs/mitomycin/",
    "s": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Methylprednisolone",
-   "u": "/drugs/methylprednisolone/",
-   "s": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Metformin",
-   "u": "/drugs/metformin/",
-   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Letrozol",
-   "u": "/drugs/letrozol/",
-   "s": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Lansoprazol",
-   "u": "/drugs/lansoprazol/",
-   "s": "„marknadsfört, samtliga 14 giltiga“ → enkomponents + hänvisning",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "„ett godkännande“ → nationellt godkännande + centralt EU-godkända läkemedel",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "Atazanavir",
+   "u": "/drugs/atazanavir/",
+   "s": "„båda godkännandena“ → nationella godkännanden + centralt EU-godkända läkemedel",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "Ivabradine",
+   "u": "/drugs/ivabradine/",
+   "s": "Rättat: godkännandena är inte indragna/ogiltiga",
+   "d": "2026-12-07"
+  },
+  {
+   "t": "Imipenem",
+   "u": "/drugs/imipenem/",
+   "s": "Imipenem: godkännandena gäller kombinationen imipenem/cilastatin, inte enkomponentsprodukter",
+   "d": "2026-12-07"
+  },
+  {
    "t": "Pioglitazone",
    "u": "/drugs/pioglitazone/",
    "s": "Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade",
-   "d": "2026-12-06"
+   "d": "2026-12-07"
   },
   {
    "t": "Xylometazoline",
@@ -371,30 +386,6 @@
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
    "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trabectedin",
-   "u": "/drugs/trabectedin/",
-   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Topotecan",
-   "u": "/drugs/topotecan/",
-   "s": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "„båda … giltiga“ → endast innehåll",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tenoxicam",
-   "u": "/drugs/tenoxicam/",
-   "s": "„enkel substans och giltigt“ → „enkomponentsprodukt“",
    "d": "2026-12-01"
   }
  ],
@@ -421,7 +412,7 @@
   },
   "L5": {
    "n": 368,
-   "current": 365
+   "current": 366
   }
  },
  "cross": {

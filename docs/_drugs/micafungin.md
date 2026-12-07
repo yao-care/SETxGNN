@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 292
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "micafungin"
 predicted_indications: ["urinary tract infection (disease)"]
-description: "Micafungin: predikterad ny indikation Urinvägsinfektion (urinary tract infection (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)"
+description: "Micafungin: predikterad ny indikation Urinvägsinfektion (urinary tract infection (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)"
 ---
 
 # Micafungin
@@ -52,8 +52,8 @@ Mikafungin är ett antimykotikum av echinocandin-typen som ursprungligen använd
 | Förutsagd ny indikation | Urinvägsinfektion (urinary tract infection (disease)) |
 | TxGNN-förutsägelsepoäng | 0.9903 |
 | Evidensnivå | L3 (observationsstudier, inga avslutade RCT) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
-| Antal godkännanden | 9 (giltiga: 9) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 10 av 10) |
+| Antal godkännanden | 10 (giltiga: 10) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -109,10 +109,11 @@ Indikationstext finns inte i de sammanställda data. De fem första visas nedan.
 | 63298 | Micafungin Accord | Pulver till koncentrat till infusionsvätska, lösning | Accord Healthcare B.V. | Godkänd |
 | 66430 | Micafungin Hikma | Pulver till koncentrat till infusionsvätska, lösning | Hikma Farmacêutica (Portugal) S.A. | Godkänd |
 | 66429 | Micafungin Hikma | Pulver till koncentrat till infusionsvätska, lösning | Hikma Farmacêutica (Portugal) S.A. | Godkänd |
+| EMEA/H/C/000734 | Mycamine | – | Sandoz Pharmaceuticals d.d. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 9 godkännanden i uppgifterna.
+Tabellen visar 6 av 10 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

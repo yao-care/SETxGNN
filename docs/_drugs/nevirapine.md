@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 312
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "nevirapine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Nevirapine: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Nevirapine: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Nevirapine
@@ -52,8 +52,8 @@ Nevirapin är en icke-nukleosid omvänt transkriptashämmare (NNRTI) som ursprun
 | Förutsagd ny indikation | Feline acquired immunodeficiency syndrome |
 | TxGNN-förutsägelsepoäng | 0.9985 |
 | Evidensnivå | L5 (prekliniska studier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -101,8 +101,9 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | 58756 | Nevirapine Medical Valley | Depottablett | Medical Valley Invest AB | Godkänd |
 | 61940 | Nevirapin 2care4 | Depottablett | 2care4 ApS | Godkänd |
 | 67119 | Nevirapin Ebb | Depottablett | Ebb Medical AB | Godkänd |
+| EMEA/H/C/000183 | Viramune | – | Boehringer Ingelheim International GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

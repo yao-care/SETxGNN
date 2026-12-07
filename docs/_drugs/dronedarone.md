@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 153
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "dronedarone"
 predicted_indications: ["stroke disorder", "ABri amyloidosis", "cerebrovascular disorder", "brain stem infarction", "sick sinus syndrome 2, autosomal dominant", "duodenal obstruction", "cerebral artery occlusion", "sarcoglycanopathy", "Wildervanck syndrome"]
-description: "Dronedarone: predikterad ny indikation Stroke (stroke disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Dronedarone: predikterad ny indikation Stroke (stroke disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Dronedarone
@@ -52,8 +52,8 @@ Dronedaron är ett antiarytmiskt läkemedel som ursprungligen användes vid beha
 | Förutsagd ny indikation | Stroke (stroke disorder) |
 | TxGNN-förutsägelsepoäng | 0.9997 |
 | Evidensnivå | L4 (för den närliggande indikationen "cerebrovaskulär sjukdom" bedömdes L2 med indirekta data, möjligen L3) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -102,8 +102,9 @@ Urval av de mest relevanta publikationerna för stroke och cerebrovaskulär sjuk
 | 57830 | Dronedaron Aristo | Filmdragerad tablett | Aristo Pharma GmbH | Godkänd |
 | 57327 | Dronedarone STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
 | 57395 | Dronedarone Teva | Filmdragerad tablett | Teva B.V. | Godkänd |
+| EMEA/H/C/001043 | Multaq | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

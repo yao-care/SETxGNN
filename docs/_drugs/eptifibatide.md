@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 171
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "eptifibatide"
 predicted_indications: ["rheumatoid arthritis", "sickle cell-hemoglobin d disease syndrome", "sickle cell-hemoglobin c disease syndrome", "sickle cell-hemoglobin E disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "hemoglobinopathy", "female breast carcinoma", "beta-thalassemia with other manifestations", "partial deletion of the short arm of chromosome 16"]
-description: "Eptifibatide: predikterad ny indikation Rheumatoid arthritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+description: "Eptifibatide: predikterad ny indikation Rheumatoid arthritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
 ---
 
 # Eptifibatide
@@ -54,8 +54,8 @@ Den förutsagda indikation med högst rangordning i modellen är reumatoid artri
 | Förutsagd ny indikation | Rheumatoid arthritis |
 | TxGNN-förutsägelsepoäng | 0.9999 |
 | Evidensnivå | L5 (en liten randomiserad fas 1/2-studie samt pilotdata) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
+| Antal godkännanden | 3 (giltiga: 3) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -97,8 +97,9 @@ Resonemanget bygger på en hypotes. Studierna hittills är små och inriktade p�
 |------|------|------|------|------|
 | 67979 | Eptifibatide Ctruz | Injektionsvätska, lösning | Ctruz ApS | Godkänd |
 | 67978 | Eptifibatide Ctruz | Infusionsvätska, lösning | Ctruz ApS | Godkänd |
+| EMEA/H/C/004104 | Eptifibatide Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

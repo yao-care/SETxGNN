@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 428
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "TOBRAMYCIN"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
-description: "Tobramycin: predikterad ny indikation Exposure keratitis (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
+description: "Tobramycin: predikterad ny indikation Exposure keratitis (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)"
 ---
 
 # Tobramycin
@@ -52,8 +52,8 @@ Tobramycin är ett aminoglykosidantibiotikum som ursprungligen används mot bakt
 | Förutsagd ny indikation | Exposure keratitis |
 | TxGNN-förutsägelsepoäng | 0.9993 |
 | Evidensnivå | L4 (endast prekliniska studier, fallrapporter och mekanistiskt stöd) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 10 av 10) |
+| Antal godkännanden | 10 (giltiga: 10) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -102,10 +102,12 @@ Ingen av publikationerna är en randomiserad studie, och ingen visar att tobramy
 | 61868 | Bramitob | Lösning för nebulisator | Chiesi Farmaceutici S.p.A. | Godkänd |
 | 16319 | Tobi | Lösning för nebulisator | Viatris AB | Godkänd |
 | 58194 | Tobi | Lösning för nebulisator | Orifarm AB | Godkänd |
+| EMEA/H/C/002155 | Tobi Podhaler | – | Viatris Healthcare Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005086 | Vantobra (previously Tobramycin PARI) | – | Pari Pharma GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 7 av 10 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

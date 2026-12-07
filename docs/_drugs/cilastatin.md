@@ -7,8 +7,8 @@ evidence_level: L3
 indication_count: 9
 monitor_inn: "cilastatin"
 predicted_indications: ["staphylococcus aureus infection", "chronic rhinosinusitis", "chronic ethmoidal sinusitis", "sinusitis", "paranasal sinus neoplasm (disease)", "paratyphoid fever", "bronchitis", "diffuse scleroderma", "salmonellosis"]
-last_modified_at: 2026-11-24
-description: "Cilastatin: predikterad ny indikation Staphylococcus aureus-infektion (staphylococcus aureus infection) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+last_modified_at: 2026-12-07
+description: "Cilastatin: predikterad ny indikation Staphylococcus aureus-infektion (staphylococcus aureus infection) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Cilastatin
@@ -52,8 +52,8 @@ Cilastatin är en hämmare av enzymet dehydropeptidas-1 i njurarna och används 
 | Förutsagd ny indikation | Staphylococcus aureus-infektion (staphylococcus aureus infection) |
 | TxGNN-förutsägelsepoäng | 0,9994 |
 | Evidensnivå | L3 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -103,8 +103,9 @@ Mekanistiskt är det alltså inte rimligt att tillskriva en effekt mot S. aureus
 | 62884 | Imipenem/Cilastatin Steriscience | Pulver till infusionsvätska, lösning | Steriscience B.V. | Godkänd |
 | 67596 | Imipenem/Cilastatin Noridem | Pulver till infusionsvätska, lösning | Noridem Enterprises Ltd | Godkänd |
 | 26382 | Imipenem/Cilastatin Fresenius Kabi | Pulver till infusionsvätska, lösning | Fresenius Kabi AB | Godkänd |
+| EMEA/H/C/004808 | Recarbrio | – | Merck Sharp & Dohme B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

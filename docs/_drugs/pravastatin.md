@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 360
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "pravastatin"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "hypoalphalipoproteinemia", "cholesterol-ester transfer protein deficiency"]
-description: "Pravastatin: predikterad ny indikation HIV infectious disease (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
+description: "Pravastatin: predikterad ny indikation HIV infectious disease (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
 ---
 
 # Pravastatin
@@ -52,8 +52,8 @@ Pravastatin är ett statin som ursprungligen användes mot förhöjda blodfetter
 | Förutsagd ny indikation | HIV infectious disease |
 | TxGNN-förutsägelsepoäng | 0.9974 |
 | Evidensnivå | L4 (indirekta studier och mekanismdata, inga studier med pravastatin vid denna sjukdom) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
-| Antal godkännanden | 5 (giltiga: 5) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
+| Antal godkännanden | 6 (giltiga: 6) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -106,8 +106,9 @@ Ingen av publikationerna nedan innehåller en studie av pravastatin vid homozygo
 | 21437 | Pravastatin Teva | Tablett | Teva Sweden AB | Godkänd |
 | 21435 | Pravastatin Teva | Tablett | Teva Sweden AB | Godkänd |
 | 21436 | Pravastatin Teva | Tablett | Teva Sweden AB | Godkänd |
+| EMEA/H/C/001243 | Pravafenix | – | Laboratoires SMB S.A. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

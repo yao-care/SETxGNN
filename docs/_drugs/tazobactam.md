@@ -5,7 +5,7 @@ parent: Endast kända användningar (inga nya prediktioner)
 nav_order: 412
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Tazobactam: kända användningar och marknadsstatus i Sverige; för närvarande ingen ny kandidatindikation"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Alla kandidater som TxGNN-modellen (poäng ≥ 0,99) har tagit fram för Tazobac
 | Nya förutsagda indikationer | Inga (alla spårbara modellkandidater är kända användningar) |
 | Kända användningar bland modellens kandidater | 2 |
 | Evidensnivå | Ej tillämplig |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 17 av 19) |
-| Antal godkännanden | 19 (giltiga: 17) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 18 av 20) |
+| Antal godkännanden | 20 (giltiga: 18) |
 
 ## Kända användningar bland modellens kandidater
 
@@ -95,8 +95,9 @@ Alla kandidater som TxGNN-modellen (poäng ≥ 0,99) har tagit fram för Tazobac
 | 23954 | Piperacillin/Tazobactam Sandoz | Pulver till infusionsvätska, lösning | Sandoz A/S | Godkänd |
 | 62144 | Piperacillin/Tazobactam Qilu | Pulver till infusionsvätska, lösning | QILU PHARMA SPAIN S.L. | Godkänd |
 | 26803 | Piperacillin/Tazobaktam Aurobindo | Pulver till infusionsvätska, lösning | Aurobindo Pharma (Malta) Limited | Godkänd |
+| EMEA/H/C/003772 | Zerbaxa | – | Merck Sharp & Dohme B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

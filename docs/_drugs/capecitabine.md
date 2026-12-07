@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "capecitabine"
 predicted_indications: ["gastric adenocarcinoma and proximal polyposis of the stomach"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Capecitabine: predikterad ny indikation Gastriskt adenokarcinom och proximal polypos i magsäcken (gastric adenocarcinoma and proximal polyposis of the stomach) (evidensnivå L5). Ursprunglig indikatio…"
 ---
 
@@ -52,8 +52,8 @@ Kapecitabin är ett oralt cytostatikum och en prodrug till 5-fluorouracil. TxGNN
 | Förutsagd ny indikation | Gastriskt adenokarcinom och proximal polypos i magsäcken (gastric adenocarcinoma and proximal polyposis of the stomach) |
 | TxGNN-förutsägelsepoäng | 0,9994 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
-| Antal godkännanden | 7 (giltiga: 7) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
+| Antal godkännanden | 12 (giltiga: 12) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -99,10 +99,15 @@ Godkännandena avser enkomponentsprodukter i oral beredningsform (filmdragerad t
 | 49200 | Capecitabine Orion | Filmdragerad tablett | Orion Corporation | Godkänd |
 | 45915 | Capecitabin STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
 | 45916 | Capecitabin STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/000316 | Xeloda | – | CHEPLAPHARM Arzneimittel GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002362 | Capecitabine Teva | – | Teva Pharma B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002386 | Capecitabine Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002568 | Capecitabine Medac | – | medac Gesellschaft für klinische Spezialpräparate mbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002605 | Ecansya (previously Capecitabine Krka) | – | KRKA tovarna zdravil d.d. Novo mesto | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 7 godkännanden i uppgifterna.
+Tabellen visar 10 av 12 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

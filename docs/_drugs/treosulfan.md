@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 436
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "TREOSULFAN"
 predicted_indications: ["diabetic cataract"]
-description: "Treosulfan: predikterad ny indikation Diabetic cataract (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)"
+description: "Treosulfan: predikterad ny indikation Diabetic cataract (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
 ---
 
 # Treosulfan
@@ -52,8 +52,8 @@ Treosulfan är ett alkylerande cytostatikum som används i konditioneringsbehand
 | Förutsagd ny indikation | Diabetic cataract |
 | TxGNN-förutsägelsepoäng | 0.9901 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 1 av 1) |
-| Antal godkännanden | 1 (giltiga: 1) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
+| Antal godkännanden | 2 (giltiga: 2) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -75,8 +75,9 @@ Den höga poängen är därför sannolikt en artefakt av grafmodellen och inte e
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 58317 | Treosulfan Tillomed | Pulver till infusionsvätska, lösning | Tillomed Pharma GmbH | Godkänd |
+| EMEA/H/C/004751 | Trecondi | – | medac Gesellschaft für klinische Spezialpräparate mbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

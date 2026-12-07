@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 272
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "lurasidone"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia X-linked", "syndromic myopia", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
-description: "Lurasidone: predikterad ny indikation Retinal dystrophy with or without extraocular anomalies (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)"
+description: "Lurasidone: predikterad ny indikation Retinal dystrophy with or without extraocular anomalies (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20"
 ---
 
 # Lurasidone
@@ -52,8 +52,8 @@ Lurasidon är ett antipsykotikum som enligt de data som sammanställts för denn
 | Förutsagd ny indikation | Retinal dystrophy with or without extraocular anomalies |
 | TxGNN-förutsägelsepoäng | 0.9995 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 20 av 20) |
-| Antal godkännanden | 20 (giltiga: 20) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 20) |
+| Antal godkännanden | minst 20 |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -115,7 +115,7 @@ Indikationstext saknas i de data som sammanställts. Nedan visas fem av godkänn
 | 64261 | Lurasidone Accord | Filmdragerad tablett | Accord Healthcare B.V. | Godkänd |
 | 67105 | Polur | Filmdragerad tablett | Zaklady Farmaceutyczne POLPHARMA Joint-Stock Company | Godkänd |
 
-Tabellen visar 5 av 20 godkännanden i uppgifterna.
+Tabellen visar 5 av minst 20 godkännanden; uppgifterna innehåller bara en del av godkännandena, så listan kan vara ofullständig.
 
 Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
 

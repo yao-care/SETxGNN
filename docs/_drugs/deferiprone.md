@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 130
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "deferiprone"
 predicted_indications: ["hepatic porphyria", "hepatopulmonary syndrome", "hepatoportal sclerosis", "primitive portal vein thrombosis", "idiopathic copper-associated cirrhosis", "early-onset familial noncirrhotic portal hypertension", "pyruvate kinase deficiency of red cells", "pyropoikilocytosis, hereditary"]
-description: "Deferiprone: predikterad ny indikation Hepatisk porfyri (hepatic porphyria) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
+description: "Deferiprone: predikterad ny indikation Hepatisk porfyri (hepatic porphyria) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)"
 ---
 
 # Deferiprone
@@ -52,8 +52,8 @@ Deferipron är en oral järnkelator som ursprungligen används vid järnöversko
 | Förutsagd ny indikation | Hepatisk porfyri (hepatic porphyria) |
 | TxGNN-förutsägelsepoäng | 0.9920 |
 | Evidensnivå | L4 (endast prekliniska studier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
-| Antal godkännanden | 5 (giltiga: 5) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
+| Antal godkännanden | 7 (giltiga: 7) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -94,8 +94,10 @@ Två prekliniska studier stöder resonemanget. En studie från 2020 visade att j
 | 64937 | Deferipron Ebb | Filmdragerad tablett | Ebb Medical AB | Godkänd |
 | 55996 | Deferiprone DOC | Filmdragerad tablett | DOC Generici Srl | Godkänd |
 | 50974 | Deferipron Evolan | Filmdragerad tablett | Evolan Pharma AB | Godkänd |
+| EMEA/H/C/000236 | Ferriprox | – | Chiesi Farmaceutici S.p.A. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004710 | Deferiprone Lipomed | – | Lipomed GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 254
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "leflunomide"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-description: "Leflunomide: predikterad ny indikation Brachydactyly-syndactyly syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+description: "Leflunomide: predikterad ny indikation Brachydactyly-syndactyly syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
 ---
 
 # Leflunomide
@@ -52,8 +52,8 @@ Leflunomid är ett immunmodulerande läkemedel som ursprungligen används vid **
 | Förutsagd ny indikation | Brachydactyly-syndactyly syndrome |
 | TxGNN-förutsägelsepoäng | 0.9993 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
+| Antal godkännanden | 6 (giltiga: 6) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -82,8 +82,12 @@ Sambandet är dock svagt. Brakydaktyli-syndaktyli-syndrom är en medfödd utveck
 |------|------|------|------|------|
 | 54935 | Leflunomid Bluefish | Filmdragerad tablett | Bluefish Pharmaceuticals AB | Godkänd |
 | 54934 | Leflunomid Bluefish | Filmdragerad tablett | Bluefish Pharmaceuticals AB | Godkänd |
+| EMEA/H/C/000235 | Arava | – | Sanofi-aventis Deutschland GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001129 | Leflunomide Zentiva (previously Leflunomide Winthrop) | – | Zentiva k.s. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001227 | Leflunomide medac | – | medac Gesellschaft für klinische Spezialpräparate mbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002035 | Leflunomide ratiopharm | – | Ratiopharm GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

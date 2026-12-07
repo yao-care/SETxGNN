@@ -5,7 +5,7 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 338
 evidence_level: L3
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Parecoxib: predikterad ny indikation Migrän (migraine disorder) (evidensnivå L3). Ursprunglig indikation: Ej angiven i tillgängliga licensuppgifter"
 monitor_inn: "parecoxib"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "pulmonary hypertension"]
@@ -52,8 +52,8 @@ Parecoxib är en injicerbar, selektiv COX-2-hämmare (prodrug till valdecoxib). 
 | Förutsagd ny indikation | Migrän (migraine disorder) |
 | TxGNN-förutsägelsepoäng | 99,5 % |
 | Evidensnivå | L3 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -95,8 +95,9 @@ Observera att de två prekliniska studierna är kopplade till den relaterade pos
 | 60191 | Parecoxib Noridem | Pulver till injektionsvätska, lösning | Noridem Enterprises Ltd | Godkänd |
 | 60190 | Parecoxib Noridem | Pulver och vätska till injektionsvätska, lösning | Noridem Enterprises Ltd | Godkänd |
 | 65728 | Parecoxib Macure | Pulver till injektionsvätska, lösning | MACURE PHARMA ApS | Godkänd |
+| EMEA/H/C/000381 | Dynastat | – | Pfizer Europe MA EEIG | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

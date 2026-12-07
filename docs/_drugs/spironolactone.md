@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 400
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "spironolactone"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
-description: "Spironolactone: predikterad ny indikation Hypotrichosis simplex of the scalp (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)"
+description: "Spironolactone: predikterad ny indikation Hypotrichosis simplex of the scalp (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)"
 ---
 
 # Spironolactone
@@ -52,8 +52,8 @@ Spironolakton är en aldosteronantagonist som ursprungligen används vid högt b
 | Förutsagd ny indikation | Hypotrichosis simplex of the scalp |
 | TxGNN-förutsägelsepoäng | 0.9926 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
-| Antal godkännanden | 12 (giltiga: 12) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 13 av 13) |
+| Antal godkännanden | 13 (giltiga: 13) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -101,10 +101,11 @@ Indikationstext saknas i alla poster. Nedan visas fem av dem.
 | 46492 | Spironolactone Orion | Tablett | Orion Corporation | Godkänd |
 | 9766 | Spironolakton Pfizer | Tablett | Pfizer AB | Godkänd |
 | 10238 | Spironolakton Orifarm | Tablett | Orifarm Healthcare A/S | Godkänd |
+| EMEA/H/C/005535 | Qaialdo | – | Lipomed GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 12 godkännanden i uppgifterna.
+Tabellen visar 6 av 13 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

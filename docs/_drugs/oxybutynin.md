@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 332
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "oxybutynin"
 predicted_indications: ["restless legs syndrome", "gastroduodenitis", "peptic ulcer disease"]
-description: "Oxybutynin: predikterad ny indikation Restless legs syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
+description: "Oxybutynin: predikterad ny indikation Restless legs syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)"
 ---
 
 # Oxybutynin
@@ -52,8 +52,8 @@ Oxybutynin är ett antimuskarint läkemedel som ursprungligen används vid över
 | Förutsagd ny indikation | Restless legs syndrome |
 | TxGNN-förutsägelsepoäng | 0.9974 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
+| Antal godkännanden | 9 (giltiga: 9) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -105,10 +105,11 @@ Ingen indikationstext finns registrerad.
 | 45289 | Oxybutynin Accord | Tablett | Accord Healthcare B.V. | Godkänd |
 | 62352 | Oxybutynin Mylan | Tablett | 2care4 ApS | Godkänd |
 | 55089 | Oxybutynin Unimedic | Intravesikal lösning | Unimedic Pharma AB | Godkänd |
+| EMEA/H/C/000532 | Kentera (previously Oxybutynin Nicobrand) | – | Teva B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 6 av 9 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

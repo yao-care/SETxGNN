@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "fenofibrate"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
-description: "Fenofibrate: predikterad ny indikation Cholesterol-ester transfer protein deficiency (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
+last_modified_at: 2026-12-07
+description: "Fenofibrate: predikterad ny indikation Cholesterol-ester transfer protein deficiency (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)"
 ---
 
 # Fenofibrate
@@ -52,8 +52,8 @@ Fenofibrat är ett läkemedel som ursprungligen används vid blodfettsrubbningar
 | Förutsagd ny indikation | Cholesterol-ester transfer protein deficiency |
 | TxGNN-förutsägelsepoäng | 0.9961 |
 | Evidensnivå | L5 (ingen studie som direkt undersöker CETP-brist) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
-| Antal godkännanden | 5 (giltiga: 5) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
+| Antal godkännanden | 7 (giltiga: 7) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -95,8 +95,10 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | 68934 | Lipanthyl | Kapsel, hård | Abacus Medicine A/S | Godkänd |
 | 43044 | Lipanthyl | Kapsel, hård | Orifarm AB | Godkänd |
 | 63601 | Lipanthyl | Kapsel, hård | Ebb Medical AB | Godkänd |
+| EMEA/H/C/001243 | Pravafenix | – | Laboratoires SMB S.A. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002559 | Cholib | – | Viatris Healthcare Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

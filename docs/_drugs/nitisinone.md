@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 317
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "nitisinone"
 predicted_indications: ["renal tubular acidosis", "galactosemia", "serpinopathy with toxic serpin polymerization", "C1 inhibitor deficiency", "glycogen storage disease", "adult polyglucosan body disease", "glycogen storage disease due to glucose-6-phosphatase deficiency", "Griscelli syndrome", "granulomatous disease, chronic, X-linked", "ermine phenotype"]
-description: "Nitisinone: predikterad ny indikation Renal tubular acidosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+description: "Nitisinone: predikterad ny indikation Renal tubular acidosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
 ---
 
 # Nitisinone
@@ -52,8 +52,8 @@ Nitisinon används ursprungligen för behandling av ärftlig tyrosinemi. TxGNN-m
 | Förutsagd ny indikation | Renal tubular acidosis |
 | TxGNN-förutsägelsepoäng | 0.9996 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
+| Antal godkännanden | 6 (giltiga: 6) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -90,8 +90,10 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 | 57911 | Nitisinone Dipharma | Kapsel, hård | Dipharma Arzneimittel GmbH | Godkänd |
 | 57912 | Nitisinone Dipharma | Kapsel, hård | Dipharma Arzneimittel GmbH | Godkänd |
 | 59100 | Nitisinone Dipharma | Kapsel, hård | Dipharma Arzneimittel GmbH | Godkänd |
+| EMEA/H/C/000555 | Orfadin | – | Swedish Orphan Biovitrum International AB | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004582 | Nityr | – | Cycle Pharmaceuticals (Europe) Ltd | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

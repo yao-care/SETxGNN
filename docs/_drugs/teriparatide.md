@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 418
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "teriparatide"
 predicted_indications: ["duodenal ulcer (disease)", "non-syndromic esophageal malformation", "duodenal obstruction", "duodenogastric reflux", "esophageal disease", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "succinyl-CoA:3-ketoacid CoA transferase deficiency", "amenorrhea (disease)"]
-description: "Teriparatide: predikterad ny indikation Duodenal ulcer (disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Teriparatide: predikterad ny indikation Duodenal ulcer (disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
 ---
 
 # Teriparatide
@@ -52,8 +52,8 @@ Teriparatid är en human parathormonanalog (PTH 1-34) som ursprungligen används
 | Förutsagd ny indikation | Duodenal ulcer (disease) |
 | TxGNN-förutsägelsepoäng | 0.9986 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
+| Antal godkännanden | 11 (giltiga: 11) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -91,8 +91,16 @@ Beredningsformen är i samtliga fall injektionsvätska, lösning i förfylld inj
 | 59756 | Teriparatide Ambio Pharma | Injektionsvätska, lösning i förfylld injektionspenna | Ambio Pharma Europe | Godkänd |
 | 53004 | Teriparatide Teva | Injektionsvätska, lösning i förfylld injektionspenna | Teva Sweden AB | Godkänd |
 | 64630 | Teriparatide Teva | Injektionsvätska, lösning i förfylld injektionspenna | Orifarm AB | Godkänd |
+| EMEA/H/C/000425 | Forsteo | – | Eli Lilly Nederland B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003916 | Terrosa | – | Gedeon Richter Plc. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004368 | Movymia | – | STADA Arzneimittel AG | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004932 | Kauliv | – | Strides Pharma (Cyprus) Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005087 | Livogiva | – | Theramex Ireland Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005793 | Teriparatide Sun | – | Sun Pharmaceutical Industries Europe B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005827 | Sondelbay | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/006688 | Zandoriah | – | CinnaGen Co Unipessoal LDA | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

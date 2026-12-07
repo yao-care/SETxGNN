@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 189
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "FEBUXOSTAT"
 predicted_indications: ["hypouricemia, renal", "hypoxanthine guanine phosphoribosyltransferase partial deficiency", "Lesch-Nyhan syndrome"]
-description: "Febuxostat: predikterad ny indikation Renal hypourikemi (hypouricemia, renal) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 2)"
+description: "Febuxostat: predikterad ny indikation Renal hypourikemi (hypouricemia, renal) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)"
 ---
 
 # Febuxostat
@@ -52,8 +52,8 @@ Febuxostat är en xantinoxidashämmare som ursprungligen användes för att beha
 | Förutsagd ny indikation | Renal hypourikemi (hypouricemia, renal) |
 | TxGNN-förutsägelsepoäng | 0.9999 |
 | Evidensnivå | L4 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 3) |
-| Antal godkännanden | 3 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 6) |
+| Antal godkännanden | 6 (giltiga: 5) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -96,8 +96,11 @@ Den höga modellpoängen beror sannolikt på att läkemedel och sjukdom ligger n
 | 56645 | Febuxostat Accord | Filmdragerad tablett | Accord Healthcare B.V. | Avregistrerad |
 | 55201 | Feburo | Filmdragerad tablett | G.L. Pharma GmbH | Godkänd |
 | 55202 | Feburo | Filmdragerad tablett | G.L. Pharma GmbH | Godkänd |
+| EMEA/H/C/000777 | Adenuric | – | Menarini International Operations Luxembourg S.A. (MIOL) | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004374 | Febuxostat Viatris (previously Febuxostat Mylan) | – | Viatris Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004773 | Febuxostat Krka | – | KRKA tovarna zdravil d.d. Novo mesto | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

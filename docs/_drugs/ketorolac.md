@@ -5,10 +5,10 @@ parent: Hög evidens (L1-L2)
 nav_order: 246
 evidence_level: L1
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "ketorolac"
 predicted_indications: ["headache disorder", "rosacea conjunctivitis", "trigeminal autonomic cephalalgia"]
-description: "Ketorolac: predikterad ny indikation Huvudvärkssjukdom (headache disorder) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+description: "Ketorolac: predikterad ny indikation Huvudvärkssjukdom (headache disorder) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Ketorolac
@@ -58,8 +58,8 @@ Ketorolak (Ketorolac S.A.L.F.) användes ursprungligen för behandling av allerg
 | Förutsagd ny indikation | Huvudvärkssjukdom (headache disorder) |
 | TxGNN-förutsägelsepoäng | 0.9943 |
 | Evidensnivå | L1 (se kommentar nedan) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 *Kommentar om evidensnivån:* Flera avslutade fas 4-prövningar och fas 3-prövningar samt flera systematiska översikter och metaanalyser av ketorolak vid akut migrän finns. Nivån L1 enligt de uppgifter som sammanställts för rapporten bör ändå tolkas försiktigt, eftersom många prövningar är små, gäller kombinationsbehandlingar eller jämför mot annan aktiv behandling.
@@ -124,8 +124,9 @@ Nedan visas de 10 mest relevanta publikationerna (av 18 identifierade). Systemat
 | 59533 | Caloket | Injektions-/infusionsvätska, lösning | EQL Pharma AB | Godkänd |
 | 63519 | Toradol | Injektionsvätska, lösning | Ebb Medical AB | Godkänd |
 | 11215 | Toradol | Injektionsvätska, lösning | Atnahs Pharma Netherlands B.V. | Godkänd |
+| EMEA/H/C/003702 | Omidria | – | Rayner Surgical (Ireland) Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

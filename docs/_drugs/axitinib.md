@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "AXITINIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "angiolipoma", "familial spontaneous pneumothorax"]
-last_modified_at: 2026-11-24
-description: "Axitinib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)"
+last_modified_at: 2026-12-07
+description: "Axitinib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)"
 ---
 
 # Axitinib
@@ -52,8 +52,8 @@ Axitinib är en oral tyrosinkinashämmare som verkar på VEGF-receptorer. TxGNN-
 | Förutsagd ny indikation | Liposarkom (liposarcoma) |
 | TxGNN-förutsägelsepoäng | 0,9987 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 13 av 13) |
-| Antal godkännanden | 13 (giltiga: 13) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 15 av 15) |
+| Antal godkännanden | 15 (giltiga: 15) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -93,10 +93,12 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | 62870 | Axitinib Sandoz | Filmdragerad tablett | Sandoz A/S | Godkänd |
 | 62869 | Axitinib Sandoz | Filmdragerad tablett | Sandoz A/S | Godkänd |
 | 64901 | Axitinib Teva | Filmdragerad tablett | TEVA GmbH | Godkänd |
+| EMEA/H/C/002406 | Inlyta | – | Pfizer Europe MA EEIG | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/006206 | Axitinib Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 13 godkännanden i uppgifterna.
+Tabellen visar 7 av 15 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

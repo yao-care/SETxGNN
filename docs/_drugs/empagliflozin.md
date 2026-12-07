@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 160
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 monitor_inn: "EMPAGLIFLOZIN"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia"]
-description: "Empagliflozin: predikterad ny indikation Fokalt stelbensyndrom (focal stiff limb syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)"
+description: "Empagliflozin: predikterad ny indikation Fokalt stelbensyndrom (focal stiff limb syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)"
 ---
 
 # Empagliflozin
@@ -52,8 +52,8 @@ Empagliflozin ursprungligen användes för att behandla **typ 2-diabetes mellitu
 | Förutsagd ny indikation | Fokalt stelbensyndrom (focal stiff limb syndrome) |
 | TxGNN-förutsägelsepoäng | 0.9906 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 16 av 16) |
-| Antal godkännanden | 16 (giltiga: 16) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 19 av 19) |
+| Antal godkännanden | 19 (giltiga: 19) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -81,10 +81,13 @@ Andra förutsagda indikationer i modellen är klassiskt stelbensyndrom och opsis
 | 66345 | Empagliflozin Devatis | Filmdragerad tablett | Devatis GmbH | Godkänd |
 | 65282 | Hynica | Filmdragerad tablett | Adalvo Limited | Godkänd |
 | 66346 | Empagliflozin Devatis | Filmdragerad tablett | Devatis GmbH | Godkänd |
+| EMEA/H/C/002677 | Jardiance | – | Boehringer Ingelheim International GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003770 | Synjardy | – | Boehringer Ingelheim | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003833 | Glyxambi | – | Boehringer Ingelheim International GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 16 godkännanden i uppgifterna.
+Tabellen visar 8 av 19 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -5,7 +5,7 @@ parent: Endast modellprediktion (L5)
 nav_order: 380
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "riluzole"
 predicted_indications: ["bilateral parasagittal parieto-occipital polymicrogyria", "axial spondylometaphyseal dysplasia", "lower motor neuron syndrome with late-adult onset", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "lethal arthrogryposis-anterior horn cell disease syndrome", "monomelic amyotrophy", "Mills syndrome", "autosomal dominant mitochondrial myopathy with exercise intolerance"]
 description: "Riluzole: predikterad ny indikation Bilateral parasagittal parieto-occipital polymikrogyri (bilateral parasagittal parieto-occipital polymicrogyria) (evidensnivå L5)."
@@ -52,8 +52,8 @@ Riluzol är ett läkemedel som i Sverige finns som flera godkända produkter. Tx
 | Förutsagd ny indikation | Bilateral parasagittal parieto-occipital polymikrogyri (bilateral parasagittal parieto-occipital polymicrogyria) |
 | TxGNN-förutsägelsepoäng | 0.9999 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
-| Antal godkännanden | 7 (giltiga: 7) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
+| Antal godkännanden | 9 (giltiga: 9) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -99,10 +99,12 @@ Aktuella antal och status för godkännandena finns i snabböversikten och tabel
 | 43569 | Riluzol Stada | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
 | 44895 | Riluzol PMCS | Filmdragerad tablett | PRO.MED.CS Praha a.s. | Godkänd |
 | 61887 | Teglutik | Oral suspension | Italfarmaco S.A. | Godkänd |
+| EMEA/H/C/000109 | Rilutek | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002622 | Riluzole Zentiva | – | Zentiva k.s. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 7 godkännanden i uppgifterna.
+Tabellen visar 7 av 9 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

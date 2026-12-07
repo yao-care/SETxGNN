@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 370
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 monitor_inn: "propranolol"
 predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
-description: "Propranolol: predikterad ny indikation Distal myopathy, Tateyama type (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
+description: "Propranolol: predikterad ny indikation Distal myopathy, Tateyama type (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)"
 ---
 
 # Propranolol
@@ -52,8 +52,8 @@ Propranolol är en icke-selektiv betablockerare som ursprungligen används vid h
 | Förutsagd ny indikation | Distal myopathy, Tateyama type |
 | TxGNN-förutsägelsepoäng | 0.9940 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
-| Antal godkännanden | 11 (giltiga: 11) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
+| Antal godkännanden | 12 (giltiga: 12) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -89,10 +89,11 @@ Indikationstext saknas i data.
 | 64788 | Propranolol Medical Valley | Filmdragerad tablett | Medical Valley Invest AB | Godkänd |
 | 7724 | Inderal | Filmdragerad tablett | Atnahs Pharma Netherlands B.V. | Godkänd |
 | 48093 | Propranolol Accord | Filmdragerad tablett | Accord Healthcare B.V. | Godkänd |
+| EMEA/H/C/002621 | Hemangiol | – | Pierre Fabre Medicament | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 11 godkännanden i uppgifterna.
+Tabellen visar 6 av 12 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

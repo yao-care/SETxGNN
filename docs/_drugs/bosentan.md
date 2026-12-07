@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "bosentan"
 predicted_indications: ["rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "pseudoxanthoma elasticum, forme fruste", "kyphoscoliotic heart disease", "elastoma", "gout", "hypertrichosis (disease)"]
-last_modified_at: 2026-11-24
-description: "Bosentan: predikterad ny indikation Reumatoid artrit (rheumatoid arthritis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)"
+last_modified_at: 2026-12-07
+description: "Bosentan: predikterad ny indikation Reumatoid artrit (rheumatoid arthritis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
 ---
 
 # Bosentan
@@ -52,8 +52,8 @@ Bosentan är en dubbel endotelinreceptorantagonist. TxGNN-modellen förutsäger 
 | Förutsagd ny indikation | Reumatoid artrit (rheumatoid arthritis) |
 | TxGNN-förutsägelsepoäng | 0,9980 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
-| Antal godkännanden | 9 (giltiga: 9) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
+| Antal godkännanden | 11 (giltiga: 11) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -102,10 +102,12 @@ Ingen av publikationerna studerar bosentan som behandling av reumatoid artrit ho
 | 64925 | Bosentan Zentiva | Filmdragerad tablett | Zentiva k.s. | Godkänd |
 | 65797 | Bosentan Accord | Dispergerbar tablett | Accord Healthcare B.V. | Godkänd |
 | 61664 | Bosentan Aurobindo | Filmdragerad tablett | 2care4 ApS | Godkänd |
+| EMEA/H/C/000401 | Tracleer | – | – | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002644 | Stayveer | – | Janssen-Cilag International NV | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 9 godkännanden i uppgifterna.
+Tabellen visar 7 av 11 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

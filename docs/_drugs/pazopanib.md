@@ -5,10 +5,10 @@ parent: Hög evidens (L1-L2)
 nav_order: 340
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "pazopanib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "heart fibrosarcoma", "fibroblastic neoplasm", "kidney fibrosarcoma", "dermatofibrosarcoma protuberans"]
-description: "Pazopanib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)"
+description: "Pazopanib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
 ---
 
 # Pazopanib
@@ -52,8 +52,8 @@ Pazopanib är en oral multi-tyrosinkinashämmare som blockerar signalvägarna f�
 | Förutsagd ny indikation | Liposarkom (liposarcoma) |
 | TxGNN-förutsägelsepoäng | 0.9959 |
 | Evidensnivå | L2 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 10 av 10) |
-| Antal godkännanden | 10 (giltiga: 10) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
+| Antal godkännanden | 11 (giltiga: 11) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -111,10 +111,11 @@ Pazopanib är marknadsfört i Sverige som filmdragerad tablett (oral beredning).
 | 66227 | Pazopanib Newbury | Filmdragerad tablett | Newbury Pharmaceuticals AB | Godkänd |
 | 65259 | Pazopanib Glenmark | Filmdragerad tablett | Glenmark Arzneimittel GmbH | Godkänd |
 | 61539 | Pazopanib STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/001141 | Votrient | – | Novartis Europharm Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 10 godkännanden i uppgifterna.
+Tabellen visar 6 av 11 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

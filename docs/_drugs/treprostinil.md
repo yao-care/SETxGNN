@@ -5,7 +5,7 @@ parent: Endast modellprediktion (L5)
 nav_order: 437
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "TREPROSTINIL"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "malformation syndrome with odontal and/or periodontal component", "Ambras type hypertrichosis universalis congenita"]
 description: "Treprostinil: predikterad ny indikation Pulmonell arteriovenös malformation (pulmonary arteriovenous malformation (disease)) (evidensnivå L5). Ursprunglig indikation: Inte angiven i de lokala uppgift…"
@@ -52,8 +52,8 @@ Treprostinil är en prostacyklinanalog som ursprungligen användes för att beha
 | Förutsagd ny indikation | Pulmonell arteriovenös malformation (pulmonary arteriovenous malformation (disease)) |
 | TxGNN-förutsägelsepoäng | 0.9970 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
-| Antal godkännanden | 12 (giltiga: 12) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 13 av 13) |
+| Antal godkännanden | 13 (giltiga: 13) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -97,10 +97,11 @@ Alla har beredningsformen infusionsvätska, lösning. Fem av dem visas nedan. In
 | 22466 | Remodulin | Infusionsvätska, lösning | Ferrer Internacional, SA. | Godkänd |
 | 22467 | Remodulin | Infusionsvätska, lösning | Ferrer Internacional, SA. | Godkänd |
 | 59913 | Tresuvi | Infusionsvätska, lösning | Orpha-Devel Handels und Vertriebs GmbH | Godkänd |
+| EMEA/H/C/005207 | Trepulmix | – | SciPharm Sàrl | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 12 godkännanden i uppgifterna.
+Tabellen visar 6 av 13 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

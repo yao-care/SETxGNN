@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 382
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "RITONAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Ritonavir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)"
+description: "Ritonavir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
 ---
 
 # Ritonavir
@@ -52,8 +52,8 @@ TxGNN-modellen förutsäger att läkemedlet kan vara effektivt mot **simian immu
 | Förutsagd ny indikation | Simian immunbristvirusinfektion (simian immunodeficiency virus infection) |
 | TxGNN-förutsägelsepoäng | 0.9992 |
 | Evidensnivå | L4 (prekliniska studier och mekanismstudier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 1 av 1) |
-| Antal godkännanden | 1 (giltiga: 1) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
+| Antal godkännanden | 6 (giltiga: 6) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -90,8 +90,13 @@ SIV är dock en sjukdom hos apor och fungerar som modell för det som ritonavir 
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 55055 | Ritonavir Accord | Filmdragerad tablett | Accord Healthcare B.V. | Godkänd |
+| EMEA/H/C/000127 | Norvir | – | AbbVie Deutschland GmbH & Co. KG | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004549 | Ritonavir Viatris (previously Ritonavir Mylan) | – | Viatris Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000368 | Kaletra | – | AbbVie Deutschland GmbH & Co. KG | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004025 | Lopinavir/Ritonavir Viatris (previously Ritonavir Mylan) | – | Viatris Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005973 | Paxlovid | – | Pfizer Europe MA EEIG | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 215
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "glimepiride"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-description: "Glimepiride: predikterad ny indikation Classic stiff person syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
+description: "Glimepiride: predikterad ny indikation Classic stiff person syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)"
 ---
 
 # Glimepiride
@@ -52,8 +52,8 @@ Glimepirid är ett sulfonureiderivat som ursprungligen används för behandling 
 | Förutsagd ny indikation | Classic stiff person syndrome |
 | TxGNN-förutsägelsepoäng | 0.9975 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
-| Antal godkännanden | 11 (giltiga: 11) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
+| Antal godkännanden | 12 (giltiga: 12) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -87,10 +87,11 @@ Fem av dem visas nedan. Indikationstext saknas i dessa godkännanden.
 | 26271 | Glimepirid Bluefish | Tablett | Bluefish Pharmaceuticals AB | Godkänd |
 | 22681 | Glimepirid Actavis | Tablett | Actavis Group PTC ehf. | Godkänd |
 | 22679 | Glimepirid Actavis | Tablett | Actavis Group PTC ehf. | Godkänd |
+| EMEA/H/C/000680 | Tandemact | – | CHEPLAPHARM Arzneimittel GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 11 godkännanden i uppgifterna.
+Tabellen visar 6 av 12 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

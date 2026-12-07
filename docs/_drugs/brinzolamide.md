@@ -5,7 +5,7 @@ parent: Endast kända användningar (inga nya prediktioner)
 nav_order: 66
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-07
 description: "Brinzolamide: kända användningar och marknadsstatus i Sverige; för närvarande ingen ny kandidatindikation"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Alla kandidater som TxGNN-modellen (score ≥ 0,99) föreslår för Brinzolamide
 | Nya förutsagda indikationer | Inga (alla spårbara modellkandidater är kända användningar) |
 | Kända användningar bland modellens kandidater | 1 |
 | Evidensnivå | Ej tillämpligt |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 15 av 16) |
-| Antal godkännanden | 16 (giltiga: 15) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 18 av 19) |
+| Antal godkännanden | 19 (giltiga: 18) |
 
 ## Kända användningar bland modellens kandidater
 
@@ -92,8 +92,11 @@ Alla kandidater som TxGNN-modellen (score ≥ 0,99) föreslår för Brinzolamide
 | 57333 | Brinzolamide/Timolol STADA | Ögondroppar, suspension | STADA Arzneimittel AG | Godkänd |
 | 59508 | Brinzolamide/Timolol AZAD | Ögondroppar, suspension | AZAD Pharma GmbH | Avregistrerad |
 | 63651 | Brinzolamid/Brimonidin Zentiva | Ögondroppar, suspension | Zentiva k.s. | Godkänd |
+| EMEA/H/C/000267 | Azopt | – | Novartis Europharm Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000960 | Azarga | – | Novartis Europharm Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003698 | Simbrinza | – | Novartis Europharm Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

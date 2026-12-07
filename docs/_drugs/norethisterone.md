@@ -3,7 +3,7 @@ layout: default
 title: Norethisterone
 parent: Endast kända användningar (inga nya prediktioner)
 nav_order: 319
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "norethisterone"
 description: "Norethisterone: kända användningar och marknadsstatus i Sverige; för närvarande ingen ny kandidatindikation"
 predicted_indications: []
@@ -42,8 +42,8 @@ Evidensnivå: **N/A** | Förutsagda indikationer: **0** st
 | Post | Innehåll |
 |------|------|
 | Ursprunglig indikation | Inte angiven i de lokala uppgifterna |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 1 av 1) |
-| Antal godkännanden | 1 (giltiga: 1) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
+| Antal godkännanden | 2 (giltiga: 2) |
 
 ---
 
@@ -54,8 +54,9 @@ Evidensnivå: **N/A** | Förutsagda indikationer: **0** st
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 8626 | Mini-Pe | Tablett | Pfizer AB | Godkänd |
+| EMEA/H/C/005267 | Ryeqo | – | Gedeon Richter Plc. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

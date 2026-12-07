@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 232
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "imipenem"
 predicted_indications: ["diffuse scleroderma", "paratyphoid fever", "salmonellosis", "sinusitis", "chronic rhinosinusitis", "typhoid fever", "chronic ethmoidal sinusitis", "paranasal sinus neoplasm (disease)", "eosinophilia-myalgia syndrome"]
-description: "Imipenem: predikterad ny indikation Diffus skleroderma (diffuse scleroderma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+description: "Imipenem: predikterad ny indikation Diffus skleroderma (diffuse scleroderma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Imipenem
@@ -52,8 +52,8 @@ Imipenem är ett antibakteriellt läkemedel av karbapenemtyp som hämmar bakteri
 | Förutsagd ny indikation | Diffus skleroderma (diffuse scleroderma) |
 | TxGNN-förutsägelsepoäng | 0.9999 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -80,11 +80,11 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 
 ## Marknadsinformation Sverige
 
-Imipenem är marknadsfört i Sverige; samtliga godkännanden gäller kombinationsprodukten imipenem/cilastatin. Samtliga är injektionsberedningar.
+Imipenem är marknadsfört i Sverige; samtliga godkännanden gäller kombinationsprodukter med cilastatin (imipenem/cilastatin, samt det centralt EU-godkända Recarbrio som även innehåller relebaktam). Samtliga är injektionsberedningar.
 
 <!-- review:begin se-lic-20261124-imipenem-1 -->
 
-> **Granskningsrättelse (2026-11-24)**: Ursprungligen stod det: ”Imipenem är marknadsfört i Sverige och har 4 giltiga godkännanden (enkomponentsprodukter).” Enligt Läkemedelsverkets uppgifter innehåller samtliga godkännanden både imipenemmonohydrat och cilastatinnatrium; texten angav dem som enkomponentsprodukter. Uppgiften om enkomponents- och kombinationsprodukter följer de verksamma ämnena i Läkemedelsverkets uppgifter; antal godkännanden och status finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+> **Granskningsrättelse (2026-12-07)**: Ursprungligen stod det: ”Imipenem är marknadsfört i Sverige och har 4 giltiga godkännanden (enkomponentsprodukter).” Rättat 2026-12-07: uppgifterna omfattar nu även läkemedel som godkänts centralt för hela EU via EMA (gäller även i Sverige). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [EMA – Medicines report (medicines-output-medicines-report_en.xlsx)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end se-lic-20261124-imipenem-1 -->
 
@@ -96,8 +96,9 @@ Imipenem är marknadsfört i Sverige; samtliga godkännanden gäller kombination
 | 62884 | Imipenem/Cilastatin Steriscience | Pulver till infusionsvätska, lösning | Steriscience B.V. | Godkänd |
 | 67596 | Imipenem/Cilastatin Noridem | Pulver till infusionsvätska, lösning | Noridem Enterprises Ltd | Godkänd |
 | 26382 | Imipenem/Cilastatin Fresenius Kabi | Pulver till infusionsvätska, lösning | Fresenius Kabi AB | Godkänd |
+| EMEA/H/C/004808 | Recarbrio | – | Merck Sharp & Dohme B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 
@@ -135,7 +136,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
-| 2026-11-24 | Imipenem: godkännandena gäller kombinationen imipenem/cilastatin, inte enkomponentsprodukter | Rättad | [Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-07 | Imipenem: godkännandena gäller kombinationen imipenem/cilastatin, inte enkomponentsprodukter | Rättad (reviderad 2026-12-07; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [EMA – Medicines report (medicines-output-medicines-report_en.xlsx)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

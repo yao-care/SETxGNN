@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "DARUNAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-24
-description: "Darunavir: predikterad ny indikation Simianskt immunbristvirus-infektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)"
+last_modified_at: 2026-12-07
+description: "Darunavir: predikterad ny indikation Simianskt immunbristvirus-infektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)"
 ---
 
 # Darunavir
@@ -52,8 +52,8 @@ Darunavir är en proteashämmare mot HIV-1. TxGNN-modellen förutsäger att det 
 | Förutsagd ny indikation | Simianskt immunbristvirus-infektion (simian immunodeficiency virus infection) |
 | TxGNN-förutsägelsepoäng | 0,9997 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
-| Antal godkännanden | 7 (giltiga: 7) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
+| Antal godkännanden | 12 (giltiga: 12) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -96,10 +96,15 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | 53806 | Darunavir Sandoz | Filmdragerad tablett | Sandoz A/S | Godkänd |
 | 58500 | Darunavir Amarox | Filmdragerad tablett | Amarox Pharma B.V | Godkänd |
 | 53676 | Darunavir STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/000707 | Prezista | – | Janssen-Cilag International NV | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004068 | Darunavir Viatris (previously Darunavir Mylan) | – | Viatris Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004273 | Darunavir Krka | – | KRKA tovarna zdravil d.d. Novo mesto | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002819 | Rezolsta | – | – | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004391 | Symtuza | – | Janssen-Cilag International | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 7 godkännanden i uppgifterna.
+Tabellen visar 10 av 12 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

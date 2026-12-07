@@ -7,7 +7,7 @@ title: VIGABATRIN
 drugbank_id: DB01080
 permalink: /drugs/vigabatrin/
 search_exclude: true
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-07
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Objekt | Värde |
 |------|-------|
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | DrugBank ID | [DB01080](https://go.drugbank.com/drugs/DB01080) |
 | Nya förutsagda indikationer | Inga |
 

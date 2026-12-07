@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 124
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "DAPTOMYCIN"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "gout", "pseudoachondroplasia", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome"]
-description: "Daptomycin: predikterad ny indikation Osteoarthritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)"
+description: "Daptomycin: predikterad ny indikation Osteoarthritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)"
 ---
 
 # Daptomycin
@@ -52,8 +52,8 @@ Daptomycin är ett cykliskt lipopeptidantibiotikum som används mot infektioner 
 | Förutsagd ny indikation | Osteoarthritis |
 | TxGNN-förutsägelsepoäng | 0.9986 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 17 av 17) |
-| Antal godkännanden | 17 (giltiga: 17) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 19 av 19) |
+| Antal godkännanden | 19 (giltiga: 19) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -112,10 +112,12 @@ Indikationstext saknas i data. De fem första godkännandena:
 | 62392 | Daptomycin hameln | Pulver till injektions-/infusionsvätska, lösning | Hameln Pharma gmbh | Godkänd |
 | 66340 | Xelltempra | Pulver till injektions-/infusionsvätska, lösning | Xellia Pharmaceuticals ApS | Godkänd |
 | 57862 | Daptomycin Accordpharma | Pulver till injektions-/infusionsvätska, lösning | Accord Healthcare B.V. | Godkänd |
+| EMEA/H/C/000637 | Cubicin | – | – | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004310 | Daptomycin Hospira | – | Pfizer Europe MA EEIG | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 17 godkännanden i uppgifterna.
+Tabellen visar 7 av 19 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

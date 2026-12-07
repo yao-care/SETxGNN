@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 234
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "IRBESARTAN"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
-description: "Irbesartan: predikterad ny indikation Malign hypertensiv njursjukdom (malignant hypertensive renal disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)"
+description: "Irbesartan: predikterad ny indikation Malign hypertensiv njursjukdom (malignant hypertensive renal disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20"
 ---
 
 # Irbesartan
@@ -52,8 +52,8 @@ Irbesartan är en angiotensin II-receptorblockerare (AT1) som ursprungligen anv�
 | Förutsagd ny indikation | Malign hypertensiv njursjukdom (malignant hypertensive renal disease) |
 | TxGNN-förutsägelsepoäng | 0.9931 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 15 av 15) |
-| Antal godkännanden | 15 (giltiga: 15) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 20) |
+| Antal godkännanden | minst 20 |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -122,10 +122,15 @@ Indikationstext saknas i registerdatan. De fem första godkännandena:
 | 26351 | Irbesartan Actavis | Filmdragerad tablett | Actavis Group PTC ehf. | Godkänd |
 | 42423 | Irbesartan STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
 | 42424 | Irbesartan STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/000141 | Aprovel | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000142 | Karvea | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000221 | Karvezide | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000222 | CoAprovel | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000783 | Irbesartan Hydrochlorothiazide Zentiva (previously Irbesartan Hydrochlorothiazi… | – | sanofi-aventis groupe | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 15 godkännanden i uppgifterna.
+Tabellen visar 10 av minst 20 godkännanden; uppgifterna innehåller bara en del av godkännandena, så listan kan vara ofullständig.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

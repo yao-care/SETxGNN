@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "colchicine"
 predicted_indications: ["Plasmodium falciparum malaria", "dermatofibrosarcoma protuberans"]
-last_modified_at: 2026-11-24
-description: "Colchicine: predikterad ny indikation Plasmodium falciparum-malaria (Plasmodium falciparum malaria) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)"
+last_modified_at: 2026-12-07
+description: "Colchicine: predikterad ny indikation Plasmodium falciparum-malaria (Plasmodium falciparum malaria) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)"
 ---
 
 # Colchicine
@@ -50,8 +50,8 @@ Kolchicin är en tubulinbindande substans som hämmar mikrotubulipolymerisering.
 | Förutsagd ny indikation | Plasmodium falciparum-malaria (Plasmodium falciparum malaria) |
 | TxGNN-förutsägelsepoäng | 0,9960 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 6) |
-| Antal godkännanden | 6 (giltiga: 5) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 7) |
+| Antal godkännanden | 7 (giltiga: 6) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -92,10 +92,11 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | 56355 | Kolkicin Tiofarma | Tablett | Tiofarma B.V. | Godkänd |
 | 56966 | Kolkicin Orifarm | Tablett | Orifarm Generics A/S | Avregistrerad |
 | 56354 | Kolkicin Tiofarma | Tablett | Tiofarma B.V. | Godkänd |
+| EMEA/H/C/006653 | Colchicine Agepha Pharma | – | Agepha Pharma s.r.o. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 6 godkännanden i uppgifterna.
+Tabellen visar 6 av 7 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

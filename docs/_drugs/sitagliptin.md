@@ -7,7 +7,7 @@ title: SITAGLIPTIN
 drugbank_id: DB01261
 permalink: /drugs/sitagliptin/
 search_exclude: true
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-07
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Objekt | Värde |
 |------|-------|
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
-| Antal godkännanden | 5 (giltiga: 5) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 16 av 16) |
+| Antal godkännanden | 16 (giltiga: 16) |
 | DrugBank ID | [DB01261](https://go.drugbank.com/drugs/DB01261) |
 | Nya förutsagda indikationer | Inga |
 

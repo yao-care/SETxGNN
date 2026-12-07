@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 326
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 monitor_inn: "olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
-description: "Olopatadine: predikterad ny indikation Rosacea conjunctivitis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)"
+description: "Olopatadine: predikterad ny indikation Rosacea conjunctivitis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
 ---
 
 # Olopatadine
@@ -52,8 +52,8 @@ Olopatadin är en antihistamin som ursprungligen används mot allergisk rinit, v
 | Förutsägd ny indikation | Rosacea conjunctivitis |
 | TxGNN-förutsägelsepoäng | 0.9941 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 10 av 10) |
-| Antal godkännanden | 10 (giltiga: 10) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
+| Antal godkännanden | 11 (giltiga: 11) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -79,10 +79,11 @@ Det är viktigt att poängen på 0,9941 är en beräkningsbaserad förutsägelse
 | 58776 | Toredin | Ögondroppar, lösning | 2care4 Generics ApS | Godkänd |
 | 64821 | Optamont | Ögondroppar, lösning | Blumont Ofta Trading Ltd | Godkänd |
 | 60226 | Ryaltris | Nässpray, suspension | Glenmark Pharmaceuticals s.r.o. | Godkänd |
+| EMEA/H/C/000407 | Opatanol | – | Novartis Europharm Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 10 godkännanden i uppgifterna.
+Tabellen visar 6 av 11 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

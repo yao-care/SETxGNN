@@ -5,7 +5,7 @@ layout: default
 title: Bortezomib
 parent: Endast kända användningar (inga nya prediktioner)
 nav_order: 31
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-07
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -41,8 +41,8 @@ Evidensnivå: **N/A** | Förutsagda indikationer: **0** st
 | Post | Innehåll |
 |------|------|
 | Ursprunglig indikation | Inte angiven i de lokala uppgifterna |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
+| Antal godkännanden | 12 (giltiga: 12) |
 
 ## Ansvarsfriskrivning
 

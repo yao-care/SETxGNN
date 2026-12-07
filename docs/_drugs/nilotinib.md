@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 314
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "NILOTINIB"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
-description: "Nilotinib: predikterad ny indikation Dermatofibrosarcoma protuberans (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Nilotinib: predikterad ny indikation Dermatofibrosarcoma protuberans (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Nilotinib
@@ -52,8 +52,8 @@ Nilotinib är en tyrosinkinashämmare som ursprungligen användes för att behan
 | Förutsagd ny indikation | Dermatofibrosarcoma protuberans |
 | TxGNN-förutsägelsepoäng | 0.9931 |
 | Evidensnivå | L5 (endast mekanism- och översiktslitteratur, inga kliniska prövningar) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -91,8 +91,10 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | 65027 | Nilotinib Zentiva | Kapsel, hård | Zentiva k.s. | Godkänd |
 | 65028 | Nilotinib Zentiva | Kapsel, hård | Zentiva k.s. | Godkänd |
 | 65029 | Nilotinib Zentiva | Kapsel, hård | Zentiva k.s. | Godkänd |
+| EMEA/H/C/000798 | Tasigna | – | Novartis Europharm Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/006315 | Nilotinib Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

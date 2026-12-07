@@ -5,7 +5,7 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 336
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Palonosetron: predikterad ny indikation Migrän (migraine disorder) (evidensnivå L4). Ursprunglig indikation: Ej angiven i tillgängliga data"
 monitor_inn: "palonosetron"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis"]
@@ -52,8 +52,8 @@ Palonosetron är en 5-HT3-receptorantagonist. Den ursprungliga indikationen finn
 | Förutsagd ny indikation | Migrän (migraine disorder) |
 | TxGNN-förutsägelsepoäng | 0,9974 |
 | Evidensnivå | L4 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
-| Antal godkännanden | 6 (giltiga: 6) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
+| Antal godkännanden | 9 (giltiga: 9) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -91,10 +91,13 @@ En översikt från 2026 om QT-förlängning vid antiemetika ([42748473](https://
 | 61378 | Palonosetron Kalceks | Injektionsvätska, lösning | AS KALCEKS | Godkänd |
 | 52849 | FERANT | Injektionsvätska, lösning | Medochemie Ltd | Godkänd |
 | 52834 | Palonosetron STADA | Injektionsvätska, lösning | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/000563 | Aloxi | – | Helsinn Birex Pharmaceuticals Ltd. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004129 | Palonosetron Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003728 | Akynzeo | – | Helsinn Birex Pharmaceuticals Ltd | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 6 godkännanden i uppgifterna.
+Tabellen visar 8 av 9 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

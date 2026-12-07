@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "amikacin"
 predicted_indications: ["paratyphoid fever", "diffuse scleroderma", "punctate epithelial keratoconjunctivitis", "typhoid fever", "epiglottitis", "salmonellosis", "congenital analbuminemia", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "meningococcemia"]
-last_modified_at: 2026-11-24
-description: "Amikacin: predikterad ny indikation Paratyfoidfeber (paratyphoid fever) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
+last_modified_at: 2026-12-07
+description: "Amikacin: predikterad ny indikation Paratyfoidfeber (paratyphoid fever) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
 ---
 
 # Amikacin
@@ -52,8 +52,8 @@ Amikacin är ett aminoglykosid-antibiotikum som verkar mot gramnegativa bakterie
 | Förutsagd ny indikation | Paratyfoidfeber (paratyphoid fever) |
 | TxGNN-förutsägelsepoäng | 0,9982 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
-| Antal godkännanden | 5 (giltiga: 5) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
+| Antal godkännanden | 6 (giltiga: 6) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -100,8 +100,9 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | 57895 | Amikacin Fresenius Kabi | Infusionsvätska, lösning | Fresenius Kabi AB | Godkänd |
 | 59035 | Amikacin Macure | Injektionsvätska, lösning | MACURE PHARMA ApS | Godkänd |
 | 64876 | Amikacin Orifarm | Injektionsvätska, lösning | Orifarm AB | Godkänd |
+| EMEA/H/C/005264 | Arikayce liposomal | – | Insmed Netherlands B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

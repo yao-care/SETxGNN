@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 456
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "ZANAMIVIR"
 predicted_indications: ["pyelonephritis", "disorder of tyrosine metabolism"]
-description: "Zanamivir: predikterad ny indikation Pyelonephritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)"
+description: "Zanamivir: predikterad ny indikation Pyelonephritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
 ---
 
 # Zanamivir
@@ -52,8 +52,8 @@ Zanamivir är en neuraminidashämmare som ursprungligen användes för att behan
 | Förutsagd ny indikation | Pyelonephritis |
 | TxGNN-förutsägelsepoäng | 0.9984 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 1 av 1) |
-| Antal godkännanden | 1 (giltiga: 1) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
+| Antal godkännanden | 2 (giltiga: 2) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -75,8 +75,9 @@ Den mycket höga modellpoängen ska därför tolkas med stor försiktighet. Den 
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 14997 | Relenza | Inhalationspulver, avdelad dos | GlaxoSmithKline AB | Godkänd |
+| EMEA/H/C/004102 | Dectova | – | GlaxoSmithKline Trading Services Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

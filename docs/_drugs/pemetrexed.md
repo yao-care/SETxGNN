@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 341
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "pemetrexed"
 predicted_indications: ["pleural adenomatoid tumor", "pericardium cancer", "iminoglycinuria"]
-description: "Pemetrexed: predikterad ny indikation Pleural adenomatoid tumor (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)"
+description: "Pemetrexed: predikterad ny indikation Pleural adenomatoid tumor (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)"
 ---
 
 # Pemetrexed
@@ -52,8 +52,8 @@ Pemetrexed är ett antifolat (cytostatika) som ursprungligen används mot icke-s
 | Förutsagd ny indikation | Pleural adenomatoid tumor |
 | TxGNN-förutsägelsepoäng | 0.9999 |
 | Evidensnivå | L5 (inga avslutade fas 3-studier specifikt för peritonealt mesoteliom; randomiserade och avslutade fas 2-studier samt retrospektiva serier finns) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 4) |
-| Antal godkännanden | 4 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 7) |
+| Antal godkännanden | 7 (giltiga: 6) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -109,8 +109,11 @@ Mekanistiskt är därför överföringen rimlig. Sambandet är dock indirekt: de
 | 60582 | Pemetrexed Zentiva | Infusionsvätska, lösning | Zentiva k.s. | Godkänd |
 | 59419 | Pemetrexed Hexal | Koncentrat till infusionsvätska, lösning | Hexal A/S | Godkänd |
 | 59696 | Pemetrexed EVER Pharma | Koncentrat till infusionsvätska, lösning | EVER Valinject GmbH | Godkänd |
+| EMEA/H/C/000564 | Alimta | – | Eli Lilly Nederland B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003895 | Pemetrexed Fresenius Kabi | – | Fresenius Kabi Deutschland GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003970 | Pemetrexed Pfizer (previously Pemetrexed Hospira) | – | Pfizer Europe MA EEIG | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

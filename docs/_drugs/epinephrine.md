@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 168
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 monitor_inn: "epinephrine"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
-description: "Epinephrine: predikterad ny indikation Obstructive lung disease (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
+description: "Epinephrine: predikterad ny indikation Obstructive lung disease (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)"
 ---
 
 # Epinephrine
@@ -52,8 +52,8 @@ Epinefrin (adrenalin) är ett icke-selektivt adrenergt läkemedel som ursprungli
 | Förutsagd ny indikation | Obstructive lung disease |
 | TxGNN-förutsägelsepoäng | 0.9971 |
 | Evidensnivå | L5 (flera avslutade fas 3-prövningar; se anmärkning under Slutsats) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
+| Antal godkännanden | 9 (giltiga: 9) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -121,10 +121,11 @@ Flera ytterligare prövningar är farmakokinetiska studier på friska frivilliga
 | 18678 | Anapen | Injektionsvätska, lösning i förfylld spruta | Bioprojet Pharma | Godkänd |
 | 13022 | EpiPen | Injektionsvätska, lösning i förfylld injektionspenna | Viatris AB | Godkänd |
 | 13023 | EpiPen jr | Injektionsvätska, lösning i förfylld injektionspenna | Viatris AB | Godkänd |
+| EMEA/H/C/006139 | Eurneffy | – | ALK-Abelló A/S | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 6 av 9 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -42,10 +42,26 @@ SHOW = "Tabellen visar {n} av {m} godkännanden i uppgifterna."
 SHOW_PARTIAL = "Tabellen visar {n} av minst {m} godkännanden; uppgifterna innehåller bara en del av godkännandena, så listan kan vara ofullständig."
 SOURCE = "Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter)."
 NONE_LINE = "I Läkemedelsverkets uppgifter som sammanställts för den här rapporten finns inget godkännande för den här substansen."
+SOURCE_EMA = ("Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) "
+              "och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).")
 MAX_ROWS = 20
-VALID_ST = ("godkänd", "registrerad")
+VALID_ST = ("godkänd", "registrerad", "authorised")
+# 2026-12-07（用戶決定「SE 收 EMA 集中許可」）：EMA 集中許可（EMEA/H/C/…）的狀態欄照 EMA 原文換成瑞典文，標明是中央程序
+EMA_ST = {"authorised": "Godkänd", "withdrawn": "Återkallad", "revoked": "Återkallad", "suspended": "Tillfälligt återkallad",
+          "expired": "Upphört", "lapsed": "Upphört", "refused": "Avslagen", "not renewed": "Upphört"}
+
+
+def is_central(r):
+    return str(r.get("license_id") or "").strip().startswith("EMEA/")
+
+
+def status_cell(r):
+    st = str(r.get("status") or "").strip()
+    if is_central(r):
+        return f"{EMA_ST.get(st.lower(), st)} (centralt EU-godkännande, EMA)"
+    return st
 # 每週排程 3b 的自我檢查（license_refresh）：改到的行除了表格列只能是這些（license_adapter.PAGE_NOTE 用同一份）
-PAGE_NOTE = (r"^(" + "|".join(re.escape(x) for x in ("## " + SECS[0], BEGIN, END, SOURCE, NONE_LINE)) + r"|Tabellen visar \d+ av \d+ godkännanden i uppgifterna\."
+PAGE_NOTE = (r"^(" + "|".join(re.escape(x) for x in ("## " + SECS[0], BEGIN, END, SOURCE, SOURCE_EMA, NONE_LINE)) + r"|Tabellen visar \d+ av \d+ godkännanden i uppgifterna\."
              r"|Tabellen visar \d+ av minst \d+ godkännanden; uppgifterna innehåller bara en del av godkännandena, så listan kan vara ofullständig\.)$")
 SHOW_RX = re.compile(r"^Tabellen visar \d+ av (minst )?\d+ godkännanden")
 # --migrate：緊接舊表的下一行裡只講「表上列了幾筆」的句子（數字或「första」跟顯示字樣同句、沒有狀態／成分／劑型等事實字樣）
@@ -126,15 +142,19 @@ def rows_of(tf, pin=None, extra=()):
     recs.sort(key=lambda r: (not is_valid(r), is_combo(r), _idkey(str(r["license_id"]).strip())))
     rank = {k: i for i, k in enumerate(pin.get("ids") or [])}
     recs.sort(key=lambda r: rank.get(str(r["license_id"]).strip(), len(rank)))  # 穩定排序：沒選的保持程式排序
-    rows = [f"| {str(r['license_id']).strip()} | {cell(r.get('brand_name_zh') or r.get('brand_name_en'), 80)} | {cell(r.get('dosage_form'), 80)} | "
-            f"{holder(r.get('license_holder') or r.get('manufacturer'))} | {cell(r.get('status'), 40)} |" for r in recs]
-    total = len(rows)
+    fmt = lambda r: (f"| {str(r['license_id']).strip()} | {cell(r.get('brand_name_zh') or r.get('brand_name_en'), 80)} | {cell(r.get('dosage_form'), 80)} | "  # noqa: E731
+                     f"{holder(r.get('license_holder') or r.get('manufacturer'))} | {cell(status_cell(r), 60)} |")
+    total = len(recs)
     partial = int(tf.get("total_matches") or 0) > total
     n = min(MAX_ROWS, total, int(pin.get("n") or 5))
-    return rows[:n], total, partial
+    # 2026-12-07：EMA 集中許可（EMEA/H/C/…）一律列在表上（接在原本的列後面，總共最多 MAX_ROWS 列），
+    # 不然釘選原表列數的頁（例 pioglitazone 只列 3 張已註銷的國家許可）會看不到現行的集中許可
+    shown = recs[:n]
+    shown += [r for r in recs[n:] if is_central(r)][:max(0, MAX_ROWS - len(shown))]
+    return [fmt(r) for r in shown], total, partial
 
 
-def program_block(rows, total, partial=False):
+def program_block(rows, total, partial=False, central=False):
     if not rows:
         return [NONE_LINE]
     out = HEAD + rows + [""]
@@ -142,7 +162,7 @@ def program_block(rows, total, partial=False):
         out += [SHOW_PARTIAL.format(n=len(rows), m=total), ""]
     elif total > len(rows):
         out += [SHOW.format(n=len(rows), m=total), ""]
-    return out + [SOURCE]
+    return out + [SOURCE_EMA if central or any(x.startswith("| EMEA/") for x in rows) else SOURCE]
 
 
 def wrap(block):

@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 231
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "iloprost"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "pulmonary arteriovenous malformation (disease)", "diffuse alopecia areata"]
-description: "Iloprost: predikterad ny indikation Hypotrichosis simplex of the scalp (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Iloprost: predikterad ny indikation Hypotrichosis simplex of the scalp (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Iloprost
@@ -52,8 +52,8 @@ Iloprost är en prostacyklinanalog som ursprungligen används vid **pulmonell ar
 | Förutsagd ny indikation | Hypotrichosis simplex of the scalp |
 | TxGNN-förutsägelsepoäng | 0.9945 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -75,8 +75,9 @@ Det enda tänkbara sambandet är att förbättrad blodcirkulation i hårbotten t
 | 65495 | Iloprost Waymade | Koncentrat till infusionsvätska, lösning | Waymade BV | Godkänd |
 | 65496 | Iloprost Waymade | Koncentrat till infusionsvätska, lösning | Waymade BV | Godkänd |
 | 13677 | Ilomedin | Koncentrat till infusionsvätska, lösning | Bayer AB | Godkänd |
+| EMEA/H/C/000474 | Ventavis | – | Bayer AG | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

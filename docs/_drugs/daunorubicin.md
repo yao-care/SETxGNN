@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "daunorubicin"
 predicted_indications: ["Hodgkins lymphoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "neuroblastoma", "ALK-positive large B-cell lymphoma", "adenosarcoma", "retroperitoneal neoplasm", "small cell lung carcinoma", "primary pulmonary lymphoma", "pulmonary blastoma"]
-last_modified_at: 2026-11-24
-description: "Daunorubicin: predikterad ny indikation Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+last_modified_at: 2026-12-07
+description: "Daunorubicin: predikterad ny indikation Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Daunorubicin
@@ -52,8 +52,8 @@ Daunorubicin är ett antracyklinbaserat cytostatikum som i Sverige har funnits s
 | Förutsagd ny indikation | Hodgkins lymfom (Hodgkins lymphoma) |
 | TxGNN-förutsägelsepoäng | 0,9981 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -103,8 +103,9 @@ Samtliga studier rör antingen andra lymfomtyper (icke-Hodgkin) eller allmän an
 | 9244 | Cerubidin | Pulver till infusionsvätska, lösning | Sanofi AB | Godkänd |
 | 64289 | Daunorubicin Hikma | Infusionsvätska, lösning | Hikma Farmacêutica (Portugal) S.A. | Godkänd |
 | 51240 | Cerubidine | Pulver till infusionsvätska, lösning | Orifarm AB | Godkänd |
+| EMEA/H/C/004282 | Vyxeos liposomal (previously Vyxeos) | – | Jazz Pharmaceuticals Ireland Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

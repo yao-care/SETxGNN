@@ -2,9 +2,9 @@
   "_note": "藥物頁 front matter description 句尾「原適應症：本地資料未記載」換成本站許可證快照事實層品項數的紀錄（母目錄 .claude/drug_meta_description.py --apply，2026-11-19 起）。pages＝目前產生的句尾（tail）與被換掉的原字樣（original）；entries＝每次改動的前後整行（from／to，可還原：把第一筆的 from 寫回該頁 description）。",
   "pages": {
     "abacavir": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 7)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "acetazolamide": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
@@ -72,9 +72,9 @@
       "date": "2026-11-19"
     },
     "amikacin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "amlodipine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -132,9 +132,9 @@
       "date": "2026-11-25"
     },
     "atazanavir": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "atenolol": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 14 (giltiga: 14)",
@@ -147,9 +147,9 @@
       "date": "2026-11-19"
     },
     "axitinib": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "azithromycin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)",
@@ -157,9 +157,9 @@
       "date": "2026-11-19"
     },
     "aztreonam": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "balsalazide": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -192,9 +192,9 @@
       "date": "2026-11-19"
     },
     "bexarotene": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "bicalutamide": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)",
@@ -217,9 +217,9 @@
       "date": "2026-11-19"
     },
     "bosentan": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "brivaracetam": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -237,9 +237,9 @@
       "date": "2026-11-19"
     },
     "bupivacaine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "buprenorphine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -247,14 +247,14 @@
       "date": "2026-11-19"
     },
     "busulfan": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "cabazitaxel": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "calcifediol": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -347,9 +347,9 @@
       "date": "2026-11-19"
     },
     "cilastatin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "ciprofloxacin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
@@ -367,9 +367,9 @@
       "date": "2026-11-19"
     },
     "cladribine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "clarithromycin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
@@ -397,9 +397,9 @@
       "date": "2026-11-25"
     },
     "clopidogrel": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "clotrimazole": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
@@ -412,9 +412,9 @@
       "date": "2026-12-01"
     },
     "colchicine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "cyanocobalamin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 14 (giltiga: 14)",
@@ -432,14 +432,14 @@
       "date": "2026-11-19"
     },
     "cytarabine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "dalbavancin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "danaparoid": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -447,14 +447,14 @@
       "date": "2026-11-19"
     },
     "daptomycin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "darunavir": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "dasatinib": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -462,14 +462,14 @@
       "date": "2026-11-19"
     },
     "daunorubicin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "decitabine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "deferasirox": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -477,9 +477,9 @@
       "date": "2026-11-25"
     },
     "deferiprone": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "desloratadine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -492,9 +492,9 @@
       "date": "2026-11-19"
     },
     "dexamethasone": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "dexibuprofen": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
@@ -507,9 +507,9 @@
       "date": "2026-11-19"
     },
     "dexmedetomidine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "dexpanthenol": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -552,9 +552,9 @@
       "date": "2026-11-19"
     },
     "docetaxel": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "docusate": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -577,14 +577,14 @@
       "date": "2026-11-19"
     },
     "doxorubicin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "dronedarone": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "droperidol": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
@@ -602,9 +602,9 @@
       "date": "2026-11-19"
     },
     "efavirenz": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 7)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 11)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "eletriptan": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 5)",
@@ -612,9 +612,9 @@
       "date": "2026-11-23"
     },
     "empagliflozin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "emtricitabine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -627,14 +627,14 @@
       "date": "2026-11-19"
     },
     "entecavir": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "enzalutamide": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "ephedrine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)",
@@ -647,9 +647,9 @@
       "date": "2026-11-19"
     },
     "epinephrine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "epirubicin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
@@ -662,19 +662,19 @@
       "date": "2026-11-19"
     },
     "eptifibatide": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "esketamine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "esomeprazole": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "estriol": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
@@ -737,9 +737,9 @@
       "date": "2026-11-25"
     },
     "febuxostat": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "felbamate": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -757,9 +757,9 @@
       "date": "2026-11-19"
     },
     "fenofibrate": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "fentanyl": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -772,9 +772,9 @@
       "date": "2026-11-25"
     },
     "filgrastim": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "finasteride": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)",
@@ -822,9 +822,9 @@
       "date": "2026-11-19"
     },
     "fulvestrant": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "gadodiamide": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 0)",
@@ -837,9 +837,9 @@
       "date": "2026-11-19"
     },
     "gefitinib": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "gemcitabine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
@@ -847,14 +847,14 @@
       "date": "2026-11-19"
     },
     "glimepiride": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "glucagon": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "glycine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -897,9 +897,9 @@
       "date": "2026-11-19"
     },
     "hydroxocobalamin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "hydroxyzine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)",
@@ -907,14 +907,14 @@
       "date": "2026-11-19"
     },
     "iloprost": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
-      "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
-    },
-    "imipenem": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
+    },
+    "imipenem": {
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
+      "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
+      "date": "2026-12-07"
     },
     "ipratropium": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -922,9 +922,9 @@
       "date": "2026-11-19"
     },
     "irbesartan": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "isoleucine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -952,9 +952,9 @@
       "date": "2026-11-25"
     },
     "ivabradine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "ivermectin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
@@ -962,9 +962,9 @@
       "date": "2026-11-19"
     },
     "ketoconazole": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "ketoprofen": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -972,9 +972,9 @@
       "date": "2026-11-19"
     },
     "ketorolac": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "labetalol": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
@@ -992,9 +992,9 @@
       "date": "2026-11-19"
     },
     "lamivudine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "lamotrigine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -1017,9 +1017,9 @@
       "date": "2026-11-19"
     },
     "leflunomide": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "lenalidomide": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -1107,14 +1107,14 @@
       "date": "2026-11-19"
     },
     "lurasidone": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "mannitol": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "mebendazol": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
@@ -1127,14 +1127,14 @@
       "date": "2026-11-19"
     },
     "melphalan": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "memantine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "mepivacaine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
@@ -1197,9 +1197,9 @@
       "date": "2026-11-19"
     },
     "mexiletine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "mianserin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
@@ -1207,14 +1207,14 @@
       "date": "2026-11-19"
     },
     "micafungin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "midazolam": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "midodrine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)",
@@ -1222,9 +1222,9 @@
       "date": "2026-11-19"
     },
     "miglustat": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "milrinone": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -1297,9 +1297,9 @@
       "date": "2026-11-25"
     },
     "nevirapine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "niclosamide": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -1307,9 +1307,9 @@
       "date": "2026-11-19"
     },
     "nilotinib": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "nimodipine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
@@ -1322,9 +1322,9 @@
       "date": "2026-11-19"
     },
     "nitisinone": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "nitrofurantoin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
@@ -1357,9 +1357,9 @@
       "date": "2026-11-19"
     },
     "olopatadine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "olsalazine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -1372,9 +1372,9 @@
       "date": "2026-11-19"
     },
     "orlistat": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "oxaliplatin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
@@ -1392,9 +1392,9 @@
       "date": "2026-11-25"
     },
     "oxybutynin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "oxymetazoline": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 14 (giltiga: 14)",
@@ -1402,14 +1402,14 @@
       "date": "2026-11-19"
     },
     "paclitaxel": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "pantoprazole": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "paroxetine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
@@ -1417,14 +1417,14 @@
       "date": "2026-11-19"
     },
     "pazopanib": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "pemetrexed": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "penciclovir": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -1432,9 +1432,9 @@
       "date": "2026-11-19"
     },
     "perampanel": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "phenoxymethylpenicillin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -1452,9 +1452,9 @@
       "date": "2026-11-19"
     },
     "phenylephrine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "phenylpropanolamine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -1472,9 +1472,9 @@
       "date": "2026-11-19"
     },
     "pioglitazone": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 0)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-12-01"
+      "date": "2026-12-07"
     },
     "piperacillin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 17)",
@@ -1487,9 +1487,9 @@
       "date": "2026-11-25"
     },
     "plerixafor": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-12-01"
+      "date": "2026-12-07"
     },
     "polymyxin_b": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
@@ -1497,9 +1497,9 @@
       "date": "2026-11-19"
     },
     "posaconazole": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "povidone": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
@@ -1507,14 +1507,14 @@
       "date": "2026-11-19"
     },
     "prasugrel": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "pravastatin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "prednicarbate": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -1532,9 +1532,9 @@
       "date": "2026-11-19"
     },
     "prilocaine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 14 (giltiga: 14)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "procaine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -1552,9 +1552,9 @@
       "date": "2026-11-19"
     },
     "propranolol": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "pyrazinamide": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -1567,14 +1567,14 @@
       "date": "2026-11-19"
     },
     "raloxifene": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "raltegravir": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "ramipril": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -1602,9 +1602,9 @@
       "date": "2026-11-19"
     },
     "ritonavir": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "rivaroxaban": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -1622,9 +1622,9 @@
       "date": "2026-11-19"
     },
     "rotigotine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "roxithromycin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
@@ -1677,9 +1677,9 @@
       "date": "2026-11-19"
     },
     "spironolactone": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "streptozocin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -1712,9 +1712,9 @@
       "date": "2026-11-19"
     },
     "sunitinib": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 16)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "tacrolimus": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -1722,14 +1722,14 @@
       "date": "2026-11-19"
     },
     "telmisartan": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "temozolomide": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "tenoxicam": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -1742,9 +1742,9 @@
       "date": "2026-11-19"
     },
     "teriparatide": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "tetrabenazine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -1787,9 +1787,9 @@
       "date": "2026-11-19"
     },
     "tobramycin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "tolvaptan": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -1802,14 +1802,14 @@
       "date": "2026-11-19"
     },
     "topotecan": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "trabectedin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "tranylcypromine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
@@ -1817,14 +1817,14 @@
       "date": "2026-11-25"
     },
     "travoprost": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "treosulfan": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "tretinoin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
@@ -1862,9 +1862,9 @@
       "date": "2026-11-19"
     },
     "vildagliptin": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-07"
     },
     "vinblastine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -1877,9 +1877,9 @@
       "date": "2026-11-19"
     },
     "vortioxetine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-12-01"
+      "date": "2026-12-07"
     },
     "warfarin": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
@@ -1897,14 +1897,14 @@
       "date": "2026-11-19"
     },
     "zanamivir": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
-      "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
-    },
-    "zidovudine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
+    },
+    "zidovudine": {
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
+      "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
+      "date": "2026-12-07"
     },
     "ziprasidone": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 7)",
@@ -1917,9 +1917,9 @@
       "date": "2026-11-19"
     },
     "zonisamide": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     }
   },
   "entries": [
@@ -5029,6 +5029,678 @@
       "date": "2026-12-01",
       "from": "\"Vortioxetine: predikterad ny indikation Neurotiskt tillstånd (neurotic disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)\"",
       "to": "\"Vortioxetine: predikterad ny indikation Neurotiskt tillstånd (neurotic disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/abacavir.md",
+      "date": "2026-12-07",
+      "from": "\"Abacavir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 4)\"",
+      "to": "\"Abacavir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amikacin.md",
+      "date": "2026-12-07",
+      "from": "\"Amikacin: predikterad ny indikation Paratyfoidfeber (paratyphoid fever) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "to": "\"Amikacin: predikterad ny indikation Paratyfoidfeber (paratyphoid fever) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/atazanavir.md",
+      "date": "2026-12-07",
+      "from": "\"Atazanavir: predikterad ny indikation Felint immunbristsyndrom hos katt (feline acquired immunodeficiency syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Atazanavir: predikterad ny indikation Felint immunbristsyndrom hos katt (feline acquired immunodeficiency syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/axitinib.md",
+      "date": "2026-12-07",
+      "from": "\"Axitinib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "to": "\"Axitinib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/aztreonam.md",
+      "date": "2026-12-07",
+      "from": "\"Aztreonam: predikterad ny indikation Hyperamylasemi (hyperamylasemia) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Aztreonam: predikterad ny indikation Hyperamylasemi (hyperamylasemia) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bexarotene.md",
+      "date": "2026-12-07",
+      "from": "\"Bexarotene: predikterad ny indikation Primärt kutant B-cellslymfom (primary cutaneous B-cell lymphoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Bexarotene: predikterad ny indikation Primärt kutant B-cellslymfom (primary cutaneous B-cell lymphoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bosentan.md",
+      "date": "2026-12-07",
+      "from": "\"Bosentan: predikterad ny indikation Reumatoid artrit (rheumatoid arthritis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "to": "\"Bosentan: predikterad ny indikation Reumatoid artrit (rheumatoid arthritis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupivacaine.md",
+      "date": "2026-12-07",
+      "from": "\"Bupivacaine: predikterad ny indikation Acrodermatitis chronica atrophicans (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)\"",
+      "to": "\"Bupivacaine: predikterad ny indikation Acrodermatitis chronica atrophicans (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/busulfan.md",
+      "date": "2026-12-07",
+      "from": "\"Busulfan: predikterad ny indikation Myelodysplastiskt syndrom (myelodysplastic syndrome) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Busulfan: predikterad ny indikation Myelodysplastiskt syndrom (myelodysplastic syndrome) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cabazitaxel.md",
+      "date": "2026-12-07",
+      "from": "\"Cabazitaxel: predikterad ny indikation Kvinnlig bröstcancer (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "to": "\"Cabazitaxel: predikterad ny indikation Kvinnlig bröstcancer (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin.md",
+      "date": "2026-12-07",
+      "from": "\"Cilastatin: predikterad ny indikation Staphylococcus aureus-infektion (staphylococcus aureus infection) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Cilastatin: predikterad ny indikation Staphylococcus aureus-infektion (staphylococcus aureus infection) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cladribine.md",
+      "date": "2026-12-07",
+      "from": "\"Cladribine: predikterad ny indikation Parameningeal embryonal rabdomyosarkom (parameningeal embryonal rhabdomyosarcoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Cladribine: predikterad ny indikation Parameningeal embryonal rabdomyosarkom (parameningeal embryonal rhabdomyosarcoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clopidogrel.md",
+      "date": "2026-12-07",
+      "from": "\"Clopidogrel: predikterad ny indikation Migrän med hjärnstamsaura (migraine with brainstem aura) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Clopidogrel: predikterad ny indikation Migrän med hjärnstamsaura (migraine with brainstem aura) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/colchicine.md",
+      "date": "2026-12-07",
+      "from": "\"Colchicine: predikterad ny indikation Plasmodium falciparum-malaria (Plasmodium falciparum malaria) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)\"",
+      "to": "\"Colchicine: predikterad ny indikation Plasmodium falciparum-malaria (Plasmodium falciparum malaria) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cytarabine.md",
+      "date": "2026-12-07",
+      "from": "\"Cytarabine: predikterad ny indikation Småcellig lungcancer (small cell lung carcinoma) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)\"",
+      "to": "\"Cytarabine: predikterad ny indikation Småcellig lungcancer (small cell lung carcinoma) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dalbavancin.md",
+      "date": "2026-12-07",
+      "from": "\"Dalbavancin: predikterad ny indikation Postinfektiös vaskulit (postinfectious vasculitis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "to": "\"Dalbavancin: predikterad ny indikation Postinfektiös vaskulit (postinfectious vasculitis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daptomycin.md",
+      "date": "2026-12-07",
+      "from": "\"Daptomycin: predikterad ny indikation Osteoarthritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)\"",
+      "to": "\"Daptomycin: predikterad ny indikation Osteoarthritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/darunavir.md",
+      "date": "2026-12-07",
+      "from": "\"Darunavir: predikterad ny indikation Simianskt immunbristvirus-infektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)\"",
+      "to": "\"Darunavir: predikterad ny indikation Simianskt immunbristvirus-infektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin.md",
+      "date": "2026-12-07",
+      "from": "\"Daunorubicin: predikterad ny indikation Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Daunorubicin: predikterad ny indikation Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/decitabine.md",
+      "date": "2026-12-07",
+      "from": "\"Decitabine: predikterad ny indikation Refraktär cytopeni hos barn (refractory cytopenia of childhood) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "to": "\"Decitabine: predikterad ny indikation Refraktär cytopeni hos barn (refractory cytopenia of childhood) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/deferiprone.md",
+      "date": "2026-12-07",
+      "from": "\"Deferiprone: predikterad ny indikation Hepatisk porfyri (hepatic porphyria) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "to": "\"Deferiprone: predikterad ny indikation Hepatisk porfyri (hepatic porphyria) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dexamethasone.md",
+      "date": "2026-12-07",
+      "from": "\"Dexamethasone: predikterad ny indikation Alopecia mucinosa (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)\"",
+      "to": "\"Dexamethasone: predikterad ny indikation Alopecia mucinosa (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dexmedetomidine.md",
+      "date": "2026-12-07",
+      "from": "\"Dexmedetomidine: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "to": "\"Dexmedetomidine: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/docetaxel.md",
+      "date": "2026-12-07",
+      "from": "\"Docetaxel: predikterad ny indikation Ewing-sarkom (Ewing sarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Docetaxel: predikterad ny indikation Ewing-sarkom (Ewing sarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/doxorubicin.md",
+      "date": "2026-12-07",
+      "from": "\"Doxorubicin: predikterad ny indikation Ewing sarcoma (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Doxorubicin: predikterad ny indikation Ewing sarcoma (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dronedarone.md",
+      "date": "2026-12-07",
+      "from": "\"Dronedarone: predikterad ny indikation Stroke (stroke disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Dronedarone: predikterad ny indikation Stroke (stroke disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/efavirenz.md",
+      "date": "2026-12-07",
+      "from": "\"Efavirenz: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 7)\"",
+      "to": "\"Efavirenz: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/empagliflozin.md",
+      "date": "2026-12-07",
+      "from": "\"Empagliflozin: predikterad ny indikation Fokalt stelbensyndrom (focal stiff limb syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)\"",
+      "to": "\"Empagliflozin: predikterad ny indikation Fokalt stelbensyndrom (focal stiff limb syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/entecavir.md",
+      "date": "2026-12-07",
+      "from": "\"Entecavir: predikterad ny indikation Kronisk hepatit C-virusinfektion (chronic hepatitis C virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "to": "\"Entecavir: predikterad ny indikation Kronisk hepatit C-virusinfektion (chronic hepatitis C virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/enzalutamide.md",
+      "date": "2026-12-07",
+      "from": "\"Enzalutamide: predikterad ny indikation Prostate leiomyoma (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)\"",
+      "to": "\"Enzalutamide: predikterad ny indikation Prostate leiomyoma (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/epinephrine.md",
+      "date": "2026-12-07",
+      "from": "\"Epinephrine: predikterad ny indikation Obstructive lung disease (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "to": "\"Epinephrine: predikterad ny indikation Obstructive lung disease (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/eptifibatide.md",
+      "date": "2026-12-07",
+      "from": "\"Eptifibatide: predikterad ny indikation Rheumatoid arthritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Eptifibatide: predikterad ny indikation Rheumatoid arthritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/esketamine.md",
+      "date": "2026-12-07",
+      "from": "\"Esketamine: predikterad ny indikation Agoraphobia (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "to": "\"Esketamine: predikterad ny indikation Agoraphobia (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/esomeprazole.md",
+      "date": "2026-12-07",
+      "from": "\"Esomeprazole: predikterad ny indikation Duodenal obstruction (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)\"",
+      "to": "\"Esomeprazole: predikterad ny indikation Duodenal obstruction (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/febuxostat.md",
+      "date": "2026-12-07",
+      "from": "\"Febuxostat: predikterad ny indikation Renal hypourikemi (hypouricemia, renal) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 2)\"",
+      "to": "\"Febuxostat: predikterad ny indikation Renal hypourikemi (hypouricemia, renal) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fenofibrate.md",
+      "date": "2026-12-07",
+      "from": "\"Fenofibrate: predikterad ny indikation Cholesterol-ester transfer protein deficiency (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "to": "\"Fenofibrate: predikterad ny indikation Cholesterol-ester transfer protein deficiency (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/filgrastim.md",
+      "date": "2026-12-07",
+      "from": "\"Filgrastim: predikterad ny indikation Primary release disorder of platelets (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Filgrastim: predikterad ny indikation Primary release disorder of platelets (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fulvestrant.md",
+      "date": "2026-12-07",
+      "from": "\"Fulvestrant: predikterad ny indikation HIV infectious disease (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "to": "\"Fulvestrant: predikterad ny indikation HIV infectious disease (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/gefitinib.md",
+      "date": "2026-12-07",
+      "from": "\"Gefitinib: predikterad ny indikation Fibromatos i tandköttet (fibromatosis, gingival) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Gefitinib: predikterad ny indikation Fibromatos i tandköttet (fibromatosis, gingival) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glimepiride.md",
+      "date": "2026-12-07",
+      "from": "\"Glimepiride: predikterad ny indikation Classic stiff person syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "to": "\"Glimepiride: predikterad ny indikation Classic stiff person syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glucagon.md",
+      "date": "2026-12-07",
+      "from": "\"Glucagon: predikterad ny indikation Irritabelt tarmsyndrom (irritable bowel syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Glucagon: predikterad ny indikation Irritabelt tarmsyndrom (irritable bowel syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/hydroxocobalamin.md",
+      "date": "2026-12-07",
+      "from": "\"Hydroxocobalamin: predikterad ny indikation Esophageal varices without bleeding (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Hydroxocobalamin: predikterad ny indikation Esophageal varices without bleeding (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/iloprost.md",
+      "date": "2026-12-07",
+      "from": "\"Iloprost: predikterad ny indikation Hypotrichosis simplex of the scalp (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Iloprost: predikterad ny indikation Hypotrichosis simplex of the scalp (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem.md",
+      "date": "2026-12-07",
+      "from": "\"Imipenem: predikterad ny indikation Diffus skleroderma (diffuse scleroderma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Imipenem: predikterad ny indikation Diffus skleroderma (diffuse scleroderma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/irbesartan.md",
+      "date": "2026-12-07",
+      "from": "\"Irbesartan: predikterad ny indikation Malign hypertensiv njursjukdom (malignant hypertensive renal disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)\"",
+      "to": "\"Irbesartan: predikterad ny indikation Malign hypertensiv njursjukdom (malignant hypertensive renal disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ivabradine.md",
+      "date": "2026-12-07",
+      "from": "\"Ivabradine: predikterad ny indikation Hypertrikos (hypertrichosis (disease)) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "to": "\"Ivabradine: predikterad ny indikation Hypertrikos (hypertrichosis (disease)) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ketoconazole.md",
+      "date": "2026-12-07",
+      "from": "\"Ketoconazole: predikterad ny indikation Akne (acne (disease)) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Ketoconazole: predikterad ny indikation Akne (acne (disease)) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ketorolac.md",
+      "date": "2026-12-07",
+      "from": "\"Ketorolac: predikterad ny indikation Huvudvärkssjukdom (headache disorder) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Ketorolac: predikterad ny indikation Huvudvärkssjukdom (headache disorder) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lamivudine.md",
+      "date": "2026-12-07",
+      "from": "\"Lamivudine: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "to": "\"Lamivudine: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/leflunomide.md",
+      "date": "2026-12-07",
+      "from": "\"Leflunomide: predikterad ny indikation Brachydactyly-syndactyly syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Leflunomide: predikterad ny indikation Brachydactyly-syndactyly syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lurasidone.md",
+      "date": "2026-12-07",
+      "from": "\"Lurasidone: predikterad ny indikation Retinal dystrophy with or without extraocular anomalies (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)\"",
+      "to": "\"Lurasidone: predikterad ny indikation Retinal dystrophy with or without extraocular anomalies (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mannitol.md",
+      "date": "2026-12-07",
+      "from": "\"Mannitol: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Mannitol: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/melphalan.md",
+      "date": "2026-12-07",
+      "from": "\"Melphalan: predikterad ny indikation Female breast carcinoma (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Melphalan: predikterad ny indikation Female breast carcinoma (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/memantine.md",
+      "date": "2026-12-07",
+      "from": "\"Memantine: predikterad ny indikation Pulmonary hypertension (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "to": "\"Memantine: predikterad ny indikation Pulmonary hypertension (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mexiletine.md",
+      "date": "2026-12-07",
+      "from": "\"Mexiletine: predikterad ny indikation Hypertrikos (hypertrichosis (disease)) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Mexiletine: predikterad ny indikation Hypertrikos (hypertrichosis (disease)) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/micafungin.md",
+      "date": "2026-12-07",
+      "from": "\"Micafungin: predikterad ny indikation Urinvägsinfektion (urinary tract infection (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "to": "\"Micafungin: predikterad ny indikation Urinvägsinfektion (urinary tract infection (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/midazolam.md",
+      "date": "2026-12-07",
+      "from": "\"Midazolam: predikterad ny indikation Sömnlöshet (insomnia (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)\"",
+      "to": "\"Midazolam: predikterad ny indikation Sömnlöshet (insomnia (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/miglustat.md",
+      "date": "2026-12-07",
+      "from": "\"Miglustat: predikterad ny indikation Autosomal ichthyosis syndrome with fatal disease course (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Miglustat: predikterad ny indikation Autosomal ichthyosis syndrome with fatal disease course (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nevirapine.md",
+      "date": "2026-12-07",
+      "from": "\"Nevirapine: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Nevirapine: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nilotinib.md",
+      "date": "2026-12-07",
+      "from": "\"Nilotinib: predikterad ny indikation Dermatofibrosarcoma protuberans (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Nilotinib: predikterad ny indikation Dermatofibrosarcoma protuberans (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nitisinone.md",
+      "date": "2026-12-07",
+      "from": "\"Nitisinone: predikterad ny indikation Renal tubular acidosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Nitisinone: predikterad ny indikation Renal tubular acidosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/olopatadine.md",
+      "date": "2026-12-07",
+      "from": "\"Olopatadine: predikterad ny indikation Rosacea conjunctivitis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "to": "\"Olopatadine: predikterad ny indikation Rosacea conjunctivitis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/orlistat.md",
+      "date": "2026-12-07",
+      "from": "\"Orlistat: predikterad ny indikation Hypervitaminosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Orlistat: predikterad ny indikation Hypervitaminosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/oxybutynin.md",
+      "date": "2026-12-07",
+      "from": "\"Oxybutynin: predikterad ny indikation Restless legs syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "to": "\"Oxybutynin: predikterad ny indikation Restless legs syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/paclitaxel.md",
+      "date": "2026-12-07",
+      "from": "\"Paclitaxel: predikterad ny indikation Parameningeal embryonal rhabdomyosarcoma (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "to": "\"Paclitaxel: predikterad ny indikation Parameningeal embryonal rhabdomyosarcoma (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pantoprazole.md",
+      "date": "2026-12-07",
+      "from": "\"Pantoprazole: predikterad ny indikation Duodenal obstruction (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Pantoprazole: predikterad ny indikation Duodenal obstruction (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pazopanib.md",
+      "date": "2026-12-07",
+      "from": "\"Pazopanib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "to": "\"Pazopanib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pemetrexed.md",
+      "date": "2026-12-07",
+      "from": "\"Pemetrexed: predikterad ny indikation Pleural adenomatoid tumor (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)\"",
+      "to": "\"Pemetrexed: predikterad ny indikation Pleural adenomatoid tumor (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/perampanel.md",
+      "date": "2026-12-07",
+      "from": "\"Perampanel: predikterad ny indikation Beta-ketothiolase deficiency (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)\"",
+      "to": "\"Perampanel: predikterad ny indikation Beta-ketothiolase deficiency (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenylephrine.md",
+      "date": "2026-12-07",
+      "from": "\"Phenylephrine: predikterad ny indikation Sjukdomar i näshålan (nasal cavity disease) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)\"",
+      "to": "\"Phenylephrine: predikterad ny indikation Sjukdomar i näshålan (nasal cavity disease) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pioglitazone.md",
+      "date": "2026-12-07",
+      "from": "\"Pioglitazone: predikterad ny indikation Opsismodysplasia (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 0)\"",
+      "to": "\"Pioglitazone: predikterad ny indikation Opsismodysplasia (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/plerixafor.md",
+      "date": "2026-12-07",
+      "from": "\"Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)\"",
+      "to": "\"Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/posaconazole.md",
+      "date": "2026-12-07",
+      "from": "\"Posaconazole: predikterad ny indikation Pneumocystosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "to": "\"Posaconazole: predikterad ny indikation Pneumocystosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prasugrel.md",
+      "date": "2026-12-07",
+      "from": "\"Prasugrel: predikterad ny indikation Pulmonary hypertension (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)\"",
+      "to": "\"Prasugrel: predikterad ny indikation Pulmonary hypertension (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pravastatin.md",
+      "date": "2026-12-07",
+      "from": "\"Pravastatin: predikterad ny indikation HIV infectious disease (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "to": "\"Pravastatin: predikterad ny indikation HIV infectious disease (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prilocaine.md",
+      "date": "2026-12-07",
+      "from": "\"Prilocaine: predikterad ny indikation Papillär konjunktivit (papillary conjunctivitis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 14 (giltiga: 14)\"",
+      "to": "\"Prilocaine: predikterad ny indikation Papillär konjunktivit (papillary conjunctivitis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/propranolol.md",
+      "date": "2026-12-07",
+      "from": "\"Propranolol: predikterad ny indikation Distal myopathy, Tateyama type (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "to": "\"Propranolol: predikterad ny indikation Distal myopathy, Tateyama type (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/raloxifene.md",
+      "date": "2026-12-07",
+      "from": "\"Raloxifene: predikterad ny indikation Duodenal ulcer (disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Raloxifene: predikterad ny indikation Duodenal ulcer (disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/raltegravir.md",
+      "date": "2026-12-07",
+      "from": "\"Raltegravir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Raltegravir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ritonavir.md",
+      "date": "2026-12-07",
+      "from": "\"Ritonavir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Ritonavir: predikterad ny indikation Simian immunbristvirusinfektion (simian immunodeficiency virus infection) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rotigotine.md",
+      "date": "2026-12-07",
+      "from": "\"Rotigotine: predikterad ny indikation Attention deficit-hyperactivity disorder (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)\"",
+      "to": "\"Rotigotine: predikterad ny indikation Attention deficit-hyperactivity disorder (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/spironolactone.md",
+      "date": "2026-12-07",
+      "from": "\"Spironolactone: predikterad ny indikation Hypotrichosis simplex of the scalp (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)\"",
+      "to": "\"Spironolactone: predikterad ny indikation Hypotrichosis simplex of the scalp (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sunitinib.md",
+      "date": "2026-12-07",
+      "from": "\"Sunitinib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 16)\"",
+      "to": "\"Sunitinib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): minst 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/telmisartan.md",
+      "date": "2026-12-07",
+      "from": "\"Telmisartan: predikterad ny indikation Prinzmetal angina (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)\"",
+      "to": "\"Telmisartan: predikterad ny indikation Prinzmetal angina (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/temozolomide.md",
+      "date": "2026-12-07",
+      "from": "\"Temozolomide: predikterad ny indikation Tumör i cauda equina (cauda equina neoplasm) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "to": "\"Temozolomide: predikterad ny indikation Tumör i cauda equina (cauda equina neoplasm) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/teriparatide.md",
+      "date": "2026-12-07",
+      "from": "\"Teriparatide: predikterad ny indikation Duodenal ulcer (disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "to": "\"Teriparatide: predikterad ny indikation Duodenal ulcer (disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tobramycin.md",
+      "date": "2026-12-07",
+      "from": "\"Tobramycin: predikterad ny indikation Exposure keratitis (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "to": "\"Tobramycin: predikterad ny indikation Exposure keratitis (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/topotecan.md",
+      "date": "2026-12-07",
+      "from": "\"Topotecan: predikterad ny indikation Kvinnlig bröstcancer (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Topotecan: predikterad ny indikation Kvinnlig bröstcancer (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/trabectedin.md",
+      "date": "2026-12-07",
+      "from": "\"Trabectedin: predikterad ny indikation Bröstcancer hos kvinnor (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "to": "\"Trabectedin: predikterad ny indikation Bröstcancer hos kvinnor (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/travoprost.md",
+      "date": "2026-12-07",
+      "from": "\"Travoprost: predikterad ny indikation Visceral calciphylaxis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)\"",
+      "to": "\"Travoprost: predikterad ny indikation Visceral calciphylaxis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/treosulfan.md",
+      "date": "2026-12-07",
+      "from": "\"Treosulfan: predikterad ny indikation Diabetic cataract (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Treosulfan: predikterad ny indikation Diabetic cataract (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vildagliptin.md",
+      "date": "2026-12-07",
+      "from": "\"Vildagliptin: predikterad ny indikation Klassiskt stelmanssyndrom (classic stiff person syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)\"",
+      "to": "\"Vildagliptin: predikterad ny indikation Klassiskt stelmanssyndrom (classic stiff person syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vortioxetine.md",
+      "date": "2026-12-07",
+      "from": "\"Vortioxetine: predikterad ny indikation Neurotiskt tillstånd (neurotic disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)\"",
+      "to": "\"Vortioxetine: predikterad ny indikation Neurotiskt tillstånd (neurotic disorder) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): minst 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zanamivir.md",
+      "date": "2026-12-07",
+      "from": "\"Zanamivir: predikterad ny indikation Pyelonephritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Zanamivir: predikterad ny indikation Pyelonephritis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zidovudine.md",
+      "date": "2026-12-07",
+      "from": "\"Zidovudine: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)\"",
+      "to": "\"Zidovudine: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zonisamide.md",
+      "date": "2026-12-07",
+      "from": "\"Zonisamide: predikterad ny indikation Tourette syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)\"",
+      "to": "\"Zonisamide: predikterad ny indikation Tourette syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

@@ -5,10 +5,10 @@ parent: Hög evidens (L1-L2)
 nav_order: 407
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "SUNITINIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "angiolipoma", "heart fibrosarcoma"]
-description: "Sunitinib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 16)"
+description: "Sunitinib: predikterad ny indikation Liposarkom (liposarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): minst 20"
 ---
 
 # Sunitinib
@@ -52,8 +52,8 @@ Sunitinib är en tyrosinkinashämmare som ursprungligen används mot njurcellsca
 | Förutsagd ny indikation | Liposarkom (liposarcoma) |
 | TxGNN-förutsägelsepoäng | 0.9987 |
 | Evidensnivå | L2 (avslutade fas 2-prövningar, men enkelarmade och inte randomiserade, så evidensen ligger i den svagare delen av nivån) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 16 av 19) |
-| Antal godkännanden | 19 (giltiga: 16) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 17) |
+| Antal godkännanden | minst 20 |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -105,10 +105,11 @@ De fem första som visas nedan är alla hårda kapslar. Någon godkänd indikati
 | 55148 | Sunitinib Teva | Kapsel, hård | Teva B.V. | Godkänd |
 | 59887 | Sunitinib Zentiva | Kapsel, hård | Zentiva k.s. | Avregistrerad |
 | 63071 | Sunitinib Bluefish | Kapsel, hård | Bluefish Pharmaceuticals AB | Godkänd |
+| EMEA/H/C/000687 | Sutent | – | Pfizer Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 19 godkännanden i uppgifterna.
+Tabellen visar 6 av minst 20 godkännanden; uppgifterna innehåller bara en del av godkännandena, så listan kan vara ofullständig.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -5,7 +5,7 @@ parent: Endast modellprediktion (L5)
 nav_order: 218
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Granisetron: predikterad ny indikation Manisk bipolär sjukdom (engelska: manic bipolar affective disorder) (evidensnivå L5). Ursprunglig indikation: Ej angiven i tillgängliga godkännandedata"
 monitor_inn: "granisetron"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "acute contagious conjunctivitis", "angioedema", "allergic urticaria", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "bronchitis", "cold urticaria", "conjunctivitis"]
@@ -53,8 +53,8 @@ TxGNN-modellen förutsäger att läkemedlet kan vara effektivt mot **manisk bipo
 | Förutsagd ny indikation | Manisk bipolär sjukdom (engelska: manic bipolar affective disorder) |
 | TxGNN-förutsägelsepoäng | 0,9962 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
-| Antal godkännanden | 6 (giltiga: 6) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
+| Antal godkännanden | 7 (giltiga: 7) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -101,10 +101,11 @@ Ingen indikationstext finns tillgänglig.
 | 23575 | Granisetron STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
 | 66544 | Granisym | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
 | 26690 | Granisetron Fresenius Kabi | Injektionsvätska, lösning | Fresenius Kabi AB | Godkänd |
+| EMEA/H/C/002296 | Sancuso | – | Grünenthal GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 6 godkännanden i uppgifterna.
+Tabellen visar 6 av 7 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

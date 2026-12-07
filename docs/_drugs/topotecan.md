@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 431
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "topotecan"
 predicted_indications: ["female breast carcinoma", "adult germ cell tumor"]
-description: "Topotecan: predikterad ny indikation Kvinnlig bröstcancer (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+description: "Topotecan: predikterad ny indikation Kvinnlig bröstcancer (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Topotecan
@@ -52,8 +52,8 @@ Topotecan är en topoisomeras I-hämmare (cytostatika) som enligt de data som sa
 | Förutsagd ny indikation | Kvinnlig bröstcancer (female breast carcinoma) |
 | TxGNN-förutsägelsepoäng | 0.9992 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -103,8 +103,11 @@ Det finns också hinder. Effluxtransportören BCRP/ABCG2 pumpar ut topotecan ur 
 |------|------|------|------|------|
 | 45706 | Topotecan Accord | Koncentrat till infusionsvätska, lösning | Accord Healthcare B.V. | Godkänd |
 | 42896 | Topotecan Ebewe | Koncentrat till infusionsvätska, lösning | EBEWE Pharma Ges.m.b.H.Nfg.KG | Godkänd |
+| EMEA/H/C/000123 | Hycamtin | – | Sandoz Pharmaceuticals d.d. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001192 | Topotecan Hospira | – | Pfizer Europe MA EEIG | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002282 | Potactasol | – | Actavis Group PTC ehf | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

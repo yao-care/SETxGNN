@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 413
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 monitor_inn: "TELMISARTAN"
 predicted_indications: ["Prinzmetal angina", "brain stem infarction", "ABri amyloidosis", "cerebral artery occlusion", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "intracerebral hemorrhage", "Braddock syndrome"]
-description: "Telmisartan: predikterad ny indikation Prinzmetal angina (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)"
+description: "Telmisartan: predikterad ny indikation Prinzmetal angina (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20"
 ---
 
 # Telmisartan
@@ -52,8 +52,8 @@ Telmisartan är en angiotensinreceptorblockerare (ARB) som ursprungligen använd
 | Förutsagd ny indikation | Prinzmetal angina |
 | TxGNN-förutsägelsepoäng | 0.9998 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 15 av 15) |
-| Antal godkännanden | 15 (giltiga: 15) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 20) |
+| Antal godkännanden | minst 20 |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -99,10 +99,15 @@ Indikationstext saknas för samtliga godkännanden. Nedan visas fem av dem.
 | 48503 | Telmisartan Jubilant | Tablett | Jubilant Pharmaceuticals nv | Godkänd |
 | 61894 | Telmisartan Ebb | Filmdragerad tablett | Ebb Medical AB | Godkänd |
 | 48998 | Lesamor | Tablett | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/000209 | Micardis | – | Boehringer Ingelheim International GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001168 | Telmisartan Actavis | – | Actavis Group PTC ehf | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001196 | Tolura | – | KRKA tovarna zdravil d.d. Novo mesto | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000413 | MicardisPlus | – | Boehringer Ingelheim International GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001224 | Twynsta | – | Boehringer Ingelheim International GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 15 godkännanden i uppgifterna.
+Tabellen visar 10 av minst 20 godkännanden; uppgifterna innehåller bara en del av godkännandena, så listan kan vara ofullständig.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

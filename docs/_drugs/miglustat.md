@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 295
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 monitor_inn: "MIGLUSTAT"
 predicted_indications: ["autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease", "Krabbe disease", "metachromatic leukodystrophy", "Wolman disease with hypolipoproteinemia and acanthocytosis", "encephalopathy due to prosaposin deficiency", "Tay-Sachs disease", "benign neoplasm of adrenal gland", "recessive X-linked ichthyosis", "fatty acid hydroxylase-associated neurodegeneration"]
-description: "Miglustat: predikterad ny indikation Autosomal ichthyosis syndrome with fatal disease course (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+description: "Miglustat: predikterad ny indikation Autosomal ichthyosis syndrome with fatal disease course (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)"
 ---
 
 # Miglustat
@@ -54,8 +54,8 @@ Miglustat är en hämmare av glukosylceramidsyntas som ursprungligen användes v
 | Förutsagd ny indikation | Autosomal ichthyosis syndrome with fatal disease course |
 | TxGNN-förutsägelsepoäng | 0.9983 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
+| Antal godkännanden | 7 (giltiga: 7) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -105,10 +105,15 @@ Mekanismen är alltså logisk, och att läkemedlet når hjärnan är en fördel 
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 49976 | Miglustat Bluefish | Kapsel, hård | Bluefish Pharmaceuticals AB | Godkänd |
+| EMEA/H/C/000435 | Zavesca | – | Advanz Pharma Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004016 | Yargesa | – | Piramal Critical Care B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004366 | Veanibek (previously Miglustat Gen.Orph) | – | Gen.Orph | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004904 | Miglustat Dipharma | – | Dipharma Arzneimittel GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005695 | Opfolda | – | Amicus Therapeutics Europe Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 1 av 2 godkännanden i uppgifterna.
+Tabellen visar 6 av 7 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

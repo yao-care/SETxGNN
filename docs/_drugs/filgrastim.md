@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 196
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "FILGRASTIM"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "C1 inhibitor deficiency", "serpinopathy with toxic serpin polymerization", "fetal and neonatal alloimmune thrombocytopenia", "platelet-type bleeding disorder"]
-description: "Filgrastim: predikterad ny indikation Primary release disorder of platelets (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)"
+description: "Filgrastim: predikterad ny indikation Primary release disorder of platelets (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
 ---
 
 # Filgrastim
@@ -52,8 +52,8 @@ Filgrastim är en tillväxtfaktor för vita blodkroppar (G-CSF) som ursprunglige
 | Förutsagd ny indikation | Primary release disorder of platelets |
 | TxGNN-förutsägelsepoäng | 1.0000 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 1 av 1) |
-| Antal godkännanden | 1 (giltiga: 1) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
+| Antal godkännanden | 8 (giltiga: 8) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -81,8 +81,15 @@ Inga relaterade kliniska prövningar registrerade för närvarande för den för
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 11325 | Neupogen | Injektionsvätska, lösning | Amgen Europe B.V. | Godkänd |
+| EMEA/H/C/000825 | Ratiograstim | – | Ratiopharm GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000827 | Tevagrastim | – | Teva GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000917 | Zarzio | – | Sandoz GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000918 | Filgrastim Hexal | – | Hexal AG | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001142 | Nivestim | – | Pfizer Europe MA EEIG | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003956 | Accofil | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/006400 | Zefylti | – | CuraTeQ Biologics (Malta) Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

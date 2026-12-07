@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 293
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "MIDAZOLAM"
 predicted_indications: ["insomnia (disease)"]
-description: "Midazolam: predikterad ny indikation Sömnlöshet (insomnia (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)"
+description: "Midazolam: predikterad ny indikation Sömnlöshet (insomnia (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)"
 ---
 
 # Midazolam
@@ -58,8 +58,8 @@ TxGNN-modellen förutsäger att läkemedlet kan vara effektivt mot **sömnlöshe
 | Förutsagd ny indikation | Sömnlöshet (insomnia (disease)) |
 | TxGNN-förutsägelsepoäng | 0.9974 |
 | Evidensnivå | L3 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 17 av 17) |
-| Antal godkännanden | 17 (giltiga: 17) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 18 av 18) |
+| Antal godkännanden | 18 (giltiga: 18) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -111,10 +111,11 @@ Indikationstexter saknas. Nedan visas de fem första.
 | 60604 | Midazolam Kalceks | Injektions-/infusionsvätska, lösning | AS KALCEKS | Godkänd |
 | 61290 | Midazolam Kalceks | Injektions-/infusionsvätska, lösning | AS KALCEKS | Godkänd |
 | 59695 | Midazolam Medical Valley | Munhålelösning | Medical Valley Invest AB | Godkänd |
+| EMEA/H/C/002267 | Buccolam | – | Neuraxpharm Pharmaceuticals S.L. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 17 godkännanden i uppgifterna.
+Tabellen visar 6 av 18 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

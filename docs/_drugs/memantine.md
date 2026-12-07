@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 277
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "memantine"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
-description: "Memantine: predikterad ny indikation Pulmonary hypertension (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)"
+description: "Memantine: predikterad ny indikation Pulmonary hypertension (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 18 (giltiga: 18)"
 ---
 
 # Memantine
@@ -58,8 +58,8 @@ Memantin är en NMDA-receptorantagonist med flera godkännanden i Sverige. Den u
 | Förutsagd ny indikation | Pulmonary hypertension |
 | TxGNN-förutsägelsepoäng | 0.9954 |
 | Evidensnivå | L5 (formellt, med reservationer, se nedan) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 10 av 10) |
-| Antal godkännanden | 10 (giltiga: 10) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 18 av 18) |
+| Antal godkännanden | 18 (giltiga: 18) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 **Om valet av indikation:** Den högst rankade förutsägelsen är pulmonell hypertension (99,5 %), men den saknar stödjande klinisk evidens (L5). Rapporten fokuserar därför på migrän, som har tydligt mer underlag. Även migrän med hjärnstamsaura (L3) och kyfoskoliotisk hjärtsjukdom (L5, inget underlag) förutsades.
@@ -116,10 +116,18 @@ Ingen godkänd indikationstext finns i tillgängliga data.
 | 48110 | Memantine Sandoz | Filmdragerad tablett | Sandoz A/S | Godkänd |
 | 65713 | Alsemora | Filmdragerad tablett | AS GRINDEKS | Godkänd |
 | 64806 | Memantin Medartuum | Oral lösning | Medartuum AB | Godkänd |
+| EMEA/H/C/000378 | Axura | – | Merz Pharmaceuticals GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000463 | Ebixa | – | H. Lundbeck A/S | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002658 | Marixino (previously Maruxa) | – | KRKA tovarna zdravil d.d. Novo mesto | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002660 | Memantine Mylan | – | Mylan Pharmaceuticals Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002671 | Memantine ratiopharm | – | Ratiopharm GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002680 | Nemdatine | – | Actavis Group PTC ehf | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002711 | Memantine Merz | – | Merz Pharmaceuticals GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002766 | Memantine Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 10 godkännanden i uppgifterna.
+Tabellen visar 13 av 18 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

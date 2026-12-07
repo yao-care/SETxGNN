@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 359
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "PRASUGREL"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine with brainstem aura", "kyphoscoliotic heart disease", "rheumatoid arthritis", "homozygous familial hypercholesterolemia", "hypoalphalipoproteinemia", "brachydactyly-syndactyly syndrome", "leprosy"]
-description: "Prasugrel: predikterad ny indikation Pulmonary hypertension (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)"
+description: "Prasugrel: predikterad ny indikation Pulmonary hypertension (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
 ---
 
 # Prasugrel
@@ -52,8 +52,8 @@ Prasugrel är en trombocythämmare som ursprungligen användes för att behandla
 | Förutsagd ny indikation | Pulmonary hypertension |
 | TxGNN-förutsägelsepoäng | 0.9988 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
-| Antal godkännanden | 7 (giltiga: 7) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
+| Antal godkännanden | 8 (giltiga: 8) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -98,10 +98,11 @@ De fem första visas nedan.
 | 61204 | Prasugrel Ebb | Filmdragerad tablett | Ebb Medical AB | Godkänd |
 | 64419 | Prasugrel G.L. Pharma | Filmdragerad tablett | G.L. Pharma GmbH | Godkänd |
 | 66917 | Prasugrel EQL Pharma | Filmdragerad tablett | EQL Pharma AB | Godkänd |
+| EMEA/H/C/000984 | Efient | – | Substipharm | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 7 godkännanden i uppgifterna.
+Tabellen visar 6 av 8 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

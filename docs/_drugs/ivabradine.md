@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 241
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "ivabradine"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
-description: "Ivabradine: predikterad ny indikation Hypertrikos (hypertrichosis (disease)) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
+description: "Ivabradine: predikterad ny indikation Hypertrikos (hypertrichosis (disease)) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
 ---
 
 # Ivabradine
@@ -50,8 +50,8 @@ Ivabradin är en hämmare av HCN-kanalen (If-strömmen, "funny current") i sinus
 | Förutsagd ny indikation | Hypertrikos (hypertrichosis (disease)) |
 | TxGNN-förutsägelsepoäng | 0.9979 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
-| Antal godkännanden | 6 (giltiga: 6) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
+| Antal godkännanden | 11 (giltiga: 11) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -85,18 +85,23 @@ Samtliga övriga förutsägelser har också evidensnivå L5, utan studier eller 
 | 62663 | Ivabradin Medical Valley | Filmdragerad tablett | Ebb Medical AB | Godkänd |
 | 53687 | Ivabradin Medical Valley | Filmdragerad tablett | Medical Valley Invest AB | Godkänd |
 | 53641 | Ivabradin Krka | Filmdragerad tablett | Krka d.d., Novo mesto | Godkänd |
+| EMEA/H/C/000597 | Procoralan | – | Les Laboratoires Servier | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000598 | Corlentor | – | Les Laboratoires Servier | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004117 | Ivabradine Zentiva | – | Zentiva k.s. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004187 | Ivabradine Anpharm | – | "Anpharm" Przedsiębiorstwo Farmaceutyczne S.A. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004241 | Ivabradine Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 6 godkännanden i uppgifterna.
+Tabellen visar 10 av 11 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 
-Ytterligare ett godkännande (53642, Ivabradin Krka) finns, totalt sex.
+Ytterligare ett nationellt godkännande (53642, Ivabradin Krka) finns.
 
 <!-- review:begin se-lic-20261124b-ivabradine-1 -->
 
-> **Granskningsrättelse (2026-11-24)**: Ursprungligen stod det: ”Ytterligare ett godkännande (53642, Ivabradin Krka) finns, totalt sex. Alla är indragna, och ingen är giltig för närvarande.” Borttaget: uppgiften att godkännandena är indragna, avregistrerade eller saknar giltig status stämde inte med Läkemedelsverkets uppgifter, där det finns godkännanden med registreringsstatus Godkänd. Endast den felaktiga uppgiften har ändrats. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv).
+> **Granskningsrättelse (2026-12-07)**: Ursprungligen stod det: ”Ytterligare ett godkännande (53642, Ivabradin Krka) finns, totalt sex. Alla är indragna, och ingen är giltig för närvarande.” Rättat 2026-12-07: uppgifterna omfattar nu även läkemedel som godkänts centralt för hela EU via EMA (gäller även i Sverige). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [EMA – Medicines report (medicines-output-medicines-report_en.xlsx)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end se-lic-20261124b-ivabradine-1 -->
 
@@ -151,7 +156,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-12 | Tabell: 5 godkännanden (62662, 53688, 62663, 53687, 53641) är godkända, inte indragna | Ersatt av den programgenererade licenstabellen (tidigare: Rättad) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
-| 2026-11-24 | Rättat: godkännandena är inte indragna/ogiltiga | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
+| 2026-12-07 | Rättat: godkännandena är inte indragna/ogiltiga | Rättad (reviderad 2026-12-07; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [EMA – Medicines report (medicines-output-medicines-report_en.xlsx)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-24 | Rättat: godkännandena är inte indragna/ogiltiga | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv) |
 
 <!-- review:end log -->

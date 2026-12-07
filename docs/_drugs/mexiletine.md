@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 290
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "mexiletine"
 predicted_indications: ["hypertrichosis (disease)", "nephrogenic syndrome of inappropriate antidiuresis", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "migraine disorder", "isolated genetic hair shaft abnormality", "pulmonary hypertension", "migraine with brainstem aura", "headache disorder"]
-description: "Mexiletine: predikterad ny indikation Hypertrikos (hypertrichosis (disease)) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Mexiletine: predikterad ny indikation Hypertrikos (hypertrichosis (disease)) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Mexiletine
@@ -54,8 +54,8 @@ Bland de övriga förutsägelserna har **huvudvärkssjukdomar och migrän** mest
 | Förutsagd ny indikation | Hypertrikos (hypertrichosis (disease)) |
 | TxGNN-förutsägelsepoäng | 0.9978 |
 | Evidensnivå | L5 (endast modellförutsägelse, inga studier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -102,8 +102,9 @@ En studie från 2026 ([41518899](https://pubmed.ncbi.nlm.nih.gov/41518899/)) fö
 | 62245 | Dopital | Kapsel, hård | MACURE PHARMA ApS | Godkänd |
 | 62246 | Dopital | Kapsel, hård | MACURE PHARMA ApS | Godkänd |
 | 62244 | Dopital | Kapsel, hård | MACURE PHARMA ApS | Godkänd |
+| EMEA/H/C/004584 | Namuscla | – | Lupin Europe GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

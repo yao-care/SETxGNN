@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "clopidogrel"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
-description: "Clopidogrel: predikterad ny indikation Migrän med hjärnstamsaura (migraine with brainstem aura) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+last_modified_at: 2026-12-07
+description: "Clopidogrel: predikterad ny indikation Migrän med hjärnstamsaura (migraine with brainstem aura) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)"
 ---
 
 # Clopidogrel
@@ -52,8 +52,8 @@ Klopidogrel är en trombocythämmare som blockerar P2Y12-receptorn. TxGNN-modell
 | Förutsagd ny indikation | Migrän med hjärnstamsaura (migraine with brainstem aura) |
 | TxGNN-förutsägelsepoäng | 0,9944 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 20 av 20) |
+| Antal godkännanden | 20 (giltiga: 20) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -103,8 +103,24 @@ Ingen av publikationerna studerar migrän med hjärnstamsaura specifikt. De gäl
 | 27946 | Clopidogrel Actavis | Filmdragerad tablett | Actavis Group PTC ehf. | Godkänd |
 | 28027 | Clopidogrel Aliud | Filmdragerad tablett | ALIUD PHARMA GmbH | Godkänd |
 | 61695 | Clopidogrel Medical Valley | Filmdragerad tablett | Medical Valley Invest AB | Godkänd |
+| EMEA/H/C/000174 | Plavix | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000175 | Iscover | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000975 | Clopidogrel Zentiva (previously Clopidogrel Winthrop) | – | Zentiva k.s. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001053 | Clopidogrel Teva (hydrogen sulphate) | – | Teva Pharma B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001056 | Clopidogrel Krka | – | KRKA tovarna zdravil d.d. Novo mesto | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001058 | Zyllt | – | KRKA tovarna zdravil d.d. Novo mesto | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001059 | Grepid | – | Pharmathen S.A. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001134 | Clopidogrel Taw Pharma (previously Clopidogrel Mylan) | – | Taw Pharma (Ireland) Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001136 | Clopidogrel TAD | – | Tad Pharma GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001137 | Clopidogrel Krka d.d. (previously Zopya) | – | Norpharm Regulatory Services Ltd | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001138 | Clopidogrel BGR (previously Zylagren) | – | Biogaran | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002255 | Clopidogrel HCS | – | HCS bvba | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004006 | Clopidogrel ratiopharm | – | Teva B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001143 | DuoPlavin | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001144 | Clopidogrel/Acetylsalicylic acid Zentiva (previously DuoCover) | – | Sanofi-Aventis Groupe | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004996 | Clopidogrel / Acetylsalicylic acid Viatris (previously Clopidogrel / Acetylsali… | – | Mylan Pharmaceuticals Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 432
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "trabectedin"
 predicted_indications: ["female breast carcinoma"]
-description: "Trabectedin: predikterad ny indikation Bröstcancer hos kvinnor (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
+description: "Trabectedin: predikterad ny indikation Bröstcancer hos kvinnor (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)"
 ---
 
 # Trabectedin
@@ -52,8 +52,8 @@ Trabektedin är ett cytostatikum av marint ursprung som ursprungligen användes 
 | Förutsagd ny indikation | Bröstcancer hos kvinnor (female breast carcinoma) |
 | TxGNN-förutsägelsepoäng | 0.9973 |
 | Evidensnivå | L5 (enligt bedömningen i underlaget; se kommentar i slutsatsen) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 10 av 10) |
+| Antal godkännanden | 10 (giltiga: 10) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -112,10 +112,12 @@ Ingen indikationstext finns tillgänglig i de data som sammanställts.
 | 61828 | Trabektedin SUN | Pulver till koncentrat till infusionsvätska, lösning | Sun Pharmaceutical Industries Europe B.V. | Godkänd |
 | 61827 | Trabektedin SUN | Pulver till koncentrat till infusionsvätska, lösning | Sun Pharmaceutical Industries Europe B.V. | Godkänd |
 | 61500 | Trabectedin Teva | Pulver till koncentrat till infusionsvätska, lösning | Teva B.V. | Godkänd |
+| EMEA/H/C/000773 | Yondelis | – | Pharma Mar S.A. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/006433 | Trabectedin Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 7 av 10 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

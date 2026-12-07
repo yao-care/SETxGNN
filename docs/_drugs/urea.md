@@ -7,7 +7,7 @@ title: UREA
 drugbank_id: DB03904
 permalink: /drugs/urea/
 search_exclude: true
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-07
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -19,8 +19,8 @@ evidence_level: N/A
 
 | Objekt | Värde |
 |------|-------|
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 16 av 16) |
-| Antal godkännanden | 16 (giltiga: 16) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 18 av 18) |
+| Antal godkännanden | 18 (giltiga: 18) |
 | DrugBank ID | [DB03904](https://go.drugbank.com/drugs/DB03904) |
 | Nya förutsagda indikationer | Inga |
 

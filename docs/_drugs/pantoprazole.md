@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 337
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "pantoprazole"
 predicted_indications: ["duodenal obstruction"]
-description: "Pantoprazole: predikterad ny indikation Duodenal obstruction (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)"
+description: "Pantoprazole: predikterad ny indikation Duodenal obstruction (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Pantoprazole
@@ -52,8 +52,8 @@ Pantoprazol är en protonpumpshämmare som ursprungligen används vid sårsjukdo
 | Förutsagd ny indikation | Duodenal obstruction |
 | TxGNN-förutsägelsepoäng | 0.9921 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 1 av 1) |
-| Antal godkännanden | 1 (giltiga: 1) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -100,8 +100,11 @@ Litteraturen är till stor del översikter och äldre jämförande studier. Neda
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 51722 | Pantoprazol SUN | Pulver till injektionsvätska, lösning | Sun Pharmaceutical Industries Europe B.V. | Godkänd |
+| EMEA/H/C/001013 | Pantozol Control | – | Takeda GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001097 | Controloc Control | – | Takeda GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001098 | Somac Control | – | Takeda GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

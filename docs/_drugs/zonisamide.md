@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 460
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "zonisamide"
 predicted_indications: ["Tourette syndrome", "trichotillomania", "methemoglobinemia, alpha type", "methemoglobinemia", "Prinzmetal angina", "methemoglobin reductase deficiency", "manic bipolar affective disorder", "fibromyalgia", "conjunctivitis"]
-description: "Zonisamide: predikterad ny indikation Tourette syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)"
+description: "Zonisamide: predikterad ny indikation Tourette syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
 ---
 
 # Zonisamide
@@ -42,13 +42,19 @@ Evidensnivå: **L5** | Förutsagda indikationer: **9** st
 
 ### Sammanfattning
 
-Zonisamid är ett läkemedel mot epilepsi (antiepileptikum) som i Sverige har haft ett godkännande i form av hård kapsel. En översiktsartikel pekar snarare på att antiepileptika kan framkalla tics, så en säkerhetssignal är mer sannolik än en nytta.
+Zonisamid är ett läkemedel mot epilepsi (antiepileptikum) som i Sverige finns som hård kapsel (nationellt godkännande) och i läkemedel som godkänts centralt för hela EU via EMA. En översiktsartikel pekar snarare på att antiepileptika kan framkalla tics, så en säkerhetssignal är mer sannolik än en nytta.
 
 <!-- review:begin se-lic-20261106-zonisamide-1 -->
 
 > **Granskningsrättelse (2026-11-06)**: Ursprungligen stod det: ”Det godkännandet är nu avregistrerat. En översiktsartikel pekar snarare på att antiepileptika kan framkalla tics, så en säkerhetssignal är mer sannolik än en nytta.” Borttaget: uppgiften att godkännandena är avregistrerade eller att inget giltigt godkännande finns stämde inte med Läkemedelsverkets data (2026-11-06). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/).
 
 <!-- review:end se-lic-20261106-zonisamide-1 -->
+
+<!-- review:begin se-lic-20261207-zonisamide-1 -->
+
+> **Granskningsrättelse (2026-12-07)**: Ursprungligen stod det: ”Zonisamid är ett läkemedel mot epilepsi (antiepileptikum) som i Sverige har haft ett godkännande i form av hård kapsel.” Rättat 2026-12-07: uppgifterna omfattar nu även läkemedel som godkänts centralt för hela EU via EMA (gäller även i Sverige). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [EMA – Medicines report (medicines-output-medicines-report_en.xlsx)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end se-lic-20261207-zonisamide-1 -->
 
 ---
 
@@ -60,8 +66,8 @@ Zonisamid är ett läkemedel mot epilepsi (antiepileptikum) som i Sverige har ha
 | Förutsagd ny indikation | Tourette syndrome |
 | TxGNN-förutsägelsepoäng | 0.9985 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 1 av 1) |
-| Antal godkännanden | 1 (giltiga: 1) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
+| Antal godkännanden | 3 (giltiga: 3) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -112,8 +118,10 @@ Flera andra förutsägelser har fått mer underlag än Tourettes syndrom.
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 52792 | Zonisamide 1A Farma | Kapsel, hård | 1A Farma A/S | Godkänd |
+| EMEA/H/C/000577 | Zonegran | – | Amdipharm Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004127 | Zonisamide Viatris (previously Zonisamide Mylan) | – | Viatris Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 
@@ -174,6 +182,7 @@ Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats m
 | 2026-11-06 | Borttaget: ”Det godkännandet är nu avregistrerat” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”Godkännandet i Sverige är dessutom avregistrerat” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
 | 2026-11-06 | Borttaget: ”Klargöra läkemedelsformens och administreringsvägens förutsättningar, samt om en ny registrering krävs eftersom godkännandet är avregistrera” | Rättad (reviderad 2026-11-24; tidigare version sparad i posten) | [Läkemedelsverket – export av godkända läkemedel](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [Läkemedelsverket](https://www.lakemedelsverket.se/) |
+| 2026-12-07 | „ett godkännande“ → nationellt godkännande + centralt EU-godkända läkemedel | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [EMA – Medicines report (medicines-output-medicines-report_en.xlsx)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 374
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "raloxifene"
 predicted_indications: ["duodenal ulcer (disease)", "hypoalphalipoproteinemia", "duodenal obstruction", "duodenogastric reflux"]
-description: "Raloxifene: predikterad ny indikation Duodenal ulcer (disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+description: "Raloxifene: predikterad ny indikation Duodenal ulcer (disease) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Raloxifene
@@ -52,8 +52,8 @@ Raloxifen är en selektiv östrogenreceptormodulator (SERM) som ursprungligen an
 | Förutsagd ny indikation | Duodenal ulcer (disease) |
 | TxGNN-förutsägelsepoäng | 0.9972 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -84,8 +84,10 @@ Bland övriga förutsägelser finns **hypoalfalipoproteinemi** (låg HDL-nivå),
 |------|------|------|------|------|
 | 44938 | Raloxifen STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
 | 59656 | Raloxifen Ebb | Filmdragerad tablett | Ebb Medical AB | Godkänd |
+| EMEA/H/C/000184 | Evista | – | Substipharm | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001075 | Raloxifene Teva | – | Teva B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

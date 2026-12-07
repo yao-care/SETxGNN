@@ -8,7 +8,7 @@
   },
   "with_current": 27,
   "none_current": 0,
-  "without_data": 6,
+  "without_data": 7,
   "with_reviews": 26,
   "rows": [
    {
@@ -27,8 +27,8 @@
     "u": "/drugs/busulfan/",
     "l": "L1",
     "i": "Myelodysplastiskt syndrom",
-    "lt": 2,
-    "lv": 2,
+    "lt": 3,
+    "lv": 3,
     "r": 0,
     "rs": "",
     "x": 0
@@ -49,8 +49,8 @@
     "u": "/drugs/doxorubicin/",
     "l": "L1",
     "i": "Ewing sarcoma",
-    "lt": 3,
-    "lv": 3,
+    "lt": 5,
+    "lv": 5,
     "r": 3,
     "rs": "Borttaget: ”eftersom alla godkännanden är indragna (ny ansökan eller licensförskrivning)”",
     "x": 0
@@ -60,8 +60,8 @@
     "u": "/drugs/ketorolac/",
     "l": "L1",
     "i": "Huvudvärkssjukdom",
-    "lt": 4,
-    "lv": 4,
+    "lt": 5,
+    "lv": 5,
     "r": 2,
     "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
@@ -137,8 +137,8 @@
     "u": "/drugs/docetaxel/",
     "l": "L2",
     "i": "Ewing-sarkom",
-    "lt": 3,
-    "lv": 3,
+    "lt": 6,
+    "lv": 6,
     "r": 1,
     "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
     "x": 0
@@ -247,8 +247,8 @@
     "u": "/drugs/pazopanib/",
     "l": "L2",
     "i": "Liposarkom",
-    "lt": 10,
-    "lv": 10,
+    "lt": 11,
+    "lv": 11,
     "r": 1,
     "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
     "x": 0
@@ -302,8 +302,8 @@
     "u": "/drugs/sunitinib/",
     "l": "L2",
     "i": "Liposarkom",
-    "lt": 19,
-    "lv": 16,
+    "lt": 0,
+    "lv": 17,
     "r": 1,
     "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
     "x": 0
@@ -327,7 +327,7 @@
   },
   "with_current": 54,
   "none_current": 0,
-  "without_data": 15,
+  "without_data": 16,
   "with_reviews": 48,
   "rows": [
    {
@@ -368,8 +368,8 @@
     "u": "/drugs/cilastatin/",
     "l": "L3",
     "i": "Staphylococcus aureus-infektion",
-    "lt": 4,
-    "lv": 4,
+    "lt": 5,
+    "lv": 5,
     "r": 0,
     "rs": "",
     "x": 0
@@ -401,8 +401,8 @@
     "u": "/drugs/cytarabine/",
     "l": "L3",
     "i": "Småcellig lungcancer",
-    "lt": 7,
-    "lv": 7,
+    "lt": 8,
+    "lv": 8,
     "r": 1,
     "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
@@ -478,8 +478,8 @@
     "u": "/drugs/micafungin/",
     "l": "L3",
     "i": "Urinvägsinfektion",
-    "lt": 9,
-    "lv": 9,
+    "lt": 10,
+    "lv": 10,
     "r": 3,
     "rs": "Borttaget: ”eftersom samtliga godkännanden är indragna”",
     "x": 0
@@ -489,8 +489,8 @@
     "u": "/drugs/midazolam/",
     "l": "L3",
     "i": "Sömnlöshet",
-    "lt": 17,
-    "lv": 17,
+    "lt": 18,
+    "lv": 18,
     "r": 2,
     "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
     "x": 0
@@ -522,8 +522,8 @@
     "u": "/drugs/parecoxib/",
     "l": "L3",
     "i": "Migrän",
-    "lt": 3,
-    "lv": 3,
+    "lt": 4,
+    "lv": 4,
     "r": 3,
     "rs": "Rättat: förslagets premiss om indragna godkännanden",
     "x": 0
@@ -621,8 +621,8 @@
     "u": "/drugs/deferiprone/",
     "l": "L4",
     "i": "Hepatisk porfyri",
-    "lt": 5,
-    "lv": 5,
+    "lt": 7,
+    "lv": 7,
     "r": 5,
     "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
     "x": 0
@@ -632,8 +632,8 @@
     "u": "/drugs/dronedarone/",
     "l": "L4",
     "i": "Stroke",
-    "lt": 3,
-    "lv": 3,
+    "lt": 4,
+    "lv": 4,
     "r": 3,
     "rs": "Borttaget: punkt om indragna godkännanden",
     "x": 0
@@ -654,8 +654,8 @@
     "u": "/drugs/febuxostat/",
     "l": "L4",
     "i": "Renal hypourikemi",
-    "lt": 3,
-    "lv": 2,
+    "lt": 6,
+    "lv": 5,
     "r": 2,
     "rs": "Nästa steg: två av tre svenska godkännanden är giltiga, inte bara ett avregistrerat",
     "x": 0
@@ -665,8 +665,8 @@
     "u": "/drugs/fulvestrant/",
     "l": "L4",
     "i": "HIV infectious disease",
-    "lt": 11,
-    "lv": 11,
+    "lt": 13,
+    "lv": 13,
     "r": 2,
     "rs": "Borttaget: ”Samtliga svenska godkännanden är dessutom avregistrerade, och v”",
     "x": 0
@@ -676,8 +676,8 @@
     "u": "/drugs/ketoconazole/",
     "l": "L4",
     "i": "Akne",
-    "lt": 4,
-    "lv": 4,
+    "lt": 5,
+    "lv": 5,
     "r": 3,
     "rs": "Borttaget: ”eftersom godkännandena är indragna”",
     "x": 0
@@ -687,8 +687,8 @@
     "u": "/drugs/lamivudine/",
     "l": "L4",
     "i": "Simian immunbristvirusinfektion",
-    "lt": 6,
-    "lv": 6,
+    "lt": 15,
+    "lv": 15,
     "r": 1,
     "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
     "x": 0
@@ -764,8 +764,8 @@
     "u": "/drugs/palonosetron/",
     "l": "L4",
     "i": "Migrän",
-    "lt": 6,
-    "lv": 6,
+    "lt": 9,
+    "lv": 9,
     "r": 3,
     "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
     "x": 0
@@ -786,8 +786,8 @@
     "u": "/drugs/phenylephrine/",
     "l": "L4",
     "i": "Sjukdomar i näshålan",
-    "lt": 12,
-    "lv": 12,
+    "lt": 13,
+    "lv": 13,
     "r": 3,
     "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
@@ -819,8 +819,8 @@
     "u": "/drugs/pravastatin/",
     "l": "L4",
     "i": "HIV infectious disease",
-    "lt": 5,
-    "lv": 5,
+    "lt": 6,
+    "lv": 6,
     "r": 2,
     "rs": "Borttaget: ”eftersom inget preparat är marknadsfört i Sverige”",
     "x": 0
@@ -863,8 +863,8 @@
     "u": "/drugs/raltegravir/",
     "l": "L4",
     "i": "Simian immunbristvirusinfektion",
-    "lt": 1,
-    "lv": 1,
+    "lt": 2,
+    "lv": 2,
     "r": 3,
     "rs": "Borttaget: ”Det enda svenska godkännandet är återkallat”",
     "x": 0
@@ -874,8 +874,8 @@
     "u": "/drugs/ritonavir/",
     "l": "L4",
     "i": "Simian immunbristvirusinfektion",
-    "lt": 1,
-    "lv": 1,
+    "lt": 6,
+    "lv": 6,
     "r": 2,
     "rs": "Borttaget: ”Dessutom är det enda svenska godkännandet indraget”",
     "x": 0
@@ -885,8 +885,8 @@
     "u": "/drugs/tobramycin/",
     "l": "L4",
     "i": "exposure keratitis",
-    "lt": 8,
-    "lv": 8,
+    "lt": 10,
+    "lv": 10,
     "r": 3,
     "rs": "Borttaget: ”eftersom endast ögondroppar är aktuella och dessa är avregistrerade”",
     "x": 0
@@ -918,7 +918,7 @@
     "u": "/drugs/vortioxetine/",
     "l": "L4",
     "i": "Neurotiskt tillstånd",
-    "lt": 20,
+    "lt": 0,
     "lv": 20,
     "r": 3,
     "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
@@ -940,9 +940,9 @@
   "by_level": {
    "L5": 368
   },
-  "with_current": 365,
-  "none_current": 3,
-  "without_data": 76,
+  "with_current": 366,
+  "none_current": 2,
+  "without_data": 82,
   "with_reviews": 282,
   "rows": [
    {
@@ -1001,17 +1001,6 @@
     "x": 0
    },
    {
-    "t": "Cholecalciferol",
-    "u": "/drugs/cholecalciferol/",
-    "l": "L5",
-    "i": "Campailla–Martinelli-typ",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "„Samtliga 20 listade godkännanden är giltiga.“ → „Aktuella antal och status för godkännandena finns i…",
-    "x": 0
-   },
-   {
     "t": "Clindamycin",
     "u": "/drugs/clindamycin/",
     "l": "L5",
@@ -1023,6 +1012,17 @@
     "x": 0
    },
    {
+    "t": "Clopidogrel",
+    "u": "/drugs/clopidogrel/",
+    "l": "L5",
+    "i": "Migrän med hjärnstamsaura",
+    "lt": 20,
+    "lv": 20,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Cyclosporine",
     "u": "/drugs/cyclosporine/",
     "l": "L5",
@@ -1031,6 +1031,17 @@
     "lv": 20,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Dexamethasone",
+    "u": "/drugs/dexamethasone/",
+    "l": "L5",
+    "i": "alopecia mucinosa",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Dexametason: Tobrasone och Toflacort är kombinationsprodukter med tobramycin",
     "x": 0
    },
    {
@@ -1086,6 +1097,28 @@
     "lv": 20,
     "r": 3,
     "rs": "Rättat: förslagets premiss om indragna godkännanden",
+    "x": 0
+   },
+   {
+    "t": "Enzalutamide",
+    "u": "/drugs/enzalutamide/",
+    "l": "L5",
+    "i": "prostate leiomyoma",
+    "lt": 0,
+    "lv": 20,
+    "r": 1,
+    "rs": "Borttaget: ”Samtliga 10 godkännanden är avregistrerade”",
+    "x": 0
+   },
+   {
+    "t": "Esomeprazole",
+    "u": "/drugs/esomeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 20,
+    "lv": 20,
+    "r": 2,
+    "rs": "Borttaget: ”eftersom inget giltigt godkännande finns i Sverige”",
     "x": 0
    },
    {
@@ -1152,6 +1185,17 @@
     "lv": 20,
     "r": 2,
     "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
+    "x": 0
+   },
+   {
+    "t": "Irbesartan",
+    "u": "/drugs/irbesartan/",
+    "l": "L5",
+    "i": "Malign hypertensiv njursjukdom",
+    "lt": 0,
+    "lv": 20,
+    "r": 3,
+    "rs": "Borttaget: ”Bland de övriga avregistrerade godkännandena finns både enkomponentsprodukter (Accord, STADA) och…",
     "x": 0
    },
    {
@@ -1236,7 +1280,7 @@
     "u": "/drugs/lurasidone/",
     "l": "L5",
     "i": "retinal dystrophy with or without extraocular anomalies",
-    "lt": 20,
+    "lt": 0,
     "lv": 20,
     "r": 3,
     "rs": "Borttaget: ”Klarhet i varför samtliga svenska godkännanden är indragna och om en återlansering är aktuell”",
@@ -1430,6 +1474,17 @@
     "x": 0
    },
    {
+    "t": "Telmisartan",
+    "u": "/drugs/telmisartan/",
+    "l": "L5",
+    "i": "Prinzmetal angina",
+    "lt": 0,
+    "lv": 20,
+    "r": 2,
+    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "x": 0
+   },
+   {
     "t": "Tolvaptan",
     "u": "/drugs/tolvaptan/",
     "l": "L5",
@@ -1474,6 +1529,17 @@
     "x": 0
    },
    {
+    "t": "Vildagliptin",
+    "u": "/drugs/vildagliptin/",
+    "l": "L5",
+    "i": "Klassiskt stelmanssyndrom",
+    "lt": 0,
+    "lv": 20,
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "x": 0
+   },
+   {
     "t": "Atomoxetine",
     "u": "/drugs/atomoxetine/",
     "l": "L5",
@@ -1507,6 +1573,28 @@
     "x": 0
    },
    {
+    "t": "Cholecalciferol",
+    "u": "/drugs/cholecalciferol/",
+    "l": "L5",
+    "i": "Campailla–Martinelli-typ",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "„Samtliga 20 listade godkännanden är giltiga.“ → „Aktuella antal och status för godkännandena finns i…",
+    "x": 0
+   },
+   {
+    "t": "Daptomycin",
+    "u": "/drugs/daptomycin/",
+    "l": "L5",
+    "i": "osteoarthritis",
+    "lt": 19,
+    "lv": 19,
+    "r": 3,
+    "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna, och m”",
+    "x": 0
+   },
+   {
     "t": "Desloratadine",
     "u": "/drugs/desloratadine/",
     "l": "L5",
@@ -1518,14 +1606,14 @@
     "x": 0
    },
    {
-    "t": "Dexamethasone",
-    "u": "/drugs/dexamethasone/",
+    "t": "Empagliflozin",
+    "u": "/drugs/empagliflozin/",
     "l": "L5",
-    "i": "alopecia mucinosa",
+    "i": "Fokalt stelbensyndrom",
     "lt": 19,
     "lv": 19,
-    "r": 1,
-    "rs": "Dexametason: Tobrasone och Toflacort är kombinationsprodukter med tobramycin",
+    "r": 4,
+    "rs": "Borttaget: ”Klargöra marknadsstatus, eftersom inget godkännande för närvarande är giltigt i Sverige”",
     "x": 0
    },
    {
@@ -1537,17 +1625,6 @@
     "lv": 19,
     "r": 2,
     "rs": "Borttaget: punkt om indragna godkännanden",
-    "x": 0
-   },
-   {
-    "t": "Esomeprazole",
-    "u": "/drugs/esomeprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 19,
-    "lv": 19,
-    "r": 2,
-    "rs": "Borttaget: ”eftersom inget giltigt godkännande finns i Sverige”",
     "x": 0
    },
    {
@@ -1617,17 +1694,6 @@
     "x": 0
    },
    {
-    "t": "Vildagliptin",
-    "u": "/drugs/vildagliptin/",
-    "l": "L5",
-    "i": "Klassiskt stelmanssyndrom",
-    "lt": 19,
-    "lv": 19,
-    "r": 2,
-    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-    "x": 0
-   },
-   {
     "t": "Zolmitriptan",
     "u": "/drugs/zolmitriptan/",
     "l": "L5",
@@ -1683,6 +1749,28 @@
     "x": 0
    },
    {
+    "t": "Bimatoprost",
+    "u": "/drugs/bimatoprost/",
+    "l": "L5",
+    "i": "malformation syndrome with odontal and/or periodontal component",
+    "lt": 18,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Bupivacaine",
+    "u": "/drugs/bupivacaine/",
+    "l": "L5",
+    "i": "acrodermatitis chronica atrophicans",
+    "lt": 18,
+    "lv": 18,
+    "r": 1,
+    "rs": "Bupivakain: Marcain adrenalin är kombinationsberedningar med adrenalin",
+    "x": 0
+   },
+   {
     "t": "Ebastine",
     "u": "/drugs/ebastine/",
     "l": "L5",
@@ -1691,17 +1779,6 @@
     "lv": 18,
     "r": 3,
     "rs": "Rättat: fast antal giltiga godkännanden",
-    "x": 0
-   },
-   {
-    "t": "Enzalutamide",
-    "u": "/drugs/enzalutamide/",
-    "l": "L5",
-    "i": "prostate leiomyoma",
-    "lt": 18,
-    "lv": 18,
-    "r": 1,
-    "rs": "Borttaget: ”Samtliga 10 godkännanden är avregistrerade”",
     "x": 0
    },
    {
@@ -1746,6 +1823,17 @@
     "lv": 18,
     "r": 3,
     "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "x": 0
+   },
+   {
+    "t": "Memantine",
+    "u": "/drugs/memantine/",
+    "l": "L5",
+    "i": "pulmonary hypertension",
+    "lt": 18,
+    "lv": 18,
+    "r": 2,
+    "rs": "Borttaget: ”eftersom inga produkter för närvarande är godkända i Sverige”",
     "x": 0
    },
    {
@@ -1848,28 +1936,6 @@
     "x": 0
    },
    {
-    "t": "Bupivacaine",
-    "u": "/drugs/bupivacaine/",
-    "l": "L5",
-    "i": "acrodermatitis chronica atrophicans",
-    "lt": 17,
-    "lv": 17,
-    "r": 1,
-    "rs": "Bupivakain: Marcain adrenalin är kombinationsberedningar med adrenalin",
-    "x": 0
-   },
-   {
-    "t": "Daptomycin",
-    "u": "/drugs/daptomycin/",
-    "l": "L5",
-    "i": "osteoarthritis",
-    "lt": 17,
-    "lv": 17,
-    "r": 3,
-    "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna, och m”",
-    "x": 0
-   },
-   {
     "t": "Fexofenadine",
     "u": "/drugs/fexofenadine/",
     "l": "L5",
@@ -1958,28 +2024,6 @@
     "x": 0
    },
    {
-    "t": "Bimatoprost",
-    "u": "/drugs/bimatoprost/",
-    "l": "L5",
-    "i": "malformation syndrome with odontal and/or periodontal component",
-    "lt": 16,
-    "lv": 16,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Empagliflozin",
-    "u": "/drugs/empagliflozin/",
-    "l": "L5",
-    "i": "Fokalt stelbensyndrom",
-    "lt": 16,
-    "lv": 16,
-    "r": 4,
-    "rs": "Borttaget: ”Klargöra marknadsstatus, eftersom inget godkännande för närvarande är giltigt i Sverige”",
-    "x": 0
-   },
-   {
     "t": "Entacapone",
     "u": "/drugs/entacapone/",
     "l": "L5",
@@ -2013,6 +2057,28 @@
     "x": 0
    },
    {
+    "t": "Temozolomide",
+    "u": "/drugs/temozolomide/",
+    "l": "L5",
+    "i": "Tumör i cauda equina",
+    "lt": 16,
+    "lv": 16,
+    "r": 1,
+    "rs": "Rättat: antal godkännanden och innehavare",
+    "x": 0
+   },
+   {
+    "t": "Axitinib",
+    "u": "/drugs/axitinib/",
+    "l": "L5",
+    "i": "Liposarkom",
+    "lt": 15,
+    "lv": 15,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Celecoxib",
     "u": "/drugs/celecoxib/",
     "l": "L5",
@@ -2032,17 +2098,6 @@
     "lv": 15,
     "r": 3,
     "rs": "Rättat: godkännandena beskrevs som tidigare",
-    "x": 0
-   },
-   {
-    "t": "Irbesartan",
-    "u": "/drugs/irbesartan/",
-    "l": "L5",
-    "i": "Malign hypertensiv njursjukdom",
-    "lt": 15,
-    "lv": 15,
-    "r": 3,
-    "rs": "Borttaget: ”Bland de övriga avregistrerade godkännandena finns både enkomponentsprodukter (Accord, STADA) och…",
     "x": 0
    },
    {
@@ -2079,14 +2134,14 @@
     "x": 0
    },
    {
-    "t": "Telmisartan",
-    "u": "/drugs/telmisartan/",
+    "t": "Prilocaine",
+    "u": "/drugs/prilocaine/",
     "l": "L5",
-    "i": "Prinzmetal angina",
+    "i": "Papillär konjunktivit",
     "lt": 15,
     "lv": 15,
-    "r": 2,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "r": 3,
+    "rs": "Borttaget: ”Om fokus i stället flyttas till neuralgi: kontrollerade studier som isolerar prilokains bidrag…",
     "x": 0
    },
    {
@@ -2123,32 +2178,10 @@
     "x": 0
    },
    {
-    "t": "Prilocaine",
-    "u": "/drugs/prilocaine/",
-    "l": "L5",
-    "i": "Papillär konjunktivit",
-    "lt": 14,
-    "lv": 14,
-    "r": 3,
-    "rs": "Borttaget: ”Om fokus i stället flyttas till neuralgi: kontrollerade studier som isolerar prilokains bidrag…",
-    "x": 0
-   },
-   {
     "t": "Alitretinoin",
     "u": "/drugs/alitretinoin/",
     "l": "L5",
     "i": "Amenorré",
-    "lt": 13,
-    "lv": 13,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Axitinib",
-    "u": "/drugs/axitinib/",
-    "l": "L5",
-    "i": "Liposarkom",
     "lt": 13,
     "lv": 13,
     "r": 0,
@@ -2167,6 +2200,17 @@
     "x": 0
    },
    {
+    "t": "Entecavir",
+    "u": "/drugs/entecavir/",
+    "l": "L5",
+    "i": "Kronisk hepatit C-virusinfektion",
+    "lt": 13,
+    "lv": 13,
+    "r": 2,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+    "x": 0
+   },
+   {
     "t": "Ivermectin",
     "u": "/drugs/ivermectin/",
     "l": "L5",
@@ -2178,6 +2222,50 @@
     "x": 0
    },
    {
+    "t": "Paclitaxel",
+    "u": "/drugs/paclitaxel/",
+    "l": "L5",
+    "i": "parameningeal embryonal rhabdomyosarcoma",
+    "lt": 13,
+    "lv": 13,
+    "r": 4,
+    "rs": "Borttaget: ”Klargöra varför de svenska godkännandena är indragna och om något produkt (t.ex. nab-paklitaxel)…",
+    "x": 0
+   },
+   {
+    "t": "Perampanel",
+    "u": "/drugs/perampanel/",
+    "l": "L5",
+    "i": "beta-ketothiolase deficiency",
+    "lt": 13,
+    "lv": 13,
+    "r": 3,
+    "rs": "Borttaget: ”eftersom alla nuvarande godkännanden för denna produkt är indragna”",
+    "x": 0
+   },
+   {
+    "t": "Rotigotine",
+    "u": "/drugs/rotigotine/",
+    "l": "L5",
+    "i": "attention deficit-hyperactivity disorder",
+    "lt": 13,
+    "lv": 13,
+    "r": 4,
+    "rs": "Borttaget: ”Dessutom är samtliga svenska godkännanden indragna”",
+    "x": 0
+   },
+   {
+    "t": "Spironolactone",
+    "u": "/drugs/spironolactone/",
+    "l": "L5",
+    "i": "hypotrichosis simplex of the scalp",
+    "lt": 13,
+    "lv": 13,
+    "r": 4,
+    "rs": "Borttaget: ”Alla svenska godkännanden är dessutom indragna”",
+    "x": 0
+   },
+   {
     "t": "Thiamine",
     "u": "/drugs/thiamine/",
     "l": "L5",
@@ -2186,6 +2274,28 @@
     "lv": 13,
     "r": 1,
     "rs": "Tiamin: Zubatmin och Viant är kombinationsprodukter med andra vitaminer",
+    "x": 0
+   },
+   {
+    "t": "Travoprost",
+    "u": "/drugs/travoprost/",
+    "l": "L5",
+    "i": "visceral calciphylaxis",
+    "lt": 13,
+    "lv": 13,
+    "r": 4,
+    "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
+    "x": 0
+   },
+   {
+    "t": "Treprostinil",
+    "u": "/drugs/treprostinil/",
+    "l": "L5",
+    "i": "Pulmonell arteriovenös malformation",
+    "lt": 13,
+    "lv": 13,
+    "r": 1,
+    "rs": "Borttaget: ”Alla 12 godkännanden för treprostinil i Sverige är avregistrerade, och inget giltigt godkännande…",
     "x": 0
    },
    {
@@ -2222,6 +2332,17 @@
     "x": 0
    },
    {
+    "t": "Capecitabine",
+    "u": "/drugs/capecitabine/",
+    "l": "L5",
+    "i": "Gastriskt adenokarcinom och proximal polypos i magsäcken",
+    "lt": 12,
+    "lv": 12,
+    "r": 2,
+    "rs": "„på marknaden, alla 7 giltiga“ → beredningsform + hänvisning",
+    "x": 0
+   },
+   {
     "t": "Clonidine",
     "u": "/drugs/clonidine/",
     "l": "L5",
@@ -2233,6 +2354,17 @@
     "x": 0
    },
    {
+    "t": "Darunavir",
+    "u": "/drugs/darunavir/",
+    "l": "L5",
+    "i": "Simianskt immunbristvirus-infektion",
+    "lt": 12,
+    "lv": 12,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Desogestrel",
     "u": "/drugs/desogestrel/",
     "l": "L5",
@@ -2241,6 +2373,17 @@
     "lv": 12,
     "r": 2,
     "rs": "Borttaget: ”eftersom inget godkännande är giltigt i dag”",
+    "x": 0
+   },
+   {
+    "t": "Glimepiride",
+    "u": "/drugs/glimepiride/",
+    "l": "L5",
+    "i": "classic stiff person syndrome",
+    "lt": 12,
+    "lv": 12,
+    "r": 4,
+    "rs": "Borttaget: ”eftersom inget giltigt godkännande för glimepirid finns i Sverige”",
     "x": 0
    },
    {
@@ -2266,14 +2409,14 @@
     "x": 0
    },
    {
-    "t": "Perampanel",
-    "u": "/drugs/perampanel/",
+    "t": "Propranolol",
+    "u": "/drugs/propranolol/",
     "l": "L5",
-    "i": "beta-ketothiolase deficiency",
+    "i": "distal myopathy, Tateyama type",
     "lt": 12,
     "lv": 12,
-    "r": 3,
-    "rs": "Borttaget: ”eftersom alla nuvarande godkännanden för denna produkt är indragna”",
+    "r": 2,
+    "rs": "Borttaget: ”och alla svenska godkännanden är indragna”",
     "x": 0
    },
    {
@@ -2285,39 +2428,6 @@
     "lv": 12,
     "r": 2,
     "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
-    "x": 0
-   },
-   {
-    "t": "Rotigotine",
-    "u": "/drugs/rotigotine/",
-    "l": "L5",
-    "i": "attention deficit-hyperactivity disorder",
-    "lt": 12,
-    "lv": 12,
-    "r": 4,
-    "rs": "Borttaget: ”Dessutom är samtliga svenska godkännanden indragna”",
-    "x": 0
-   },
-   {
-    "t": "Spironolactone",
-    "u": "/drugs/spironolactone/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 12,
-    "lv": 12,
-    "r": 4,
-    "rs": "Borttaget: ”Alla svenska godkännanden är dessutom indragna”",
-    "x": 0
-   },
-   {
-    "t": "Treprostinil",
-    "u": "/drugs/treprostinil/",
-    "l": "L5",
-    "i": "Pulmonell arteriovenös malformation",
-    "lt": 12,
-    "lv": 12,
-    "r": 1,
-    "rs": "Borttaget: ”Alla 12 godkännanden för treprostinil i Sverige är avregistrerade, och inget giltigt godkännande…",
     "x": 0
    },
    {
@@ -2343,14 +2453,36 @@
     "x": 0
    },
    {
-    "t": "Glimepiride",
-    "u": "/drugs/glimepiride/",
+    "t": "Bosentan",
+    "u": "/drugs/bosentan/",
     "l": "L5",
-    "i": "classic stiff person syndrome",
+    "i": "Reumatoid artrit",
     "lt": 11,
     "lv": 11,
-    "r": 4,
-    "rs": "Borttaget: ”eftersom inget giltigt godkännande för glimepirid finns i Sverige”",
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Efavirenz",
+    "u": "/drugs/efavirenz/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 12,
+    "lv": 11,
+    "r": 2,
+    "rs": "Borttaget: ”Alla svenska godkännanden är indragna, och p”",
+    "x": 0
+   },
+   {
+    "t": "Ivabradine",
+    "u": "/drugs/ivabradine/",
+    "l": "L5",
+    "i": "Hypertrikos",
+    "lt": 11,
+    "lv": 11,
+    "r": 3,
+    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
     "x": 0
    },
    {
@@ -2365,25 +2497,36 @@
     "x": 0
    },
    {
-    "t": "Propranolol",
-    "u": "/drugs/propranolol/",
+    "t": "Olopatadine",
+    "u": "/drugs/olopatadine/",
     "l": "L5",
-    "i": "distal myopathy, Tateyama type",
+    "i": "rosacea conjunctivitis",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Borttaget: ”och alla svenska godkännanden är indragna”",
+    "r": 3,
+    "rs": "Rättat: antal godkännanden",
     "x": 0
    },
    {
-    "t": "Temozolomide",
-    "u": "/drugs/temozolomide/",
+    "t": "Posaconazole",
+    "u": "/drugs/posaconazole/",
     "l": "L5",
-    "i": "Tumör i cauda equina",
+    "i": "pneumocystosis",
+    "lt": 11,
+    "lv": 11,
+    "r": 2,
+    "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
+    "x": 0
+   },
+   {
+    "t": "Teriparatide",
+    "u": "/drugs/teriparatide/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
     "lt": 11,
     "lv": 11,
     "r": 1,
-    "rs": "Rättat: antal godkännanden och innehavare",
+    "rs": "Borttaget: ”Samtliga svenska godkännanden är avregistrerade, vilket också begränsar tillgången”",
     "x": 0
    },
    {
@@ -2395,6 +2538,17 @@
     "lv": 10,
     "r": 1,
     "rs": "Rättat: antal godkännanden",
+    "x": 0
+   },
+   {
+    "t": "Atropine",
+    "u": "/drugs/atropine/",
+    "l": "L5",
+    "i": "Migrän",
+    "lt": 10,
+    "lv": 10,
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -2431,6 +2585,17 @@
     "x": 0
    },
    {
+    "t": "Dalbavancin",
+    "u": "/drugs/dalbavancin/",
+    "l": "L5",
+    "i": "Postinfektiös vaskulit",
+    "lt": 10,
+    "lv": 10,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Dalteparin",
     "u": "/drugs/dalteparin/",
     "l": "L5",
@@ -2442,14 +2607,14 @@
     "x": 0
    },
    {
-    "t": "Entecavir",
-    "u": "/drugs/entecavir/",
+    "t": "Dexmedetomidine",
+    "u": "/drugs/dexmedetomidine/",
     "l": "L5",
-    "i": "Kronisk hepatit C-virusinfektion",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+    "r": 3,
+    "rs": "Borttaget: ”Alla svenska godkännanden är indragna, och u”",
     "x": 0
    },
    {
@@ -2475,25 +2640,14 @@
     "x": 0
    },
    {
-    "t": "Memantine",
-    "u": "/drugs/memantine/",
+    "t": "Trabectedin",
+    "u": "/drugs/trabectedin/",
     "l": "L5",
-    "i": "pulmonary hypertension",
-    "lt": 10,
-    "lv": 10,
-    "r": 2,
-    "rs": "Borttaget: ”eftersom inga produkter för närvarande är godkända i Sverige”",
-    "x": 0
-   },
-   {
-    "t": "Olopatadine",
-    "u": "/drugs/olopatadine/",
-    "l": "L5",
-    "i": "rosacea conjunctivitis",
+    "i": "Bröstcancer hos kvinnor",
     "lt": 10,
     "lv": 10,
     "r": 3,
-    "rs": "Rättat: antal godkännanden",
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -2508,17 +2662,6 @@
     "x": 0
    },
    {
-    "t": "Travoprost",
-    "u": "/drugs/travoprost/",
-    "l": "L5",
-    "i": "visceral calciphylaxis",
-    "lt": 10,
-    "lv": 10,
-    "r": 4,
-    "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
-    "x": 0
-   },
-   {
     "t": "Anastrozol",
     "u": "/drugs/anastrozol/",
     "l": "L5",
@@ -2530,21 +2673,10 @@
     "x": 0
    },
    {
-    "t": "Atropine",
-    "u": "/drugs/atropine/",
+    "t": "Azathioprine",
+    "u": "/drugs/azathioprine/",
     "l": "L5",
-    "i": "Migrän",
-    "lt": 9,
-    "lv": 9,
-    "r": 3,
-    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-    "x": 0
-   },
-   {
-    "t": "Bosentan",
-    "u": "/drugs/bosentan/",
-    "l": "L5",
-    "i": "Reumatoid artrit",
+    "i": "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
     "lt": 9,
     "lv": 9,
     "r": 0,
@@ -2596,25 +2728,25 @@
     "x": 0
    },
    {
-    "t": "Dalbavancin",
-    "u": "/drugs/dalbavancin/",
+    "t": "Epinephrine",
+    "u": "/drugs/epinephrine/",
     "l": "L5",
-    "i": "Postinfektiös vaskulit",
+    "i": "obstructive lung disease",
+    "lt": 9,
+    "lv": 9,
+    "r": 3,
+    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "x": 0
+   },
+   {
+    "t": "Esketamine",
+    "u": "/drugs/esketamine/",
+    "l": "L5",
+    "i": "agoraphobia",
     "lt": 9,
     "lv": 9,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Dexmedetomidine",
-    "u": "/drugs/dexmedetomidine/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 9,
-    "lv": 9,
-    "r": 3,
-    "rs": "Borttaget: ”Alla svenska godkännanden är indragna, och u”",
     "x": 0
    },
    {
@@ -2640,14 +2772,25 @@
     "x": 0
    },
    {
-    "t": "Paclitaxel",
-    "u": "/drugs/paclitaxel/",
+    "t": "Oxybutynin",
+    "u": "/drugs/oxybutynin/",
     "l": "L5",
-    "i": "parameningeal embryonal rhabdomyosarcoma",
+    "i": "restless legs syndrome",
     "lt": 9,
     "lv": 9,
     "r": 4,
-    "rs": "Borttaget: ”Klargöra varför de svenska godkännandena är indragna och om något produkt (t.ex. nab-paklitaxel)…",
+    "rs": "Rättat: förslagets premiss om indragna godkännanden",
+    "x": 0
+   },
+   {
+    "t": "Riluzole",
+    "u": "/drugs/riluzole/",
+    "l": "L5",
+    "i": "Bilateral parasagittal parieto-occipital polymikrogyri",
+    "lt": 9,
+    "lv": 9,
+    "r": 1,
+    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
    },
    {
@@ -2684,17 +2827,6 @@
     "x": 0
    },
    {
-    "t": "Azathioprine",
-    "u": "/drugs/azathioprine/",
-    "l": "L5",
-    "i": "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
-    "lt": 8,
-    "lv": 8,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Benzydamine",
     "u": "/drugs/benzydamine/",
     "l": "L5",
@@ -2706,6 +2838,17 @@
     "x": 0
    },
    {
+    "t": "Cabazitaxel",
+    "u": "/drugs/cabazitaxel/",
+    "l": "L5",
+    "i": "Kvinnlig bröstcancer",
+    "lt": 8,
+    "lv": 8,
+    "r": 3,
+    "rs": "Rättat: förslagets premiss om indragna godkännanden",
+    "x": 0
+   },
+   {
     "t": "Doxycycline",
     "u": "/drugs/doxycycline/",
     "l": "L5",
@@ -2714,28 +2857,6 @@
     "lv": 8,
     "r": 3,
     "rs": "Borttaget: ”eftersom alla godkännanden för närvarande är indragna”",
-    "x": 0
-   },
-   {
-    "t": "Epinephrine",
-    "u": "/drugs/epinephrine/",
-    "l": "L5",
-    "i": "obstructive lung disease",
-    "lt": 8,
-    "lv": 8,
-    "r": 3,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
-    "x": 0
-   },
-   {
-    "t": "Esketamine",
-    "u": "/drugs/esketamine/",
-    "l": "L5",
-    "i": "agoraphobia",
-    "lt": 8,
-    "lv": 8,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -2761,6 +2882,17 @@
     "x": 0
    },
    {
+    "t": "Filgrastim",
+    "u": "/drugs/filgrastim/",
+    "l": "L5",
+    "i": "primary release disorder of platelets",
+    "lt": 8,
+    "lv": 8,
+    "r": 2,
+    "rs": "Borttaget: ”Notera att det enda svenska godkännandet är indraget, vilket påverkar tillgängligheten”",
+    "x": 0
+   },
+   {
     "t": "Moxonidine",
     "u": "/drugs/moxonidine/",
     "l": "L5",
@@ -2783,17 +2915,6 @@
     "x": 0
    },
    {
-    "t": "Oxybutynin",
-    "u": "/drugs/oxybutynin/",
-    "l": "L5",
-    "i": "restless legs syndrome",
-    "lt": 8,
-    "lv": 8,
-    "r": 4,
-    "rs": "Rättat: förslagets premiss om indragna godkännanden",
-    "x": 0
-   },
-   {
     "t": "Paroxetine",
     "u": "/drugs/paroxetine/",
     "l": "L5",
@@ -2805,14 +2926,14 @@
     "x": 0
    },
    {
-    "t": "Posaconazole",
-    "u": "/drugs/posaconazole/",
+    "t": "Prasugrel",
+    "u": "/drugs/prasugrel/",
     "l": "L5",
-    "i": "pneumocystosis",
+    "i": "pulmonary hypertension",
     "lt": 8,
     "lv": 8,
     "r": 2,
-    "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
+    "rs": "Borttaget: ”Samtliga 7 godkännanden är avregistrerade och inget är giltigt”",
     "x": 0
    },
    {
@@ -2827,14 +2948,14 @@
     "x": 0
    },
    {
-    "t": "Trabectedin",
-    "u": "/drugs/trabectedin/",
+    "t": "Abacavir",
+    "u": "/drugs/abacavir/",
     "l": "L5",
-    "i": "Bröstcancer hos kvinnor",
+    "i": "Simian immunbristvirusinfektion",
     "lt": 8,
-    "lv": 8,
-    "r": 3,
-    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "lv": 7,
+    "r": 1,
+    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur databasen ChEMBL",
     "x": 0
    },
    {
@@ -2849,14 +2970,14 @@
     "x": 0
    },
    {
-    "t": "Capecitabine",
-    "u": "/drugs/capecitabine/",
+    "t": "Aprepitant",
+    "u": "/drugs/aprepitant/",
     "l": "L5",
-    "i": "Gastriskt adenokarcinom och proximal polypos i magsäcken",
+    "i": "Nefrogent syndrom med inadekvat antidiures",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "„på marknaden, alla 7 giltiga“ → beredningsform + hänvisning",
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -2871,25 +2992,25 @@
     "x": 0
    },
    {
-    "t": "Darunavir",
-    "u": "/drugs/darunavir/",
+    "t": "Decitabine",
+    "u": "/drugs/decitabine/",
     "l": "L5",
-    "i": "Simianskt immunbristvirus-infektion",
+    "i": "Refraktär cytopeni hos barn",
+    "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "x": 0
+   },
+   {
+    "t": "Fenofibrate",
+    "u": "/drugs/fenofibrate/",
+    "l": "L5",
+    "i": "cholesterol-ester transfer protein deficiency",
     "lt": 7,
     "lv": 7,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Efavirenz",
-    "u": "/drugs/efavirenz/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 8,
-    "lv": 7,
-    "r": 2,
-    "rs": "Borttaget: ”Alla svenska godkännanden är indragna, och p”",
     "x": 0
    },
    {
@@ -2901,6 +3022,17 @@
     "lv": 7,
     "r": 2,
     "rs": "Borttaget: ”eftersom produkten för närvarande saknar giltigt godkännande i Sverige”",
+    "x": 0
+   },
+   {
+    "t": "Granisetron",
+    "u": "/drugs/granisetron/",
+    "l": "L5",
+    "i": "manic bipolar affective disorder",
+    "lt": 7,
+    "lv": 7,
+    "r": 3,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
    },
    {
@@ -2937,25 +3069,14 @@
     "x": 0
    },
    {
-    "t": "Prasugrel",
-    "u": "/drugs/prasugrel/",
+    "t": "Miglustat",
+    "u": "/drugs/miglustat/",
     "l": "L5",
-    "i": "pulmonary hypertension",
+    "i": "autosomal ichthyosis syndrome with fatal disease course",
     "lt": 7,
     "lv": 7,
     "r": 2,
-    "rs": "Borttaget: ”Samtliga 7 godkännanden är avregistrerade och inget är giltigt”",
-    "x": 0
-   },
-   {
-    "t": "Riluzole",
-    "u": "/drugs/riluzole/",
-    "l": "L5",
-    "i": "Bilateral parasagittal parieto-occipital polymikrogyri",
-    "lt": 7,
-    "lv": 7,
-    "r": 1,
-    "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+    "rs": "Borttaget: ”Det enda svenska godkännandet är indraget, och s”",
     "x": 0
    },
    {
@@ -2970,6 +3091,17 @@
     "x": 0
    },
    {
+    "t": "Amikacin",
+    "u": "/drugs/amikacin/",
+    "l": "L5",
+    "i": "Paratyfoidfeber",
+    "lt": 6,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Amiodarone",
     "u": "/drugs/amiodarone/",
     "l": "L5",
@@ -2978,17 +3110,6 @@
     "lv": 6,
     "r": 1,
     "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
-    "x": 0
-   },
-   {
-    "t": "Aprepitant",
-    "u": "/drugs/aprepitant/",
-    "l": "L5",
-    "i": "Nefrogent syndrom med inadekvat antidiures",
-    "lt": 6,
-    "lv": 6,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -3003,14 +3124,25 @@
     "x": 0
    },
    {
-    "t": "Cabazitaxel",
-    "u": "/drugs/cabazitaxel/",
+    "t": "Cladribine",
+    "u": "/drugs/cladribine/",
     "l": "L5",
-    "i": "Kvinnlig bröstcancer",
+    "i": "Parameningeal embryonal rabdomyosarkom",
     "lt": 6,
     "lv": 6,
-    "r": 3,
-    "rs": "Rättat: förslagets premiss om indragna godkännanden",
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Colchicine",
+    "u": "/drugs/colchicine/",
+    "l": "L5",
+    "i": "Plasmodium falciparum-malaria",
+    "lt": 7,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -3036,17 +3168,6 @@
     "x": 0
    },
    {
-    "t": "Granisetron",
-    "u": "/drugs/granisetron/",
-    "l": "L5",
-    "i": "manic bipolar affective disorder",
-    "lt": 6,
-    "lv": 6,
-    "r": 3,
-    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-    "x": 0
-   },
-   {
     "t": "Heparin",
     "u": "/drugs/heparin/",
     "l": "L5",
@@ -3069,14 +3190,14 @@
     "x": 0
    },
    {
-    "t": "Ivabradine",
-    "u": "/drugs/ivabradine/",
+    "t": "Leflunomide",
+    "u": "/drugs/leflunomide/",
     "l": "L5",
-    "i": "Hypertrikos",
+    "i": "brachydactyly-syndactyly syndrome",
     "lt": 6,
     "lv": 6,
-    "r": 3,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "r": 2,
+    "rs": "Borttaget: ”Båda godkännandena tillhör Bluefish Pharmaceuticals AB och är indragna”",
     "x": 0
    },
    {
@@ -3110,6 +3231,50 @@
     "lv": 6,
     "r": 3,
     "rs": "Borttaget: ”Utreda marknadsläget, eftersom inget giltigt godkännande finns i Sverige”",
+    "x": 0
+   },
+   {
+    "t": "Nitisinone",
+    "u": "/drugs/nitisinone/",
+    "l": "L5",
+    "i": "renal tubular acidosis",
+    "lt": 6,
+    "lv": 6,
+    "r": 1,
+    "rs": "Borttaget: ”amtliga svenska godkännanden är avregistrerade, och s”",
+    "x": 0
+   },
+   {
+    "t": "Orlistat",
+    "u": "/drugs/orlistat/",
+    "l": "L5",
+    "i": "hypervitaminosis",
+    "lt": 6,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Pemetrexed",
+    "u": "/drugs/pemetrexed/",
+    "l": "L5",
+    "i": "pleural adenomatoid tumor",
+    "lt": 7,
+    "lv": 6,
+    "r": 2,
+    "rs": "Borttaget: ”De svenska godkännandena är alla avregistrerade och säkerhetsdata från produktresumén saknas”",
+    "x": 0
+   },
+   {
+    "t": "Pioglitazone",
+    "u": "/drugs/pioglitazone/",
+    "l": "L5",
+    "i": "opsismodysplasia",
+    "lt": 9,
+    "lv": 6,
+    "r": 3,
+    "rs": "Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade",
     "x": 0
    },
    {
@@ -3157,17 +3322,6 @@
     "x": 0
    },
    {
-    "t": "Amikacin",
-    "u": "/drugs/amikacin/",
-    "l": "L5",
-    "i": "Paratyfoidfeber",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Amorolfine",
     "u": "/drugs/amorolfine/",
     "l": "L5",
@@ -3179,25 +3333,14 @@
     "x": 0
    },
    {
-    "t": "Colchicine",
-    "u": "/drugs/colchicine/",
+    "t": "Atazanavir",
+    "u": "/drugs/atazanavir/",
     "l": "L5",
-    "i": "Plasmodium falciparum-malaria",
-    "lt": 6,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Decitabine",
-    "u": "/drugs/decitabine/",
-    "l": "L5",
-    "i": "Refraktär cytopeni hos barn",
+    "i": "Felint immunbristsyndrom hos katt",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
+    "r": 2,
+    "rs": "„båda godkännandena“ → nationella godkännanden + centralt EU-godkända läkemedel",
     "x": 0
    },
    {
@@ -3234,14 +3377,14 @@
     "x": 0
    },
    {
-    "t": "Fenofibrate",
-    "u": "/drugs/fenofibrate/",
+    "t": "Imipenem",
+    "u": "/drugs/imipenem/",
     "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
+    "i": "Diffus skleroderma",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Imipenem: godkännandena gäller kombinationen imipenem/cilastatin, inte enkomponentsprodukter",
     "x": 0
    },
    {
@@ -3256,6 +3399,28 @@
     "x": 0
    },
    {
+    "t": "Mannitol",
+    "u": "/drugs/mannitol/",
+    "l": "L5",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "Borttaget: ”Samtliga fyra godkännanden är återkallade, och ingen produkt med mannitol har för närvarande…",
+    "x": 0
+   },
+   {
+    "t": "Nilotinib",
+    "u": "/drugs/nilotinib/",
+    "l": "L5",
+    "i": "dermatofibrosarcoma protuberans",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "x": 0
+   },
+   {
     "t": "Nimodipine",
     "u": "/drugs/nimodipine/",
     "l": "L5",
@@ -3264,6 +3429,17 @@
     "lv": 5,
     "r": 4,
     "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna, och v”",
+    "x": 0
+   },
+   {
+    "t": "Plerixafor",
+    "u": "/drugs/plerixafor/",
+    "l": "L5",
+    "i": "CMM7",
+    "lt": 6,
+    "lv": 5,
+    "r": 3,
+    "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
     "x": 0
    },
    {
@@ -3278,6 +3454,17 @@
     "x": 0
    },
    {
+    "t": "Topotecan",
+    "u": "/drugs/topotecan/",
+    "l": "L5",
+    "i": "Kvinnlig bröstcancer",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "x": 0
+   },
+   {
     "t": "Urofollitropin",
     "u": "/drugs/urofollitropin/",
     "l": "L5",
@@ -3286,17 +3473,6 @@
     "lv": 5,
     "r": 3,
     "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
-    "x": 0
-   },
-   {
-    "t": "Abacavir",
-    "u": "/drugs/abacavir/",
-    "l": "L5",
-    "i": "Simian immunbristvirusinfektion",
-    "lt": 5,
-    "lv": 4,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur databasen ChEMBL",
     "x": 0
    },
    {
@@ -3344,25 +3520,14 @@
     "x": 0
    },
    {
-    "t": "Cladribine",
-    "u": "/drugs/cladribine/",
+    "t": "Daunorubicin",
+    "u": "/drugs/daunorubicin/",
     "l": "L5",
-    "i": "Parameningeal embryonal rabdomyosarkom",
+    "i": "Hodgkins lymfom",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Clopidogrel",
-    "u": "/drugs/clopidogrel/",
-    "l": "L5",
-    "i": "Migrän med hjärnstamsaura",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
     "x": 0
    },
    {
@@ -3410,6 +3575,17 @@
     "x": 0
    },
    {
+    "t": "Glucagon",
+    "u": "/drugs/glucagon/",
+    "l": "L5",
+    "i": "Irritabelt tarmsyndrom",
+    "lt": 4,
+    "lv": 4,
+    "r": 2,
+    "rs": "„båda giltiga, Novo Nordisk“ → endast innehavare",
+    "x": 0
+   },
+   {
     "t": "Haloperidol",
     "u": "/drugs/haloperidol/",
     "l": "L5",
@@ -3432,14 +3608,14 @@
     "x": 0
    },
    {
-    "t": "Imipenem",
-    "u": "/drugs/imipenem/",
+    "t": "Iloprost",
+    "u": "/drugs/iloprost/",
     "l": "L5",
-    "i": "Diffus skleroderma",
+    "i": "hypotrichosis simplex of the scalp",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Imipenem: godkännandena gäller kombinationen imipenem/cilastatin, inte enkomponentsprodukter",
+    "r": 2,
+    "rs": "Borttaget: ”och läkemedlet har inga gällande godkännanden i Sverige”",
     "x": 0
    },
    {
@@ -3465,14 +3641,25 @@
     "x": 0
    },
    {
-    "t": "Mannitol",
-    "u": "/drugs/mannitol/",
+    "t": "Melphalan",
+    "u": "/drugs/melphalan/",
     "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "i": "female breast carcinoma",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Borttaget: ”Samtliga fyra godkännanden är återkallade, och ingen produkt med mannitol har för närvarande…",
+    "r": 3,
+    "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
+    "x": 0
+   },
+   {
+    "t": "Mexiletine",
+    "u": "/drugs/mexiletine/",
+    "l": "L5",
+    "i": "Hypertrikos",
+    "lt": 4,
+    "lv": 4,
+    "r": 2,
+    "rs": "Borttaget: ”Samtliga godkännanden i Sverige är dessutom avregistrerade”",
     "x": 0
    },
    {
@@ -3487,14 +3674,14 @@
     "x": 0
    },
    {
-    "t": "Nitisinone",
-    "u": "/drugs/nitisinone/",
+    "t": "Nevirapine",
+    "u": "/drugs/nevirapine/",
     "l": "L5",
-    "i": "renal tubular acidosis",
+    "i": "feline acquired immunodeficiency syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Borttaget: ”amtliga svenska godkännanden är avregistrerade, och s”",
+    "r": 2,
+    "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna, och förutsägelsen avser en veterinärmedicinsk…",
     "x": 0
    },
    {
@@ -3509,14 +3696,14 @@
     "x": 0
    },
    {
-    "t": "Orlistat",
-    "u": "/drugs/orlistat/",
+    "t": "Pantoprazole",
+    "u": "/drugs/pantoprazole/",
     "l": "L5",
-    "i": "hypervitaminosis",
+    "i": "duodenal obstruction",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "Borttaget: ”eftersom det enda godkännandet är indraget”",
     "x": 0
    },
    {
@@ -3539,6 +3726,17 @@
     "lv": 4,
     "r": 2,
     "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "x": 0
+   },
+   {
+    "t": "Raloxifene",
+    "u": "/drugs/raloxifene/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
+    "lt": 4,
+    "lv": 4,
+    "r": 3,
+    "rs": "Borttaget: ”eftersom inget giltigt godkännande finns i Sverige”",
     "x": 0
    },
    {
@@ -3641,17 +3839,6 @@
     "x": 0
    },
    {
-    "t": "Daunorubicin",
-    "u": "/drugs/daunorubicin/",
-    "l": "L5",
-    "i": "Hodgkins lymfom",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
-    "x": 0
-   },
-   {
     "t": "Digoxin",
     "u": "/drugs/digoxin/",
     "l": "L5",
@@ -3682,6 +3869,17 @@
     "lv": 3,
     "r": 1,
     "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
+    "x": 0
+   },
+   {
+    "t": "Eptifibatide",
+    "u": "/drugs/eptifibatide/",
+    "l": "L5",
+    "i": "rheumatoid arthritis",
+    "lt": 3,
+    "lv": 3,
+    "r": 3,
+    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
     "x": 0
    },
    {
@@ -3718,6 +3916,17 @@
     "x": 0
    },
    {
+    "t": "Gefitinib",
+    "u": "/drugs/gefitinib/",
+    "l": "L5",
+    "i": "Fibromatos i tandköttet",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "x": 0
+   },
+   {
     "t": "Guaifenesin",
     "u": "/drugs/guaifenesin/",
     "l": "L5",
@@ -3726,17 +3935,6 @@
     "lv": 3,
     "r": 4,
     "rs": "Rättat: förslagets premiss om indragna godkännanden",
-    "x": 0
-   },
-   {
-    "t": "Iloprost",
-    "u": "/drugs/iloprost/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Borttaget: ”och läkemedlet har inga gällande godkännanden i Sverige”",
     "x": 0
    },
    {
@@ -3762,28 +3960,6 @@
     "x": 0
    },
    {
-    "t": "Melphalan",
-    "u": "/drugs/melphalan/",
-    "l": "L5",
-    "i": "female breast carcinoma",
-    "lt": 3,
-    "lv": 3,
-    "r": 3,
-    "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
-    "x": 0
-   },
-   {
-    "t": "Mexiletine",
-    "u": "/drugs/mexiletine/",
-    "l": "L5",
-    "i": "Hypertrikos",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Borttaget: ”Samtliga godkännanden i Sverige är dessutom avregistrerade”",
-    "x": 0
-   },
-   {
     "t": "Mitomycin",
     "u": "/drugs/mitomycin/",
     "l": "L5",
@@ -3792,50 +3968,6 @@
     "lv": 3,
     "r": 2,
     "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
-    "x": 0
-   },
-   {
-    "t": "Nevirapine",
-    "u": "/drugs/nevirapine/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna, och förutsägelsen avser en veterinärmedicinsk…",
-    "x": 0
-   },
-   {
-    "t": "Nilotinib",
-    "u": "/drugs/nilotinib/",
-    "l": "L5",
-    "i": "dermatofibrosarcoma protuberans",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-    "x": 0
-   },
-   {
-    "t": "Pemetrexed",
-    "u": "/drugs/pemetrexed/",
-    "l": "L5",
-    "i": "pleural adenomatoid tumor",
-    "lt": 4,
-    "lv": 3,
-    "r": 2,
-    "rs": "Borttaget: ”De svenska godkännandena är alla avregistrerade och säkerhetsdata från produktresumén saknas”",
-    "x": 0
-   },
-   {
-    "t": "Plerixafor",
-    "u": "/drugs/plerixafor/",
-    "l": "L5",
-    "i": "CMM7",
-    "lt": 4,
-    "lv": 3,
-    "r": 3,
-    "rs": "Borttaget: ”eftersom alla godkännanden är indragna”",
     "x": 0
    },
    {
@@ -3883,17 +4015,6 @@
     "x": 0
    },
    {
-    "t": "Teriparatide",
-    "u": "/drugs/teriparatide/",
-    "l": "L5",
-    "i": "duodenal ulcer (disease)",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Borttaget: ”Samtliga svenska godkännanden är avregistrerade, vilket också begränsar tillgången”",
-    "x": 0
-   },
-   {
     "t": "Tetracaine",
     "u": "/drugs/tetracaine/",
     "l": "L5",
@@ -3927,6 +4048,28 @@
     "x": 0
    },
    {
+    "t": "Zidovudine",
+    "u": "/drugs/zidovudine/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 3,
+    "lv": 3,
+    "r": 3,
+    "rs": "Borttaget: punkt om indragna godkännanden",
+    "x": 0
+   },
+   {
+    "t": "Zonisamide",
+    "u": "/drugs/zonisamide/",
+    "l": "L5",
+    "i": "Tourette syndrome",
+    "lt": 3,
+    "lv": 3,
+    "r": 4,
+    "rs": "„ett godkännande“ → nationellt godkännande + centralt EU-godkända läkemedel",
+    "x": 0
+   },
+   {
     "t": "Adenosine",
     "u": "/drugs/adenosine/",
     "l": "L5",
@@ -3938,10 +4081,21 @@
     "x": 0
    },
    {
-    "t": "Atazanavir",
-    "u": "/drugs/atazanavir/",
+    "t": "Aztreonam",
+    "u": "/drugs/aztreonam/",
     "l": "L5",
-    "i": "Felint immunbristsyndrom hos katt",
+    "i": "Hyperamylasemi",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Bexarotene",
+    "u": "/drugs/bexarotene/",
+    "l": "L5",
+    "i": "Primärt kutant B-cellslymfom",
     "lt": 2,
     "lv": 2,
     "r": 1,
@@ -4048,17 +4202,6 @@
     "x": 0
    },
    {
-    "t": "Eptifibatide",
-    "u": "/drugs/eptifibatide/",
-    "l": "L5",
-    "i": "rheumatoid arthritis",
-    "lt": 2,
-    "lv": 2,
-    "r": 3,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
-    "x": 0
-   },
-   {
     "t": "Ergocalciferol",
     "u": "/drugs/ergocalciferol/",
     "l": "L5",
@@ -4092,25 +4235,14 @@
     "x": 0
    },
    {
-    "t": "Gefitinib",
-    "u": "/drugs/gefitinib/",
+    "t": "Hydroxocobalamin",
+    "u": "/drugs/hydroxocobalamin/",
     "l": "L5",
-    "i": "Fibromatos i tandköttet",
+    "i": "esophageal varices without bleeding",
     "lt": 2,
     "lv": 2,
     "r": 2,
-    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
-    "x": 0
-   },
-   {
-    "t": "Glucagon",
-    "u": "/drugs/glucagon/",
-    "l": "L5",
-    "i": "Irritabelt tarmsyndrom",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "„båda giltiga, Novo Nordisk“ → endast innehavare",
+    "rs": "Borttaget: ”eftersom inget giltigt godkännande finns i Sverige”",
     "x": 0
    },
    {
@@ -4133,17 +4265,6 @@
     "lv": 2,
     "r": 3,
     "rs": "Borttaget: ”Ta hänsyn till att alla svenska godkännanden är indragna när eventuell fortsatt utvärdering…",
-    "x": 0
-   },
-   {
-    "t": "Leflunomide",
-    "u": "/drugs/leflunomide/",
-    "l": "L5",
-    "i": "brachydactyly-syndactyly syndrome",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Borttaget: ”Båda godkännandena tillhör Bluefish Pharmaceuticals AB och är indragna”",
     "x": 0
    },
    {
@@ -4177,17 +4298,6 @@
     "lv": 2,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Miglustat",
-    "u": "/drugs/miglustat/",
-    "l": "L5",
-    "i": "autosomal ichthyosis syndrome with fatal disease course",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Borttaget: ”Det enda svenska godkännandet är indraget, och s”",
     "x": 0
    },
    {
@@ -4257,17 +4367,6 @@
     "x": 0
    },
    {
-    "t": "Raloxifene",
-    "u": "/drugs/raloxifene/",
-    "l": "L5",
-    "i": "duodenal ulcer (disease)",
-    "lt": 2,
-    "lv": 2,
-    "r": 3,
-    "rs": "Borttaget: ”eftersom inget giltigt godkännande finns i Sverige”",
-    "x": 0
-   },
-   {
     "t": "Sapropterin",
     "u": "/drugs/sapropterin/",
     "l": "L5",
@@ -4323,14 +4422,14 @@
     "x": 0
    },
    {
-    "t": "Topotecan",
-    "u": "/drugs/topotecan/",
+    "t": "Treosulfan",
+    "u": "/drugs/treosulfan/",
     "l": "L5",
-    "i": "Kvinnlig bröstcancer",
+    "i": "diabetic cataract",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
+    "r": 1,
+    "rs": "Borttaget: ”Läkemedlet är dessutom starkt toxiskt och har bara avregistrerade godkännanden i Sverige”",
     "x": 0
    },
    {
@@ -4356,14 +4455,14 @@
     "x": 0
    },
    {
-    "t": "Zidovudine",
-    "u": "/drugs/zidovudine/",
+    "t": "Zanamivir",
+    "u": "/drugs/zanamivir/",
     "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
+    "i": "pyelonephritis",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Borttaget: punkt om indragna godkännanden",
+    "r": 2,
+    "rs": "Borttaget: ”Dessutom är det enda svenska godkännandet indraget”",
     "x": 0
    },
    {
@@ -4411,17 +4510,6 @@
     "x": 0
    },
    {
-    "t": "Aztreonam",
-    "u": "/drugs/aztreonam/",
-    "l": "L5",
-    "i": "Hyperamylasemi",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Bacitracin",
     "u": "/drugs/bacitracin/",
     "l": "L5",
@@ -4452,17 +4540,6 @@
     "lv": 1,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Bexarotene",
-    "u": "/drugs/bexarotene/",
-    "l": "L5",
-    "i": "Primärt kutant B-cellslymfom",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
     "x": 0
    },
    {
@@ -4620,17 +4697,6 @@
     "x": 0
    },
    {
-    "t": "Filgrastim",
-    "u": "/drugs/filgrastim/",
-    "l": "L5",
-    "i": "primary release disorder of platelets",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Borttaget: ”Notera att det enda svenska godkännandet är indraget, vilket påverkar tillgängligheten”",
-    "x": 0
-   },
-   {
     "t": "Flucytosine",
     "u": "/drugs/flucytosine/",
     "l": "L5",
@@ -4672,17 +4738,6 @@
     "lv": 1,
     "r": 2,
     "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
-    "x": 0
-   },
-   {
-    "t": "Hydroxocobalamin",
-    "u": "/drugs/hydroxocobalamin/",
-    "l": "L5",
-    "i": "esophageal varices without bleeding",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Borttaget: ”eftersom inget giltigt godkännande finns i Sverige”",
     "x": 0
    },
    {
@@ -4796,17 +4851,6 @@
     "x": 0
    },
    {
-    "t": "Pantoprazole",
-    "u": "/drugs/pantoprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 1,
-    "lv": 1,
-    "r": 3,
-    "rs": "Borttaget: ”eftersom det enda godkännandet är indraget”",
-    "x": 0
-   },
-   {
     "t": "Phenylpropanolamine",
     "u": "/drugs/phenylpropanolamine/",
     "l": "L5",
@@ -4906,17 +4950,6 @@
     "x": 0
    },
    {
-    "t": "Treosulfan",
-    "u": "/drugs/treosulfan/",
-    "l": "L5",
-    "i": "diabetic cataract",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Borttaget: ”Läkemedlet är dessutom starkt toxiskt och har bara avregistrerade godkännanden i Sverige”",
-    "x": 0
-   },
-   {
     "t": "Trifarotene",
     "u": "/drugs/trifarotene/",
     "l": "L5",
@@ -4936,28 +4969,6 @@
     "lv": 1,
     "r": 2,
     "rs": "Borttaget: ”och det enda svenska godkännandet är indraget”",
-    "x": 0
-   },
-   {
-    "t": "Zanamivir",
-    "u": "/drugs/zanamivir/",
-    "l": "L5",
-    "i": "pyelonephritis",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Borttaget: ”Dessutom är det enda svenska godkännandet indraget”",
-    "x": 0
-   },
-   {
-    "t": "Zonisamide",
-    "u": "/drugs/zonisamide/",
-    "l": "L5",
-    "i": "Tourette syndrome",
-    "lt": 1,
-    "lv": 1,
-    "r": 3,
-    "rs": "Borttaget: ”Klargöra läkemedelsformens och administreringsvägens förutsättningar, samt om en ny registrering…",
     "x": 0
    },
    {
@@ -4981,17 +4992,6 @@
     "r": 3,
     "rs": "„premiss om fast status/antal“ → premissen borttagen, övrigt oförändrat",
     "x": 0
-   },
-   {
-    "t": "Pioglitazone",
-    "u": "/drugs/pioglitazone/",
-    "l": "L5",
-    "i": "opsismodysplasia",
-    "lt": 3,
-    "lv": 0,
-    "r": 3,
-    "rs": "Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade",
-    "x": 0
    }
   ],
   "none_current_list": [
@@ -5002,10 +5002,6 @@
    {
     "t": "Gadodiamide",
     "u": "/drugs/gadodiamide/"
-   },
-   {
-    "t": "Pioglitazone",
-    "u": "/drugs/pioglitazone/"
    }
   ],
   "cross": {

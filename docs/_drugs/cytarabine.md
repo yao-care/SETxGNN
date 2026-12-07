@@ -7,8 +7,8 @@ evidence_level: L3
 indication_count: 9
 monitor_inn: "cytarabine"
 predicted_indications: ["small cell lung carcinoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "pulmonary blastoma", "upper aerodigestive tract neoplasm", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "neuroblastoma"]
-last_modified_at: 2026-11-24
-description: "Cytarabine: predikterad ny indikation Småcellig lungcancer (small cell lung carcinoma) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)"
+last_modified_at: 2026-12-07
+description: "Cytarabine: predikterad ny indikation Småcellig lungcancer (small cell lung carcinoma) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
 ---
 
 # Cytarabine
@@ -52,8 +52,8 @@ Cytarabin är ett cytostatikum av typen pyrimidinnukleosid-antimetabolit. TxGNN-
 | Förutsagd ny indikation | Småcellig lungcancer (small cell lung carcinoma) |
 | TxGNN-förutsägelsepoäng | 0.9978 |
 | Evidensnivå | L3 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
-| Antal godkännanden | 7 (giltiga: 7) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
+| Antal godkännanden | 8 (giltiga: 8) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -107,10 +107,11 @@ Aktuella antal och status för godkännandena finns i snabböversikten och tabel
 | 16726 | Cytarabine STADA | Infusionsvätska, lösning | STADA Arzneimittel AG | Godkänd |
 | 11671 | Cytarabin Hikma | Injektions-/infusionsvätska, lösning | Hikma Farmacêutica (Portugal) S.A. | Godkänd |
 | 45817 | Cytarabin Fresenius Kabi | Injektions-/infusionsvätska, lösning | Fresenius Kabi AB | Godkänd |
+| EMEA/H/C/004282 | Vyxeos liposomal (previously Vyxeos) | – | Jazz Pharmaceuticals Ireland Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 7 godkännanden i uppgifterna.
+Tabellen visar 6 av 8 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "atazanavir"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-24
-description: "Atazanavir: predikterad ny indikation Felint immunbristsyndrom hos katt (feline acquired immunodeficiency syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+last_modified_at: 2026-12-07
+description: "Atazanavir: predikterad ny indikation Felint immunbristsyndrom hos katt (feline acquired immunodeficiency syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Atazanavir
@@ -52,8 +52,8 @@ Atazanavir är en proteashämmare. TxGNN-modellen förutsäger att läkemedlet k
 | Förutsagd ny indikation | Felint immunbristsyndrom hos katt (feline acquired immunodeficiency syndrome) |
 | TxGNN-förutsägelsepoäng | 0,9998 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -88,12 +88,21 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 |------|------|------|------|------|
 | 56659 | Atazanavir STADA | Kapsel, hård | STADA Arzneimittel AG | Godkänd |
 | 56658 | Atazanavir STADA | Kapsel, hård | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/000494 | Reyataz | – | Bristol-Myers Squibb Pharma EEIG | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004048 | Atazanavir Viatris (previously Atazanavir Mylan) | – | Viatris Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/003904 | Evotaz | – | Bristol-Myers Squibb Pharma EEIG | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 
-Läkemedlet har enligt lokala data marknadsstatusen "Marknadsförd". Båda registrerade godkännandena avser enkelsubstansprodukter från STADA Arzneimittel AG.
+Läkemedlet har enligt lokala data marknadsstatusen "Marknadsförd". De nationella godkännandena avser enkelsubstansprodukter från STADA Arzneimittel AG; därutöver finns centralt EU-godkända läkemedel med atazanavir (bland annat kombinationen Evotaz), se tabellen ovan.
+
+<!-- review:begin se-lic-20261207-atazanavir-1 -->
+
+> **Granskningsrättelse (2026-12-07)**: Ursprungligen stod det: ”Båda registrerade godkännandena avser enkelsubstansprodukter från STADA Arzneimittel AG.” Rättat 2026-12-07: uppgifterna omfattar nu även läkemedel som godkänts centralt för hela EU via EMA (gäller även i Sverige). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige. Källa: [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [EMA – Medicines report (medicines-output-medicines-report_en.xlsx)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end se-lic-20261207-atazanavir-1 -->
 
 ---
 
@@ -131,11 +140,12 @@ Produktresumén bör läsas för fullständig säkerhetsinformation, eftersom va
 
 ## Granskningslogg
 
-Nedan finns granskningsloggen för denna sida. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning); modellens förutsägelser, evidensnivåer och slutsatser har inte skrivits om.
+Nedan finns granskningsloggen för den här sidan: uppgifter som kontrollerats mot Läkemedelsverkets data. Rättelser gäller endast grundläggande faktauppgifter; modellens prediktioner, evidensnivåer och slutsatser har inte skrivits om. Meningen om att data om verkningsmekanismen inte var tillgängliga har ersatts med ett utdrag ur den angivna officiella produktinformationen eller databasen (med inofficiell översättning).
 
 | Granskningsdatum | Punkt | Åtgärd | Källa |
 |------|------|------|------|
 | 2026-11-19 | Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation | Mening om att data om verkningsmekanismen saknades ersatt med ett utdrag med källa | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
+| 2026-12-07 | „båda godkännandena“ → nationella godkännanden + centralt EU-godkända läkemedel | Rättad | [Läkemedelsverket – export av godkända läkemedel (registreringsstatus)](https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv); [EMA – Medicines report (medicines-output-medicines-report_en.xlsx)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -5,10 +5,10 @@ parent: Hög evidens (L1-L2)
 nav_order: 146
 evidence_level: L2
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "DOCETAXEL"
 predicted_indications: ["Ewing sarcoma", "primary pulmonary lymphoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "pulmonary blastoma", "rhabdomyosarcoma (disease)", "embryonal extrahepatic bile duct rhabdomyosarcoma", "parameningeal embryonal rhabdomyosarcoma"]
-description: "Docetaxel: predikterad ny indikation Ewing-sarkom (Ewing sarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Docetaxel: predikterad ny indikation Ewing-sarkom (Ewing sarcoma) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
 ---
 
 # Docetaxel
@@ -52,8 +52,8 @@ Docetaxel är ett cytostatikum av taxantyp som finns på den svenska marknaden s
 | Förutsagd ny indikation | Ewing-sarkom (Ewing sarcoma) |
 | TxGNN-förutsägelsepoäng | 0.9990 |
 | Evidensnivå | L2 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
+| Antal godkännanden | 6 (giltiga: 6) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -109,8 +109,11 @@ Enbart docetaxel verkar ha begränsad effekt, så nyttan är sannolikt beroende 
 | 44259 | Docetaxel Seacross | Koncentrat till infusionsvätska, lösning | Seacross Pharma (Europe) Limited | Godkänd |
 | 42748 | Docetaxel Actavis | Koncentrat till infusionsvätska, lösning | Actavis Group PTC ehf. | Godkänd |
 | 28094 | Docetaxel Ebewe | Koncentrat till infusionsvätska, lösning | EBEWE Pharma Ges.m.b.H.Nfg.KG | Godkänd |
+| EMEA/H/C/000073 | Taxotere | – | Boryung Europe Kft. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002325 | Docetaxel Kabi | – | Fresenius Kabi Deutschland GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002539 | Docetaxel Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

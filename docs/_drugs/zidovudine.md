@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 457
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "zidovudine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-description: "Zidovudine: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+description: "Zidovudine: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
 ---
 
 # Zidovudine
@@ -52,8 +52,8 @@ Zidovudin är en nukleosidanalog (revers transkriptas-hämmare) som ursprunglige
 | Förutsagd ny indikation | Feline acquired immunodeficiency syndrome |
 | TxGNN-förutsägelsepoäng | 0.9996 |
 | Evidensnivå | L5 (prekliniska djurstudier och mekanismstudier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
+| Antal godkännanden | 3 (giltiga: 3) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -107,8 +107,9 @@ Alla studier nedan är djurstudier. Resultaten sammanfattas utifrån de abstrakt
 |------|------|------|------|------|
 | 11764 | Retrovir | Koncentrat till infusionsvätska, lösning | ViiV Healthcare BV | Godkänd |
 | 11427 | Retrovir | Oral lösning | ViiV Healthcare BV | Godkänd |
+| EMEA/H/C/000190 | Combivir | – | ViiV Healthcare BV | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 158
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "EFAVIRENZ"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Efavirenz: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 7)"
+description: "Efavirenz: predikterad ny indikation Feline acquired immunodeficiency syndrome (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 11)"
 ---
 
 # Efavirenz
@@ -52,8 +52,8 @@ Efavirenz är ett icke-nukleosidt omvänt transkriptashämmande läkemedel (NNRT
 | Förutsagd ny indikation | Feline acquired immunodeficiency syndrome |
 | TxGNN-förutsägelsepoäng | 0.9980 |
 | Evidensnivå | L5 (endast prekliniska studier och mekanismstudier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 8) |
-| Antal godkännanden | 8 (giltiga: 7) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 12) |
+| Antal godkännanden | 12 (giltiga: 11) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -101,10 +101,14 @@ Indikationstext saknas i underlaget.
 | 62768 | Efavirenz Medical Valley | Filmdragerad tablett | Medical Valley Invest AB | Godkänd |
 | 57733 | Efavirenz/Emtricitabine/Tenofovir disoproxil Glenmark | Filmdragerad tablett | Glenmark Arzneimittel GmbH | Godkänd |
 | 64287 | Efavirenz/Emtricitabine/Tenofovir disoproxil Zentiva k.s. | Filmdragerad tablett | Zentiva k.s. | Godkänd |
+| EMEA/H/C/002352 | Efavirenz Teva | – | Teva B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004240 | Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan | – | Mylan Pharmaceuticals Limited | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004250 | Efavirenz/Emtricitabine/Tenofovir disoproxil Zentiva | – | Zentiva k.s. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/004274 | Efavirenz/Emtricitabine/Tenofovir disoproxil Krka | – | KRKA tovarna zdravil d.d. Novo mesto | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 9 av 12 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

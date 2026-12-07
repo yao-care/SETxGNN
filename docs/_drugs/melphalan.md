@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 276
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "melphalan"
 predicted_indications: ["female breast carcinoma", "rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma"]
-description: "Melphalan: predikterad ny indikation Female breast carcinoma (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Melphalan: predikterad ny indikation Female breast carcinoma (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Melphalan
@@ -52,8 +52,8 @@ Melfalan är ett alkylerande cytostatikum som i den data som sammanställts för
 | Förutsagd ny indikation | Female breast carcinoma |
 | TxGNN-förutsägelsepoäng | 0.9967 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 **Om evidensnivån:** L2 motsvarar en avslutad fas 2-prövning (NCT00936936, 64 deltagare). Prövningen är dock en enarmad kombinationsregim utan randomisering, så L2 bör ses som en övre gräns för evidensen.
@@ -107,8 +107,9 @@ Poängen är ett modellresultat och inget kliniskt bevis. Melfalans egen andel a
 | 11674 | Alkeran | Pulver och vätska till injektionsvätska, lösning | Aspen Pharma Trading Limited | Godkänd |
 | 57727 | Melphalan Macure | Pulver och vätska till injektions-/infusionsvätska, lösning | MACURE PHARMA ApS | Godkänd |
 | 7492 | Alkeran | Filmdragerad tablett | Aspen Pharma Trading Limited | Godkänd |
+| EMEA/H/C/005173 | Phelinun | – | – | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

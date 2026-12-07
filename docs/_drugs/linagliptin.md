@@ -7,7 +7,7 @@ parent: Endast modellprediktion (L5)
 nav_order: 81
 evidence_level: L5
 indication_count: 0
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 predicted_indications: []
 ---
 
@@ -52,8 +52,8 @@ Linagliptin (DB08882) är en väletablerad DPP-4-hämmare som ursprungligen godk
 | Förutsagd ny indikation | Ingen identifierad (predicted_indications: tom) |
 | TxGNN-förutsägelsepoäng | Ej tillämpligt |
 | Evidensnivå | L5 — endast modellprediktion; inget resultat returnerades |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 14 av 14) |
-| Antal godkännanden | 14 (giltiga: 14) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 17 av 17) |
+| Antal godkännanden | 17 (giltiga: 17) |
 | Rekommenderat beslut | **Avvakta** |
 
 ---

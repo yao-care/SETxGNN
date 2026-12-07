@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 364
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "prilocaine"
 predicted_indications: ["papillary conjunctivitis", "manic bipolar affective disorder", "bronchitis", "migraine disorder", "neuralgia", "migraine with brainstem aura", "atopic eczema", "allergic asthma", "rhinitis", "rosacea conjunctivitis"]
-description: "Prilocaine: predikterad ny indikation Papillär konjunktivit (papillary conjunctivitis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 14 (giltiga: 14)"
+description: "Prilocaine: predikterad ny indikation Papillär konjunktivit (papillary conjunctivitis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)"
 ---
 
 # Prilocaine
@@ -52,8 +52,8 @@ Prilokain är ett lokalbedövningsmedel av amidtyp. TxGNN-modellen förutsäger 
 | Förutsagd ny indikation | Papillär konjunktivit (papillary conjunctivitis) |
 | TxGNN-förutsägelsepoäng | 0.9978 |
 | Evidensnivå | L5 (endast modellförutsägelse, inga faktiska studier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 14 av 14) |
-| Antal godkännanden | 14 (giltiga: 14) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 15 av 15) |
+| Antal godkännanden | 15 (giltiga: 15) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -99,10 +99,11 @@ Godkännandena saknar indikationstext i det underlag som sammanställts. Tabelle
 | 66208 | Takipril | Injektionsvätska, lösning | Ebb Medical AB | Godkänd |
 | 10433 | Citanest Dental Octapressin | Injektionsvätska, lösning | Dentsply DeTrey GmbH | Godkänd |
 | 18344 | Oraqix | Periodontalgel | Dentsply DeTrey GmbH | Godkänd |
+| EMEA/H/C/002693 | Fortacin | – | Recordati Ireland Ltd. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 14 godkännanden i uppgifterna.
+Tabellen visar 6 av 15 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

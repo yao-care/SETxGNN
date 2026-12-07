@@ -16579,9 +16579,9 @@
    "file": "pioglitazone.md",
    "action": "correct",
    "claim": "Alla tre godkännandena tillhör Holsten Pharma GmbH och är återkallade. Det finns därför för närvarande ingen giltig marknadsförd produkt i Sverige.",
-   "replacement": "Aktuell status för de nationella godkännandena finns i tabellen ovan. Pioglitazon finns därutöver i läkemedel som godkänts centralt för hela EU via EMA (Actos, Pioglitazone Accord och Pioglitazone Actavis samt kombinationerna Competact, Tandemact och Incresync, enligt EMA:s läkemedelsdata 2026-12-06); centralt godkända läkemedel ingår inte i Läkemedelsverkets data som tabellen bygger på.",
-   "note": "Rättat: meningen sade att det inte finns någon giltig marknadsförd produkt i Sverige. De tre nationella godkännandena (Pioglitazone Holsten 57712–57714) är avregistrerade, men pioglitazon finns i centralt godkända EU-läkemedel som gäller även i Sverige och som inte ingår i Läkemedelsverkets export. Status för de nationella godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-12-06 同 id 重發：11-30 排程起 Holsten 三張 Avregistrerad（說明原寫 Godkänd 不再成立）；依成分查 EMA medicines data（EuTxGNN data/raw/ema_medicines.json）pioglitazone 人用 Authorised：Actos EMEA/H/C/000285、Pioglitazone Accord 002277、Pioglitazone Actavis 002324、Competact 000655、Tandemact 000680、Incresync 002178；本站來源 Läkemedelsverket exportmedprodcsv 只收國家程序（MT 號），集中許可不在內",
+   "replacement": "Aktuell status för godkännandena, även de läkemedel med pioglitazon som godkänts centralt för hela EU via EMA och gäller även i Sverige, finns i tabellen ovan.",
+   "note": "Rättat: meningen sade att det inte finns någon giltig marknadsförd produkt i Sverige. De tre nationella godkännandena (Pioglitazone Holsten 57712–57714) är avregistrerade, men pioglitazon finns i centralt godkända EU-läkemedel som gäller även i Sverige. Aktuellt antal och status finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-12-06 同 id 重發：11-30 排程起 Holsten 三張 Avregistrerad（說明原寫 Godkänd 不再成立）；依成分查 EMA medicines data（EuTxGNN data/raw/ema_medicines.json）pioglitazone 人用 Authorised：Actos EMEA/H/C/000285、Pioglitazone Accord 002277、Pioglitazone Actavis 002324、Competact 000655、Tandemact 000680、Incresync 002178；本站來源 Läkemedelsverket exportmedprodcsv 只收國家程序（MT 號），集中許可不在內；2026-12-07 同 id 重發：本站證據包已收 EMA 集中許可（scripts/add_ema_central_products.py），程式表列出這些產品，更正文字不再寫「不在 Läkemedelsverket 資料裡」",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel",
@@ -16602,9 +16602,14 @@
      "title": "EMA – Actos (EMEA/H/C/000285)",
      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/actos",
      "accessed": "2026-12-06"
+    },
+    {
+     "title": "EMA – Medicines report (medicines-output-medicines-report_en.xlsx)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-07"
     }
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "summary": "Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade",
    "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：a7e1e463（2026-11-06）",
    "history": [
@@ -16688,6 +16693,48 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：a7e1e463（2026-11-06）",
      "retired": "2026-12-06",
      "reason": "說明寫三張 Holsten 都是 Godkänd，11-30 起已 Avregistrerad；另補 EU 集中許可藥品（不在 Läkemedelsverket 國家許可資料）"
+    },
+    {
+     "id": "se-lic-20261106-pioglitazone-1",
+     "drug": "pioglitazone",
+     "file": "pioglitazone.md",
+     "action": "correct",
+     "claim": "Alla tre godkännandena tillhör Holsten Pharma GmbH och är återkallade. Det finns därför för närvarande ingen giltig marknadsförd produkt i Sverige.",
+     "replacement": "Aktuell status för de nationella godkännandena finns i tabellen ovan. Pioglitazon finns därutöver i läkemedel som godkänts centralt för hela EU via EMA (Actos, Pioglitazone Accord och Pioglitazone Actavis samt kombinationerna Competact, Tandemact och Incresync, enligt EMA:s läkemedelsdata 2026-12-06); centralt godkända läkemedel ingår inte i Läkemedelsverkets data som tabellen bygger på.",
+     "note": "Rättat: meningen sade att det inte finns någon giltig marknadsförd produkt i Sverige. De tre nationella godkännandena (Pioglitazone Holsten 57712–57714) är avregistrerade, men pioglitazon finns i centralt godkända EU-läkemedel som gäller även i Sverige och som inte ingår i Läkemedelsverkets export. Status för de nationella godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-12-06 同 id 重發：11-30 排程起 Holsten 三張 Avregistrerad（說明原寫 Godkänd 不再成立）；依成分查 EMA medicines data（EuTxGNN data/raw/ema_medicines.json）pioglitazone 人用 Authorised：Actos EMEA/H/C/000285、Pioglitazone Accord 002277、Pioglitazone Actavis 002324、Competact 000655、Tandemact 000680、Incresync 002178；本站來源 Läkemedelsverket exportmedprodcsv 只收國家程序（MT 號），集中許可不在內",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-06"
+      },
+      {
+       "title": "Läkemedelsverket",
+       "url": "https://www.lakemedelsverket.se/",
+       "accessed": "2026-11-06"
+      },
+      {
+       "title": "EMA – Medicines (download medicine data)",
+       "url": "https://www.ema.europa.eu/en/medicines/download-medicine-data",
+       "accessed": "2026-12-06"
+      },
+      {
+       "title": "EMA – Actos (EMEA/H/C/000285)",
+       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/actos",
+       "accessed": "2026-12-06"
+      },
+      {
+       "title": "EMA – Medicines report (medicines-output-medicines-report_en.xlsx)",
+       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+       "accessed": "2026-12-07"
+      }
+     ],
+     "checked": "2026-12-06",
+     "summary": "Rättat: centralt EU-godkända pioglitazonläkemedel finns; de nationella godkännandena är avregistrerade",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：a7e1e463（2026-11-06）",
+     "retired": "2026-12-07",
+     "reason": "2026-12-07 用戶決定 SE 收 EMA 集中許可進證據包；集中許可已列在程式許可證表，「不在本站資料」不再成立"
     }
    ]
   },
@@ -26665,19 +26712,48 @@
    "file": "imipenem.md",
    "action": "correct",
    "claim": "Imipenem är marknadsfört i Sverige och har 4 giltiga godkännanden (enkomponentsprodukter).",
-   "replacement": "Imipenem är marknadsfört i Sverige; samtliga godkännanden gäller kombinationsprodukten imipenem/cilastatin.",
+   "replacement": "Imipenem är marknadsfört i Sverige; samtliga godkännanden gäller kombinationsprodukter med cilastatin (imipenem/cilastatin, samt det centralt EU-godkända Recarbrio som även innehåller relebaktam).",
    "summary": "Imipenem: godkännandena gäller kombinationen imipenem/cilastatin, inte enkomponentsprodukter",
-   "note": "Enligt Läkemedelsverkets uppgifter innehåller samtliga godkännanden både imipenemmonohydrat och cilastatinnatrium; texten angav dem som enkomponentsprodukter. Uppgiften om enkomponents- och kombinationsprodukter följer de verksamma ämnena i Läkemedelsverkets uppgifter; antal godkännanden och status finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "證據包 4 張全部是 imipenem＋cilastatin 複方，正文寫「4 張單方」",
+   "note": "Rättat 2026-12-07: uppgifterna omfattar nu även läkemedel som godkänts centralt för hela EU via EMA (gäller även i Sverige). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "證據包 4 張全部是 imipenem＋cilastatin 複方，正文寫「4 張單方」；2026-12-07 同 id 重發：證據包補收 EMA 集中許可 Recarbrio（EMEA/H/C/004808，imipenem/cilastatin/relebactam）",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)",
      "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
      "accessed": "2026-11-23"
+    },
+    {
+     "title": "EMA – Medicines report (medicines-output-medicines-report_en.xlsx)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-07"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 正文單方／複方說法逐句對照證據包成分欄（Läkemedelsverket verksamma ämnen；用戶 2026-11-24 決定）"
+   "checked": "2026-12-07",
+   "method": "2026-11-24 正文單方／複方說法逐句對照證據包成分欄（Läkemedelsverket verksamma ämnen；用戶 2026-11-24 決定）",
+   "history": [
+    {
+     "id": "se-lic-20261124-imipenem-1",
+     "drug": "imipenem",
+     "file": "imipenem.md",
+     "action": "correct",
+     "claim": "Imipenem är marknadsfört i Sverige och har 4 giltiga godkännanden (enkomponentsprodukter).",
+     "replacement": "Imipenem är marknadsfört i Sverige; samtliga godkännanden gäller kombinationsprodukten imipenem/cilastatin.",
+     "summary": "Imipenem: godkännandena gäller kombinationen imipenem/cilastatin, inte enkomponentsprodukter",
+     "note": "Enligt Läkemedelsverkets uppgifter innehåller samtliga godkännanden både imipenemmonohydrat och cilastatinnatrium; texten angav dem som enkomponentsprodukter. Uppgiften om enkomponents- och kombinationsprodukter följer de verksamma ämnena i Läkemedelsverkets uppgifter; antal godkännanden och status finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "證據包 4 張全部是 imipenem＋cilastatin 複方，正文寫「4 張單方」",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (verksamma ämnen, registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 正文單方／複方說法逐句對照證據包成分欄（Läkemedelsverket verksamma ämnen；用戶 2026-11-24 決定）",
+     "retired": "2026-12-07",
+     "reason": "2026-12-07 收 EMA 集中許可後，更正文字跟新事實不符"
+    }
+   ]
   },
   {
    "id": "se-lic-20261124-thiamine-1",
@@ -27116,19 +27192,48 @@
    "file": "ivabradine.md",
    "action": "correct",
    "claim": "Ytterligare ett godkännande (53642, Ivabradin Krka) finns, totalt sex. Alla är indragna, och ingen är giltig för närvarande.",
-   "replacement": "Ytterligare ett godkännande (53642, Ivabradin Krka) finns, totalt sex.",
+   "replacement": "Ytterligare ett nationellt godkännande (53642, Ivabradin Krka) finns.",
    "summary": "Rättat: godkännandena är inte indragna/ogiltiga",
-   "note": "Borttaget: uppgiften att godkännandena är indragna, avregistrerade eller saknar giltig status stämde inte med Läkemedelsverkets uppgifter, där det finns godkännanden med registreringsstatus Godkänd. Endast den felaktiga uppgiften har ändrats. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
-   "finding": "證據包本藥 6 張、收到的 6 張中 Godkänd／Registrerad 6 張、Avregistrerad 等 0 張；正文寫許可已撤回或沒有有效許可",
+   "note": "Rättat 2026-12-07: uppgifterna omfattar nu även läkemedel som godkänts centralt för hela EU via EMA (gäller även i Sverige). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "證據包本藥 6 張、收到的 6 張中 Godkänd／Registrerad 6 張、Avregistrerad 等 0 張；正文寫許可已撤回或沒有有效許可；2026-12-07 同 id 重發：證據包補收 EMA 集中許可（Procoralan、Corlentor、Ivabradine Zentiva／Anpharm／Accord…），「totalt sex」不再成立，改成不寫總數",
    "sources": [
     {
      "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
      "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
      "accessed": "2026-11-23"
+    },
+    {
+     "title": "EMA – Medicines report (medicines-output-medicines-report_en.xlsx)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-07"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 第二輪：待查清單與全站寬偵測（正文寫許可已撤回／沒有有效許可，或 partial 頁寫死有效張數）逐句對照證據包與快照事實層（用戶 2026-11-24 決定）"
+   "checked": "2026-12-07",
+   "method": "2026-11-24 第二輪：待查清單與全站寬偵測（正文寫許可已撤回／沒有有效許可，或 partial 頁寫死有效張數）逐句對照證據包與快照事實層（用戶 2026-11-24 決定）",
+   "history": [
+    {
+     "id": "se-lic-20261124b-ivabradine-1",
+     "drug": "ivabradine",
+     "file": "ivabradine.md",
+     "action": "correct",
+     "claim": "Ytterligare ett godkännande (53642, Ivabradin Krka) finns, totalt sex. Alla är indragna, och ingen är giltig för närvarande.",
+     "replacement": "Ytterligare ett godkännande (53642, Ivabradin Krka) finns, totalt sex.",
+     "summary": "Rättat: godkännandena är inte indragna/ogiltiga",
+     "note": "Borttaget: uppgiften att godkännandena är indragna, avregistrerade eller saknar giltig status stämde inte med Läkemedelsverkets uppgifter, där det finns godkännanden med registreringsstatus Godkänd. Endast den felaktiga uppgiften har ändrats. Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+     "finding": "證據包本藥 6 張、收到的 6 張中 Godkänd／Registrerad 6 張、Avregistrerad 等 0 張；正文寫許可已撤回或沒有有效許可",
+     "sources": [
+      {
+       "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+       "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+       "accessed": "2026-11-23"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 第二輪：待查清單與全站寬偵測（正文寫許可已撤回／沒有有效許可，或 partial 頁寫死有效張數）逐句對照證據包與快照事實層（用戶 2026-11-24 決定）",
+     "retired": "2026-12-07",
+     "reason": "2026-12-07 收 EMA 集中許可後，更正文字跟新事實不符"
+    }
+   ]
   },
   {
    "id": "se-lic-20261124b-ivabradine-2",
@@ -30198,6 +30303,56 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "se-lic-20261207-atazanavir-1",
+   "drug": "atazanavir",
+   "file": "atazanavir.md",
+   "action": "correct",
+   "claim": "Båda registrerade godkännandena avser enkelsubstansprodukter från STADA Arzneimittel AG.",
+   "replacement": "De nationella godkännandena avser enkelsubstansprodukter från STADA Arzneimittel AG; därutöver finns centralt EU-godkända läkemedel med atazanavir (bland annat kombinationen Evotaz), se tabellen ovan.",
+   "summary": "„båda godkännandena“ → nationella godkännanden + centralt EU-godkända läkemedel",
+   "note": "Rättat 2026-12-07: uppgifterna omfattar nu även läkemedel som godkänts centralt för hela EU via EMA (gäller även i Sverige). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "證據包補收 EMA 集中許可 Reyataz（EMEA/H/C/000494）、Atazanavir Viatris（004048）、Evotaz（003904，atazanavir/cobicistat 複方）；「Båda」與「全為 STADA 單方」不再成立",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-07"
+    },
+    {
+     "title": "EMA – Medicines report (medicines-output-medicines-report_en.xlsx)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-07"
+    }
+   ],
+   "checked": "2026-12-07",
+   "method": "2026-12-07 用戶決定 SE 收 EMA 集中許可進證據包（scripts/add_ema_central_products.py）；補收後張數有變的頁全量寬掃，正文跟新事實矛盾的句子逐句更正，不寫死張數"
+  },
+  {
+   "id": "se-lic-20261207-zonisamide-1",
+   "drug": "zonisamide",
+   "file": "zonisamide.md",
+   "action": "correct",
+   "claim": "Zonisamid är ett läkemedel mot epilepsi (antiepileptikum) som i Sverige har haft ett godkännande i form av hård kapsel.",
+   "replacement": "Zonisamid är ett läkemedel mot epilepsi (antiepileptikum) som i Sverige finns som hård kapsel (nationellt godkännande) och i läkemedel som godkänts centralt för hela EU via EMA.",
+   "summary": "„ett godkännande“ → nationellt godkännande + centralt EU-godkända läkemedel",
+   "note": "Rättat 2026-12-07: uppgifterna omfattar nu även läkemedel som godkänts centralt för hela EU via EMA (gäller även i Sverige). Aktuella antal och status för godkännandena finns i snabböversikten och tabellen under Marknadsinformation Sverige.",
+   "finding": "證據包補收 EMA 集中許可 Zonegran（EMEA/H/C/000577）、Zonisamide Viatris（004127）；「一張硬膠囊許可」不再成立",
+   "sources": [
+    {
+     "title": "Läkemedelsverket – export av godkända läkemedel (registreringsstatus)",
+     "url": "https://www.lakemedelsverket.se/api/lmfrest/exportmedprodcsv",
+     "accessed": "2026-12-07"
+    },
+    {
+     "title": "EMA – Medicines report (medicines-output-medicines-report_en.xlsx)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-07"
+    }
+   ],
+   "checked": "2026-12-07",
+   "method": "2026-12-07 用戶決定 SE 收 EMA 集中許可進證據包（scripts/add_ema_central_products.py）；補收後張數有變的頁全量寬掃，正文跟新事實矛盾的句子逐句更正，不寫死張數"
   }
  ]
 }

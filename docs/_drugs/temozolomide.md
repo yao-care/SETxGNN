@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "temozolomide"
 predicted_indications: ["cauda equina neoplasm"]
-last_modified_at: 2026-11-25
-description: "Temozolomide: predikterad ny indikation Tumör i cauda equina (cauda equina neoplasm) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
+last_modified_at: 2026-12-07
+description: "Temozolomide: predikterad ny indikation Tumör i cauda equina (cauda equina neoplasm) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 16 (giltiga: 16)"
 ---
 
 # Temozolomide
@@ -52,8 +52,8 @@ Temozolomid är ett oralt alkylerande cytostatikum som används vid anaplastiskt
 | Förutsagd ny indikation | Tumör i cauda equina (cauda equina neoplasm) |
 | TxGNN-förutsägelsepoäng | 0.9930 |
 | Evidensnivå | L5 (inga kliniska prövningar och ingen studie utöver enskilda fallrapporter; se nedan) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
-| Antal godkännanden | 11 (giltiga: 11) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 16 av 16) |
+| Antal godkännanden | 16 (giltiga: 16) |
 | Rekommenderat beslut | Avvakta |
 
 **Om evidensnivån:** Den enda publikation som direkt rör sjukdomen är en enskild fallrapport. Den räcker inte för att motivera en högre nivå än L5 i denna rapport. De övriga två fallrapporterna rör andra tillstånd (nasalt NUT-karcinom respektive kryptokockos hos ett barn med pontint gliom).
@@ -97,10 +97,15 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | 42161 | Temozolomid STADA | Kapsel, hård | STADA Arzneimittel AG | Godkänd |
 | 42158 | Temozolomid STADA | Kapsel, hård | STADA Arzneimittel AG | Godkänd |
 | 42162 | Temozolomid STADA | Kapsel, hård | STADA Arzneimittel AG | Godkänd |
+| EMEA/H/C/000229 | Temodal | – | Merck Sharp & Dohme B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001124 | Temomedac | – | medac Gesellschaft für klinische Spezialpräparate mbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001125 | Temozolomide Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/001126 | Temozolomide Teva | – | Teva B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/002198 | Temozolomide Sun | – | Sun Pharmaceutical Industries Europe B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 11 godkännanden i uppgifterna.
+Tabellen visar 10 av 16 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

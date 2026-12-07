@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "cholecalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Cholecalciferol: predikterad ny indikation Akromesomelisk dysplasi, Campailla–Martinelli-typ (acromesomelic dysplasia, Campailla Martinelli type) (evidensnivå L5). Ursprunglig indikation: Inte angive…"
 ---
 
@@ -52,7 +52,7 @@ Kolekalciferol (vitamin D3) är ett vitamin D-preparat som är marknadsfört i S
 | Förutsagd ny indikation | Akromesomelisk dysplasi, Campailla–Martinelli-typ (acromesomelic dysplasia, Campailla Martinelli type) |
 | TxGNN-förutsägelsepoäng | 0,9978 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 20) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 19) |
 | Antal godkännanden | minst 20 |
 | Rekommenderat beslut | Avvakta |
 

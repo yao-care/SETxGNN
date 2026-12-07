@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 355
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-07
 monitor_inn: "PLERIXAFOR"
 predicted_indications: ["CMM7", "pediatric leptomeningeal melanoma", "epithelioid cell uveal melanoma", "bronchitis", "vulvar melanoma (disease)", "myeloid leukemia"]
-description: "Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)"
+description: "Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)"
 ---
 
 # Plerixafor
@@ -52,8 +52,8 @@ Plerixafor används som stamcellsmobiliserande läkemedel hos patienter med plas
 | Förutsagd ny indikation | CMM7 |
 | TxGNN-förutsägelsepoäng | 0.9934 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 4) |
-| Antal godkännanden | 4 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 6) |
+| Antal godkännanden | 6 (giltiga: 5) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -96,8 +96,10 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 | 63928 | Plerixafor Viatris | Injektionsvätska, lösning | Viatris Limited | Avregistrerad |
 | 62428 | Plerixafor Vivanta | Injektionsvätska, lösning | Vivanta Generics s.r.o. | Godkänd |
 | 62431 | Plerixafor Seacross | Injektionsvätska, lösning | Seacross Pharma (Europe) Limited | Godkänd |
+| EMEA/H/C/001030 | Mozobil | – | Sanofi B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005943 | Plerixafor Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 244
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "ketoconazole"
 predicted_indications: ["acne (disease)"]
-description: "Ketoconazole: predikterad ny indikation Akne (acne (disease)) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+description: "Ketoconazole: predikterad ny indikation Akne (acne (disease)) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Ketoconazole
@@ -52,8 +52,8 @@ Ketokonazol är ett svampmedel (azol) som ursprungligen användes mot hudsvampin
 | Förutsagd ny indikation | Akne (acne (disease)) |
 | TxGNN-förutsägelsepoäng | 0.9980 |
 | Evidensnivå | L4 (prekliniska studier och mekanismstudier; ingen avslutad fas 2/3 RCT) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -113,8 +113,9 @@ Ingen godkänd indikationstext finns registrerad.
 | 22433 | Ketokonazol NET | Schampo | Evolan Pharma AB | Godkänd |
 | 11014 | Fungoral | Schampo | Karo Healthcare AB | Godkänd |
 | 65995 | Fungoral | Schampo | Ebb Medical AB | Godkänd |
+| EMEA/H/C/003906 | Ketoconazole Esteve (previously Ketoconazole HRA) | – | Esteve Pharmaceuticals, S.A. | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

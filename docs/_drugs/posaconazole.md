@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 357
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "posaconazole"
 predicted_indications: ["pneumocystosis"]
-description: "Posaconazole: predikterad ny indikation Pneumocystosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
+description: "Posaconazole: predikterad ny indikation Pneumocystosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
 ---
 
 # Posaconazole
@@ -52,8 +52,8 @@ Posakonazol är ett azolbaserat svampmedel som ursprungligen användes mot flera
 | Förutsagd ny indikation | Pneumocystosis |
 | TxGNN-förutsägelsepoäng | 0.9977 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
+| Antal godkännanden | 11 (giltiga: 11) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -107,10 +107,13 @@ Ingen indikationstext är registrerad. Fem av dem listas nedan.
 | 58657 | Posaconazole Sandoz | Enterotablett | Sandoz A/S | Godkänd |
 | 57715 | Posaconazole STADA | Enterotablett | STADA Arzneimittel AG | Godkänd |
 | 65035 | Posaconazole Vivanta | Enterotablett | Vivanta Generics s.r.o. | Godkänd |
+| EMEA/H/C/000610 | Noxafil | – | Merck Sharp and Dohme B.V | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005005 | Posaconazole Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005028 | Posaconazole AHCL | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 8 av 11 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

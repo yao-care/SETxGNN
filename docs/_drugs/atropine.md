@@ -5,7 +5,7 @@ parent: Endast modellprediktion (L5)
 nav_order: 45
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Atropine: predikterad ny indikation Migrän (migraine disorder) (evidensnivå L5). Ursprunglig indikation: Ej angiven i tillgängliga godkännandedata"
 monitor_inn: "atropine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
@@ -58,8 +58,8 @@ Atropin är ett antikolinergt läkemedel (muskarinantagonist) som i Sverige har 
 | Förutsagd ny indikation | Migrän (migraine disorder) |
 | TxGNN-förutsägelsepoäng | 0,9956 |
 | Evidensnivå | L5 (endast modellförutsägelse, inga kliniska studier) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
-| Antal godkännanden | 9 (giltiga: 9) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 10 av 10) |
+| Antal godkännanden | 10 (giltiga: 10) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -100,10 +100,11 @@ Flera övriga träffar i sökningen var inte relevanta för atropin (till exempe
 | 66778 | Atropine Noridem | Injektionsvätska, lösning | Noridem Enterprises Ltd | Godkänd |
 | 9018 | Atropin Viatris | Injektionsvätska, lösning | Viatris Limited | Godkänd |
 | 9654 | Atropin Bausch & Lomb | Ögondroppar, lösning i endosbehållare | Bausch & Lomb Ireland Limited | Godkänd |
+| EMEA/H/C/006324 | Ryjunea | – | Santen Oy | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 9 godkännanden i uppgifterna.
+Tabellen visar 6 av 10 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

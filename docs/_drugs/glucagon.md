@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 216
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "glucagon"
 predicted_indications: ["irritable bowel syndrome"]
-description: "Glucagon: predikterad ny indikation Irritabelt tarmsyndrom (irritable bowel syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+description: "Glucagon: predikterad ny indikation Irritabelt tarmsyndrom (irritable bowel syndrome) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
 ---
 
 # Glucagon
@@ -50,8 +50,8 @@ Glukagon är ett peptidhormon som höjer blodsockret och som även hämmar tarme
 | Förutsagd ny indikation | Irritabelt tarmsyndrom (irritable bowel syndrome) |
 | TxGNN-förutsägelsepoäng | 0.9924 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
+| Antal godkännanden | 4 (giltiga: 4) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -100,8 +100,10 @@ Litteraturen gäller GLP-1 eller IBS i allmänhet, inte glukagon vid IBS.
 |------|------|------|------|------|
 | 8075-2 | Glucagon Novo Nordisk | Pulver och vätska till injektionsvätska, lösning i förfylld spruta | Novo Nordisk A/S | Godkänd |
 | 8075-1 | Glucagon Novo Nordisk | Pulver och vätska till injektionsvätska, lösning | Novo Nordisk A/S | Godkänd |
+| EMEA/H/C/003848 | Baqsimi | – | Amphastar France Pharmaceuticals | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005391 | Ogluo | – | Strongbridge Dublin Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

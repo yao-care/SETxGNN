@@ -60,8 +60,64 @@ def fetch():
     return out
 
 
+# 2026-12-07（用戶決定「SE 收 EMA 集中許可進證據包」）：證據包另有 EMA 集中許可（license_id＝EMEA/H/C/xxxxxx，
+# scripts/add_ema_central_products.py 補收）。fetch() 另下載 EMA medicines report，把「EMA product number → Medicine status」
+# 存在 data/raw/ema_medicine_status.json（RAW_FILE 仍只放 Läkemedelsverket 的列，add_current_licences.py 讀的格式不變）；
+# status_index 合併兩份。EMA 下載失敗時沿用上次存的檔（不推定撤銷）；兩份都沒有就讓 validate 擋下。
+EMA_URL = "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+EMA_MIN = 1500
+_EMA = {"index": None, "error": ""}
+
+
+def _ema_file():
+    from pathlib import Path
+    return Path(__file__).resolve().parents[1] / "data" / "raw" / "ema_medicine_status.json"
+
+
+def fetch_ema():
+    import json
+    import openpyxl
+    try:
+        for attempt in range(4):
+            try:
+                r = requests.get(EMA_URL, timeout=180, headers={"User-Agent": "Mozilla/5.0 (compatible; TxGNN/1.0; research)"})
+                r.raise_for_status()
+                break
+            except Exception:
+                if attempt == 3:
+                    raise
+                time.sleep(15 * (attempt + 1))
+        ws = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True).active
+        head, idx = None, {}
+        for row in ws.iter_rows(values_only=True):
+            if head is None:
+                if row and "EMA product number" in row and "Medicine status" in row:
+                    head = [str(h or "").strip() for h in row]
+                continue
+            rec = dict(zip(head, row))
+            k, st = str(rec.get("EMA product number") or "").strip(), str(rec.get("Medicine status") or "").strip()
+            if k and st:
+                idx[k] = st
+        if len(idx) < EMA_MIN:
+            raise RuntimeError(f"EMA 清單只有 {len(idx)} 筆")
+        _ema_file().parent.mkdir(parents=True, exist_ok=True)
+        _ema_file().write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
+        _EMA["index"] = idx
+    except Exception as e:
+        _EMA["error"] = str(e)[:200]
+        try:
+            _EMA["index"] = json.loads(_ema_file().read_text(encoding="utf-8"))
+        except Exception:
+            _EMA["index"] = None
+    return _EMA["index"]
+
+
 def validate(new, old):
     p = []
+    if _EMA["index"] is None:
+        fetch_ema()
+    if not _EMA["index"] or len(_EMA["index"]) < EMA_MIN:
+        p.append(f"EMA 集中許可狀態取不到（{_EMA['error'] or '沒有資料'}），也沒有上次存的檔")
     if len(new) < 8000:
         p.append(f"只解析出 {len(new)} 筆，疑似匯出格式改變")
     if sum(1 for r in new if not r["status"]) > 0.01 * max(1, len(new)):
@@ -72,7 +128,13 @@ def validate(new, old):
 
 
 def status_index(new):
-    return {r["mt"]: r["status"] for r in new if r["status"]}
+    idx = {r["mt"]: r["status"] for r in new if r["status"]}
+    if _EMA["index"] is None:
+        fetch_ema()
+    for k, v in (_EMA["index"] or {}).items():
+        if k.startswith("EMEA/"):
+            idx[k] = v
+    return idx
 
 
 def record_id(rec):

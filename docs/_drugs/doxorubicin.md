@@ -5,10 +5,10 @@ parent: Hög evidens (L1-L2)
 nav_order: 151
 evidence_level: L1
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "doxorubicin"
 predicted_indications: ["Ewing sarcoma", "well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "monocytic leukemia", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "rhabdomyosarcoma (disease)"]
-description: "Doxorubicin: predikterad ny indikation Ewing sarcoma (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
+description: "Doxorubicin: predikterad ny indikation Ewing sarcoma (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Doxorubicin
@@ -52,8 +52,8 @@ Doxorubicin är ett cytostatikum (antracyklin) som ursprungligen användes för 
 | Förutsagd ny indikation | Ewing sarcoma |
 | TxGNN-förutsägelsepoäng | 0.9990 |
 | Evidensnivå | L1 (flera avslutade fas 3-prövningar och randomiserade studier, men med kombinationsregimer) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
-| Antal godkännanden | 3 (giltiga: 3) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -113,8 +113,10 @@ Av de 28 registrerade prövningarna visas här de mest relevanta (fas 3 och rand
 | 28126 | Doxorubicin Accord | Koncentrat till infusionsvätska, lösning | Accord Healthcare B.V. | Godkänd |
 | 14321 | Doxorubicin Ebewe | Injektionsvätska, lösning | EBEWE Pharma Ges.m.b.H.Nfg.KG | Godkänd |
 | 11312 | Doxorubicin Teva | Injektionsvätska, lösning | Teva Sweden AB | Godkänd |
+| EMEA/H/C/000089 | Caelyx pegylated liposomal | – | Baxter Holding B.V. | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000297 | Myocet liposomal (previously Myocet) | – | CHEPLAPHARM Arzneimittel GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

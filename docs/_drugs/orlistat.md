@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 328
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "ORLISTAT"
 predicted_indications: ["hypervitaminosis"]
-description: "Orlistat: predikterad ny indikation Hypervitaminosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+description: "Orlistat: predikterad ny indikation Hypervitaminosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
 ---
 
 # Orlistat
@@ -52,8 +52,8 @@ Orlistat är en lipashämmare som ursprungligen användes för behandling av fet
 | Förutsagd ny indikation | Hypervitaminosis |
 | TxGNN-förutsägelsepoäng | 0.9942 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
+| Antal godkännanden | 6 (giltiga: 6) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -78,8 +78,10 @@ Resonemanget är dock helt teoretiskt. Hypervitaminos som beror på oralt intag 
 | 46145 | Beacita | Kapsel, hård | Teva B.V. | Godkänd |
 | 63343 | Orlistat Accord | Kapsel, hård | Accord Healthcare B.V. | Godkänd |
 | 46144 | Beacita | Kapsel, hård | Teva B.V. | Godkänd |
+| EMEA/H/C/000154 | Xenical | – | CHEPLAPHARM Arzneimittel GmbH | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/000854 | Alli (previously Orlistat GSK) | – | Haleon Ireland Dungarvan Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

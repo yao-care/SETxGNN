@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 74
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "cabazitaxel"
 predicted_indications: ["female breast carcinoma", "sickle cell-beta-thalassemia disease syndrome", "sickle cell-hemoglobin c disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-hemoglobin d disease syndrome", "sickle cell-hemoglobin E disease syndrome", "HIV infectious disease", "hyperthyroidism", "neuroblastoma", "rheumatoid arthritis"]
-description: "Cabazitaxel: predikterad ny indikation Kvinnlig bröstcancer (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
+description: "Cabazitaxel: predikterad ny indikation Kvinnlig bröstcancer (female breast carcinoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
 ---
 
 # Cabazitaxel
@@ -52,8 +52,8 @@ Cabazitaxel är ett semisyntetiskt taxan (cytostatikum) som verkar genom att sta
 | Förutsagd ny indikation | Kvinnlig bröstcancer (female breast carcinoma) |
 | TxGNN-förutsägelsepoäng | 0.9992 |
 | Evidensnivå | L5 (prekliniska och mekanistiska studier dominerar) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
-| Antal godkännanden | 6 (giltiga: 6) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
+| Antal godkännanden | 8 (giltiga: 8) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -104,10 +104,12 @@ Ingen godkänd indikationstext finns registrerad.
 | 59003 | Cabazitaxel Sandoz | Koncentrat till infusionsvätska, lösning | Sandoz A/S | Godkänd |
 | 61933 | Cabazitaxel Fresenius Kabi | Koncentrat till infusionsvätska, lösning | Fresenius Kabi AB | Godkänd |
 | 62119 | Cabazitaxel Glenmark | Koncentrat till infusionsvätska, lösning | Glenmark Arzneimittel GmbH | Godkänd |
+| EMEA/H/C/002018 | Jevtana | – | Sanofi Winthrop Industrie | Godkänd (centralt EU-godkännande, EMA) |
+| EMEA/H/C/005178 | Cabazitaxel Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 6 godkännanden i uppgifterna.
+Tabellen visar 7 av 8 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

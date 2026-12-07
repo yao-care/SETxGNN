@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "azathioprine"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "WHIM syndrome", "granulomatous disease, chronic, autosomal recessive, 5", "osteoarthritis", "granulomatous disease with defect in neutrophil chemotaxis", "acromesomelic dysplasia, Hunter-Thompson type"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Azathioprine: predikterad ny indikation Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom (colobomatous microphthalmia-rhizomelic dysplasia syndrome) (evidensnivå L5). Ursprunglig indikation: Inte…"
 ---
 
@@ -52,8 +52,8 @@ Azatioprin är ett immunsuppressivt läkemedel som är registrerat i Sverige. Tx
 | Förutsagd ny indikation | Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom (colobomatous microphthalmia-rhizomelic dysplasia syndrome) |
 | TxGNN-förutsägelsepoäng | 1,0000 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
+| Antal godkännanden | 9 (giltiga: 9) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -91,10 +91,11 @@ Ingen relaterad litteratur tillgänglig för närvarande.
 | 41674 | Azathioprin 1A Farma | Filmdragerad tablett | 1A Farma A/S | Godkänd |
 | 22463 | Azathioprin Actavis | Filmdragerad tablett | Actavis Group PTC ehf. | Godkänd |
 | 41673 | Azathioprin 1A Farma | Filmdragerad tablett | 1A Farma A/S | Godkänd |
+| EMEA/H/C/005055 | Jayempi | – | Lipomed GmbH | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 6 av 9 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

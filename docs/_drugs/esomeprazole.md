@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 174
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "esomeprazole"
 predicted_indications: ["duodenal obstruction"]
-description: "Esomeprazole: predikterad ny indikation Duodenal obstruction (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 19 (giltiga: 19)"
+description: "Esomeprazole: predikterad ny indikation Duodenal obstruction (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 20 (giltiga: 20)"
 ---
 
 # Esomeprazole
@@ -52,8 +52,8 @@ Esomeprazol är en protonpumpshämmare som ursprungligen används mot syrarelate
 | Förutsagd ny indikation | Duodenal obstruction |
 | TxGNN-förutsägelsepoäng | 0.9945 |
 | Evidensnivå | L5 (endast indirekt stöd via en allmän översiktsartikel och mekanistiska resonemang) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 19 av 19) |
-| Antal godkännanden | 19 (giltiga: 19) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 20 av 20) |
+| Antal godkännanden | 20 (giltiga: 20) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -101,10 +101,11 @@ Godkänd indikationstext finns inte i de sammanställda uppgifterna. Nedan visas
 | 45394 | Esomeprazol Viatris | Enterokapsel, hård | Viatris Limited | Godkänd |
 | 53628 | Esomeprazol SUN Pharma | Pulver till injektions-/infusionsvätska, lösning | Sun Pharmaceutical Industries Europe B.V. | Godkänd |
 | 63673 | Nexizol | Granulat till oral enterosuspension i dospåse | 2care4 Generics ApS | Godkänd |
+| EMEA/H/C/002618 | Nexium Control | – | Haleon Ireland Dungarvan Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 19 godkännanden i uppgifterna.
+Tabellen visar 6 av 20 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

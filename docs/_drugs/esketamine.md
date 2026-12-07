@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 173
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "esketamine"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
-description: "Esketamine: predikterad ny indikation Agoraphobia (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
+description: "Esketamine: predikterad ny indikation Agoraphobia (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)"
 ---
 
 # Esketamine
@@ -52,8 +52,8 @@ TxGNN-modellen förutsäger att läkemedlet kan vara effektivt mot **agorafobi**
 | Förutsagd ny indikation | Agoraphobia |
 | TxGNN-förutsägelsepoäng | 0.9957 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
+| Antal godkännanden | 9 (giltiga: 9) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -81,10 +81,11 @@ Ingen godkänd indikationstext finns registrerad.
 | 57274 | Esketamine Orifarm | Injektions-/infusionsvätska, lösning | Orifarm Generics A/S | Godkänd |
 | 57273 | Esketamine Orifarm | Injektions-/infusionsvätska, lösning | Orifarm Generics A/S | Godkänd |
 | 49021 | Ketanest | Injektions-/infusionsvätska, lösning | Pfizer AB | Godkänd |
+| EMEA/H/C/004535 | Spravato | – | Janssen-Cilag International NV | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 6 av 9 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

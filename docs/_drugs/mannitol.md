@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 274
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "MANNITOL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "acute pulmonary heart disease", "exercise-induced malignant hyperthermia", "familial periodic paralysis", "hypokalemic periodic paralysis", "congenital multicore myopathy with external ophthalmoplegia", "moderate multiminicore disease with hand involvement", "nephrogenic diabetes insipidus", "central core myopathy"]
-description: "Mannitol: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+description: "Mannitol: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 5 (giltiga: 5)"
 ---
 
 # Mannitol
@@ -52,8 +52,8 @@ Mannitol är ett osmotiskt verkande läkemedel som i de data som sammanställts 
 | Förutsagd ny indikation | Nephrogenic syndrome of inappropriate antidiuresis |
 | TxGNN-förutsägelsepoäng | 0.9997 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 5 av 5) |
+| Antal godkännanden | 5 (giltiga: 5) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -98,8 +98,9 @@ Indikationstext saknas för alla fyra.
 | 18054 | Mannitol Baxter Viaflo | Infusionsvätska, lösning | Baxter Medical AB | Godkänd |
 | 9205 | Mannitol Fresenius Kabi | Infusionsvätska, lösning | Fresenius Kabi AB | Godkänd |
 | 57202 | Corhum | Lösning för kardioplegi/organförvaring | S.A.L.F. SpA Laboratorio Farmacologico | Godkänd |
+| EMEA/H/C/001252 | Bronchitol | – | Pharmaxis Europe Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 

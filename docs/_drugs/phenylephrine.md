@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 347
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "phenylephrine"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
-description: "Phenylephrine: predikterad ny indikation Sjukdomar i näshålan (nasal cavity disease) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)"
+description: "Phenylephrine: predikterad ny indikation Sjukdomar i näshålan (nasal cavity disease) (evidensnivå L4). I Sverige, godkännanden (Läkemedelsverket): 13 (giltiga: 13)"
 ---
 
 # Phenylephrine
@@ -52,8 +52,8 @@ Fenylefrin är en alfa-1-adrenerg agonist som ursprungligen användes mot allerg
 | Förutsagd ny indikation | Sjukdomar i näshålan (nasal cavity disease) |
 | TxGNN-förutsägelsepoäng | 0.9997 |
 | Evidensnivå | L4 (endast översikter, indirekta och mekanistiska data) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
-| Antal godkännanden | 12 (giltiga: 12) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 13 av 13) |
+| Antal godkännanden | 13 (giltiga: 13) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -105,10 +105,11 @@ Aktuella antal och status för godkännandena finns i snabböversikten och tabel
 | 47624 | Fenylefrin Abcur | Injektionsvätska, lösning | Abcur AB | Godkänd |
 | 58774 | Fenylefrin Aguettant | Injektions-/infusionsvätska, lösning | Laboratoire Aguettant | Godkänd |
 | 51344 | Fenylefrin Unimedic | Injektionsvätska, lösning | Unimedic Pharma AB | Godkänd |
+| EMEA/H/C/003702 | Omidria | – | Rayner Surgical (Ireland) Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 5 av 12 godkännanden i uppgifterna.
+Tabellen visar 6 av 13 godkännanden i uppgifterna.
 
-Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
+Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
 <!-- licenses:end -->
 
