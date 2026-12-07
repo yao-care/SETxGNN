@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om salmonella (salmonellosis)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om salmonella (salmonellosis). 7 artiklar, 4 relaterade läkemedel."
+description: "Hälsonyheter om salmonella (salmonellosis). 8 artiklar, 4 relaterade läkemedel."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 4 relaterade läkemedel.
+<strong>salmonella (salmonellosis)</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 4 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ Den här sidan samlar de senaste hälsonyheterna om ”salmonella” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (8)
 
 ### [Coop återkallar ägg – misstänkt salmonella - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
 
 2026-12-04
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
+
+---
+
+### [Korv återkallas – risk för salmonella - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDBVcmJhdXFOR2I1RElBZmNrTmxjWUR5WUwzUGtMbC0zZUc0VThXam01aGUyYkgwSU9MNmJpdHRsbmpYbV81azlPVDRFc056dGpIUnBVWjZGMUxwdjRnR19jM0dyc1dhZUNzbm4wdzk0TEk2aG1xS1puZENyM05wcFdwSmRMbktQRnl2YQ?oc=5)
+
+2026-12-04
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDBVcmJhdXFOR2I1RElBZmNrTmxjWUR5WUwzUGtMbC0zZUc0VThXam01aGUyYkgwSU9MNmJpdHRsbmpYbV81azlPVDRFc056dGpIUnBVWjZGMUxwdjRnR19jM0dyc1dhZUNzbm4wdzk0TEk2aG1xS1puZENyM05wcFdwSmRMbktQRnl2YQ?oc=5)
 
 ---
 

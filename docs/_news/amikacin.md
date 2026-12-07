@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Amikacin. 10 förutsagda indikationer."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Amikacin?">
-<strong>Amikacin</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Amikacin</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Amikacin med de 
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (8)
 
 ### [Coop återkallar ägg – misstänkt salmonella - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
 
@@ -51,6 +51,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Amikacin med de 
 <span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
+
+---
+
+### [Korv återkallas – risk för salmonella - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDBVcmJhdXFOR2I1RElBZmNrTmxjWUR5WUwzUGtMbC0zZUc0VThXam01aGUyYkgwSU9MNmJpdHRsbmpYbV81azlPVDRFc056dGpIUnBVWjZGMUxwdjRnR19jM0dyc1dhZUNzbm4wdzk0TEk2aG1xS1puZENyM05wcFdwSmRMbktQRnl2YQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDBVcmJhdXFOR2I1RElBZmNrTmxjWUR5WUwzUGtMbC0zZUc0VThXam01aGUyYkgwSU9MNmJpdHRsbmpYbV81azlPVDRFc056dGpIUnBVWjZGMUxwdjRnR19jM0dyc1dhZUNzbm4wdzk0TEk2aG1xS1puZENyM05wcFdwSmRMbktQRnl2YQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Selegiline. 4 förutsagda indikationer."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om Selegiline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Selegiline?">
-<strong>Selegiline</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 4 förutsagda indikationer.
+<strong>Selegiline</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 4 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Selegiline med d
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Att leva med schizofreni - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRTRLU0swNjVFVHBJeVhmalZzcnR6elQtZmpBNnRaN043SGExblZWd011VEZkM01YbmQtQ3Z6R0x2U3UyNlFtV0liMU1PNzF3YlNjV0FHQ2JtOFMyX1dDbGo2bkRnZ0hDLUdqQXJmdnd5eV9pVnRDbWpScmhzZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Koppling: “schizofreni” → förutsagd indikation ”schizophrenia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRTRLU0swNjVFVHBJeVhmalZzcnR6elQtZmpBNnRaN043SGExblZWd011VEZkM01YbmQtQ3Z6R0x2U3UyNlFtV0liMU1PNzF3YlNjV0FHQ2JtOFMyX1dDbGo2bkRnZ0hDLUdqQXJmdnd5eV9pVnRDbWpScmhzZw?oc=5)
+
+---
 
 ### [Ridterapi kan hjälpa personer med schizofreni](https://news.google.com/rss/articles/CBMifkFVX3lxTE4tazhlUGpXR0VDTGRDVVlKX0w1Um1FMWpRVEpkdDhiZ2JXVTgtQVJvNkdpR2l0UkRzZUpfSTBySW9UUFZ3WTIzZWYtRC1QNWp3UlZHT1lmdmFQYVhvWlBiZU9ZZWdpMjR0QkI2ZktLcDI1QjgxMW5YMHpZUHhPUQ?oc=5)
 

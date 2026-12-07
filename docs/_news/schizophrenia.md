@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om schizofreni (schizophrenia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om schizofreni (schizophrenia). 1 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om schizofreni (schizophrenia). 2 artiklar, 3 relaterade läkemedel."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om schizofreni (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om schizofreni (schizophrenia)?">
-<strong>schizofreni (schizophrenia)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>schizofreni (schizophrenia)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”schizofreni” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Att leva med schizofreni - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRTRLU0swNjVFVHBJeVhmalZzcnR6elQtZmpBNnRaN043SGExblZWd011VEZkM01YbmQtQ3Z6R0x2U3UyNlFtV0liMU1PNzF3YlNjV0FHQ2JtOFMyX1dDbGo2bkRnZ0hDLUdqQXJmdnd5eV9pVnRDbWpScmhzZw?oc=5)
+
+2026-12-05
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRTRLU0swNjVFVHBJeVhmalZzcnR6elQtZmpBNnRaN043SGExblZWd011VEZkM01YbmQtQ3Z6R0x2U3UyNlFtV0liMU1PNzF3YlNjV0FHQ2JtOFMyX1dDbGo2bkRnZ0hDLUdqQXJmdnd5eV9pVnRDbWpScmhzZw?oc=5)
+
+---
 
 ### [Ridterapi kan hjälpa personer med schizofreni](https://news.google.com/rss/articles/CBMifkFVX3lxTE4tazhlUGpXR0VDTGRDVVlKX0w1Um1FMWpRVEpkdDhiZ2JXVTgtQVJvNkdpR2l0UkRzZUpfSTBySW9UUFZ3WTIzZWYtRC1QNWp3UlZHT1lmdmFQYVhvWlBiZU9ZZWdpMjR0QkI2ZktLcDI1QjgxMW5YMHpZUHhPUQ?oc=5)
 
