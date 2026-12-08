@@ -1,668 +1,252 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T02:34:45.333495+00:00",
-  "count": 46,
+  "fetched_at": "2026-12-08T03:44:36.079717+00:00",
+  "count": 14,
   "queries": [
-    "tendinit",
-    "tidigt klimakterium",
-    "torgskräck",
-    "torra ögon",
-    "torrögdhet",
-    "trakealstenos",
-    "transversell myelit",
-    "trigeminusneuralgi",
-    "trikotillomani",
-    "trombocytopen purpura",
-    "trombofili",
-    "tropisk malaria",
-    "tumör",
-    "tvångssyndrom",
-    "tyfoidfeber",
-    "tyfus",
-    "underlivssvamp",
-    "urinvägsinfektioner",
-    "utebliven mens",
-    "uveit",
-    "vaginal atrofi",
-    "vaginal svampinfektion",
-    "varig öroninflammation",
-    "vasospastisk angina",
-    "vattkoppor",
-    "venös tromboembolism",
-    "von Gierkes sjukdom",
-    "von Willebrands sjukdom",
-    "vulvit",
-    "vulvovaginal candidos",
-    "vulvovaginit",
-    "Ångestsyndrom",
-    "ärftlig bröst- och äggstockscancer",
-    "ärftlig trombofili",
-    "ärftligt angioödem",
-    "åldersvårta",
-    "åldersvårtor",
-    "ångeststörning",
-    "ögoninflammation",
-    "ökad blodproppsbenägenhet",
-    "öppenvinkelglaukom",
-    "öroninflammation",
-    "öroninflammation med vätska",
-    "överaktiv sköldkörtel",
-    "övre urinvägsinfektion",
-    "16p11.2-deletion",
-    "ACE-hämmarinducerat angioödem",
-    "ADHD",
-    "APBD",
-    "ARVC",
-    "Aarskogs syndrom",
-    "Akne",
-    "Akut pulmonell hjärtsjukdom",
-    "Akut smittsam konjunktivit",
-    "Ambras syndrom",
-    "Ambras typ av hypertrichosis universalis congenita",
-    "Anorektal striktur",
-    "BPES",
-    "Bechterews sjukdom",
-    "Benign prostatahyperplasi"
+    "Beta-ketotiolasbrist",
+    "Brennertumör",
+    "Bröstvårtscancer",
+    "CETP-brist",
+    "CPVT",
+    "Carney-komplex",
+    "Carneys komplex",
+    "Cauda equina-syndrom",
+    "Caudaequinaneoplasm",
+    "D-vitaminbrist",
+    "Diffus skleroderma",
+    "Dunbars syndrom",
+    "Duodenal obstruktion",
+    "Ewing-sarkom",
+    "Ewings sarkom",
+    "FNAIT",
+    "Familjär horisontell blickpares med progressiv skolios",
+    "Faryngit",
+    "Fibromatos i tandköttet",
+    "Fokalt stelbensyndrom",
+    "Förhöjt plasmazink",
+    "Förvärvat angioödem",
+    "GAPPS",
+    "Gastropares",
+    "Gikt",
+    "Glanzmanns trombasteni",
+    "Griscellis syndrom",
+    "HBOC",
+    "HIV-sjukdom",
+    "Hirayamas sjukdom",
+    "Hodgkins lymfom",
+    "Hodgkins sjukdom",
+    "Huvudvärkssjukdom",
+    "Hypertrikos",
+    "Hypofyscancer",
+    "Hypotrichosis simplex i hårbotten",
+    "INAD",
+    "IPMN",
+    "Infektiös mellanöreinflammation",
+    "Kallmanns syndrom",
+    "Katekolaminerg polymorf ventrikeltakykardi",
+    "Klassiskt stelmanssyndrom",
+    "Kohlschütter-Tönz syndrom",
+    "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
+    "Konjunktivit",
+    "Krabbes sjukdom",
+    "Kraniofacial konodysplasi",
+    "Kranskärlssjukdom",
+    "Kronisk hepatit C-virusinfektion",
+    "Kvinnlig bröstcancer",
+    "Köldurtikaria",
+    "LAL-brist",
+    "Lesch-Nyhans syndrom",
+    "Lewy body-demens",
+    "Lymfosarkom",
+    "MALS",
+    "MALT-lymfom",
+    "MEN1",
+    "MEN2",
+    "MGUS"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "fb88bda8ffaf",
-      "title": "Dong Nai-provinsen kommer att implementera den andra fasen av högdoserat vitamin A-tillskott under 2026, från 9 till 13 december. - Vietnam.vn",
-      "published": "2026-12-06T18:26:07+00:00",
-      "summary": "Dong Nai-provinsen kommer att implementera den andra fasen av högdoserat vitamin A-tillskott under 2026, från 9 till 13 december.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3446ebf7c3b0",
+      "title": "Biologisk ålder tycks påverkas av läkemedel och kost - Tidningen Mikroskop",
+      "published": "2026-12-05T22:26:30+00:00",
+      "summary": "Biologisk ålder tycks påverkas av läkemedel och kost&nbsp;&nbsp;Tidningen Mikroskop",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmxYS0x2Nm9NN2RnbWtVdVFaSE5LaTdXQzVXQzNuUnF4REZDbnA3Y0FGcmQyM2l6VHQ2NWd3REpFazRJZWFzS3dveFQ2Nk0tMWhBVVo1OUpUaGlJNE5jS2RpLVQzQzY4R3k2TktYd0QwWXlNNENLSzJEdENHc1VYenBwTi1PQ01zeGZjVFkxeXVXdFNIY2FsOXRmVGZUQ2FmbmhlSlE1U3YwaGM?oc=5"
+          "name": "Tidningen Mikroskop",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nZUN1RWEwYzJDdjRHT2s1YTFEMXNsQ1VXVUQyNE52cUFWWnhHZ1liY21pMzBGYlZZOWJHdi05dTVFSGU5b195aUd1Xzg0cnhNa0ZzQW0xdDVZdTRPcFptbGJScUs5a1J2YkdEMHA0ZllNd2tfcnhEOUVn?oc=5"
         }
       ],
-      "query": "torra ögon"
+      "query": "D-vitaminbrist"
     },
     {
-      "id": "a03f63e39c8e",
-      "title": "Vilka effekter har det på kroppen att regelbundet vara uppe sent efter klockan 23? - Vietnam.vn",
-      "published": "2026-12-05T11:40:35+00:00",
-      "summary": "Vilka effekter har det på kroppen att regelbundet vara uppe sent efter klockan 23?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TOG5YUzVrZFRUM3ZsVU05cEJCVjZubWJYRTViOGUyYWR2VHFieVlqcFFaNzRyY00yN1hYYzlXbHpoZDBoWWVOckZaVHU4YmhoUVJ3Zzh0ODBOR0k0SmoyVDJ2cVMyNkUtRV90X0VORUJXMWdtTl9RWk40M3p1RWc?oc=5"
-        }
-      ],
-      "query": "torra ögon"
-    },
-    {
-      "id": "855b9e60a867",
-      "title": "HCDC svarar på frågor om varför vissa orter ännu inte har organiserat vitamin A-tillskott för barn. - Vietnam.vn",
-      "published": "2026-12-04T20:13:46+00:00",
-      "summary": "HCDC svarar på frågor om varför vissa orter ännu inte har organiserat vitamin A-tillskott för barn.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjJhM1d6cm5SMFFvbG9RaE5lYlRJZEJDVVhKZ1RNd0gyRTU3c2RwNURXTU52U1RuNHFOLXBNSUV5YVl4dmtLaFZBanZyV01vd25kR3BNY3c5U09JY3RTRkFpQmF5UFRJSEJRQWg5UVRJcDZiN3JRZmtVSGhnLU0wYTQ1dGhCWVB4OWdQbzNHWFFRTUlEejZEYTVRU2RxZ2dmNXgwOVdIVkxtMV94NGc?oc=5"
-        }
-      ],
-      "query": "torra ögon"
-    },
-    {
-      "id": "a7780313cebb",
-      "title": "Bästa komfortdropparna för kontaktlinser 2026 – test & recension - testix.se",
-      "published": "2026-12-03T15:30:03+00:00",
-      "summary": "Bästa komfortdropparna för kontaktlinser 2026 – test & recension&nbsp;&nbsp;testix.se",
-      "sources": [
-        {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9va3A3Q3dMdmRkTnpubUNlV21zYlF1OXl2RVVabmw5MWg2WXZfNFJEVmhWcnVlcENwRTVMcFlQNmx3WEVQNmlNeW15Z0pQTUlqWEM3MWNnU3ZUVU8xMzVZTVZ5Y3ZGUQ?oc=5"
-        }
-      ],
-      "query": "torra ögon"
-    },
-    {
-      "id": "26e8ccacfd8a",
-      "title": "Fettsyror bäst i test 2026 – toppval för hjärta & hjärna - testix.se",
-      "published": "2026-12-03T15:30:01+00:00",
-      "summary": "Fettsyror bäst i test 2026 – toppval för hjärta & hjärna&nbsp;&nbsp;testix.se",
-      "sources": [
-        {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FRTN3VWZWWWRxT25xSW13TDd6MHZPNlQ1ZE9ZQ05jaTAwWi1CN1dHd2w4amJTdWM0dU1oWDZkeU40YVItbDlj?oc=5"
-        }
-      ],
-      "query": "torra ögon"
-    },
-    {
-      "id": "570579243675",
-      "title": "Linsvätska bäst i test 2026 – våra favoriter för alla ögon - testix.se",
-      "published": "2026-12-03T15:29:41+00:00",
-      "summary": "Linsvätska bäst i test 2026 – våra favoriter för alla ögon&nbsp;&nbsp;testix.se",
-      "sources": [
-        {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XbjhfUWlTN1RwSmh3VWZuU3cwZmtjeTZWVzRURFRMNHMtRTV3SDhNd0dSM25sUVRDT2ZuaFRta21wa3RTSHpvbg?oc=5"
-        }
-      ],
-      "query": "torra ögon"
-    },
-    {
-      "id": "28b45d8f837d",
-      "title": "Bästa ögonmassageapparaten 2026 – test av funktioner och pris - testix.se",
-      "published": "2026-12-03T15:29:37+00:00",
-      "summary": "Bästa ögonmassageapparaten 2026 – test av funktioner och pris&nbsp;&nbsp;testix.se",
-      "sources": [
-        {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NbGUxazJDMGlCZHV4MDd1VzlSbkZfdER0OVZlWHNFUGF3T1JJYmJqTXVPeW1fTmx5WWgyVDRsZmM4eGZyR3VTTFlEUGpjczBjSmtZ?oc=5"
-        }
-      ],
-      "query": "torra ögon"
-    },
-    {
-      "id": "bba11b9e122e",
-      "title": "Maskerad färgade linser bäst i test 2026 – våra säkra favoriter för halloween - testix.se",
-      "published": "2026-12-03T15:29:33+00:00",
-      "summary": "Maskerad färgade linser bäst i test 2026 – våra säkra favoriter för halloween&nbsp;&nbsp;testix.se",
-      "sources": [
-        {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Y1hiUmtCX0VJY0k2MDVKQUduVGNXX0NFNGtZMm9SWUxEZF9jNEppUEJnRVg3WTk2bjFFV3hPM2RaYksxaG5hV0xBallEZGtsd2tZQWhoNWlLdw?oc=5"
-        }
-      ],
-      "query": "torra ögon"
-    },
-    {
-      "id": "e98d7f0c99dc",
-      "title": "Kim har en tumör i ansiktet som växer okontrollerat: \"Bättre att folk frågar\" - TV4 Nyheterna",
-      "published": "2026-12-07T08:25:29+00:00",
-      "summary": "Kim har en tumör i ansiktet som växer okontrollerat: \"Bättre att folk frågar\"&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "cc2d8cc4e7d0",
+      "title": "D-vitaminbrist: Höjda krav på vitaminberikning i maten - TV4 Nyheterna",
+      "published": "2026-12-05T08:28:43+00:00",
+      "summary": "D-vitaminbrist: Höjda krav på vitaminberikning i maten&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTWo1NWZ0NVlMWnVBS2x3RllRX25HcWYzb0NGUXRaRnVjTVFXTUd4SXY1NnlqeFJiRVF5WTVuSGluQnVndl9xYzJfZ2cwckw5bzI5RW5zamJSdmpLQnBxSjFYbGtKZmtVcm54aU1ILXZRZ0trelVaU0JHSUlOY1dZaUd3SEg1eGU0d3ZRTmQyNktxVlFkUnAzQXBaS1RYUEhJeWFDNQ?oc=5"
         }
       ],
-      "query": "tumör"
+      "query": "D-vitaminbrist"
     },
     {
-      "id": "c7fdc61e14bd",
-      "title": "Genom att kasta sin telefon i sängen orsakade fadern av misstag att hans dotter ådrog sig en skallfraktur. - Vietnam.vn",
-      "published": "2026-12-06T13:39:11+00:00",
-      "summary": "Genom att kasta sin telefon i sängen orsakade fadern av misstag att hans dotter ådrog sig en skallfraktur.&nbsp;&nbsp;Vietnam.vn",
+      "id": "118820e8dd2c",
+      "title": "Olivolja och blodsocker – så kan ordningen på maten påverka - Tidningen Mikroskop",
+      "published": "2026-12-02T11:08:57+00:00",
+      "summary": "Olivolja och blodsocker – så kan ordningen på maten påverka&nbsp;&nbsp;Tidningen Mikroskop",
+      "sources": [
+        {
+          "name": "Tidningen Mikroskop",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IMUF4WVJNT0w2elQzeUItV2lncDM5dC1aZE8wVXBQSXYyeGNJV2pPVE5vX21RbEtQZmd1N19FT25xcVIwUTFSbzRaV3FmYU51cVVOY3BNUFRUUUhLakUxRUgxcDI?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "d95343753e56",
+      "title": "Lågt D-vitaminvärde på sommaren kan vara en varningssignal - Uppsala universitet",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Lågt D-vitaminvärde på sommaren kan vara en varningssignal&nbsp;&nbsp;Uppsala universitet",
+      "sources": [
+        {
+          "name": "Uppsala universitet",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUk9rWG5GVVRzVVNJOTNtM2hWS0l6MnJlZ1NqWnpwVDl0ZmVDT1FQYjFOWDBoLVdqeDlJNmh6SWw4alg3ZEh2QnRIRmNoWEpYZWF6UzFDMm1OOXI1NGNIUTBDSmV6aHJRSGpvOUVtSGFBUnNBcUZYQ0VPRnhDZkwzZmV3UGpVNm45SnVMTDM0eFl4SlVGbHlXck9hZENBSTdjenc?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "bdacbce3ac78",
+      "title": "Sockerart i rött kött kopplas till ökad risk för typ 2-diabetes - Tidningen Mikroskop",
+      "published": "2026-12-01T10:38:25+00:00",
+      "summary": "Sockerart i rött kött kopplas till ökad risk för typ 2-diabetes&nbsp;&nbsp;Tidningen Mikroskop",
+      "sources": [
+        {
+          "name": "Tidningen Mikroskop",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JaC04OUVXc3lQcjJvaGZJSXNyZlV4RjBzNmFLVEFMRFlZTkdXTjJjTUN2VHB1SEJKaFluLWhUcmJQRm5NcmRiRHNIQ1FVZndBdm5nUmZ0TkNYU250RHVoZTlrUEQtQk5EbVBuV0RTcnM?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "382d34a79aa4",
+      "title": "Bethesda bjuder in cancerpatient att spela The Elder Scrolls 6 trots läcka om lansering 2029 - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html",
+      "published": "2026-12-06T05:19:00+00:00",
+      "summary": "Bethesda bjuder in cancerpatient att spela The Elder Scrolls 6 trots läcka om lansering 2029&nbsp;&nbsp;https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html",
+      "sources": [
+        {
+          "name": "https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM0lxTVZxNXIwVmpCdjMxNy1pd25QZlIyNlFRUEEtMWhrcElyTEJIZUdVZm1RUnJvb1FmYU1CSVE1Tms3NklHNmN0eEVEWjV6VWgxR2NEb1V3UTJoWTU3STY4YUVsWmV6RWhMVVlCNFRNYTB1NWhuVEFOM3RJMTVhaTNhMTdQRThvbFc5cVQ4WDZzVWZkd0o4Q2pkRVNVSXJlMDd1dENnR2lCWXM1R2cxdktGLTZpODZRLWdBaTA3enR5N0RjYjBrT2swamVUS1djeHMw?oc=5"
+        }
+      ],
+      "query": "Ewings sarkom"
+    },
+    {
+      "id": "7782113c4f54",
+      "title": "Vidta proaktiva åtgärder för att förebygga sjukdom under dagar med luftföroreningar. - Vietnam.vn",
+      "published": "2026-12-05T06:09:25+00:00",
+      "summary": "Vidta proaktiva åtgärder för att förebygga sjukdom under dagar med luftföroreningar.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUp5VFN2OTlpNUxBeGF2SlNzSXR3WWdPUVVHT1VXWVlWdi1BajRzcnAtZWxFQy1kZWhUMUlmTTZBRlZ1NGtCOUJlb3FNZm5TanBYRjlNSE1rYlFOWXc5N29oTU56YTk5YlRmV1E2WG8zb280SmtYVTBzb1hPU1FSbGNJb015LWdXd25uSQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWw1UDVZYU5TOWEzdVNlQy1laVBaRGZ5OTFMTDFYWFhqUWUtX0xZSEJKRVRPM3Q2VmZ3SGgzQzI4RTNOSlFQc1RqaTRKN0tjb0tOZjllR0tyODlDYk9YRnBQb2trdVZwRjc2cUt5ajNRQXpGa2pNTFZJZ1hSbFpPSlBaM2VocTg?oc=5"
         }
       ],
-      "query": "tumör"
+      "query": "Faryngit"
     },
     {
-      "id": "d534296da836",
-      "title": "Ihållande huvudvärk hos unga: Se upp för hjärntumörer och farliga svampinfektioner. - Vietnam.vn",
-      "published": "2026-12-06T02:26:17+00:00",
-      "summary": "Ihållande huvudvärk hos unga: Se upp för hjärntumörer och farliga svampinfektioner.&nbsp;&nbsp;Vietnam.vn",
+      "id": "aeeee78ac5ad",
+      "title": "Ihållande artrit: Se upp för mat som många människor äter varje dag. - Vietnam.vn",
+      "published": "2026-12-08T02:13:18+00:00",
+      "summary": "Ihållande artrit: Se upp för mat som många människor äter varje dag.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUNrOUdoaXVKVzlGMUpMcmNvQ0JEOXdiRFNzMGZVelVFcHZYMXZFdUg1WEpBRnMzTnc3aHhwQXlUeEdxSXcyV1RDNzZsNVlaZ3I1dVNHMlp3U3BsMU1CRU82NlJpNExlWDBZbEhtTXptRVJndTNRZWtjVFMtaVlvQjFaTWpXcG40ZWNPMDFhaXFKTjA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamFZaktOZy1rMWtVVVQzM3lWQU5OaGlWLUdKOEdfLS1FSURvZVA5RGhEUGVmbFRxVFFKZVhTYzVwcGtINkJ0dXZRb1FlWXd2RjY0NTFPZkRpRmFzYjlLaVM1b0w1SDlBMjFOX0V0MndrT3E1dURLLWJaZktQTXJ1NnBaYUtmMGNpYlBSbjlnM3hjVmF4WmJ6VlJn?oc=5"
         }
       ],
-      "query": "tumör"
+      "query": "Gikt"
     },
     {
-      "id": "6c89ec925a1b",
-      "title": "Englands nya blodtest spårar dolda cancerformer med fritt DNA - Dagens.se",
-      "published": "2026-12-05T17:21:00+00:00",
-      "summary": "Englands nya blodtest spårar dolda cancerformer med fritt DNA&nbsp;&nbsp;Dagens.se",
-      "sources": [
-        {
-          "name": "Dagens.se",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd010MzhSdGZqZ3NXZlNHNGJzU3VaNkV4WGZ4STdEVWhranpuVWZVVDNGS0FHa00yVkdKVExzRkFDY0ljX0FTYUtnTkxfQnlRbUx1MVF5am04akFYcHpDZDZMQk53Vl9uUzZWRFZsN3dpdUQzLWJmMFVtdHRhSmhNcDkzUUFfYmlHVFVEcnFLd1E5ejY3Wnc?oc=5"
-        }
-      ],
-      "query": "tumör"
-    },
-    {
-      "id": "78c6c59437ea",
-      "title": "Karros kamp: ”Kunde inte gå” – deltar nu i loppet - Helagotland",
-      "published": "2026-12-05T05:10:00+00:00",
-      "summary": "Karros kamp: ”Kunde inte gå” – deltar nu i loppet&nbsp;&nbsp;Helagotland",
-      "sources": [
-        {
-          "name": "Helagotland",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0pzQ2tIbklpcl9Mam9rTFdVaDYxZ1lXX1hPeFd6bW5PLXlDOUpLWVRIWlFfQkY3MC0xZS1udGJTZ3hxWi1wT1FqdkNqMmFVeGFnNHR4dURHelVPbmREejJOek96YlBGaDdkbzhMbnNOb0RZSmk0NDM1OG1Kb2VIeXJNdzdiMlY4YVRaUVYwb0x4X1h0b1k3MXFrcmJ1Qm0xYklhN3dVbnRORTBPZ1NXUWt4MXlVZw?oc=5"
-        }
-      ],
-      "query": "tumör"
-    },
-    {
-      "id": "86da9f7d3f29",
-      "title": "Vårdmissen: Cancerbeskedet föll mellan stolarna i månader - eposten",
-      "published": "2026-12-05T04:00:00+00:00",
-      "summary": "Vårdmissen: Cancerbeskedet föll mellan stolarna i månader&nbsp;&nbsp;eposten",
-      "sources": [
-        {
-          "name": "eposten",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNVpKMzJsTlc4UjRXUUZzVXBERklOUHZzTWFNWmluTXdDYjA4RkU3M0NabEsxYmc5YXdIbWpVSjdWZlhtaGs2d3NvZWw2UWxvY0VEdnZscG02ZjFuS3NmdkFXd2N1aUxIYnI5dmVlZkRqbWJBM2NEQndnaUpPUmxKMHltNVh3UXZxaXhzSFo4Y2dDTHJxYkpoZjNyRjZNbC1iYVE?oc=5"
-        }
-      ],
-      "query": "tumör"
-    },
-    {
-      "id": "a5d75f37c9a9",
-      "title": "Vävnaden runt levertumören kan ge ledtrådar om risken för återfall - Via TT",
-      "published": "2026-12-04T14:49:52+00:00",
-      "summary": "Vävnaden runt levertumören kan ge ledtrådar om risken för återfall&nbsp;&nbsp;Via TT",
-      "sources": [
-        {
-          "name": "Via TT",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUUJjRmc0cS1GSGhaNks1Q3JKTUswbTN2N2RKS0JHYk1jMWQyLUVVM04wZ0hnQkkwQ3JTdHQ1UG5rbDhzcTZjeDdtLS1hTXFEV2J6U056Z1llTmhXRUMyRkN6QlBhbG9JQmNWVUlnS0ZHeWRDaEpycnU1blc2NTBYNlZ4djRCV0JiYnNhMWVudG05YUs5b0ZHNUt4TmtrQ0V5ZjViQ0tfTk1fckg2T0VmY2dURDNYbzRDM2dvd0FwRU12R1FLNWJyT1ZyZ1RYSFRuUEE?oc=5"
-        }
-      ],
-      "query": "tumör"
-    },
-    {
-      "id": "aa131609479a",
-      "title": "Medan en 21-årig man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen. - Vietnam.vn",
-      "published": "2026-12-04T01:46:31+00:00",
-      "summary": "Medan en 21-årig man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ad4d9f0becf9",
+      "title": "TikTokern Dan Thy gick bort vid 23 års ålder på grund av leukemi: Lätt förbisedda tecken på huden. - Vietnam.vn",
+      "published": "2026-12-07T02:12:59+00:00",
+      "summary": "TikTokern Dan Thy gick bort vid 23 års ålder på grund av leukemi: Lätt förbisedda tecken på huden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVo0WjB0QnZHcWFnMXBsVmpURDBuZ0lnbi11QUNIREZDZGM3Vi10MFpqN012X21LMjQzNnRhSkhIY1JUZlVyM0Y0SzJmUnRzVFZxWmlaYmFoLUQxNzVtMEZSSThJUXZZVzBGcHhjRGFlZWpURHdrNXpfR1NyQ3JtSy1WMjZKeXpvX0x3dW0tSG4tbjZYMWR4VkJjUnFQaldyQ0JuTnNLQjg4bjA5anBtY0JfOTVYczQ1?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZE41LXZVWEVwTFJicUJGMWJIM1BTRTJUdVZtUFRHMUR2a0ZYMXFGUmcyRGFNQXI3NmNlbjlvRUlmYWxrRVJLRGtId2dsRmJJdnFMQTVybG5QcVNqbEpSbEJ2YUxxSDhGMzBEN3Bkb2Y1WUNCMUZuU2dCS2lyMlV0V0tCemdVZVZUMnRVMVlfYk1DSlN0ZzgzVDg2WENuaFk?oc=5"
         }
       ],
-      "query": "tumör"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "8e77057aa139",
-      "title": "Donationer från läsare till stöd för Le Phuong Kha Nhien. - Vietnam.vn",
-      "published": "2026-12-04T01:10:26+00:00",
-      "summary": "Donationer från läsare till stöd för Le Phuong Kha Nhien.&nbsp;&nbsp;Vietnam.vn",
+      "id": "50a8d7a67a13",
+      "title": "Smärtan och hoppet bakom sjukdomen ledde till Dan Thys död vid 24 års ålder. - Vietnam.vn",
+      "published": "2026-12-06T17:04:57+00:00",
+      "summary": "Smärtan och hoppet bakom sjukdomen ledde till Dan Thys död vid 24 års ålder.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xMjRTMmN6S3h4M194TnhLVVF2Wko3RnFqWFpnRC1CRGtSRDhpdlJJZTVGTjN3WUpxSGVPSXBiZkFOUHdXbC1VdGFIMVZRZVFTalQ5d1QyNzBhM0VSUnRBejV6TVlDWTBkeTNlRFFyejNaYmpFdDdtdjdlNU55QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDhhYXJLeWU0NVVyLTFYS2hiR3c3M0RjdXlpNTlKbmh1SUJrc2JHSHRqVzdsVHAwVHlpNWFHSmp3SmpBLV9OM19PdDVib190aWhsU1BPa3Q5Y0ROaENmcmFsQ083R2ptV1FtRlFtSkxtZFFKanl3bHhXLXJNVklrbFZyaTNMb3liUzA3TGg1dmprNVV3WTA3WlpR?oc=5"
         }
       ],
-      "query": "tumör"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "c3a7cfe1deb3",
-      "title": "En 48-årig man med tre friska barn upptäckte oväntat att han hade en testikel gömd i buken. - Vietnam.vn",
-      "published": "2026-12-03T17:25:14+00:00",
-      "summary": "En 48-årig man med tre friska barn upptäckte oväntat att han hade en testikel gömd i buken.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dc9000aa67fe",
+      "title": "Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom - Läkartidningen",
+      "published": "2026-12-07T13:57:23+00:00",
+      "summary": "Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom&nbsp;&nbsp;Läkartidningen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFFKTmJNRW5TaE1TVDMxbXdwa0U2a0MyWkthSDBIOG45ZUc3V3hNcEZVQkh3akVkUThzQ0pMQXB5TEZQOEx5THYwTUpNWDg5UFV0aDlfVWdEaXE5TVBUaFJNLTFhMlM0SlRWM1dYN3VqWDg3a1lKb25ZRWRKUzVMTmRBUmdBbkZUSGszUFVrS3d1ekZ1MngxaHJzX1JveHRzandqT1RsdXozWTB3b01B?oc=5"
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5"
         }
       ],
-      "query": "tumör"
+      "query": "Kranskärlssjukdom"
     },
     {
-      "id": "9b1b5129a346",
-      "title": "Sofia drabbades av tvångssyndrom i tonåren: \"Jag var mobbad och passade inte in\" - TV4 Nyheterna",
-      "published": "2026-12-06T18:12:34+00:00",
-      "summary": "Sofia drabbades av tvångssyndrom i tonåren: \"Jag var mobbad och passade inte in\"&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "ed72d68d4ed2",
+      "title": "Enhet för tidiga läkemedelsstudier skapar patientnytta - Region Östergötland",
+      "published": "2026-12-07T09:37:55+00:00",
+      "summary": "Enhet för tidiga läkemedelsstudier skapar patientnytta&nbsp;&nbsp;Region Östergötland",
+      "sources": [
+        {
+          "name": "Region Östergötland",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS2FNTmthQWN3ODBqbnphdmJZT1ZHaGs1eDdTZUpyUGt4anJYYnhyd1RQUjl1VndyZ1NRaEFIYjJRem1ua1l6WHJBekgwTWNYZ3Rpeno0R1J1NTB1OVBKRXRSeURxbHp2azJBa0RkbkhQV2xSLUNhNFBIZkxickdIQjJwN09tSTZvZndXREo1RkpldjJlWHBiUWl1Zl9YQWRUWjgzZlNpemFIY1ozY25TOGJDak1wN2xOUEh0WUdsTHJFNE81a0psa1hBdHZBLTVZU2tEajk2RWlVZEdtSmRmUHhyMWhKRFN6?oc=5"
+        }
+      ],
+      "query": "Kranskärlssjukdom"
+    },
+    {
+      "id": "25543367a3f9",
+      "title": "Ny svensk studie: Vanlig grönkål dämpar farlig inflammation i kroppen! - Land.se",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Ny svensk studie: Vanlig grönkål dämpar farlig inflammation i kroppen!&nbsp;&nbsp;Land.se",
+      "sources": [
+        {
+          "name": "Land.se",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNnd5QUlCRTRPN2thcEs2VGxJcldlSUppUnNMc0Jnby1obTBvakpPMFNJY25vaGhjQTc2WU5fYXFRaVk0RGVQbG5tZzk2TnNQd1RiYktQZDF0WS1nenpyc0xUejBTZTNTNlNobzg3M2x0YUt3cXVfX2N6Rms0dmlTejQxdmJLMWNSQUVrZmRvQXRrQUdBWEw4LVluUUNMZVYzMEhJOE5jYkk4QQ?oc=5"
+        }
+      ],
+      "query": "Kranskärlssjukdom"
+    },
+    {
+      "id": "69b2424f51be",
+      "title": "Höjdpunkter: Kristianstad vinner med tio måls marginal mot Kungälv - TV4 Nyheterna",
+      "published": "2026-12-07T10:07:40+00:00",
+      "summary": "Höjdpunkter: Kristianstad vinner med tio måls marginal mot Kungälv&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3hiMmVpdDZuZkIwUFBycXRGT2pxS3R5Z180b0RNQ0dwLXRJNTlTSUxLTmljMy04TDMxaDlNUkxxN2JoSkF3eU9LTVp4ZTBfbWZ2MDlFTHVSSHlLbUdDbkw5bERvc3BOdDVLdl9YSVNYTWRYZS1OX1g0WG5kdzlCTG1ac3RYT0E5b3lPaWtQaUdtZnhoSkxOWFVIX2Znd0NnM1dvSm5ienFHWWZGUVR2RFAyMDJiQUxNdTBHSTBWSkRRYXJK?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnpRNHJSUkRQNGdXM0tRV0xNVWZSTDkxWGkxbWJjVVJMQnFYblY3YnQ4WmNzVVlfSnYtckY4OEtET3BNaEhQN1V3OVBTbkFXNm8zQXZzVEs2OGZvLWhyQXlqZ2NDS1YxdXlnWDZRYnNSVlFUdVNxVUYxZEIwUlVKWXRnM21SMGJaeWlLSnVqVnJSeWhENDV6Q3ZNNWtHSDZHUkYzNzh3bEFFcU02dFFaX2lWcU8?oc=5"
         }
       ],
-      "query": "tvångssyndrom"
-    },
-    {
-      "id": "2a1f26b5a110",
-      "title": "Historiskt fynd om Alvedon och Ipren – alla uppmanas agera - Marcus Oscarsson",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Historiskt fynd om Alvedon och Ipren – alla uppmanas agera&nbsp;&nbsp;Marcus Oscarsson",
-      "sources": [
-        {
-          "name": "Marcus Oscarsson",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0JGOS1xOUhLNFlTLTU1cFBDalI5TnVoaUFUbzhzYUlyRjhaQXpIT2x1aTJZSkx2c1ltekVnMEtfb2thOWJlYVg0dzRFVWRobVRUSy1YeWZTQ1BfMXVsVHhYa1NGdW1yZWNwMVRIQVV5TUhsMnEwYUdsUEp3a2Y4LQ?oc=5"
-        }
-      ],
-      "query": "urinvägsinfektioner"
-    },
-    {
-      "id": "c72e578feb09",
-      "title": "Sexologen: Sex i medelåldern ska inte göra ont – varannan kvinna över 55 år plågas av underlivsbesvär - Aftonbladet",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Sexologen: Sex i medelåldern ska inte göra ont – varannan kvinna över 55 år plågas av underlivsbesvär&nbsp;&nbsp;Aftonbladet",
-      "sources": [
-        {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0ZyM2VBcDFaSmJOblU2X0dNNXFGeWFYOUNpa2ZqTnU1aVBiOHY3WGtXQWRjTFVyQTlaelppRDRKMGpKOVI1MmJrMFBjSVkxTlNIZUROSmNPNmYxN1FMN3NmeHRZU3l6QVUtRE1uWlQ2c3dzMi1kR1ZYamlHR2g3XzljY2k?oc=5"
-        }
-      ],
-      "query": "vaginal atrofi"
-    },
-    {
-      "id": "cb50807f752c",
-      "title": "Barnen som får gratisvaccin mot vattkoppor - Borås Tidning",
-      "published": "2026-12-06T10:45:31+00:00",
-      "summary": "Barnen som får gratisvaccin mot vattkoppor&nbsp;&nbsp;Borås Tidning",
-      "sources": [
-        {
-          "name": "Borås Tidning",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZNVNJSG9qaGhDUFQ0czNQTmpzOU44X1ZGTzkwUTl2MURudVBxOE9FdG1yRUVMRzdpSzZLY3dQdHFka1ZHbGEwN1BMRGpfemlsNHVSVnI0anNJbmpmTjhjb2hnSjNnN3J3Vml5NE1yaTNNaTB4UUE?oc=5"
-        }
-      ],
-      "query": "vattkoppor"
-    },
-    {
-      "id": "60894bcd38a9",
-      "title": "Nu blir vaccin mot vattkoppor gratis för barn - Sveriges Radio",
-      "published": "2026-12-06T04:56:24+00:00",
-      "summary": "Nu blir vaccin mot vattkoppor gratis för barn&nbsp;&nbsp;Sveriges Radio",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGx4VGtMME1ZbWFERzRUX2JKVHB0YWtraUtldnhhMnNoT0JiX0NNVDJKVUY5M3ZnVkRoY0txSzhONVZyWlZvTGRRRENiZTlQbGRTb0NXaDZ5cVllUjlpS00ycm9vYkE0bmdmM2ZKWk1sYzBETllkbnJBU0ZOekRIMEc3VUQzZDhDa3c?oc=5"
-        }
-      ],
-      "query": "vattkoppor"
-    },
-    {
-      "id": "245225bd7845",
-      "title": "Barn börjar vaccineras mot vattkoppor – det här gäller - Nya Lidköpings-Tidningen",
-      "published": "2026-12-04T19:07:00+00:00",
-      "summary": "Barn börjar vaccineras mot vattkoppor – det här gäller&nbsp;&nbsp;Nya Lidköpings-Tidningen",
-      "sources": [
-        {
-          "name": "Nya Lidköpings-Tidningen",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGg5VFVraktYTXpSa25GbVhfQ1dYMnpzd2t2NFZuSFRHd0JEczV0TTdXejlGQXYwR0lBeVV3eGNPSEx6TXk1M3F3VHpoVDJnMjZLZHdpeFhhUGJsTEo5Slp6djhQVFpCSTFuS3FYMmN2M2xYdnpGVjJMemVBRE1kbHYzbmFVZ3c?oc=5"
-        }
-      ],
-      "query": "vattkoppor"
-    },
-    {
-      "id": "e21c220cc7e2",
-      "title": "Vattkoppor hos vuxna: Underskatta inte risken för allvarliga komplikationer. - Vietnam.vn",
-      "published": "2026-12-03T18:35:24+00:00",
-      "summary": "Vattkoppor hos vuxna: Underskatta inte risken för allvarliga komplikationer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWmxhWlBCSzU2ZndFb3pwaE01RmlIUkpQT3R4WHQ4V1lpMEhScmE5VDNvNE9ubEdpUktzQndvRFdoUkliRkZjd0RMVVp0UDNYVm41U1VSTXJvNVZ3MDdXRjE5NEN4cFZ1QzlYQU82Yk1KZ0FtNVJVVEdhekhKVEVIRnVZTFc1ZFptODgtVjQxU3M?oc=5"
-        }
-      ],
-      "query": "vattkoppor"
-    },
-    {
-      "id": "c77e51ed040c",
-      "title": "Tidig upptäckt av cancer utökar behandlingsmöjligheterna. - Vietnam.vn",
-      "published": "2026-12-03T18:35:24+00:00",
-      "summary": "Tidig upptäckt av cancer utökar behandlingsmöjligheterna.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sd04xRHN5djdKODhMZE5kNHZMYkJtMWZscU9kc0VCUjFYTFNHT3hsUGpQV2Z5cWNmckRTSlBsR0lUYTUtVFVlVV9XNHJ5TDF2bnpiNDZMVFktMlpkTFlNWGRYOTNUeDJnR3hvT25JM3otc0U2dmJRN3JYdw?oc=5"
-        }
-      ],
-      "query": "vattkoppor"
-    },
-    {
-      "id": "1c192208b4c6",
-      "title": "Så hänger vattkoppor och bältros ihop - TV4 Nyheterna",
-      "published": "2026-12-02T23:03:07+00:00",
-      "summary": "Så hänger vattkoppor och bältros ihop&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORjBhSXpKd01FS3lvOW1hVHlYa013Y1J5V2F2Yi1FZGZ6ZTZHNXZpeVp6akFoUVZQZUtYWnkxR2ZhVEIxZnJiRE41eFdLelRaMTd1R0VlcUxDZndHVWtYQmx4Wk10WWpRcjdRMDRQS2ZMT2JPRG9udnpxczFhX1IyOFBES3l0eE5fMGNjd3JPbw?oc=5"
-        }
-      ],
-      "query": "vattkoppor"
-    },
-    {
-      "id": "c7a9570e0a55",
-      "title": "Lao Cai: Proaktiv vaccination i väntan på sjukdomsutbrott. - Vietnam.vn",
-      "published": "2026-12-02T16:50:27+00:00",
-      "summary": "Lao Cai: Proaktiv vaccination i väntan på sjukdomsutbrott.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1RHTUpNLWZ3RU1sU1VGTlJxOWR6UGV5UjhZMzVaUTBBVjdLd1hzTUhMQW9Tejd4S2dWRG5qRXUtcHN5UHo2cDFWYzZkTVB5R0QxdmYyVnMtTElaaWROTE90SVNvNmlxZEhiTk93V19nci1NMUJXR1FhdVFBU2hBOUNkYw?oc=5"
-        }
-      ],
-      "query": "vattkoppor"
-    },
-    {
-      "id": "0cfabf22ac3e",
-      "title": "Att förlita sig på hemmet under en turbulent period. - Vietnam.vn",
-      "published": "2026-12-06T05:20:46+00:00",
-      "summary": "Att förlita sig på hemmet under en turbulent period.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3cE1zZW9xSDVxLWZEUGxEVGJiTDVydFUxX1hmYVFfekJPSXo3VGdGRVVJbzQ1V2pVOUh5QjQ0b2NqYmg3OG11N0JrZEg1aldRdHRHOE9FbFEzbEJaNk1BS284TUVfMVVHZGdXclBWd2hVaEk?oc=5"
-        }
-      ],
-      "query": "Ångestsyndrom"
-    },
-    {
-      "id": "7fbeb38bcdb0",
-      "title": "Ho Chi Minh Citys psykiatriska sjukhus utökar sina anläggningar med ett projekt att lägga till 1 000 bäddar. - Vietnam.vn",
-      "published": "2026-12-03T09:00:09+00:00",
-      "summary": "Ho Chi Minh Citys psykiatriska sjukhus utökar sina anläggningar med ett projekt att lägga till 1 000 bäddar.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1ZCa0FzTkUtUkVERDJieG5xb29VbDlfaDZhTTJtMzAzLTlydDAyRnE1dy13YXVtLWpPR3pDbnAyZTd5NmpLQU5lOFBMa2NPaTV0MWpOdTVYM1RNTTh1RV9kaFgtZGQwR2t6aFJUSjlLMnJtWGl4ODhHT2U5dkswQW9kOUE5aWJRYi1oOFd3RWdDRkRELVlidUtjVko?oc=5"
-        }
-      ],
-      "query": "Ångestsyndrom"
-    },
-    {
-      "id": "f8e129f8e0cd",
-      "title": "INSÄNDARE: Det finns inget socialt skyddsnät - Nya Wermlands-Tidningen",
-      "published": "2026-12-03T05:00:00+00:00",
-      "summary": "INSÄNDARE: Det finns inget socialt skyddsnät&nbsp;&nbsp;Nya Wermlands-Tidningen",
-      "sources": [
-        {
-          "name": "Nya Wermlands-Tidningen",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wWUt6MGNmZ1lBdTlqbmlKVDFKNkd1ck9Ec1hYX1k1alJnMWRkUS1CSVQwMDVjNGZjcWV2OU4waWRib04xNGtUbHUtQ21BRzkzYVJScEJHUVB0Y29jMlhYMGN6YmhMMlVOMXpFU240Q3gtN01TLWtXcy1tTQ?oc=5"
-        }
-      ],
-      "query": "Ångestsyndrom"
-    },
-    {
-      "id": "4f8e8589bad1",
-      "title": "Tidiga tecken på försämrad arbetsförmåga kan upptäckas i företagshälsovårdens besöksuppgifter - Työterveyslaitos",
-      "published": "2026-12-07T04:00:00+00:00",
-      "summary": "Tidiga tecken på försämrad arbetsförmåga kan upptäckas i företagshälsovårdens besöksuppgifter&nbsp;&nbsp;Työterveyslaitos",
-      "sources": [
-        {
-          "name": "Työterveyslaitos",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTXhoSDNhWEdCeHhrOFRmck00RjdEa29Ocy1rdWhvVXlTQy13TUFyQ0ZEV2p0SXg1eVBRa2xCQUhzcGNEZGVsM0FtUm56eVBOaUt6SVJlbVVhdTR2LXo1eThIQXNkbVd6QmI0bFJCWXVzMWxYTlhxVTdCdnBQelBYT1RreEt1MFFrV3MwRVVUb05PMDREVjNueHhlRlNjZk1kel9RQUlNMmhiM3dqS2R2Zk5IRU9TUkhMNTNQOUlGeXFQNFpjSEh3REFUZjRtbDFJN3BKeW5ybw?oc=5"
-        }
-      ],
-      "query": "ångeststörning"
-    },
-    {
-      "id": "6fc401174789",
-      "title": "Mystiskt hundvirus sprids i Norge – därför sticker dobermann ut - Metro Mode",
-      "published": "2026-12-02T06:39:27+00:00",
-      "summary": "Mystiskt hundvirus sprids i Norge – därför sticker dobermann ut&nbsp;&nbsp;Metro Mode",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhOZ0w4dXNfSk5Rdm9WQS1Ja2Q3QlhaVWpoajVES1FJVGdIM0w4NWxqNVNpa2d0cXk5RjhISWNHMjI1aVJZdlpEUzJ6NVgzUC04aVl0Q0ttVXBYdnFFU3RnWkE0ZFFlWk5keGlkb0FsYUoyR3d3ZWpETWtkMEdHMjRnbHNJRTJfWEl5WmRwdU5sQQ?oc=5"
-        }
-      ],
-      "query": "ögoninflammation"
-    },
-    {
-      "id": "f80e4a9ae036",
-      "title": "Höll blind hund instängd i källare: ”Ren misär” - Nya Wermlands-Tidningen",
-      "published": "2026-12-04T11:59:30+00:00",
-      "summary": "Höll blind hund instängd i källare: ”Ren misär”&nbsp;&nbsp;Nya Wermlands-Tidningen",
-      "sources": [
-        {
-          "name": "Nya Wermlands-Tidningen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGRzU29qMmd0Qy1lZWxDMlc0RTdYazUzNGZ3N0hTVmlFWWNzWkJzeWkyRzhqdGZYaTFCUWtoZU1jZGRYWkdMa09leTBnLVhSU2lEcU5pRm9GN1dscUhSd2Q4VjdST0pBMjhNQmpfR3UzMkdKOTBOaG5FdEx6Uk5wYXNBbDJLM3Q5TTRHa0lGTVV1OGhSemc?oc=5"
-        }
-      ],
-      "query": "öroninflammation"
-    },
-    {
-      "id": "9bf3eed0e28a",
-      "title": "30-åring död – efter råd från 1177 - Marcus Oscarsson",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "30-åring död – efter råd från 1177&nbsp;&nbsp;Marcus Oscarsson",
-      "sources": [
-        {
-          "name": "Marcus Oscarsson",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bmk2eTk0YWpVc21qQWxnWHpYOUlkSjhJbXRhLUhnRktZRW5BLW1renUzNFh0QXNWZVFmTmxQZ3NtX2JZWGloT25HWGI5dWtXV2FMSTBEaDNEd3pScnk3NmU3dnZfYW8yMzVKUg?oc=5"
-        }
-      ],
-      "query": "öroninflammation"
-    },
-    {
-      "id": "36635b458afa",
-      "title": "Pikar SVT:s val av julvärd: ”Jag hade varit tryggare” - Omni – Alla nyheter. Alla perspektiv.",
-      "published": "2026-12-07T09:49:40+00:00",
-      "summary": "Pikar SVT:s val av julvärd: ”Jag hade varit tryggare”&nbsp;&nbsp;Omni – Alla nyheter. Alla perspektiv.",
-      "sources": [
-        {
-          "name": "Omni – Alla nyheter. Alla perspektiv.",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXYzWGotcnoxb2FfdFpwakRBd2Z3OUlMWUZiUV95dWV3SV93ZzhweWJOaXZ0SXNYVnAxUFBlbEM1dzNiZko3QVlKTzlfSDdPNUU0LU9LN1lNLW8tSEFyUXItN1gya013VWJIeEZSVmE0SmJBWWU0RHQtckdCZzFRYi1aak83Z0gzenc?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "023684a42dbb",
-      "title": "Allt fler vill ta bort sin adhd- eller autismdiagnos – därför - Metro Mode",
-      "published": "2026-12-07T09:33:56+00:00",
-      "summary": "Allt fler vill ta bort sin adhd- eller autismdiagnos – därför&nbsp;&nbsp;Metro Mode",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlYyZGRSYjhBc0gzZVQ4YmttNUMxVjlOU09kclYtOTVtY3RlR25XeFBibC1VVy1VLVl1N3lqazJyQlBxdDh0anBIUzdsNVEwTFpZX2hpaFpxVzhaX0tqRVR2cU5xc1dPUHBQV1M4YVh5REZOTzcwVHpOMFFGd1Exc05pbl9JZ2ZjVVVRWnJEQUZvUnFRWWdNMVJLSHBnNU02QjllQmpxUXQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "4eaa6dd267a4",
-      "title": "Ny forskning: Fler vill få sina diagnoser avskrivna - TV4 Nyheterna",
-      "published": "2026-12-06T18:58:33+00:00",
-      "summary": "Ny forskning: Fler vill få sina diagnoser avskrivna&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGZLX0Vpd182Z0E1Q0FoYk91TE93ZlpGeHRsMmRrLXBuekNlczVibUhvZk8zRzlKMHJoVzFCS1hjUzVwN0FDVE1aV3FkOUI4SXdNSVpsUi1QTElobUp6SkhpTFV0VFE3eFlDLTBkd2YzcVZiaGhUZnp2Tm1qQkJKSlBVLVQxc1VOV1N2cTRBakM2V0dpMGxjZ0tDd1NERjlpOFBYMHZrNm1Gdw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "7dde5c00f982",
-      "title": "Upptäckten visar något helt otroligt - Svenska Dagbladet",
-      "published": "2026-12-05T09:48:41+00:00",
-      "summary": "Upptäckten visar något helt otroligt&nbsp;&nbsp;Svenska Dagbladet",
-      "sources": [
-        {
-          "name": "Svenska Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTTlmTGtJbDIzZDF5a0JLd3BiVWoyaUJRdVlfdmE2bmtvTy1oWHdpbU9RODNTNTdjSFhpY2VjaHV3c0RhVVJJVGpWVURySHc2RmpiSFgtUWdTTFF0OC1EZVMtS1doZWtnQ25kTlJiMGQwc29YdjJvOEhGdVI1ZlE2U09NS0Vfdw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "bdac895fb8fd",
-      "title": "Efter drygt 3 000 hjärnavbildningar: Forskare gör häpnadsväckande upptäckt om orsaken till adhd och autism - Illustrerad Vetenskap",
-      "published": "2026-12-05T08:00:11+00:00",
-      "summary": "Efter drygt 3 000 hjärnavbildningar: Forskare gör häpnadsväckande upptäckt om orsaken till adhd och autism&nbsp;&nbsp;Illustrerad Vetenskap",
-      "sources": [
-        {
-          "name": "Illustrerad Vetenskap",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQckw4bXplUlhwVHFibmJiejdQdTEzTzlSSXZ0bVVyS1d4ZzRkdTljYmlSRmE4UGRWWmNUZDlMU3RfeHR6UHNLcEdNUFpaVUkwTjVaOXRIbXNXT2FfUXlCdXhIMHRPN3ZzUy1wTXJIN1A2ZWlvSDhiR3hpQzY3a1Y2TEQtenRHTVFGcFF5ZFdrOUV3Q0pFdFhLWTFDUmloZlVVUWVkM1M3S1hxTVAyYUxpNTBkYkdSRFlJNE9MZkxnREwxWjE0bExlTk9xSUMwdw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "fd2a04c20951",
-      "title": "Får inte smärtstillande – på grund av adhd-diagnos - Värnamo Nyheter",
-      "published": "2026-12-04T18:33:00+00:00",
-      "summary": "Får inte smärtstillande – på grund av adhd-diagnos&nbsp;&nbsp;Värnamo Nyheter",
-      "sources": [
-        {
-          "name": "Värnamo Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTDF5QjQ4amxvSnl2RWI1YUZVUkZPeGxnMUV4NjZMYkdpdGlHbEg0VWxUblc1emZLb2lGV2FfNlZWOHkwcnQweFhjSlZXZEZFdFFodzEtbkpTLXVKZ1JWUDBWdDM0bTNPQTBnWmFRTzd2blA0WFRUZk0tc2t5eFBMb1pB?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "41b4607eee36",
-      "title": "Högt tryck på BUP när fler vill ha adhd-utredning - Sveriges Radio",
-      "published": "2026-12-04T05:06:34+00:00",
-      "summary": "Högt tryck på BUP när fler vill ha adhd-utredning&nbsp;&nbsp;Sveriges Radio",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1dXR1RCNE5aM2dJX0xxU096M21sSno5dVh5M2lGQmtHVWJacGRzeTFvVEUyMFROS3FXYldycU1Qanc1TFlZUGYtbDBBRXdWbXBsZU4zM3dxWnZqOF8xZlVMeVNuY2ZBN25IZ2hiWklZUlc1Q3Z6M0cxVUFxbnBaUGNvX0N4UEQ1Ym9YQl9Icw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "7d58f6e7873b",
-      "title": "Hur mycket kan adhd förklara? - Kvartal",
-      "published": "2026-12-04T05:00:00+00:00",
-      "summary": "Hur mycket kan adhd förklara?&nbsp;&nbsp;Kvartal",
-      "sources": [
-        {
-          "name": "Kvartal",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObm1ReG14aGtnWmc2cFpZZUl4cWwyTVIyaGZtUzRXdmY1dzYxcUU2VzFjcV9kWGJmYU01UUk1YXlJdlFoNmotLTBsTXpsbmhHZlhhbGhqeGp4SVVtZ0Rwb1Q3cW9zSFhGZTRKeU82a3V3YlV3bVJuQ1hkZmdNNFM2Q2UxZ0VZRUNyVWFBMg?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "b15390bf8ecc",
-      "title": "Så blir npf-julen fridfull och fröjdefull - Special Nest",
-      "published": "2026-12-04T02:00:00+00:00",
-      "summary": "Så blir npf-julen fridfull och fröjdefull&nbsp;&nbsp;Special Nest",
-      "sources": [
-        {
-          "name": "Special Nest",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHZkXzgzV2Noamh5UUducWxxMU5nT3FIQ2pFV1daazA5eUpST2lneWZDNjFHbDdtcXByY2RraC1ESy1DRGllVG9MZ2hLOUtNczNlZko5TGtrN19fQzJlNk44ckhtQVhGemN6LURVTHZGQVlqM2N4NTM5UzY0ZmhDQmNR?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "a81abf2944ef",
-      "title": "Allt fler unga vill ompröva autism- och adhd-diagnoser - Svenska Epoch Times",
-      "published": "2026-12-03T18:31:47+00:00",
-      "summary": "Allt fler unga vill ompröva autism- och adhd-diagnoser&nbsp;&nbsp;Svenska Epoch Times",
-      "sources": [
-        {
-          "name": "Svenska Epoch Times",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEN3EyQlVKdU9PTnZvTi1vWWtJR0RaSTBFZWh0RDdYcUdNNklZQ0Vudmx4OGZJeG5NTGVKcVNQMWs4VmF5SFc4Y3Jn?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "91b756351c9e",
-      "title": "Acnebehandling bäst i test 2026 – våra recensioner och tips - testix.se",
-      "published": "2026-12-03T15:30:02+00:00",
-      "summary": "Acnebehandling bäst i test 2026 – våra recensioner och tips&nbsp;&nbsp;testix.se",
-      "sources": [
-        {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9abW9mZHlqbFpqX0xwQ3hiQ0tfSWZTbUd5V0NYVFZTeFVUdG5pY0s4bkNZaUc1VWlfOVU5TWpxQ2t5U0luRzlLRTBfZzNMZw?oc=5"
-        }
-      ],
-      "query": "Akne"
+      "query": "MALS"
     }
   ]
 }
