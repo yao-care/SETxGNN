@@ -1,213 +1,512 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T13:41:07.451736+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-08T15:51:02.890546+00:00",
+  "count": 34,
   "queries": [
-    "16p11.2-deletion",
-    "ACE-hämmarinducerat angioödem",
-    "ADHD",
-    "APBD",
-    "ARVC",
-    "Aarskogs syndrom",
-    "Akne",
-    "Akut pulmonell hjärtsjukdom",
-    "Akut smittsam konjunktivit",
-    "Ambras syndrom",
-    "Ambras typ av hypertrichosis universalis congenita",
-    "Anorektal striktur",
-    "BPES",
-    "Bechterews sjukdom",
-    "Benign prostatahyperplasi",
-    "Beta-ketotiolasbrist",
-    "Brennertumör",
-    "Bröstvårtscancer",
-    "CETP-brist",
-    "CPVT",
-    "Carney-komplex",
-    "Carneys komplex",
-    "Cauda equina-syndrom",
-    "Caudaequinaneoplasm",
-    "D-vitaminbrist",
-    "Diffus skleroderma",
-    "Dunbars syndrom",
-    "Duodenal obstruktion",
-    "Ewing-sarkom",
-    "Ewings sarkom",
-    "FNAIT",
-    "Familjär horisontell blickpares med progressiv skolios",
-    "Faryngit",
-    "Fibromatos i tandköttet",
-    "Fokalt stelbensyndrom",
-    "Förhöjt plasmazink",
-    "Förvärvat angioödem",
-    "GAPPS",
-    "Gastropares",
-    "Gikt",
-    "Glanzmanns trombasteni",
-    "Griscellis syndrom",
-    "HBOC",
-    "HIV-sjukdom",
-    "Hirayamas sjukdom",
-    "Hodgkins lymfom",
-    "Hodgkins sjukdom",
-    "Huvudvärkssjukdom",
-    "Hypertrikos",
-    "Hypofyscancer",
-    "Hypotrichosis simplex i hårbotten",
-    "INAD",
-    "IPMN",
-    "Infektiös mellanöreinflammation",
-    "Kallmanns syndrom",
-    "Katekolaminerg polymorf ventrikeltakykardi",
-    "Klassiskt stelmanssyndrom",
-    "Kohlschütter-Tönz syndrom",
-    "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
-    "Konjunktivit"
+    "Restless legs-syndrom",
+    "SA-block",
+    "SCAD",
+    "Simian immunbristvirusinfektion",
+    "Småcellig lungcancer",
+    "Staphylococcus aureus-infektion",
+    "Stor affektiv sjukdom",
+    "Tay-Sachs sjukdom",
+    "Torrt öga-syndrom",
+    "Tourette",
+    "Tourettes syndrom",
+    "Trigeminusnervtumör",
+    "Trombotisk sjukdom",
+    "Tumör i cauda equina",
+    "Urinvägsinfektion",
+    "Vuxna astrocytära tumörer",
+    "WHIM-syndrom",
+    "X-bunden iktyos",
+    "abdominell graviditet",
+    "acne keloidalis nuchae",
+    "acne vulgaris",
+    "adenosarkom",
+    "afte",
+    "aftösa sår",
+    "aggressiv systemisk mastocytos",
+    "agorafobi",
+    "aids",
+    "akrodysostos",
+    "akut cor pulmonale",
+    "akut konjunktivit",
+    "akut monocytleukemi",
+    "akut porfyri",
+    "akut uratnefropati",
+    "allergisk astma",
+    "allergisk nässelutslag",
+    "allergisk urtikaria",
+    "alopeci",
+    "amenorré",
+    "amöbadysenteri",
+    "anafylaktisk chock",
+    "anafylaxi",
+    "analatresi",
+    "andningssvikt",
+    "aneurysm i hjärnan",
+    "angiodysplasi",
+    "angiolipom",
+    "angioödem",
+    "ankyloserande spondylit",
+    "ansiktsneuralgi",
+    "ansträngningsutlöst anafylaxi",
+    "antisyntetassyndrom",
+    "aortamissbildning",
+    "arbetsutlöst malign hypertermi",
+    "arytmogen högerkammarkardiomyopati",
+    "astrocytom",
+    "atopisk dermatit",
+    "atrofisk vaginit",
+    "badöra",
+    "bakteriell artrit",
+    "barbituratmissbruk"
   ],
-  "failed": 3,
+  "failed": 1,
   "news": [
     {
-      "id": "91b756351c9e",
-      "title": "Acnebehandling bäst i test 2026 – våra recensioner och tips - testix.se",
-      "published": "2026-12-03T15:30:02+00:00",
-      "summary": "Acnebehandling bäst i test 2026 – våra recensioner och tips&nbsp;&nbsp;testix.se",
+      "id": "99fa4cd5c698",
+      "title": "Referensintervall för ferritin för kvinnor: ålder och menstruation - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-05T08:00:00+00:00",
+      "summary": "Referensintervall för ferritin för kvinnor: ålder och menstruation&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9abW9mZHlqbFpqX0xwQ3hiQ0tfSWZTbUd5V0NYVFZTeFVUdG5pY0s4bkNZaUc1VWlfOVU5TWpxQ2t5U0luRzlLRTBfZzNMZw?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2RsdkdUbDAtN2Y2Q2dRaFpaeF9TSUs3Q19jSk94Nmdwd01XNGxmQU03VFRIXzVSLTZZS3J0SWVrUTVrRV9XNFdwUk54TXg1QzJzRURQYkJqUnhQdlV5U2VXUkk5cWNNVzVjT3pDaEFPaXBicm41dlota3UxR1dOd1RGLXJJdE90dnNWNWRubFZYMzl3NUZBTnpjcw?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "Restless legs-syndrom"
     },
     {
-      "id": "037ebb7f2b49",
-      "title": "Bästa ansiktsrengöringen 2026 – vår testvinnare för alla hudtyper - testix.se",
-      "published": "2026-12-03T15:29:33+00:00",
-      "summary": "Bästa ansiktsrengöringen 2026 – vår testvinnare för alla hudtyper&nbsp;&nbsp;testix.se",
+      "id": "e2ce44ea7938",
+      "title": "Varför stiger Akesos aktie idag? - Investing.com Sverige",
+      "published": "2026-12-07T08:04:37+00:00",
+      "summary": "Varför stiger Akesos aktie idag?&nbsp;&nbsp;Investing.com Sverige",
       "sources": [
         {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vVVh2OGpHTVZYTnNoWVJNSWJqeGk4TDViM0FlaUxnWkkyNU5CTVh1SVE5ck1UQTlZb3V0Z1NJTnJGdnJaSzNUQlBPMTlHYm43?oc=5"
+          "name": "Investing.com Sverige",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmF2SU8yb2V0Z3NwcllZc0pwRi10UmM4aENvem9TRE1Hd01rUm1GRkc4UmM2QVNsU3F1QWo4NXlQek0tdnlSbFBVM3BPUUxkQ0NLdWYxV2ItX25ZMEJ6bGhDOXYzZlR0Rm0zdG5OU20xVWZEWHVfWnRKSWpJeEt5aGVIWHlHTXF4LWN4aG42TGR5RkpKNHc?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "Småcellig lungcancer"
     },
     {
-      "id": "3446ebf7c3b0",
-      "title": "Biologisk ålder tycks påverkas av läkemedel och kost - Tidningen Mikroskop",
-      "published": "2026-12-05T22:26:30+00:00",
-      "summary": "Biologisk ålder tycks påverkas av läkemedel och kost&nbsp;&nbsp;Tidningen Mikroskop",
-      "sources": [
-        {
-          "name": "Tidningen Mikroskop",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nZUN1RWEwYzJDdjRHT2s1YTFEMXNsQ1VXVUQyNE52cUFWWnhHZ1liY21pMzBGYlZZOWJHdi05dTVFSGU5b195aUd1Xzg0cnhNa0ZzQW0xdDVZdTRPcFptbGJScUs5a1J2YkdEMHA0ZllNd2tfcnhEOUVn?oc=5"
-        }
-      ],
-      "query": "D-vitaminbrist"
-    },
-    {
-      "id": "cc2d8cc4e7d0",
-      "title": "D-vitaminbrist: Höjda krav på vitaminberikning i maten - TV4 Nyheterna",
-      "published": "2026-12-05T08:28:43+00:00",
-      "summary": "D-vitaminbrist: Höjda krav på vitaminberikning i maten&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "5b47af4e7a46",
+      "title": "Pelle Sandstrak berättar hur det är att leva med tourettes syndrom - TV4 Nyheterna",
+      "published": "2026-12-05T15:17:38+00:00",
+      "summary": "Pelle Sandstrak berättar hur det är att leva med tourettes syndrom&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTWo1NWZ0NVlMWnVBS2x3RllRX25HcWYzb0NGUXRaRnVjTVFXTUd4SXY1NnlqeFJiRVF5WTVuSGluQnVndl9xYzJfZ2cwckw5bzI5RW5zamJSdmpLQnBxSjFYbGtKZmtVcm54aU1ILXZRZ0trelVaU0JHSUlOY1dZaUd3SEg1eGU0d3ZRTmQyNktxVlFkUnAzQXBaS1RYUEhJeWFDNQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5"
         }
       ],
-      "query": "D-vitaminbrist"
+      "query": "Tourette"
     },
     {
-      "id": "118820e8dd2c",
-      "title": "Olivolja och blodsocker – så kan ordningen på maten påverka - Tidningen Mikroskop",
-      "published": "2026-12-02T11:08:57+00:00",
-      "summary": "Olivolja och blodsocker – så kan ordningen på maten påverka&nbsp;&nbsp;Tidningen Mikroskop",
+      "id": "1fe592460d2c",
+      "title": "Malou efter tio 6 november - TV4 Nyheterna",
+      "published": "2026-12-06T02:44:56+00:00",
+      "summary": "Malou efter tio 6 november&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
-          "name": "Tidningen Mikroskop",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IMUF4WVJNT0w2elQzeUItV2lncDM5dC1aZE8wVXBQSXYyeGNJV2pPVE5vX21RbEtQZmd1N19FT25xcVIwUTFSbzRaV3FmYU51cVVOY3BNUFRUUUhLakUxRUgxcDI?oc=5"
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmxXdG9VYnllRTBCRk45UlVTTHNwUm85RjN0eko3Z3JxdzVkbFgtWVgxNFpmczU2RnhyeGpMOV9VNmlFM1EycldwWlZPc0RWblVvMU5lOXcweFJ4bjNick0yWF8ybmdnWFYydU5OdkpIY2RiQ2htNDVrUU1YYnhDOGMxaHg?oc=5"
         }
       ],
-      "query": "D-vitaminbrist"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "d95343753e56",
-      "title": "Lågt D-vitaminvärde på sommaren kan vara en varningssignal - Uppsala universitet",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Lågt D-vitaminvärde på sommaren kan vara en varningssignal&nbsp;&nbsp;Uppsala universitet",
+      "id": "8b3aed84e319",
+      "title": "Festival med ett viktigt budskap - Nordsverige",
+      "published": "2026-12-04T18:17:12+00:00",
+      "summary": "Festival med ett viktigt budskap&nbsp;&nbsp;Nordsverige",
       "sources": [
         {
-          "name": "Uppsala universitet",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUk9rWG5GVVRzVVNJOTNtM2hWS0l6MnJlZ1NqWnpwVDl0ZmVDT1FQYjFOWDBoLVdqeDlJNmh6SWw4alg3ZEh2QnRIRmNoWEpYZWF6UzFDMm1OOXI1NGNIUTBDSmV6aHJRSGpvOUVtSGFBUnNBcUZYQ0VPRnhDZkwzZmV3UGpVNm45SnVMTDM0eFl4SlVGbHlXck9hZENBSTdjenc?oc=5"
+          "name": "Nordsverige",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRZYXlqUjliTEhUSlJKXy1XYmxrM05seXEtT0JMWGFpT0luNy1IODlsdllSYTI2RkhUdHlqa0dHZ0NFOElQN3JiSV9TRVlUTHhLRmZRXzE1TVU5RlpoOTJ4WWRDZ0NVMG5zNVUxbHRvLWhyNkhsRFJhNGV2RXczR3ZR?oc=5"
         }
       ],
-      "query": "D-vitaminbrist"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "382d34a79aa4",
-      "title": "Bethesda bjuder in cancerpatient att spela The Elder Scrolls 6 trots läcka om lansering 2029 - https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html",
-      "published": "2026-12-06T05:19:00+00:00",
-      "summary": "Bethesda bjuder in cancerpatient att spela The Elder Scrolls 6 trots läcka om lansering 2029&nbsp;&nbsp;https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html",
+      "id": "1c51d96a1b58",
+      "title": "Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna",
+      "published": "2026-12-07T11:41:20+00:00",
+      "summary": "Doktorn om urinvägsinfektion – Då ska du söka vård&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
-          "name": "https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0.html",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM0lxTVZxNXIwVmpCdjMxNy1pd25QZlIyNlFRUEEtMWhrcElyTEJIZUdVZm1RUnJvb1FmYU1CSVE1Tms3NklHNmN0eEVEWjV6VWgxR2NEb1V3UTJoWTU3STY4YUVsWmV6RWhMVVlCNFRNYTB1NWhuVEFOM3RJMTVhaTNhMTdQRThvbFc5cVQ4WDZzVWZkd0o4Q2pkRVNVSXJlMDd1dENnR2lCWXM1R2cxdktGLTZpODZRLWdBaTA3enR5N0RjYjBrT2swamVUS1djeHMw?oc=5"
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5"
         }
       ],
-      "query": "Ewings sarkom"
+      "query": "Urinvägsinfektion"
     },
     {
-      "id": "7782113c4f54",
-      "title": "Vidta proaktiva åtgärder för att förebygga sjukdom under dagar med luftföroreningar. - Vietnam.vn",
-      "published": "2026-12-05T06:09:25+00:00",
-      "summary": "Vidta proaktiva åtgärder för att förebygga sjukdom under dagar med luftföroreningar.&nbsp;&nbsp;Vietnam.vn",
+      "id": "da931b63213d",
+      "title": "DEBATT: Akuten Karlskoga lasarett - KT-Kuriren",
+      "published": "2026-12-07T09:30:00+00:00",
+      "summary": "DEBATT: Akuten Karlskoga lasarett&nbsp;&nbsp;KT-Kuriren",
+      "sources": [
+        {
+          "name": "KT-Kuriren",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1INHdiUGFHZTJrNG4zTHRTaGRLQmNScnloelJ3QzlSbGo2TS1sVU90NFBibHU0dDN1MXdITlJQc3R1QkZhTkJhT05KWDFSNFRlQ25qVng5eG81a2JJcGxkSmdGakU0Ym54dXVfZnZfUktRY2M5LXc?oc=5"
+        }
+      ],
+      "query": "Urinvägsinfektion"
+    },
+    {
+      "id": "dbd59962a911",
+      "title": "Förberedelse inför PSA-test: Ejakulation och cykling – tidpunkt - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-06T09:25:14+00:00",
+      "summary": "Förberedelse inför PSA-test: Ejakulation och cykling – tidpunkt&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNDVJQ1lXenpTWm91eGhFQlo2YmUzNTI0MlVYZHp3dXdFM3Roa19XblMxbUxrcG54ZjhzNDlVamEzb1BKcm5ucXk1YlI2VVlnSmc5bC02TkU0WnV4YkxaNXBaVDJ1NUYwakpIZWU5TkJudHcyLTJWdzhzOV9kYVJORDFQaU02Z3dEdFItR3VR?oc=5"
+        }
+      ],
+      "query": "Urinvägsinfektion"
+    },
+    {
+      "id": "ef2d3668af11",
+      "title": "Vanvård på äldreboende i tio år – äldre lämnades i sin egen avföring - News55",
+      "published": "2026-12-03T17:48:47+00:00",
+      "summary": "Vanvård på äldreboende i tio år – äldre lämnades i sin egen avföring&nbsp;&nbsp;News55",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTkw2cUttRkVrMlQ2aTRxNEpkeUdXQkJGb3kycmVlT2VXaTBtSzBZdEpDaFFFMWtoTVlmMVhmZU0wYnRxZTRQSGllZjRDMnpabWFwRkJuRzJqR0hrUkZiOFBZTEZ5SF93NWpjVkdrQ2hJZ2RQVUs2SmF0X2ZJYmNSTGxxY09DSXVEVmktYU1tbHZqbGVjR0Z4U3NMSXlvbDQ?oc=5"
+        }
+      ],
+      "query": "Urinvägsinfektion"
+    },
+    {
+      "id": "51e043b0dbec",
+      "title": "Ho Chi Minh-staden planerar att ge stöd på mellan 500 000 och 7 miljoner VND till läkare, sjuksköterskor och personal på Ben San-sjukhusen och Nhan Ai-sjukhusen. - Vietnam.vn",
+      "published": "2026-12-08T06:46:02+00:00",
+      "summary": "Ho Chi Minh-staden planerar att ge stöd på mellan 500 000 och 7 miljoner VND till läkare, sjuksköterskor och personal på Ben San-sjukhusen och Nhan Ai-sjukhusen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWw1UDVZYU5TOWEzdVNlQy1laVBaRGZ5OTFMTDFYWFhqUWUtX0xZSEJKRVRPM3Q2VmZ3SGgzQzI4RTNOSlFQc1RqaTRKN0tjb0tOZjllR0tyODlDYk9YRnBQb2trdVZwRjc2cUt5ajNRQXpGa2pNTFZJZ1hSbFpPSlBaM2VocTg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONzRxbHN4UG01RkxYd1g0ME05WEYxQnFSNnEwcWJlTTBORDljdVlBak5PbVNNRzRHa2VQd1BDdnVfWXB4ZkQ3TWdEX09MUzhYVFM3REhmdzJJN3VBQ2lmVndfNVdyRDlPSUpwR2dTUEJkQnBzbDdIeDFUYUNMRW93dU1Gem9RNThTMU9jZHFPTXBDX1lLejZHa0ozX2lIZFVPV1dHcHloNnNiSzBlNDg4OGlWSVRIY1U3YlhnVUExZkZsMlFKMFE?oc=5"
         }
       ],
-      "query": "Faryngit"
+      "query": "aids"
     },
     {
-      "id": "aeeee78ac5ad",
-      "title": "Ihållande artrit: Se upp för mat som många människor äter varje dag. - Vietnam.vn",
-      "published": "2026-12-08T02:13:18+00:00",
-      "summary": "Ihållande artrit: Se upp för mat som många människor äter varje dag.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3d75f4fd35a5",
+      "title": "U=U: Nyckeln till att främja HIV-prevention från mor till barn. - Vietnam.vn",
+      "published": "2026-12-08T05:37:48+00:00",
+      "summary": "U=U: Nyckeln till att främja HIV-prevention från mor till barn.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamFZaktOZy1rMWtVVVQzM3lWQU5OaGlWLUdKOEdfLS1FSURvZVA5RGhEUGVmbFRxVFFKZVhTYzVwcGtINkJ0dXZRb1FlWXd2RjY0NTFPZkRpRmFzYjlLaVM1b0w1SDlBMjFOX0V0MndrT3E1dURLLWJaZktQTXJ1NnBaYUtmMGNpYlBSbjlnM3hjVmF4WmJ6VlJn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY2JWaTg1ZHM1MDltZnVoU1NyRmdLZUxHY1dfUHphTVlrMy0wcGJjb3lVRmdtUTJ5clhidFJLWnpab0NNYUZ1NWtIQk13VzdtQ1NJdmlZSUhtazFqRWdNOWM0UXJxdV9KeTZVX0ZlZ0FSc3p1aEc2MkVoMktqQUNRVTV3?oc=5"
         }
       ],
-      "query": "Gikt"
+      "query": "aids"
     },
     {
-      "id": "ad4d9f0becf9",
-      "title": "TikTokern Dan Thy gick bort vid 23 års ålder på grund av leukemi: Lätt förbisedda tecken på huden. - Vietnam.vn",
-      "published": "2026-12-07T02:12:59+00:00",
-      "summary": "TikTokern Dan Thy gick bort vid 23 års ålder på grund av leukemi: Lätt förbisedda tecken på huden.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7eb57748c4d1",
+      "title": "Ho Chi Minh-staden ger stöd på 3–7 miljoner VND/månad till teamet som vårdar personer med funktionsnedsättning och HIV/AIDS-patienter. - Vietnam.vn",
+      "published": "2026-12-08T03:35:29+00:00",
+      "summary": "Ho Chi Minh-staden ger stöd på 3–7 miljoner VND/månad till teamet som vårdar personer med funktionsnedsättning och HIV/AIDS-patienter.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZE41LXZVWEVwTFJicUJGMWJIM1BTRTJUdVZtUFRHMUR2a0ZYMXFGUmcyRGFNQXI3NmNlbjlvRUlmYWxrRVJLRGtId2dsRmJJdnFMQTVybG5QcVNqbEpSbEJ2YUxxSDhGMzBEN3Bkb2Y1WUNCMUZuU2dCS2lyMlV0V0tCemdVZVZUMnRVMVlfYk1DSlN0ZzgzVDg2WENuaFk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT01QY2pfbU55Z2RjcGZCN0pYcUQ1cXZNSk9Jd0Z0RVd0VkpqYTU3S1VNY2VGQ0ZzQnRCTkg1cE83TVhMMWk1Ti1LSjByRnZvZ2x6UnpTZ0QzZHRIWHFKeFQ4UDJ4ZkdhaDhXU0tmTDZlQjBvQmg4ODJSek4tZmlncGRvTXpjZjFMZTAzc09MTUtHaFdNY2N6UzhhQ0xJUC1tdUdWWGZUSTlyNG9uTUlaTG5mMmlzSUtMaUE?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "aids"
     },
     {
-      "id": "50a8d7a67a13",
-      "title": "Smärtan och hoppet bakom sjukdomen ledde till Dan Thys död vid 24 års ålder. - Vietnam.vn",
-      "published": "2026-12-06T17:04:57+00:00",
-      "summary": "Smärtan och hoppet bakom sjukdomen ledde till Dan Thys död vid 24 års ålder.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1b4d944334b6",
+      "title": "Aids och HIV i världen: ”Det viktigaste budskapet är att det inte är över” - TV4 Nyheterna",
+      "published": "2026-12-07T21:12:41+00:00",
+      "summary": "Aids och HIV i världen: ”Det viktigaste budskapet är att det inte är över”&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHRSQVJpUmJwclRfWGQxY29oSXVhOVh5SmdnRnk5NlhLMUw1RVZveFVWUFNhLWtxcFktRVU5NXlBOEZhdEFuS3oxUzRkMmpqZHF1T0QwYy1mMHV4SVRyaUk3UFVvdzh6eDd4RGxTQVQwWVZ1eURiamYtdWl1cGZYeVZFdW54QU9TLWhpT1lCbUxLemQxR0t6U281VU1Ebm1TY1hqZ0wyeXNXdW55Q21MamdJMGVoQV95bEV3Rw?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "27e552591aa5",
+      "title": "Khanh Son kommun lanserar den nationella aktionsmånaden för förebyggande och kontroll av hiv/aids år 2026. - Vietnam.vn",
+      "published": "2026-12-07T17:48:32+00:00",
+      "summary": "Khanh Son kommun lanserar den nationella aktionsmånaden för förebyggande och kontroll av hiv/aids år 2026.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDhhYXJLeWU0NVVyLTFYS2hiR3c3M0RjdXlpNTlKbmh1SUJrc2JHSHRqVzdsVHAwVHlpNWFHSmp3SmpBLV9OM19PdDVib190aWhsU1BPa3Q5Y0ROaENmcmFsQ083R2ptV1FtRlFtSkxtZFFKanl3bHhXLXJNVklrbFZyaTNMb3liUzA3TGg1dmprNVV3WTA3WlpR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTBaVFZVU3J6bkVNeHE3anotcUZWbzZtRzY4TEw0elRCN3praDVoNEZid1UtVXJwQmNPckZvel9fekxQaFJiamFFWVc5UkJyVmtNZVhpZUozQmFIOGxwNzk5VTNtbTg1cjFyWndDeGlwVE4xa0NyZno2NGNXb1RyNjJIWDdoR0dTRDRKZUpleHdFQVAwZWNfMlNfZWJOekFFZG9KMzF3?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "aids"
+    },
+    {
+      "id": "23b791711203",
+      "title": "Proaktiv sjukdomsförebyggande, samarbete för att förebygga och kontrollera hiv/aids. - Vietnam.vn",
+      "published": "2026-12-07T12:45:45+00:00",
+      "summary": "Proaktiv sjukdomsförebyggande, samarbete för att förebygga och kontrollera hiv/aids.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDlWamdjcVl0QnNiUWhHWkpqRWhKMkdNM0RoZ1VaR1drV3luV1BwbEpfVklVSGItb3dFc1VGUVV4a2M1V05Fcnptd1lJZm1rRkh5YWFrUXFfQWpBTkR1VDREa2FBTHBnZUd2OUFKRDA3Qk9Pd2d5ZjlYVkFoTDB6el93?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "0290e7ca5223",
+      "title": "Ny information om den manliga studenten som smittats med meningokockencefalit i Ca Mau. - Vietnam.vn",
+      "published": "2026-12-07T08:45:14+00:00",
+      "summary": "Ny information om den manliga studenten som smittats med meningokockencefalit i Ca Mau.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWFh2cUhGdWFaOTRYWXVERDRZc3dHSWxTQUVVeDc2T2pxei1lbEg0RXJFTDU1Z05remFnZzdNenZITlRQN0F4RzItOVBpLV9maGhjUUh4MkljVWF0QU85ZzJtZUpsWXZmalZyVVJRcjhVTV9zbDhOUFFJdnpfNmZQdmJNYXBmeDA?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "377ce30b3aa9",
+      "title": "Tay Ninh: Snabbare digitalisering av medicinska undersöknings- och behandlingsdata. - Vietnam.vn",
+      "published": "2026-12-07T08:45:14+00:00",
+      "summary": "Tay Ninh: Snabbare digitalisering av medicinska undersöknings- och behandlingsdata.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DRmFQVlF0VUJFbmhHa0tlWE1wZVN0dVU0bEtHNmNBMUdrbHF6UlVyWkdEUHRVNjF3dUV6RkgxYWkxRldENm5qeWhINVdsZTRnekNJeEpJbzV4QjZ1Wi1lQktZQ3M3QXIyTm9GS1Zqd3BBR2xFNzN4RDNxMDI2QQ?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "bfa84e9a24ab",
+      "title": "Gia Lai: Utbildning för att öka förmågan att förebygga tobakens skadliga effekter. - Vietnam.vn",
+      "published": "2026-12-07T07:45:11+00:00",
+      "summary": "Gia Lai: Utbildning för att öka förmågan att förebygga tobakens skadliga effekter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjJybWZtQkpZOW9KMzRZSHk1M3VIQ0xxSVlpdUxaQ2lJR1U2X0Rta21iNGlxb0FLeUJfY2FlMlN2Y3lNZTZSNGpncGdJWWxyeVNTWG5ORDdvOEV2N01HY19ySXJKdmlSalk5VnpxSm1paEtzLWFWMFZmdVBKdkVuQ0sxTHc1TExoaE4xTjJ6V0ZvSW9DMVhLNg?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "01f89a1e6035",
+      "title": "Thai Nguyen: De flesta barn i åldern 6 till 60 månader får vitamin A-tillskott. - Vietnam.vn",
+      "published": "2026-12-07T04:38:21+00:00",
+      "summary": "Thai Nguyen: De flesta barn i åldern 6 till 60 månader får vitamin A-tillskott.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc2lVZU1yOTVuU0ltcXpqYmpPeGM3X0Z3Vm04bV9wVlROX2xBc0U5OHFnVmFQeVRDUU9pU1U0OUNEejRiNmoyZE5yTWU3YXZWamx0cXBtWU11MHg1NkFxd2FXMGY2Wktzb0FMY3hHejhzOUNPNElGMDhRZGN0TDZNZkpIeTJId0l4Y1BIQWJJRDlScG5UNUVNaF8tTQ?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "f544cfb800bd",
+      "title": "En mycket märklig ny upptäckt i mästerverket Mona Lisa. - Vietnam.vn",
+      "published": "2026-12-01T20:18:03+00:00",
+      "summary": "En mycket märklig ny upptäckt i mästerverket Mona Lisa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3d3A0YWxNdzVSTFY5NTdaZE9ER0RheU4wTFFNbmtiS0NyWWZrTE8wXzlLWG1TdWg4NGpVak5haXNTdHFhN3pXbzZNaFZhTTBVSzY1dndtQWhiLVVkcE9XTUdLZDhiX09lcWxwOFJnbGxXdDVydThWcFpOWU1OR0k?oc=5"
+        }
+      ],
+      "query": "alopeci"
+    },
+    {
+      "id": "a93b997b3c05",
+      "title": "Desensibilisering över natten för en kvinna med ett giftigt ormbett som hade en serumallergi. - Vietnam.vn",
+      "published": "2026-12-08T13:39:08+00:00",
+      "summary": "Desensibilisering över natten för en kvinna med ett giftigt ormbett som hade en serumallergi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnVhckEtM2djMV9xdkJzblhqQmpOTFJYd0FCTExnSVMxcGRQQVh3VTdQMG44NDVDY2JBWlp1VXpNMHZwZEs4MlAxY2N3WVhmVVVTcmxkNnhLVzNpNVY5RVY1emg4NWtVZ0RXaGhIMHVWcng5ZmVuNDVGTHBaRkJHcW05Ym9KRWdSVGd1NWJmbkd4SDBObFgwTmVjLWpCWVB3?oc=5"
+        }
+      ],
+      "query": "anafylaktisk chock"
+    },
+    {
+      "id": "e8f22b512869",
+      "title": "Positivt allergitest, läkare arbetade hela natten för att hjälpa patienten att administrera ormmotgift. - Vietnam.vn",
+      "published": "2026-12-08T13:39:06+00:00",
+      "summary": "Positivt allergitest, läkare arbetade hela natten för att hjälpa patienten att administrera ormmotgift.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFJkUWdoVDVkRVRDVm5PRVlmcjlab3NEenFJV09nWTNpZ0h6dmxaaHFjcUkxX0xlQks5Si1xeFRlRy1hbHdqanBwcGE5VElsTUVuVF9ldGNVZzM2aWdrRUxpMnJ3TkF0YTJYVnB1X2UtNjZXQ0NoYXZORHJLdEFqYWlkZnkwZEwxTnV5QllXRDB6bXZiTW9Lcnd3UnE4Q0trSUdsdTE5VjRUanZfZUpzdDktbXg?oc=5"
+        }
+      ],
+      "query": "anafylaktisk chock"
+    },
+    {
+      "id": "1900986aab44",
+      "title": "Medicinsk nyhetsuppdatering 8 december: Riktad terapi öppnar nya vägar för behandling av autoimmuna sjukdomar. - Vietnam.vn",
+      "published": "2026-12-08T04:15:50+00:00",
+      "summary": "Medicinsk nyhetsuppdatering 8 december: Riktad terapi öppnar nya vägar för behandling av autoimmuna sjukdomar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRnd4UjJpc1BwLTVCS2VIQ3RZakpMdHQ1UktnU1lqMTJDMDJkU09rQWtvWHVpWEVlaTdsN2dTWmV0RW1seDRENDRkUGN5cmt6M2JNYXJFNC1Pdy00N1JOUjVtV19qYWo2OXgxSjVUSWNLbzFETnNCdUJoYzFlb2xaOEFwdWx5UGJodGNKcTNWdEZtNVNaV2F6RTl2c3NDb2hNa2R3N1M0VzdBcXpIYnc?oc=5"
+        }
+      ],
+      "query": "anafylaktisk chock"
+    },
+    {
+      "id": "d3cd9724cf6d",
+      "title": "En 15-årig pojke konstaterades ha högt blodtryck under en hälsokontroll och är nu i kritiskt tillstånd på grund av hjärtproblem. - Vietnam.vn",
+      "published": "2026-12-08T13:06:36+00:00",
+      "summary": "En 15-årig pojke konstaterades ha högt blodtryck under en hälsokontroll och är nu i kritiskt tillstånd på grund av hjärtproblem.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNsZ3VoQ21SVXU5cE5SWk5CVFNYX1JDOExrWjBNTlJFTE1vTWtOYkJPOXI5MHFGcnItY1dJTGZJWjFOZExmb3VhcFZnd1hJbmR6djEtZGtRc0JEbjB4NVZtd2NqbmVNMDVYQTZ2SHhCT2ZUdzFWdVpGaWJ6MjdVOTFqY1g4Skh0N1F3OGhEXzM1cUpyd3VDbWwwcnBFLTNfTUFR?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "012169cc2fef",
+      "title": "15-årig pojke i kritiskt tillstånd på grund av högt blodtryck. - Vietnam.vn",
+      "published": "2026-12-08T08:38:10+00:00",
+      "summary": "15-årig pojke i kritiskt tillstånd på grund av högt blodtryck.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93Rnc1RHVOMEdES3R3NDM3Ml9iSHJZUlpRcEFlel82SFkxU1VlUHFMYk5rN2ZzMlRBY3JaX1AyVzFvcU0zM3RVOFpMSzhFSXBSTlBNU0hYbkRIeEpqLWtHVWFucXQ0Y1ktdXVIR3dCU2hlaEp2U2VtZQ?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "e5bd72fc2789",
+      "title": "Varning för metadonförgiftning hos barn: Den dödliga fällan från gamla läskflaskor. - Vietnam.vn",
+      "published": "2026-12-08T08:06:09+00:00",
+      "summary": "Varning för metadonförgiftning hos barn: Den dödliga fällan från gamla läskflaskor.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkI0YkR3NkxsalRyMzhrMllNcnBqUUVKZVJhcWxtajNRX2hPMUI3N0lJOUZoU09jbUlSZUFPUjYydUtUdEN2aWNtQ2wxa1dhaDQwMUpIWElRMHlvX0lydzRrT1RFUHZrNXhMMFYtTjQ2cVpJOTktMXM4Z0N1RlgyRDVxSUE0ZDZteDJyNDM2MG9FOFVIcEVmNHRYZzd1UjA?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "67b0b04a8a80",
+      "title": "Pojke överlever efter att allvarlig hjärtsjukdom upptäckts under landsomfattande hälsokontroll. - Vietnam.vn",
+      "published": "2026-12-08T03:37:57+00:00",
+      "summary": "Pojke överlever efter att allvarlig hjärtsjukdom upptäckts under landsomfattande hälsokontroll.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2x3Y2tSdEYzTEk3YV9kdTB0Q3BKRkFCRGdSenM2RUFZMU9zYTVBU3JuODhFcXZKTVd6RThsVlhGTHJaWmxYc0hlNTNXNl9JVXpGeXZKMFQ4aUF4eXR0b2hTR1N5SHlBX2dfNHFWcTBqUlJER0RlbUZ3TG5Jbllack8yZFNCZG9lMVhFQTBjMHdzcnpzX2dWSjgzQjJES2Vu?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "0453437e10f6",
+      "title": "Man drabbas av fotnekros efter att ha trampat på skaldjursskal. - Vietnam.vn",
+      "published": "2026-12-07T13:45:55+00:00",
+      "summary": "Man drabbas av fotnekros efter att ha trampat på skaldjursskal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGpXeUtLeHhnbFlJb2poM0VBWDNJQmV2c2c5T0FLLWhqcGREVTZDOW0tZUVwcDgyMkFhV3NIMmphVFF3MUZnYjNKNlZ0dVU3allUTmstTXY2M0NfbWdwaXNpTktuQUl1TENEMG84Wm92aDZQWHdMNWpQSVRTR1JTWnU3WFZEVFRnUkJGTU13?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "76d7c3bbc85e",
+      "title": "Var medveten om risken för komplikationer av lunginflammation när du har säsongsinfluensa. - Vietnam.vn",
+      "published": "2026-12-07T12:45:44+00:00",
+      "summary": "Var medveten om risken för komplikationer av lunginflammation när du har säsongsinfluensa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SV2RmRHRLREl2ZnM0dlFyZmZSNzZCdzc1ZVpzdXdQcHp6YzVGb0dsTE9MS0IxWHhrNXktSTRuSXJMa29ld2dZdU90WDA1dnB0MUNRanJxbDhyZFJEbUpMMWNIRUtqYjFLb2FSMHlEMkt4Yi01LWtkelRzTmU?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "e39df1abbe3b",
+      "title": "Risk för komplikationer av säsongsinfluensa hos äldre - Vietnam.vn",
+      "published": "2026-12-06T02:06:17+00:00",
+      "summary": "Risk för komplikationer av säsongsinfluensa hos äldre&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pN1k2SGdac1hCN2hwT2JwaHd5M2daUm5vb2tYMklwTS1PTndKRnNWU25STjRmYTdyN2U3TGhTUHBRZklVYWhmMk54S1htMWZHbXMzeGx2dHBkS2JUQjlNaFJIQ0VpdWNIQUNNNklvY01QZWxRb0RSQg?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "bf20856e91af",
+      "title": "RSV-viruset hotar spädbarns hälsa under deras första månader i livet. - Vietnam.vn",
+      "published": "2026-12-04T15:49:00+00:00",
+      "summary": "RSV-viruset hotar spädbarns hälsa under deras första månader i livet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWJ2M0xsZWpFbkp5S3FJMFh5ZXFxc3UwZ3JrT29SakRLSmRpTXVFTkxwTUoxTzU1SGJKMk42dTA5VlJPSV9ERkRlS0ZfbHIzSVh2anUzNG1rV0h3dzhwdkZmVk9WbzAyTkVrNUpDRXV5TEV5TU5lWFdMSG5YTnE2bjBIczFZTGN5?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "e21c220cc7e2",
+      "title": "Vattkoppor hos vuxna: Underskatta inte risken för allvarliga komplikationer. - Vietnam.vn",
+      "published": "2026-12-03T18:35:24+00:00",
+      "summary": "Vattkoppor hos vuxna: Underskatta inte risken för allvarliga komplikationer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWmxhWlBCSzU2ZndFb3pwaE01RmlIUkpQT3R4WHQ4V1lpMEhScmE5VDNvNE9ubEdpUktzQndvRFdoUkliRkZjd0RMVVp0UDNYVm41U1VSTXJvNVZ3MDdXRjE5NEN4cFZ1QzlYQU82Yk1KZ0FtNVJVVEdhekhKVEVIRnVZTFc1ZFptODgtVjQxU3M?oc=5"
+        }
+      ],
+      "query": "andningssvikt"
+    },
+    {
+      "id": "860a3594bfd3",
+      "title": "Över 500 experter deltog i den årliga vetenskapliga konferensen om dermatologi i An Giang. - Vietnam.vn",
+      "published": "2026-12-05T10:40:31+00:00",
+      "summary": "Över 500 experter deltog i den årliga vetenskapliga konferensen om dermatologi i An Giang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzA1VXhfVWVvTEdxc3RnZHZqR25jcWxMMVVSUFNhalFQRnNUWkpTazFhNjhxNDZQelR0YkR6ektLckUxbjQ2MmdOc21BNGtDR0JsdVBtNzlLbjhlOUlMNDJjVkNKaFFYZDRNZjU3bXdRWlVRZzdIekFLSXZuVGlIX0dfUXpGSFhKYVJaZ21wRmdKMHM4VE5kSjUwQzIxckJZeUZ3eGZn?oc=5"
+        }
+      ],
+      "query": "atopisk dermatit"
+    },
+    {
+      "id": "7f34ed34d336",
+      "title": "Den 42-årige mannen återfick sin hälsa genom att springa barfota. - Vietnam.vn",
+      "published": "2026-12-05T00:58:40+00:00",
+      "summary": "Den 42-årige mannen återfick sin hälsa genom att springa barfota.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWhjNm8weV9oUkJRWGlkMGhXOTZBSXk5ZEFhcTFuRVlKTGZCMzJzMC1UZ29XV3RNMElnQkJpaWpXTGpRLWRpN2pNenh6X2NXZzJvczhRbzk3M2h6ckZXV081aUtvVjhPWG1NekNlUmxkVm5sZWpKc3Y5N0h1U01yanR1dTBKMDg4aE0yWklLNHZncXoyYWxXYmxLcw?oc=5"
+        }
+      ],
+      "query": "atopisk dermatit"
     }
   ]
 }

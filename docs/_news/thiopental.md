@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (22)
+## Relaterade nyheter (23)
 
 ### [SK Hynix och TSMC ska minska sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
 
@@ -89,6 +89,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
+
+---
+
+### [Pelle Sandstrak berättar hur det är att leva med tourettes syndrom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Tourettes syndrom</span>
+
+<span class="news-basis">Koppling: “Tourettes syndrom” → förutsagd indikation ”Tourette syndrome” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
 
 ---
 

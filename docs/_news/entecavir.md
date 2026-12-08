@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Entecavir. 9 förutsagda indikationer."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Entecavir?">
-<strong>Entecavir</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Entecavir</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Entecavir med de
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (9)
+
+### [Ho Chi Minh-staden ger stöd på 3–7 miljoner VND/månad till teamet som vårdar personer med funktionsnedsättning och HIV/AIDS-patienter.](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT01QY2pfbU55Z2RjcGZCN0pYcUQ1cXZNSk9Jd0Z0RVd0VkpqYTU3S1VNY2VGQ0ZzQnRCTkg1cE83TVhMMWk1Ti1LSjByRnZvZ2x6UnpTZ0QzZHRIWHFKeFQ4UDJ4ZkdhaDhXU0tmTDZlQjBvQmg4ODJSek4tZmlncGRvTXpjZjFMZTAzc09MTUtHaFdNY2N6UzhhQ0xJUC1tdUdWWGZUSTlyNG9uTUlaTG5mMmlzSUtMaUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT01QY2pfbU55Z2RjcGZCN0pYcUQ1cXZNSk9Jd0Z0RVd0VkpqYTU3S1VNY2VGQ0ZzQnRCTkg1cE83TVhMMWk1Ti1LSjByRnZvZ2x6UnpTZ0QzZHRIWHFKeFQ4UDJ4ZkdhaDhXU0tmTDZlQjBvQmg4ODJSek4tZmlncGRvTXpjZjFMZTAzc09MTUtHaFdNY2N6UzhhQ0xJUC1tdUdWWGZUSTlyNG9uTUlaTG5mMmlzSUtMaUE?oc=5)
+
+---
+
+### [Aids och HIV i världen: ”Det viktigaste budskapet är att det inte är över” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHRSQVJpUmJwclRfWGQxY29oSXVhOVh5SmdnRnk5NlhLMUw1RVZveFVWUFNhLWtxcFktRVU5NXlBOEZhdEFuS3oxUzRkMmpqZHF1T0QwYy1mMHV4SVRyaUk3UFVvdzh6eDd4RGxTQVQwWVZ1eURiamYtdWl1cGZYeVZFdW54QU9TLWhpT1lCbUxLemQxR0t6U281VU1Ebm1TY1hqZ0wyeXNXdW55Q21MamdJMGVoQV95bEV3Rw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHRSQVJpUmJwclRfWGQxY29oSXVhOVh5SmdnRnk5NlhLMUw1RVZveFVWUFNhLWtxcFktRVU5NXlBOEZhdEFuS3oxUzRkMmpqZHF1T0QwYy1mMHV4SVRyaUk3UFVvdzh6eDd4RGxTQVQwWVZ1eURiamYtdWl1cGZYeVZFdW54QU9TLWhpT1lCbUxLemQxR0t6U281VU1Ebm1TY1hqZ0wyeXNXdW55Q21MamdJMGVoQV95bEV3Rw?oc=5)
+
+---
+
+### [Khanh Son kommun lanserar den nationella aktionsmånaden för förebyggande och kontroll av hiv/aids år 2026.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTBaVFZVU3J6bkVNeHE3anotcUZWbzZtRzY4TEw0elRCN3praDVoNEZid1UtVXJwQmNPckZvel9fekxQaFJiamFFWVc5UkJyVmtNZVhpZUozQmFIOGxwNzk5VTNtbTg1cjFyWndDeGlwVE4xa0NyZno2NGNXb1RyNjJIWDdoR0dTRDRKZUpleHdFQVAwZWNfMlNfZWJOekFFZG9KMzF3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTBaVFZVU3J6bkVNeHE3anotcUZWbzZtRzY4TEw0elRCN3praDVoNEZid1UtVXJwQmNPckZvel9fekxQaFJiamFFWVc5UkJyVmtNZVhpZUozQmFIOGxwNzk5VTNtbTg1cjFyWndDeGlwVE4xa0NyZno2NGNXb1RyNjJIWDdoR0dTRDRKZUpleHdFQVAwZWNfMlNfZWJOekFFZG9KMzF3?oc=5)
+
+---
+
+### [Proaktiv sjukdomsförebyggande, samarbete för att förebygga och kontrollera hiv/aids.](https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDlWamdjcVl0QnNiUWhHWkpqRWhKMkdNM0RoZ1VaR1drV3luV1BwbEpfVklVSGItb3dFc1VGUVV4a2M1V05Fcnptd1lJZm1rRkh5YWFrUXFfQWpBTkR1VDREa2FBTHBnZUd2OUFKRDA3Qk9Pd2d5ZjlYVkFoTDB6el93?oc=5)
+
+2026-12-07 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDlWamdjcVl0QnNiUWhHWkpqRWhKMkdNM0RoZ1VaR1drV3luV1BwbEpfVklVSGItb3dFc1VGUVV4a2M1V05Fcnptd1lJZm1rRkh5YWFrUXFfQWpBTkR1VDREa2FBTHBnZUd2OUFKRDA3Qk9Pd2d5ZjlYVkFoTDB6el93?oc=5)
+
+---
 
 ### [Hung Yen samarbetar mot målet att få ett slut på aids-epidemin senast 2030.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2prS3owM3prWTlmVFJ1Wjd3RHFnTzhJSm5iMmtPUzRlYTNxTEg0a0U3aUdSYUdQQ1FFckstV0tnOWNFbGtMX3pBZ2hQbmVtYTlpRjc5ZGZMRXlNWjZTYlJEaFMyT3VYbjdibG40RVlqRVhRMGx2bml3RHFDejZzbmJqQWROM2MxN3FjS21WNUdGMVc0cFo1eDE5YnZsRDg4SkE?oc=5)
 

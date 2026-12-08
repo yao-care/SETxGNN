@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Sunitinib?">
-<strong>Sunitinib</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 5 förutsagda indikationer.
+<strong>Sunitinib</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 5 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Sunitinib med de
 <p><a href="{{ '/drugs/sunitinib/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (16)
+
+### [Genombrott mot cancer närmar sig TLV – oro för högt pris - Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
+
+---
 
 ### [Kim har en tumör i ansiktet som växer okontrollerat: "Bättre att folk frågar" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5)
 
