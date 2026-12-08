@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 7 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 11 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om vattkoppor (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (11)
+
+### [Barnen som får gratisvaccin mot vattkoppor - Borås Tidning](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZNVNJSG9qaGhDUFQ0czNQTmpzOU44X1ZGTzkwUTl2MURudVBxOE9FdG1yRUVMRzdpSzZLY3dQdHFka1ZHbGEwN1BMRGpfemlsNHVSVnI0anNJbmpmTjhjb2hnSjNnN3J3Vml5NE1yaTNNaTB4UUE?oc=5)
+
+2026-12-06
+
+Källa: [Borås Tidning](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZNVNJSG9qaGhDUFQ0czNQTmpzOU44X1ZGTzkwUTl2MURudVBxOE9FdG1yRUVMRzdpSzZLY3dQdHFka1ZHbGEwN1BMRGpfemlsNHVSVnI0anNJbmpmTjhjb2hnSjNnN3J3Vml5NE1yaTNNaTB4UUE?oc=5)
+
+---
+
+### [Nu blir vaccin mot vattkoppor gratis för barn - Sveriges Radio](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGx4VGtMME1ZbWFERzRUX2JKVHB0YWtraUtldnhhMnNoT0JiX0NNVDJKVUY5M3ZnVkRoY0txSzhONVZyWlZvTGRRRENiZTlQbGRTb0NXaDZ5cVllUjlpS00ycm9vYkE0bmdmM2ZKWk1sYzBETllkbnJBU0ZOekRIMEc3VUQzZDhDa3c?oc=5)
+
+2026-12-06
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGx4VGtMME1ZbWFERzRUX2JKVHB0YWtraUtldnhhMnNoT0JiX0NNVDJKVUY5M3ZnVkRoY0txSzhONVZyWlZvTGRRRENiZTlQbGRTb0NXaDZ5cVllUjlpS00ycm9vYkE0bmdmM2ZKWk1sYzBETllkbnJBU0ZOekRIMEc3VUQzZDhDa3c?oc=5)
+
+---
+
+### [Barn börjar vaccineras mot vattkoppor – det här gäller - Nya Lidköpings](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGg5VFVraktYTXpSa25GbVhfQ1dYMnpzd2t2NFZuSFRHd0JEczV0TTdXejlGQXYwR0lBeVV3eGNPSEx6TXk1M3F3VHpoVDJnMjZLZHdpeFhhUGJsTEo5Slp6djhQVFpCSTFuS3FYMmN2M2xYdnpGVjJMemVBRE1kbHYzbmFVZ3c?oc=5)
+
+2026-12-04
+
+Källa: [Nya Lidköpings-Tidningen](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGg5VFVraktYTXpSa25GbVhfQ1dYMnpzd2t2NFZuSFRHd0JEczV0TTdXejlGQXYwR0lBeVV3eGNPSEx6TXk1M3F3VHpoVDJnMjZLZHdpeFhhUGJsTEo5Slp6djhQVFpCSTFuS3FYMmN2M2xYdnpGVjJMemVBRE1kbHYzbmFVZ3c?oc=5)
+
+---
 
 ### [Vattkoppor hos vuxna: Underskatta inte risken för allvarliga komplikationer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWmxhWlBCSzU2ZndFb3pwaE01RmlIUkpQT3R4WHQ4V1lpMEhScmE5VDNvNE9ubEdpUktzQndvRFdoUkliRkZjd0RMVVp0UDNYVm41U1VSTXJvNVZ3MDdXRjE5NEN4cFZ1QzlYQU82Yk1KZ0FtNVJVVEdhekhKVEVIRnVZTFc1ZFptODgtVjQxU3M?oc=5)
 
 2026-12-03
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWmxhWlBCSzU2ZndFb3pwaE01RmlIUkpQT3R4WHQ4V1lpMEhScmE5VDNvNE9ubEdpUktzQndvRFdoUkliRkZjd0RMVVp0UDNYVm41U1VSTXJvNVZ3MDdXRjE5NEN4cFZ1QzlYQU82Yk1KZ0FtNVJVVEdhekhKVEVIRnVZTFc1ZFptODgtVjQxU3M?oc=5)
+
+---
+
+### [Så hänger vattkoppor och bältros ihop - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxORjBhSXpKd01FS3lvOW1hVHlYa013Y1J5V2F2Yi1FZGZ6ZTZHNXZpeVp6akFoUVZQZUtYWnkxR2ZhVEIxZnJiRE41eFdLelRaMTd1R0VlcUxDZndHVWtYQmx4Wk10WWpRcjdRMDRQS2ZMT2JPRG9udnpxczFhX1IyOFBES3l0eE5fMGNjd3JPbw?oc=5)
+
+2026-12-02
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxORjBhSXpKd01FS3lvOW1hVHlYa013Y1J5V2F2Yi1FZGZ6ZTZHNXZpeVp6akFoUVZQZUtYWnkxR2ZhVEIxZnJiRE41eFdLelRaMTd1R0VlcUxDZndHVWtYQmx4Wk10WWpRcjdRMDRQS2ZMT2JPRG9udnpxczFhX1IyOFBES3l0eE5fMGNjd3JPbw?oc=5)
 
 ---
 

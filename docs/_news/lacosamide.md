@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lacosamide. 10 förutsagda indikationer."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lacosamide?">
-<strong>Lacosamide</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Lacosamide</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lacosamide med d
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Sofia drabbades av tvångssyndrom i tonåren: "Jag var mobbad och passade inte in" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3hiMmVpdDZuZkIwUFBycXRGT2pxS3R5Z180b0RNQ0dwLXRJNTlTSUxLTmljMy04TDMxaDlNUkxxN2JoSkF3eU9LTVp4ZTBfbWZ2MDlFTHVSSHlLbUdDbkw5bERvc3BOdDVLdl9YSVNYTWRYZS1OX1g0WG5kdzlCTG1ac3RYT0E5b3lPaWtQaUdtZnhoSkxOWFVIX2Znd0NnM1dvSm5ienFHWWZGUVR2RFAyMDJiQUxNdTBHSTBWSkRRYXJK?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tvångssyndrom</span>
+
+<span class="news-basis">Koppling: “tvångssyndrom” → förutsagd indikation ”tvångssyndrom (obsessive-compulsive disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3hiMmVpdDZuZkIwUFBycXRGT2pxS3R5Z180b0RNQ0dwLXRJNTlTSUxLTmljMy04TDMxaDlNUkxxN2JoSkF3eU9LTVp4ZTBfbWZ2MDlFTHVSSHlLbUdDbkw5bERvc3BOdDVLdl9YSVNYTWRYZS1OX1g0WG5kdzlCTG1ac3RYT0E5b3lPaWtQaUdtZnhoSkxOWFVIX2Znd0NnM1dvSm5ienFHWWZGUVR2RFAyMDJiQUxNdTBHSTBWSkRRYXJK?oc=5)
+
+---
 
 ### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
 

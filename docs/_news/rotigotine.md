@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rotigotine. 10 förutsagda indikationer."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rotigotine?">
-<strong>Rotigotine</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Rotigotine</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rotigotine med d
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (18)
+## Relaterade nyheter (19)
+
+### [Allt fler vill ta bort sin adhd- eller autismdiagnos – därför - Metro Mode](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlYyZGRSYjhBc0gzZVQ4YmttNUMxVjlOU09kclYtOTVtY3RlR25XeFBibC1VVy1VLVl1N3lqazJyQlBxdDh0anBIUzdsNVEwTFpZX2hpaFpxVzhaX0tqRVR2cU5xc1dPUHBQV1M4YVh5REZOTzcwVHpOMFFGd1Exc05pbl9JZ2ZjVVVRWnJEQUZvUnFRWWdNMVJLSHBnNU02QjllQmpxUXQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Metro Mode](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlYyZGRSYjhBc0gzZVQ4YmttNUMxVjlOU09kclYtOTVtY3RlR25XeFBibC1VVy1VLVl1N3lqazJyQlBxdDh0anBIUzdsNVEwTFpZX2hpaFpxVzhaX0tqRVR2cU5xc1dPUHBQV1M4YVh5REZOTzcwVHpOMFFGd1Exc05pbl9JZ2ZjVVVRWnJEQUZvUnFRWWdNMVJLSHBnNU02QjllQmpxUXQ?oc=5)
+
+---
 
 ### [Att leva med schizofreni - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRTRLU0swNjVFVHBJeVhmalZzcnR6elQtZmpBNnRaN043SGExblZWd011VEZkM01YbmQtQ3Z6R0x2U3UyNlFtV0liMU1PNzF3YlNjV0FHQ2JtOFMyX1dDbGo2bkRnZ0hDLUdqQXJmdnd5eV9pVnRDbWpScmhzZw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 16 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 17 artiklar, 11 relaterade läkemedel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”ADHD” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (16)
+## Relaterade nyheter (17)
+
+### [Allt fler vill ta bort sin adhd- eller autismdiagnos – därför - Metro Mode](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlYyZGRSYjhBc0gzZVQ4YmttNUMxVjlOU09kclYtOTVtY3RlR25XeFBibC1VVy1VLVl1N3lqazJyQlBxdDh0anBIUzdsNVEwTFpZX2hpaFpxVzhaX0tqRVR2cU5xc1dPUHBQV1M4YVh5REZOTzcwVHpOMFFGd1Exc05pbl9JZ2ZjVVVRWnJEQUZvUnFRWWdNMVJLSHBnNU02QjllQmpxUXQ?oc=5)
+
+2026-12-07
+
+Källa: [Metro Mode](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlYyZGRSYjhBc0gzZVQ4YmttNUMxVjlOU09kclYtOTVtY3RlR25XeFBibC1VVy1VLVl1N3lqazJyQlBxdDh0anBIUzdsNVEwTFpZX2hpaFpxVzhaX0tqRVR2cU5xc1dPUHBQV1M4YVh5REZOTzcwVHpOMFFGd1Exc05pbl9JZ2ZjVVVRWnJEQUZvUnFRWWdNMVJLSHBnNU02QjllQmpxUXQ?oc=5)
+
+---
 
 ### [Efter drygt 3 000 hjärnavbildningar: Forskare gör häpnadsväckande upptäckt om orsaken till adhd och autism - Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckw4bXplUlhwVHFibmJiejdQdTEzTzlSSXZ0bVVyS1d4ZzRkdTljYmlSRmE4UGRWWmNUZDlMU3RfeHR6UHNLcEdNUFpaVUkwTjVaOXRIbXNXT2FfUXlCdXhIMHRPN3ZzUy1wTXJIN1A2ZWlvSDhiR3hpQzY3a1Y2TEQtenRHTVFGcFF5ZFdrOUV3Q0pFdFhLWTFDUmloZlVVUWVkM1M3S1hxTVAyYUxpNTBkYkdSRFlJNE9MZkxnREwxWjE0bExlTk9xSUMwdw?oc=5)
 

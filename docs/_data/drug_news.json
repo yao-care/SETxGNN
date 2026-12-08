@@ -63,12 +63,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Nyheter om Baclofen",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -80,12 +80,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nyheter om Bendamustine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/bimatoprost/": [
@@ -104,24 +104,24 @@
     {
       "url": "/news/biperiden/",
       "title": "Nyheter om Biperiden",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/bupropion/": [
     {
       "url": "/news/bupropion/",
       "title": "Nyheter om Bupropion",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/busulfan/": [
@@ -201,16 +201,28 @@
       "count": 3
     }
   ],
+  "/drugs/citalopram/": [
+    {
+      "url": "/news/citalopram/",
+      "title": "Nyheter om Citalopram",
+      "count": 1
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Nyheter om tvångssyndrom (obsessive-compulsive disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/clomipramine/": [
     {
       "url": "/news/clomipramine/",
       "title": "Nyheter om Clomipramine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/clonidine/": [
@@ -253,12 +265,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Nyheter om Clozapine",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -270,12 +282,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/dalbavancin/": [
@@ -306,12 +318,12 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nyheter om Dasatinib",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/deferasirox/": [
@@ -366,12 +378,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Nyheter om Diazepam",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/dimenhydrinate/": [
@@ -407,12 +419,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nyheter om Docetaxel",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/dorzolamide/": [
@@ -436,12 +448,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nyheter om Doxorubicin",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/dronedarone/": [
@@ -460,12 +472,24 @@
     {
       "url": "/news/droperidol/",
       "title": "Nyheter om Droperidol",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
+    }
+  ],
+  "/drugs/duloxetine/": [
+    {
+      "url": "/news/duloxetine/",
+      "title": "Nyheter om Duloxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Nyheter om tvångssyndrom (obsessive-compulsive disorder)",
+      "count": 1
     }
   ],
   "/drugs/ebastine/": [
@@ -544,12 +568,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nyheter om Everolimus",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/exemestane/": [
@@ -568,12 +592,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nyheter om Famciclovir",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/chickenpox/",
       "title": "Nyheter om vattkoppor (chickenpox)",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -609,12 +633,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nyheter om Fludarabine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/fluoxetine/": [
@@ -710,36 +734,41 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nyheter om Lacosamide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Nyheter om tvångssyndrom (obsessive-compulsive disorder)",
+      "count": 1
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Nyheter om Lenalidomide",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nyheter om Lenvatinib",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/levonorgestrel/": [
@@ -770,12 +799,12 @@
     {
       "url": "/news/lomustine/",
       "title": "Nyheter om Lomustine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/lynestrenol/": [
@@ -830,12 +859,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/mexiletine/": [
@@ -866,12 +895,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Nyheter om Midodrine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/milrinone/": [
@@ -931,12 +960,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nyheter om Nortriptyline",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/olsalazine/": [
@@ -955,12 +984,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nyheter om Oxaliplatin",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/oxybutynin/": [
@@ -1003,12 +1032,12 @@
     {
       "url": "/news/pazopanib/",
       "title": "Nyheter om Pazopanib",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/prasugrel/": [
@@ -1140,12 +1169,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nyheter om Ropinirole",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/schizophrenia/",
@@ -1169,12 +1198,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/schizophrenia/",
@@ -1222,12 +1251,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nyheter om Sunitinib",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/tamsulosin/": [
@@ -1311,12 +1340,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nyheter om Vinblastine",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/xylitol/": [

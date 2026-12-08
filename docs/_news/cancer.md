@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om tumör (cancer)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om tumör (cancer). 13 artiklar, 15 relaterade läkemedel."
+description: "Hälsonyheter om tumör (cancer). 15 artiklar, 15 relaterade läkemedel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om tumör (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om tumör (cancer)?">
-<strong>tumör (cancer)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 15 relaterade läkemedel.
+<strong>tumör (cancer)</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 15 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”tumör” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (13)
+## Relaterade nyheter (15)
+
+### [Kim har en tumör i ansiktet som växer okontrollerat: "Bättre att folk frågar" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5)
+
+2026-12-07
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5)
+
+---
 
 ### [En 34-årig man fick diagnosen kolorektal cancer eftersom han ignorerade varningssignaler.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cVJMX3dHbkF3NEVPSFZfYWlBNlpfaUFJTWNCUDNFXzdyQXFpMXVpZlp5ZlplY2taN3JBRVpMbWV0VXBuZVhQeTBNc3NFZXBTZmZYLXExMnlieGV5UGpQNlFqRW5rNVBfX1hwV3hjOFprdEE2bE1OMnZYZkhaaDZMSlhkZ01BYjIxMDBFaFZTQQ?oc=5)
 
@@ -75,6 +83,14 @@ Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZi
 2026-12-05
 
 Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTE9KWkpxakk4RklLaXFzVFVOQUYwaUxPd2h5YWROOV9vR196SHFVd0JrdFd6R216TjBBc0dIT1h0VHBRMUQtRGlQQWdwWWtnSjJrWXppanZpTWUyU2tFSEFVSUNyRWxId3AxOUs0bzl1V3ctQUI4SXhMWXdvNA?oc=5)
+
+---
+
+### [Medan en 21-årig man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVo0WjB0QnZHcWFnMXBsVmpURDBuZ0lnbi11QUNIREZDZGM3Vi10MFpqN012X21LMjQzNnRhSkhIY1JUZlVyM0Y0SzJmUnRzVFZxWmlaYmFoLUQxNzVtMEZSSThJUXZZVzBGcHhjRGFlZWpURHdrNXpfR1NyQ3JtSy1WMjZKeXpvX0x3dW0tSG4tbjZYMWR4VkJjUnFQaldyQ0JuTnNLQjg4bjA5anBtY0JfOTVYczQ1?oc=5)
+
+2026-12-04
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVo0WjB0QnZHcWFnMXBsVmpURDBuZ0lnbi11QUNIREZDZGM3Vi10MFpqN012X21LMjQzNnRhSkhIY1JUZlVyM0Y0SzJmUnRzVFZxWmlaYmFoLUQxNzVtMEZSSThJUXZZVzBGcHhjRGFlZWpURHdrNXpfR1NyQ3JtSy1WMjZKeXpvX0x3dW0tSG4tbjZYMWR4VkJjUnFQaldyQ0JuTnNLQjg4bjA5anBtY0JfOTVYczQ1?oc=5)
 
 ---
 
