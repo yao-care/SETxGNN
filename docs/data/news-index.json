@@ -1,32 +1,7 @@
 {
-  "generated": "2026-12-08T03:45:33.575829+00:00",
+  "generated": "2026-12-08T13:42:05.680180+00:00",
   "count": 117,
   "news": [
-    {
-      "id": "dc9000aa67fe",
-      "title": "Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom",
-      "published": "2026-12-07T13:57:23+00:00",
-      "sources": [
-        {
-          "name": "Läkartidningen",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "Kranskärlssjukdom",
-          "related_drugs": [
-            {
-              "slug": "ebastine",
-              "name": "Ebastine",
-              "url": "/drugs/ebastine/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "54bbcbd60582",
       "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
@@ -97,6 +72,31 @@
               "slug": "rotigotine",
               "name": "Rotigotine",
               "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc9000aa67fe",
+      "title": "Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom",
+      "published": "2026-12-07T13:57:23+00:00",
+      "sources": [
+        {
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "Kranskärlssjukdom",
+          "related_drugs": [
+            {
+              "slug": "ebastine",
+              "name": "Ebastine",
+              "url": "/drugs/ebastine/"
             }
           ]
         }

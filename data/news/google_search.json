@@ -1,8 +1,23 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T03:44:36.079717+00:00",
-  "count": 14,
+  "fetched_at": "2026-12-08T13:41:07.451736+00:00",
+  "count": 11,
   "queries": [
+    "16p11.2-deletion",
+    "ACE-hämmarinducerat angioödem",
+    "ADHD",
+    "APBD",
+    "ARVC",
+    "Aarskogs syndrom",
+    "Akne",
+    "Akut pulmonell hjärtsjukdom",
+    "Akut smittsam konjunktivit",
+    "Ambras syndrom",
+    "Ambras typ av hypertrichosis universalis congenita",
+    "Anorektal striktur",
+    "BPES",
+    "Bechterews sjukdom",
+    "Benign prostatahyperplasi",
     "Beta-ketotiolasbrist",
     "Brennertumör",
     "Bröstvårtscancer",
@@ -47,25 +62,36 @@
     "Klassiskt stelmanssyndrom",
     "Kohlschütter-Tönz syndrom",
     "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
-    "Konjunktivit",
-    "Krabbes sjukdom",
-    "Kraniofacial konodysplasi",
-    "Kranskärlssjukdom",
-    "Kronisk hepatit C-virusinfektion",
-    "Kvinnlig bröstcancer",
-    "Köldurtikaria",
-    "LAL-brist",
-    "Lesch-Nyhans syndrom",
-    "Lewy body-demens",
-    "Lymfosarkom",
-    "MALS",
-    "MALT-lymfom",
-    "MEN1",
-    "MEN2",
-    "MGUS"
+    "Konjunktivit"
   ],
-  "failed": 0,
+  "failed": 3,
   "news": [
+    {
+      "id": "91b756351c9e",
+      "title": "Acnebehandling bäst i test 2026 – våra recensioner och tips - testix.se",
+      "published": "2026-12-03T15:30:02+00:00",
+      "summary": "Acnebehandling bäst i test 2026 – våra recensioner och tips&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9abW9mZHlqbFpqX0xwQ3hiQ0tfSWZTbUd5V0NYVFZTeFVUdG5pY0s4bkNZaUc1VWlfOVU5TWpxQ2t5U0luRzlLRTBfZzNMZw?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "037ebb7f2b49",
+      "title": "Bästa ansiktsrengöringen 2026 – vår testvinnare för alla hudtyper - testix.se",
+      "published": "2026-12-03T15:29:33+00:00",
+      "summary": "Bästa ansiktsrengöringen 2026 – vår testvinnare för alla hudtyper&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vVVh2OGpHTVZYTnNoWVJNSWJqeGk4TDViM0FlaUxnWkkyNU5CTVh1SVE5ck1UQTlZb3V0Z1NJTnJGdnJaSzNUQlBPMTlHYm43?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
     {
       "id": "3446ebf7c3b0",
       "title": "Biologisk ålder tycks påverkas av läkemedel och kost - Tidningen Mikroskop",
@@ -114,19 +140,6 @@
         {
           "name": "Uppsala universitet",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUk9rWG5GVVRzVVNJOTNtM2hWS0l6MnJlZ1NqWnpwVDl0ZmVDT1FQYjFOWDBoLVdqeDlJNmh6SWw4alg3ZEh2QnRIRmNoWEpYZWF6UzFDMm1OOXI1NGNIUTBDSmV6aHJRSGpvOUVtSGFBUnNBcUZYQ0VPRnhDZkwzZmV3UGpVNm45SnVMTDM0eFl4SlVGbHlXck9hZENBSTdjenc?oc=5"
-        }
-      ],
-      "query": "D-vitaminbrist"
-    },
-    {
-      "id": "bdacbce3ac78",
-      "title": "Sockerart i rött kött kopplas till ökad risk för typ 2-diabetes - Tidningen Mikroskop",
-      "published": "2026-12-01T10:38:25+00:00",
-      "summary": "Sockerart i rött kött kopplas till ökad risk för typ 2-diabetes&nbsp;&nbsp;Tidningen Mikroskop",
-      "sources": [
-        {
-          "name": "Tidningen Mikroskop",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JaC04OUVXc3lQcjJvaGZJSXNyZlV4RjBzNmFLVEFMRFlZTkdXTjJjTUN2VHB1SEJKaFluLWhUcmJQRm5NcmRiRHNIQ1FVZndBdm5nUmZ0TkNYU250RHVoZTlrUEQtQk5EbVBuV0RTcnM?oc=5"
         }
       ],
       "query": "D-vitaminbrist"
@@ -195,58 +208,6 @@
         }
       ],
       "query": "Hodgkins lymfom"
-    },
-    {
-      "id": "dc9000aa67fe",
-      "title": "Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom - Läkartidningen",
-      "published": "2026-12-07T13:57:23+00:00",
-      "summary": "Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom&nbsp;&nbsp;Läkartidningen",
-      "sources": [
-        {
-          "name": "Läkartidningen",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5"
-        }
-      ],
-      "query": "Kranskärlssjukdom"
-    },
-    {
-      "id": "ed72d68d4ed2",
-      "title": "Enhet för tidiga läkemedelsstudier skapar patientnytta - Region Östergötland",
-      "published": "2026-12-07T09:37:55+00:00",
-      "summary": "Enhet för tidiga läkemedelsstudier skapar patientnytta&nbsp;&nbsp;Region Östergötland",
-      "sources": [
-        {
-          "name": "Region Östergötland",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS2FNTmthQWN3ODBqbnphdmJZT1ZHaGs1eDdTZUpyUGt4anJYYnhyd1RQUjl1VndyZ1NRaEFIYjJRem1ua1l6WHJBekgwTWNYZ3Rpeno0R1J1NTB1OVBKRXRSeURxbHp2azJBa0RkbkhQV2xSLUNhNFBIZkxickdIQjJwN09tSTZvZndXREo1RkpldjJlWHBiUWl1Zl9YQWRUWjgzZlNpemFIY1ozY25TOGJDak1wN2xOUEh0WUdsTHJFNE81a0psa1hBdHZBLTVZU2tEajk2RWlVZEdtSmRmUHhyMWhKRFN6?oc=5"
-        }
-      ],
-      "query": "Kranskärlssjukdom"
-    },
-    {
-      "id": "25543367a3f9",
-      "title": "Ny svensk studie: Vanlig grönkål dämpar farlig inflammation i kroppen! - Land.se",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "Ny svensk studie: Vanlig grönkål dämpar farlig inflammation i kroppen!&nbsp;&nbsp;Land.se",
-      "sources": [
-        {
-          "name": "Land.se",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNnd5QUlCRTRPN2thcEs2VGxJcldlSUppUnNMc0Jnby1obTBvakpPMFNJY25vaGhjQTc2WU5fYXFRaVk0RGVQbG5tZzk2TnNQd1RiYktQZDF0WS1nenpyc0xUejBTZTNTNlNobzg3M2x0YUt3cXVfX2N6Rms0dmlTejQxdmJLMWNSQUVrZmRvQXRrQUdBWEw4LVluUUNMZVYzMEhJOE5jYkk4QQ?oc=5"
-        }
-      ],
-      "query": "Kranskärlssjukdom"
-    },
-    {
-      "id": "69b2424f51be",
-      "title": "Höjdpunkter: Kristianstad vinner med tio måls marginal mot Kungälv - TV4 Nyheterna",
-      "published": "2026-12-07T10:07:40+00:00",
-      "summary": "Höjdpunkter: Kristianstad vinner med tio måls marginal mot Kungälv&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnpRNHJSUkRQNGdXM0tRV0xNVWZSTDkxWGkxbWJjVVJMQnFYblY3YnQ4WmNzVVlfSnYtckY4OEtET3BNaEhQN1V3OVBTbkFXNm8zQXZzVEs2OGZvLWhyQXlqZ2NDS1YxdXlnWDZRYnNSVlFUdVNxVUYxZEIwUlVKWXRnM21SMGJaeWlLSnVqVnJSeWhENDV6Q3ZNNWtHSDZHUkYzNzh3bEFFcU02dFFaX2lWcU8?oc=5"
-        }
-      ],
-      "query": "MALS"
     }
   ]
 }
