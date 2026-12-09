@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Naphazoline. 10 förutsagda indikationer."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om Naphazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Naphazoline?">
-<strong>Naphazoline</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Naphazoline</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Naphazoline med 
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Edsbroman drog kvinna i håret – fick håravfall - Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNjhtZ3UzV1p2RnJMMXdqNVJIeXlPZ2VBTy0yZjRnZUlySEhFblFlbDNLZW1sem5vSDF3UGhkM2RkUGtrSjNwWTFNNkVGMVh0MXQyemdGelNBZ2FlLWNHWGRKVHhjTkgwMUVjenNTUll4LWdNTXVPTFN1MEE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNjhtZ3UzV1p2RnJMMXdqNVJIeXlPZ2VBTy0yZjRnZUlySEhFblFlbDNLZW1sem5vSDF3UGhkM2RkUGtrSjNwWTFNNkVGMVh0MXQyemdGelNBZ2FlLWNHWGRKVHhjTkgwMUVjenNTUll4LWdNTXVPTFN1MEE?oc=5)
+
+---
 
 ### [Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
 

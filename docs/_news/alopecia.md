@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om håravfall (alopecia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om håravfall (alopecia). 3 artiklar, 10 relaterade läkemedel."
+description: "Hälsonyheter om håravfall (alopecia). 4 artiklar, 10 relaterade läkemedel."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om håravfall (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om håravfall (alopecia)?">
-<strong>håravfall (alopecia)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+<strong>håravfall (alopecia)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”håravfall” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Edsbroman drog kvinna i håret – fick håravfall - Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNjhtZ3UzV1p2RnJMMXdqNVJIeXlPZ2VBTy0yZjRnZUlySEhFblFlbDNLZW1sem5vSDF3UGhkM2RkUGtrSjNwWTFNNkVGMVh0MXQyemdGelNBZ2FlLWNHWGRKVHhjTkgwMUVjenNTUll4LWdNTXVPTFN1MEE?oc=5)
+
+2026-12-05
+
+Källa: [Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNjhtZ3UzV1p2RnJMMXdqNVJIeXlPZ2VBTy0yZjRnZUlySEhFblFlbDNLZW1sem5vSDF3UGhkM2RkUGtrSjNwWTFNNkVGMVh0MXQyemdGelNBZ2FlLWNHWGRKVHhjTkgwMUVjenNTUll4LWdNTXVPTFN1MEE?oc=5)
+
+---
 
 ### [Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
 
