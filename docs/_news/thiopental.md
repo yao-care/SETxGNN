@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (23)
+## Relaterade nyheter (26)
+
+### [Video: Kan man vara beroende av shopping?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zMlQyMF9DVEZFUWZQMWJaT2szN2FnM2pCelBnVG1ERzhMOFVfRGZhd3RUbDNZTXhDcUdSTk1hY1RLc0dLRmZ4OExZOE1BSWJvcEFGb1VHTXg0Y2lldW5RdDRZVQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [EFN](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zMlQyMF9DVEZFUWZQMWJaT2szN2FnM2pCelBnVG1ERzhMOFVfRGZhd3RUbDNZTXhDcUdSTk1hY1RLc0dLRmZ4OExZOE1BSWJvcEFGb1VHTXg0Y2lldW5RdDRZVQ?oc=5)
+
+---
+
+### [Elstödet för december kan bli 0 eller 3 300 kronor – beroende på var du bor - Dagens PS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUklySEVmY0oyTW1vYXptZEMyRFBuLVJqQlBrUkdYNnlnY0Jkb3pIUW54TjBiZFlobGNNTFUyRmRmMkh5MHBEOUR2Q2taY2NzczJCdEdGSTBKNjNEbHptVVFvN0UwZ0JBc0lwcWtwWmhpdVNsT2NINGdndHBSUVJwZWtwaHJ2dWdxaEVEWWNianNvUXB5alVWM0t2R0NtTklRMFFWYzd1WVVYZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Dagens PS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUklySEVmY0oyTW1vYXptZEMyRFBuLVJqQlBrUkdYNnlnY0Jkb3pIUW54TjBiZFlobGNNTFUyRmRmMkh5MHBEOUR2Q2taY2NzczJCdEdGSTBKNjNEbHptVVFvN0UwZ0JBc0lwcWtwWmhpdVNsT2NINGdndHBSUVJwZWtwaHJ2dWdxaEVEWWNianNvUXB5alVWM0t2R0NtTklRMFFWYzd1WVVYZw?oc=5)
+
+---
+
+### [”Extremt beroende av socker” - SVT Nyheter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dVZ29tSVk2SXVFQ1B0ZHpFNm1CLVJoYW1SS3VmVmhaNFNuQVhYVzllVi1EdUR6N1Zxb2JERHYwVFFZWklfQmVRR2VvZExxamZvd2M5T1pHZDUxSlRLS1FoZDgxRkFUdGNLazF4UnhjODdfRHZyU3V4ZC14UmJrQWdSUTJRRlczNXA2Mg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dVZ29tSVk2SXVFQ1B0ZHpFNm1CLVJoYW1SS3VmVmhaNFNuQVhYVzllVi1EdUR6N1Zxb2JERHYwVFFZWklfQmVRR2VvZExxamZvd2M5T1pHZDUxSlRLS1FoZDgxRkFUdGNLazF4UnhjODdfRHZyU3V4ZC14UmJrQWdSUTJRRlczNXA2Mg?oc=5) · [SVT Nyheter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2pmUHI5bkFjb2RsSUl3Vm1XZlJFQzZYSGNneUZZRm52aC1kalRrY1lvSUtGNWJZUHNlQ1ZlcE9OaGRwb2hRSXN3ZTBVRWlSa2dFZWFBSUg0TjR6QXEzSkxFS0FyMlZzZ0lRcFdOTk53ZFhidE5kVDM5MDQzYTZ3N1lrNnR3MzBU?oc=5)
+
+---
 
 ### [SK Hynix och TSMC ska minska sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
 

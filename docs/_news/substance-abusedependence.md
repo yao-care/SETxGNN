@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om beroende (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 19 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om beroende (substance abuse/dependence). 22 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om beroende (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (19)
+## Relaterade nyheter (22)
+
+### [Video: Kan man vara beroende av shopping?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zMlQyMF9DVEZFUWZQMWJaT2szN2FnM2pCelBnVG1ERzhMOFVfRGZhd3RUbDNZTXhDcUdSTk1hY1RLc0dLRmZ4OExZOE1BSWJvcEFGb1VHTXg0Y2lldW5RdDRZVQ?oc=5)
+
+2026-12-08
+
+Källa: [EFN](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zMlQyMF9DVEZFUWZQMWJaT2szN2FnM2pCelBnVG1ERzhMOFVfRGZhd3RUbDNZTXhDcUdSTk1hY1RLc0dLRmZ4OExZOE1BSWJvcEFGb1VHTXg0Y2lldW5RdDRZVQ?oc=5)
+
+---
+
+### [Elstödet för december kan bli 0 eller 3 300 kronor – beroende på var du bor - Dagens PS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUklySEVmY0oyTW1vYXptZEMyRFBuLVJqQlBrUkdYNnlnY0Jkb3pIUW54TjBiZFlobGNNTFUyRmRmMkh5MHBEOUR2Q2taY2NzczJCdEdGSTBKNjNEbHptVVFvN0UwZ0JBc0lwcWtwWmhpdVNsT2NINGdndHBSUVJwZWtwaHJ2dWdxaEVEWWNianNvUXB5alVWM0t2R0NtTklRMFFWYzd1WVVYZw?oc=5)
+
+2026-12-08
+
+Källa: [Dagens PS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUklySEVmY0oyTW1vYXptZEMyRFBuLVJqQlBrUkdYNnlnY0Jkb3pIUW54TjBiZFlobGNNTFUyRmRmMkh5MHBEOUR2Q2taY2NzczJCdEdGSTBKNjNEbHptVVFvN0UwZ0JBc0lwcWtwWmhpdVNsT2NINGdndHBSUVJwZWtwaHJ2dWdxaEVEWWNianNvUXB5alVWM0t2R0NtTklRMFFWYzd1WVVYZw?oc=5)
+
+---
+
+### [”Extremt beroende av socker” - SVT Nyheter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dVZ29tSVk2SXVFQ1B0ZHpFNm1CLVJoYW1SS3VmVmhaNFNuQVhYVzllVi1EdUR6N1Zxb2JERHYwVFFZWklfQmVRR2VvZExxamZvd2M5T1pHZDUxSlRLS1FoZDgxRkFUdGNLazF4UnhjODdfRHZyU3V4ZC14UmJrQWdSUTJRRlczNXA2Mg?oc=5)
+
+2026-12-08
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dVZ29tSVk2SXVFQ1B0ZHpFNm1CLVJoYW1SS3VmVmhaNFNuQVhYVzllVi1EdUR6N1Zxb2JERHYwVFFZWklfQmVRR2VvZExxamZvd2M5T1pHZDUxSlRLS1FoZDgxRkFUdGNLazF4UnhjODdfRHZyU3V4ZC14UmJrQWdSUTJRRlczNXA2Mg?oc=5) · [SVT Nyheter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2pmUHI5bkFjb2RsSUl3Vm1XZlJFQzZYSGNneUZZRm52aC1kalRrY1lvSUtGNWJZUHNlQ1ZlcE9OaGRwb2hRSXN3ZTBVRWlSa2dFZWFBSUg0TjR6QXEzSkxFS0FyMlZzZ0lRcFdOTk53ZFhidE5kVDM5MDQzYTZ3N1lrNnR3MzBU?oc=5)
+
+---
 
 ### [SK Hynix och TSMC ska minska sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
 

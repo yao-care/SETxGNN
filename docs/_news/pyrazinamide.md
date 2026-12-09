@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Pyrazinamide. 10 förutsagda indikationer."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om Pyrazinamide
@@ -46,7 +46,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Pyrazinamide med
 
 ### [Anders fick borrelia efter bromsbett - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2I5ZzFLcjRCYTZoRkxxQVVza2drZDJnS3JZbHh6aG1sbGhYN3pSV21OYXJpVVRoV1dBQWZZbEIyMkV6UFdwdmN2dWtWb25oUnpDWlJzenhoNW1lVm00VDZUeWlhT0tkcDhYX0QtbVRSRTRPbUF3R2d2UjhDU0dSaHRBaHRRS1RyQWs5WHln?oc=5)
 
-2026-12-03 <span class="news-indication-tag">borrelia</span>
+2026-12-05 <span class="news-indication-tag">borrelia</span>
 
 <span class="news-basis">Koppling: “borrelia” → förutsagd indikation ”Lyme disease” (L5)</span>
 
