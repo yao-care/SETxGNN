@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T15:51:57.805704+00:00",
-  "count": 125,
+  "generated": "2026-12-09T00:59:03.357892+00:00",
+  "count": 128,
   "news": [
     {
       "id": "af860af6a503",
@@ -92,6 +92,196 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc9000aa67fe",
+      "title": "Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom",
+      "published": "2026-12-07T13:57:23+00:00",
+      "sources": [
+        {
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "Kranskärlssjukdom",
+          "related_drugs": [
+            {
+              "slug": "ebastine",
+              "name": "Ebastine",
+              "url": "/drugs/ebastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ab2ca81a3fb",
+      "title": "Juryn blir berörd när kören The rocking pots intar scenen - TV4 Nyheterna",
+      "published": "2026-12-07T10:19:39+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVFBaDQ1MklpMzZzZV9jd1FRYnlzZUJhNlZPT0VEOExzdGdQUlpIVlZiRVZyZVRwQlBnay1KV0t5b2VhY2wzTUtIeGc1M05ZT3lpRV9FME04SkRnam5rcFktNmJrZW9JQUpfcENoRVpzenFWSEY5WTVUaHl5eFZlVzZjdjFZck1nemZMX3lwV1c1WVBmSWFpOXFmYjZfaU9MLV96TUdDXzBCdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acfe0a281c34",
+      "title": "ME och POTS stoppar inte Emma, 30 år",
+      "published": "2026-12-05T11:01:00+00:00",
+      "sources": [
+        {
+          "name": "Kuriren",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MX254R0x4Z0pleF9KUDVTd2oxanloenhJMGprM2VBZmQ0RFhsTUxWR19pV0tPd25PU25aZ0lGWTkyQUJEZVZCTGVJRmhKX2JD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e2246bc54ac",
+      "title": "The Rockin’ Pots hyllar Tomas Ledin med \"Vi är på gång\" - TV4 Nyheterna",
+      "published": "2026-12-02T20:24:01+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3EzeWNEekhEU3FKc0pkSjA5YUZFT0JoTXM0blBjdEowVVZBWi1zbkRRMDJRYkxRTFd4WmQ0WHl5YUw2MWdNZkY1Q1NQNGxFZHVQQjliMjJobkJqaUdpanJlMUl5UmM4RGxwMDB5ejBvS3Y0VjJWUktuaXNNMEJDSGdXX2N3M1F5eHY0eU9TOHNBRHluU0IzcFNmZVZWV2VaZFRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -567,106 +757,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dc9000aa67fe",
-      "title": "Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom",
-      "published": "2026-12-07T13:57:23+00:00",
-      "sources": [
-        {
-          "name": "Läkartidningen",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "coronary artery disease",
-          "keyword": "Kranskärlssjukdom",
-          "related_drugs": [
-            {
-              "slug": "ebastine",
-              "name": "Ebastine",
-              "url": "/drugs/ebastine/"
             }
           ]
         }

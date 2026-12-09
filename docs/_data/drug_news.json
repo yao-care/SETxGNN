@@ -1422,10 +1422,27 @@
       "count": 1
     }
   ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Nyheter om Tyrosine",
+      "count": 3
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nyheter om POTS (postural orthostatic tachycardia syndrome)",
+      "count": 3
+    }
+  ],
   "/drugs/urofollitropin/": [
     {
       "url": "/news/urofollitropin/",
       "title": "Nyheter om Urofollitropin",
+      "count": 6
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nyheter om POTS (postural orthostatic tachycardia syndrome)",
       "count": 3
     },
     {

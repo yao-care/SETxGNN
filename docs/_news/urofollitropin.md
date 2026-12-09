@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Urofollitropin. 9 förutsagda indikationer."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Urofollitropin?">
-<strong>Urofollitropin</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Urofollitropin</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,34 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Urofollitropin m
 <li>Restless legs-syndrom (restless legs syndrome)</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>multifocal atrial tachycardia (disease)</li>
-<li>postural orthostatic tachycardia syndrome</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>Raynaud disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (6)
+
+### [Juryn blir berörd när kören The rocking pots intar scenen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVFBaDQ1MklpMzZzZV9jd1FRYnlzZUJhNlZPT0VEOExzdGdQUlpIVlZiRVZyZVRwQlBnay1KV0t5b2VhY2wzTUtIeGc1M05ZT3lpRV9FME04SkRnam5rcFktNmJrZW9JQUpfcENoRVpzenFWSEY5WTVUaHl5eFZlVzZjdjFZck1nemZMX3lwV1c1WVBmSWFpOXFmYjZfaU9MLV96TUdDXzBCdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVFBaDQ1MklpMzZzZV9jd1FRYnlzZUJhNlZPT0VEOExzdGdQUlpIVlZiRVZyZVRwQlBnay1KV0t5b2VhY2wzTUtIeGc1M05ZT3lpRV9FME04SkRnam5rcFktNmJrZW9JQUpfcENoRVpzenFWSEY5WTVUaHl5eFZlVzZjdjFZck1nemZMX3lwV1c1WVBmSWFpOXFmYjZfaU9MLV96TUdDXzBCdw?oc=5)
+
+---
+
+### [ME och POTS stoppar inte Emma, 30 år](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MX254R0x4Z0pleF9KUDVTd2oxanloenhJMGprM2VBZmQ0RFhsTUxWR19pV0tPd25PU25aZ0lGWTkyQUJEZVZCTGVJRmhKX2JD?oc=5)
+
+2026-12-05 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Källa: [Kuriren](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MX254R0x4Z0pleF9KUDVTd2oxanloenhJMGprM2VBZmQ0RFhsTUxWR19pV0tPd25PU25aZ0lGWTkyQUJEZVZCTGVJRmhKX2JD?oc=5)
+
+---
 
 ### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
 
@@ -50,6 +70,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Urofollitropin m
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
+
+---
+
+### [The Rockin’ Pots hyllar Tomas Ledin med "Vi är på gång" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3EzeWNEekhEU3FKc0pkSjA5YUZFT0JoTXM0blBjdEowVVZBWi1zbkRRMDJRYkxRTFd4WmQ0WHl5YUw2MWdNZkY1Q1NQNGxFZHVQQjliMjJobkJqaUdpanJlMUl5UmM4RGxwMDB5ejBvS3Y0VjJWUktuaXNNMEJDSGdXX2N3M1F5eHY0eU9TOHNBRHluU0IzcFNmZVZWV2VaZFRR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3EzeWNEekhEU3FKc0pkSjA5YUZFT0JoTXM0blBjdEowVVZBWi1zbkRRMDJRYkxRTFd4WmQ0WHl5YUw2MWdNZkY1Q1NQNGxFZHVQQjliMjJobkJqaUdpanJlMUl5UmM4RGxwMDB5ejBvS3Y0VjJWUktuaXNNMEJDSGdXX2N3M1F5eHY0eU9TOHNBRHluU0IzcFNmZVZWV2VaZFRR?oc=5)
 
 ---
 
