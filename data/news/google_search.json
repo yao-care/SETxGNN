@@ -1,278 +1,564 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-09T15:23:22.632446+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-10T05:54:44.938135+00:00",
+  "count": 38,
   "queries": [
-    "hypotoni",
-    "hål i hjärtat",
-    "håravfall",
-    "högt blodtryck i lungkretsloppet",
-    "hörselgångsinflammation",
-    "ileus",
-    "immunmedierad nekrotiserande myopati",
-    "inklusionskroppsmyosit",
-    "intracerebral blödning",
-    "intrakraniellt aneurysm",
-    "invasiv candidainfektion",
-    "invasiv candidiasis",
-    "inåtskelning",
-    "irritabel tarm",
-    "irritabelt tarmsyndrom",
-    "isolerad tillväxthormonbrist",
-    "isotretinoinliknande syndrom",
-    "junktionell epidermolysis bullosa",
-    "juvenil idiopatisk artrit",
-    "jättepapillär konjunktivit",
-    "kardiomyopati",
-    "kattaids",
-    "kolangiokarcinom",
-    "kolesterylesterinlagringssjukdom",
-    "kondrom",
-    "kondylom",
-    "kontaktdermatit",
-    "kontakteksem",
-    "kranskärlsförträngning",
-    "kronisk bihåleinflammation",
-    "kronisk hepatit C",
-    "kronisk hjärtsvikt",
-    "kronisk mellanöreinflammation",
-    "kronisk otit",
-    "kronisk rinosinuit",
-    "kronisk ticsstörning",
-    "krupp",
-    "kryptokockmeningit",
-    "kyssjuka",
-    "köldallergi",
-    "könscellstumör",
-    "könsvårtor",
-    "körtelfeber",
-    "laryngit",
-    "laryngotrakeit",
-    "lepra",
-    "leverinfarkt",
-    "lewykroppsdemens",
-    "likfingrar",
-    "lillhjärnsataxi",
-    "liposarkom",
-    "livmoderpolyp",
-    "long covid",
-    "luftrörskatarr",
-    "luftstrupsförträngning",
-    "lumbal spinalstenos",
-    "lung-AVM",
-    "lungartärhypertension",
-    "lunghamartom",
-    "lungsäckscancer"
+    "struplocksinflammation",
+    "stämbandspolyp",
+    "substansbrukssyndrom",
+    "svampinfektion candida",
+    "svampinfektion i matstrupen",
+    "sveda i munnen",
+    "svår havandeskapsförgiftning",
+    "svår preeklampsi",
+    "syrebrist i hjärtmuskeln",
+    "sömnbesvär",
+    "tandköttsinflammation",
+    "tandköttsretraktion",
+    "tarmstopp",
+    "tarmvred",
+    "telogent effluvium",
+    "tendinit",
+    "tidigt klimakterium",
+    "torgskräck",
+    "torra ögon",
+    "torrögdhet",
+    "trakealstenos",
+    "transversell myelit",
+    "trigeminusneuralgi",
+    "trikotillomani",
+    "trombocytopen purpura",
+    "trombofili",
+    "tropisk malaria",
+    "tumör",
+    "tvångssyndrom",
+    "tyfoidfeber",
+    "tyfus",
+    "underlivssvamp",
+    "urinvägsinfektioner",
+    "utebliven mens",
+    "uveit",
+    "vaginal atrofi",
+    "vaginal svampinfektion",
+    "varig öroninflammation",
+    "vasospastisk angina",
+    "vattkoppor",
+    "venös tromboembolism",
+    "von Gierkes sjukdom",
+    "von Willebrands sjukdom",
+    "vulvit",
+    "vulvovaginal candidos",
+    "vulvovaginit",
+    "Ångestsyndrom",
+    "ärftlig bröst- och äggstockscancer",
+    "ärftlig trombofili",
+    "ärftligt angioödem",
+    "åldersvårta",
+    "åldersvårtor",
+    "ångeststörning",
+    "ögoninflammation",
+    "ökad blodproppsbenägenhet",
+    "öppenvinkelglaukom",
+    "öroninflammation",
+    "öroninflammation med vätska",
+    "överaktiv sköldkörtel",
+    "övre urinvägsinfektion"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "8d21ff30d71e",
-      "title": "Fotnekros och multipel organsvikt efter att ha trampat på ett skaldjursskal. - Vietnam.vn",
-      "published": "2026-12-08T00:41:01+00:00",
-      "summary": "Fotnekros och multipel organsvikt efter att ha trampat på ett skaldjursskal.&nbsp;&nbsp;Vietnam.vn",
+      "id": "64d34329da1a",
+      "title": "Marit Kapla - Journalisten",
+      "published": "2026-12-08T10:25:49+00:00",
+      "summary": "Marit Kapla&nbsp;&nbsp;Journalisten",
+      "sources": [
+        {
+          "name": "Journalisten",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SYUJ5VndCSVhGOTR1QmxjaGZqZno0cXAwdFhSTEJXbHQyaGN1QmVWYmFRdU9iVFAyZ2NmdUR1S05vVzR3NlN5a3NoaFg5TTM3ckVReXZTM3NzWXJKbWtNRjVwU0hiZw?oc=5"
+        }
+      ],
+      "query": "svår havandeskapsförgiftning"
+    },
+    {
+      "id": "b615eed00f20",
+      "title": "Dong Nai-provinsen organiserar samtidigt administrering av höga doser av vitamin A till barn. - Vietnam.vn",
+      "published": "2026-12-09T10:27:33+00:00",
+      "summary": "Dong Nai-provinsen organiserar samtidigt administrering av höga doser av vitamin A till barn.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbkJVZUlaNk82OWc4cm9oNjdjeVAydzlwS2FKQ1E4ZzhOWHh6N1pqMU9uX19odUJuMVpCenUtNUt3UWVyUU83VXRDc1dGZXRKMWdHSWc5RkhOWDVycWdqaDZDMnZoZ3pab0hRcGV0ajd0dzFSLXNmTkZsdG5uZnRrR2NkdzQ4djRlc1hr?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkZwM0xycGliZ2pBbi1XSG4wMDhQMFg1YkFCZU9kRjJjakhNMTJIMnZfLUVBVkdpWktrQjlqRC1EcEFoOHhkZndzTWdwRDV0Sm9jajFMRFhtLWJ4d2t2UW9RbE9EcThJa0xLYzZ3XzlZaUZKb3NXSzhnUThPTlloWGFHNVJSWEc1a194bw?oc=5"
         }
       ],
-      "query": "hypotoni"
+      "query": "torra ögon"
     },
     {
-      "id": "0453437e10f6",
-      "title": "Man drabbas av fotnekros efter att ha trampat på skaldjursskal. - Vietnam.vn",
-      "published": "2026-12-07T13:45:55+00:00",
-      "summary": "Man drabbas av fotnekros efter att ha trampat på skaldjursskal.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGpXeUtLeHhnbFlJb2poM0VBWDNJQmV2c2c5T0FLLWhqcGREVTZDOW0tZUVwcDgyMkFhV3NIMmphVFF3MUZnYjNKNlZ0dVU3allUTmstTXY2M0NfbWdwaXNpTktuQUl1TENEMG84Wm92aDZQWHdMNWpQSVRTR1JTWnU3WFZEVFRnUkJGTU13?oc=5"
-        }
-      ],
-      "query": "hypotoni"
-    },
-    {
-      "id": "33b7c9ef5856",
-      "title": "Operationen dödade deras mormor – riktar kritik mot sjukvården - Skaraborgs Allehanda",
-      "published": "2026-12-03T04:00:00+00:00",
-      "summary": "Operationen dödade deras mormor – riktar kritik mot sjukvården&nbsp;&nbsp;Skaraborgs Allehanda",
-      "sources": [
-        {
-          "name": "Skaraborgs Allehanda",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUxpWm5CYWRYT1cyYTNjeFVZVUEyWUhMR3o5bHhTRldXOVROa3JvWU1QMTdpLWoxSWtWSGF2VE5tbzhta0NSb3IyZUx4bGhVTkdVSENaWmhJbkI3WTN1eFY2Skk3SFl5MzRlLVVuUjN3OFRFNUxKcEVGUU5MaUVPQjUySmR1emJ0UWl6R0liR3FzU3FlYU1NdTgxaHBOcG4wdEV5ZFRiNEFqVUdoVGFfelpEdXl1Zw?oc=5"
-        }
-      ],
-      "query": "hål i hjärtat"
-    },
-    {
-      "id": "50e40f671d80",
-      "title": "Ozempic utreds för allvarliga biverkningar - TV4 Nyheterna",
-      "published": "2026-12-07T15:05:34+00:00",
-      "summary": "Ozempic utreds för allvarliga biverkningar&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "51b3546486d1",
+      "title": "Polis bråkade med vakt på bowlinghall – nu döms han - TV4 Nyheterna",
+      "published": "2026-12-07T17:18:12+00:00",
+      "summary": "Polis bråkade med vakt på bowlinghall – nu döms han&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2JwZG41QXNBeU9rcTRUU1RoNEZpUWh1SnVxWlVVQ25BNU9kUmtqZ1kxVGJUeVhtU09vTnl1Wnp1eDNwaVFDYTV4QzJJWVhkS2xDSkRBQk0zUzhNZ3RNV1BiNGVIUjl0VUl6VG83YXZadVVuU1c2OURGRVZzVXhMSkpzZnpGX1o5VjNldXZHbFVYMWdrejhkX2RlVXozSW5yQXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHhBTUktcmUtNTdTLV9QaFdlNkZiMlI0WFgwTzZhOU8yT2o0eW1JYnRoOWNocWFQeHM2aGhieHpWeWNWQW50dnQ2YTNnUXFQWGFXVHVQMmQ1LWp4Zy1Nc1N4ajhja3FTSGFCMm9HVDE0Zjc3amlEZk0wQkoyUFA4aURkdkJoNC15cDl2UkdSbkx2YXRjcjhEeWh3MUotdFVRVkhmU2o2NjFJUQ?oc=5"
         }
       ],
-      "query": "håravfall"
+      "query": "torra ögon"
     },
     {
-      "id": "0c472932d16e",
-      "title": "Edsbroman drog kvinna i håret – fick håravfall - Allt om Norrtälje",
-      "published": "2026-12-05T07:30:32+00:00",
-      "summary": "Edsbroman drog kvinna i håret – fick håravfall&nbsp;&nbsp;Allt om Norrtälje",
+      "id": "096d76ff5c42",
+      "title": "Celinda och Conny efter kampen mot cancern: ”Kanske vi kan packa julklappar utan att stå och gråta i år” - Åbo Underrättelser",
+      "published": "2026-12-06T11:45:00+00:00",
+      "summary": "Celinda och Conny efter kampen mot cancern: ”Kanske vi kan packa julklappar utan att stå och gråta i år”&nbsp;&nbsp;Åbo Underrättelser",
       "sources": [
         {
-          "name": "Allt om Norrtälje",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNjhtZ3UzV1p2RnJMMXdqNVJIeXlPZ2VBTy0yZjRnZUlySEhFblFlbDNLZW1sem5vSDF3UGhkM2RkUGtrSjNwWTFNNkVGMVh0MXQyemdGelNBZ2FlLWNHWGRKVHhjTkgwMUVjenNTUll4LWdNTXVPTFN1MEE?oc=5"
+          "name": "Åbo Underrättelser",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdUgteEphajViWnFMZkZNTXNzZXBjRnZyejZEUHZOWjUyMW1WY09CS041TlZLYjhlVEQtMmlJUFZRRmN3S3ZTSEFTbUdmcGRVQVNqUndOSE5Fc1FubDYwX2xwU25WZHp0TWhpLXEwakJQeEJUa2x1RU1BajJXMTZ6TnhtX0pKRmFtT3JVcnRXRzJnQXU3MVZ5dFRfNWJmMmdHSnFEVjg0MmRyU2ozTkJ0QWcyTVM4NTRPY25UTkhxMG52WFhocGFzaHZyc1Y3ZHpIdEx4d0Utdw?oc=5"
         }
       ],
-      "query": "håravfall"
+      "query": "torra ögon"
     },
     {
-      "id": "6bf430d55afd",
-      "title": "Diana förlorade allt hår: ”Var bara mörker” - Borås Tidning",
-      "published": "2026-12-05T03:00:00+00:00",
-      "summary": "Diana förlorade allt hår: ”Var bara mörker”&nbsp;&nbsp;Borås Tidning",
+      "id": "a7780313cebb",
+      "title": "Bästa komfortdropparna för kontaktlinser 2026 – test & recension - testix.se",
+      "published": "2026-12-03T15:30:03+00:00",
+      "summary": "Bästa komfortdropparna för kontaktlinser 2026 – test & recension&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9va3A3Q3dMdmRkTnpubUNlV21zYlF1OXl2RVVabmw5MWg2WXZfNFJEVmhWcnVlcENwRTVMcFlQNmx3WEVQNmlNeW15Z0pQTUlqWEM3MWNnU3ZUVU8xMzVZTVZ5Y3ZGUQ?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "26e8ccacfd8a",
+      "title": "Fettsyror bäst i test 2026 – toppval för hjärta & hjärna - testix.se",
+      "published": "2026-12-03T15:30:01+00:00",
+      "summary": "Fettsyror bäst i test 2026 – toppval för hjärta & hjärna&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FRTN3VWZWWWRxT25xSW13TDd6MHZPNlQ1ZE9ZQ05jaTAwWi1CN1dHd2w4amJTdWM0dU1oWDZkeU40YVItbDlj?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "570579243675",
+      "title": "Linsvätska bäst i test 2026 – våra favoriter för alla ögon - testix.se",
+      "published": "2026-12-03T15:29:41+00:00",
+      "summary": "Linsvätska bäst i test 2026 – våra favoriter för alla ögon&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XbjhfUWlTN1RwSmh3VWZuU3cwZmtjeTZWVzRURFRMNHMtRTV3SDhNd0dSM25sUVRDT2ZuaFRta21wa3RTSHpvbg?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "39fa3254c1fa",
+      "title": "Endagslinser bäst i test 2026 – våra favoriter för torra och känsliga ögon - testix.se",
+      "published": "2026-12-03T15:29:39+00:00",
+      "summary": "Endagslinser bäst i test 2026 – våra favoriter för torra och känsliga ögon&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wdlUyNVdibnFhRzRIeEJmNGdoUWt5c2xTajVMWkZ6UGZNcy1LbWZLUmIzQTJYbzZmaENHbjNRa1U3RHFmdjZMU09rVQ?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "28b45d8f837d",
+      "title": "Bästa ögonmassageapparaten 2026 – test av funktioner och pris - testix.se",
+      "published": "2026-12-03T15:29:37+00:00",
+      "summary": "Bästa ögonmassageapparaten 2026 – test av funktioner och pris&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NbGUxazJDMGlCZHV4MDd1VzlSbkZfdER0OVZlWHNFUGF3T1JJYmJqTXVPeW1fTmx5WWgyVDRsZmM4eGZyR3VTTFlEUGpjczBjSmtZ?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "bba11b9e122e",
+      "title": "Maskerad färgade linser bäst i test 2026 – våra säkra favoriter för halloween - testix.se",
+      "published": "2026-12-03T15:29:33+00:00",
+      "summary": "Maskerad färgade linser bäst i test 2026 – våra säkra favoriter för halloween&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Y1hiUmtCX0VJY0k2MDVKQUduVGNXX0NFNGtZMm9SWUxEZF9jNEppUEJnRVg3WTk2bjFFV3hPM2RaYksxaG5hV0xBallEZGtsd2tZQWhoNWlLdw?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "75a5d1e5e187",
+      "title": "Bäst i test: Dygnet runt-linser 2026 – komfort och prisjämförelse - testix.se",
+      "published": "2026-12-03T15:29:23+00:00",
+      "summary": "Bäst i test: Dygnet runt-linser 2026 – komfort och prisjämförelse&nbsp;&nbsp;testix.se",
+      "sources": [
+        {
+          "name": "testix.se",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sNjItdDZwcWdKbjloTDk3cXlSWHFwWnVBMy0xMWNaZF9Jam4zTnVmVW1GM3NhYjEtWjc1NHUtSE0wSDhfdXVrbjJYVERCQVJwbEVJ?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "778b44b82a9d",
+      "title": "Tumören växte – ändå blev Camilla, 40, friskförklarad - Jönköpings-Posten",
+      "published": "2026-12-10T04:00:00+00:00",
+      "summary": "Tumören växte – ändå blev Camilla, 40, friskförklarad&nbsp;&nbsp;Jönköpings-Posten",
+      "sources": [
+        {
+          "name": "Jönköpings-Posten",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0FsQ195UEx2NjBmTjF6NDJ4WmRJVzljaTAzcDFYdTVQQWpxRnJfMDRONWdaeHU5emxlZGVVbHVvWXZ0dERsejNscXg2QjVBU3lhb21ZNUNNNnZEbzBYOGJBR2ozc2E0a1l0NHR4VTNoeGpqcTNRZjBOWGpTQUxfMUJrRWE?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "87ea3fdd4711",
+      "title": "Med sin allt större mage gick den 50-åriga kvinnan på en hälsokontroll och upptäckte en oväntad sanning. - Vietnam.vn",
+      "published": "2026-12-09T20:14:23+00:00",
+      "summary": "Med sin allt större mage gick den 50-åriga kvinnan på en hälsokontroll och upptäckte en oväntad sanning.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkRqYk9EdDB2SmlDZnJybUpMTkFiVWROQkNkSmJqNUZwcHMtNDk1a0FDdDVoMm56T2pMT1haS2pLUHQ2N25xYU1xekhuT1gyT0Ztbzl0TWtUQnRpbVlmdXI5d1BWal9Yak16OGVhWXY3bkxoZThkNHlWNmJjMzRBOHJqbDItMmlNbjZEbTR4a3pyTnh1V3ROc3BvbTlUNlpNYlE?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "8b657f3ca74b",
+      "title": "En 18-årig flicka hade en tumör nära ögat; läkare från två sjukhus samarbetade vid operationen. - Vietnam.vn",
+      "published": "2026-12-09T01:33:59+00:00",
+      "summary": "En 18-årig flicka hade en tumör nära ögat; läkare från två sjukhus samarbetade vid operationen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXVaVm1leFRaNE9KdTJLNlJ6WFVoVGlDWkI2NmZTbkdNYktaX29NOUdDQkc1Zk9oWm1lcHVsbUJpQUl6OWtMMjBLRDdyRWp1b1hoT09TQzJMbExyRTlLanNrQ3Q3bkRaOFQ1bEx1Q2VLZ2hGeUE3V0tiQmFLSDBpeVVWNzhmamlwNE13WWV3VkZWTkh0bE43X0doMzlxQQ?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "bb0e7e234830",
+      "title": "Två sjukhus samarbetade för att ta bort en tumör nära ögonlocket på en 18-årig flicka. - Vietnam.vn",
+      "published": "2026-12-08T13:39:09+00:00",
+      "summary": "Två sjukhus samarbetade för att ta bort en tumör nära ögonlocket på en 18-årig flicka.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjFSUzlVX3Z1M1o4M2o1X1RtS0p2cFgyOGRkZjNuZmNhaEJBb0dfUFhJNDJJNUd0MVNiLXJzSFNBcHl4aGgtTTFKNnZ3aTYzQ1lpMWFLalI2Rm5FRGlZc2NSVEdvU3Zadk0wU3NjV3U2cEd3UG84MDhQd0FJcnhXUHk2SURhTWljVHBQRlFCdVNRZw?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "45fc3379e3ec",
+      "title": "Intersjukhussamarbete för behandling av en tumör nära ögonlocket hos en patient med cirros. - Vietnam.vn",
+      "published": "2026-12-08T10:39:14+00:00",
+      "summary": "Intersjukhussamarbete för behandling av en tumör nära ögonlocket hos en patient med cirros.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2Y3d1pqWE4zeTJTOTlnaG9wdUhleURjb2pDYk1BbzlYUFRnVjdLa3hSWDQ5WnpPbGg5SEFPTnhNQmdWQllmRFczSnNMT3p5WGFael9ER0NUMm1DdE5SZ2pqM2lLX05tRXpncTh4V1FST0JTcEdwVExHSDhlS0lIdHotVnhWNFVVRzFwTXZOSWRCTUNtb1lYNEl3?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "78191fb4fe36",
+      "title": "Samarbete mellan sjukhus för att ta bort ögontumör som kan vanställa ansiktet på en 18-årig patient. - Vietnam.vn",
+      "published": "2026-12-08T08:38:15+00:00",
+      "summary": "Samarbete mellan sjukhus för att ta bort ögontumör som kan vanställa ansiktet på en 18-årig patient.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVJBSWZKb3FwVmZXTDNFUk1lWURJeWt6dGJYMFpBdWRoMUdNZktWZlZJZm0wVHJGZVF6MktBNXVtenVEeWlNeXNvNDhuS2d3YWZsd2dLbTMxdnd0ZE5Xdm1XLWJCeG80VXBtcnJFRGcwV3VzUUNMQWFlUFZhcG1ZZ1k4MUhQTVFJSEMwdWlIb19xLVFGZXI5c3BoZlVjNlVPc2l6c1d0Z3JRQQ?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "c6fc48725b8c",
+      "title": "Samarbete mellan sjukhus resulterade i att ett hemangiom nära ögonlocket på en 18-årig flicka kunde avlägsnas fullständigt. - Vietnam.vn",
+      "published": "2026-12-08T08:38:15+00:00",
+      "summary": "Samarbete mellan sjukhus resulterade i att ett hemangiom nära ögonlocket på en 18-årig flicka kunde avlägsnas fullständigt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOU1zRXJsUzFqNUNCNGpjRlYzcWJSQmRxMDF6a2RqN2V6SzJWUjF0LUkzV0hZb3d2SXNSLUo5N3lXNnRTV2RYSEhraFMtQm5NeTR3aTIzZHZ2NjZ5ejF4dTVsUmt4NE85M19IeVNicndDV25vekxLb285YzN1RGlrbWZ4SjFabVAxbUtodjdfdmQ2S2d0cEthUGlR?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "441daa737d90",
+      "title": "Två stora sjukhus i Ho Chi Minh-staden opererade bort tumören och bevarade därmed flickans syn och utseende. - Vietnam.vn",
+      "published": "2026-12-08T04:15:50+00:00",
+      "summary": "Två stora sjukhus i Ho Chi Minh-staden opererade bort tumören och bevarade därmed flickans syn och utseende.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGpfS1BQRHRtN0szcS1VbmdQR2o0ZTBQNlJoaHlPcUFNY0s0ejFtSVpoRzIyOHRvcDRIb1hZV0xxUF9EVGhLWEQxcEEwT0ZmT21DTEFxcjRMNGZLTU9RcGF5Q29UekdEeWpFWUZwendsVnBGQjlNZ2E1NGRoRi1CS3doT0pSV3Z3ZDFQT2FaNEgxbWdBY2wzRTgxN3JCZGUwcFlqNnZB?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "cab49343ace1",
+      "title": "En märklig tumör plågade den unga flickan i många år. - Vietnam.vn",
+      "published": "2026-12-08T03:39:56+00:00",
+      "summary": "En märklig tumör plågade den unga flickan i många år.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUVlGck5EWUtHeGVsWlRWOGRJeTRjQnFIb09GekRPeXE3aFViRzJmMVoxQi1OX0ZQbDdLNGtXZXB0X012ZFBWaHZ1UFBFbV9qcUlxT3B2bExDSjJES191eFYzSlZxMUhyd3BzZ0R6NFc5MGQybEE?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "c2b1a339a557",
+      "title": "Ett samarbete mellan flera sjukhus ledde till att en tumör nära ögonlocket på en 18-årig flicka kunde avlägsnas fullständigt. - Vietnam.vn",
+      "published": "2026-12-08T03:38:10+00:00",
+      "summary": "Ett samarbete mellan flera sjukhus ledde till att en tumör nära ögonlocket på en 18-årig flicka kunde avlägsnas fullständigt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDBvV2h2d2Jpdkg5ZzdoQnhaUW83M3d4THVLbWxIOHRIWDlNWDExa2ZWRDFRSjZqTDRNWWZsaFJXdS1EcHZubFBEVWxQR1dwWDhKNTB2TXJkYS16RW5qQl9EcnR5bmcxbFBfdHJyUUYyQTN0ZjRyZDNQdkwxSGJ0TzRQcERnZHNxZ0stMm1VRnBHaU80QlFmb3dDbVNpZDVSdTVB?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "98740c940a47",
+      "title": "Kitok om att leva med tvångssyndrom: ”En mardröm” - TV4 Nyheterna",
+      "published": "2026-12-08T03:40:47+00:00",
+      "summary": "Kitok om att leva med tvångssyndrom: ”En mardröm”&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnUtNlpvVUdyR2Y2N2tVd3VHazBOeWpWT01NVTB6bV9LYl84dU12c0V5RFBlSGpxU2I2TTJsSGhXNHhXWjdPY2RVX0ZTOEx6b0pNNTRUYUxrUW1KQjFxTjE3REJDeEFWLW1JRFlfTkk4Z0pZSmxzckZWa3kwOFhxdkt6QUtYNU43ck5mNmVDVnJ0bkVCeUpqZ1I2RQ?oc=5"
+        }
+      ],
+      "query": "tvångssyndrom"
+    },
+    {
+      "id": "cc2285eec5d7",
+      "title": "Minst 136 000 svenskar har samma diagnos – många vet inte om det - Marcus Oscarsson",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "Minst 136 000 svenskar har samma diagnos – många vet inte om det&nbsp;&nbsp;Marcus Oscarsson",
+      "sources": [
+        {
+          "name": "Marcus Oscarsson",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmxUX0U5Z0JCajk0cmdhclc3WGRXQWwxSXFHTVBLaVVIQm52VUUzLVFoTHlsdmEyclRWYUtQc2dydWhUS0Z4c1BBT0hwQUtZakpKd042LUFseTRnTklFWUdkaGZzTmt4bU1XMmplQlNmellmRjlNNzdKV2xBNXp2bkxoT2dodmxyRWVwSDlEWDJ4cUlS?oc=5"
+        }
+      ],
+      "query": "tvångssyndrom"
+    },
+    {
+      "id": "9b1b5129a346",
+      "title": "Sofia drabbades av tvångssyndrom i tonåren: \"Jag var mobbad och passade inte in\" - TV4 Nyheterna",
+      "published": "2026-12-06T18:12:34+00:00",
+      "summary": "Sofia drabbades av tvångssyndrom i tonåren: \"Jag var mobbad och passade inte in\"&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3hiMmVpdDZuZkIwUFBycXRGT2pxS3R5Z180b0RNQ0dwLXRJNTlTSUxLTmljMy04TDMxaDlNUkxxN2JoSkF3eU9LTVp4ZTBfbWZ2MDlFTHVSSHlLbUdDbkw5bERvc3BOdDVLdl9YSVNYTWRYZS1OX1g0WG5kdzlCTG1ac3RYT0E5b3lPaWtQaUdtZnhoSkxOWFVIX2Znd0NnM1dvSm5ienFHWWZGUVR2RFAyMDJiQUxNdTBHSTBWSkRRYXJK?oc=5"
+        }
+      ],
+      "query": "tvångssyndrom"
+    },
+    {
+      "id": "c72e578feb09",
+      "title": "Sexologen: Sex i medelåldern ska inte göra ont – varannan kvinna över 55 år plågas av underlivsbesvär - Aftonbladet",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Sexologen: Sex i medelåldern ska inte göra ont – varannan kvinna över 55 år plågas av underlivsbesvär&nbsp;&nbsp;Aftonbladet",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0ZyM2VBcDFaSmJOblU2X0dNNXFGeWFYOUNpa2ZqTnU1aVBiOHY3WGtXQWRjTFVyQTlaelppRDRKMGpKOVI1MmJrMFBjSVkxTlNIZUROSmNPNmYxN1FMN3NmeHRZU3l6QVUtRE1uWlQ2c3dzMi1kR1ZYamlHR2g3XzljY2k?oc=5"
+        }
+      ],
+      "query": "vaginal atrofi"
+    },
+    {
+      "id": "75f737ce4a95",
+      "title": "Klart: Gratis vattkoppsvaccin för barn - TV4 Nyheterna",
+      "published": "2026-12-09T08:26:26+00:00",
+      "summary": "Klart: Gratis vattkoppsvaccin för barn&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT2ZpSnUzTWlZSlNwWnBpZFA5X2x5ZG5FZ1J5blFRRjc3dWtIdjBFekQ5SUtRQ0JpYW5XRW9fdzh0d3RZby1IYjhlR25rMG9aekZmZUgwZWN2dnZYX1RaUEtMY1hpMjFiNWt1UkVBN2x0NG5nRjlwOVZ1dWZrWUI2OWl3WVNDc2Y1VTM0M093MTZMRzdUNWpEMHp2VUNLMTNUVmc?oc=5"
+        }
+      ],
+      "query": "vattkoppor"
+    },
+    {
+      "id": "e1484f237267",
+      "title": "Tan An Ward lanserar kampanj för miljösanering för att förebygga denguefeber. - Vietnam.vn",
+      "published": "2026-12-09T04:15:14+00:00",
+      "summary": "Tan An Ward lanserar kampanj för miljösanering för att förebygga denguefeber.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVEVfWURwWUUzU2FYamZiTW5uNmY5ZWJ6cTY0UHVXNXY5YnZXTUZzME5JM1VXNEpGSmZlaUotd3RmQjQ3N1Y2WnF3Rk1La3RzQzUzZHJ1QlVXOW1xSldpaGt2dnI4U2VnRVBBQlJfNmRXTGtfNFNpblpNMWlGWk1NT1JQRzlQZ1lGU0FlalpZSTU?oc=5"
+        }
+      ],
+      "query": "vattkoppor"
+    },
+    {
+      "id": "1a66c0a77c8d",
+      "title": "EVN-anställda bidrar med 10 000 enheter blod i slutet av året. - Vietnam.vn",
+      "published": "2026-12-09T02:34:31+00:00",
+      "summary": "EVN-anställda bidrar med 10 000 enheter blod i slutet av året.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb1hCMk5SbzZCUUhVVlNtTERoTDQweFNCYmkyRHItN1pOV2FIdEVBanBJNlkydWNfWTMtVVA1NWRCcW5kU29TRW9hUzRveUZKM0FOUmRyRVZmMVpPMHRfWTF0VExsb0k0OVVmSFgwdnphTGREZi0xNHFXWVpOVFpsZ1RLS0FHZw?oc=5"
+        }
+      ],
+      "query": "vattkoppor"
+    },
+    {
+      "id": "b2275a4c8b23",
+      "title": "Vattkoppor hos vuxna: Var inte självbelåten. - Vietnam.vn",
+      "published": "2026-12-09T01:33:59+00:00",
+      "summary": "Vattkoppor hos vuxna: Var inte självbelåten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTjFQQ05PbWszTXpFR0xEMTNHMWpwVXlTZU1BdEtNWEZla2FRT1k3RUEzcS14bklmVEx0Qk10OS1VTGtfbmNLNXowcU5sQ2ZNQjduN1RKN0pETTBMM21nNkc2LWx6djdpbVNnY2otQ3Z4eDQ?oc=5"
+        }
+      ],
+      "query": "vattkoppor"
+    },
+    {
+      "id": "9c411e6ffcfc",
+      "title": "Varför behöver barn som föds av mödrar som är infekterade med hepatit B vaccination och immunglobulin? - Vietnam.vn",
+      "published": "2026-12-09T01:33:51+00:00",
+      "summary": "Varför behöver barn som föds av mödrar som är infekterade med hepatit B vaccination och immunglobulin?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTE83YlhhR09HR0hELUdrSVphSzVTVWFoWHdHOWMyWmIwM1hzc0k5d2ZlUkh6a1FRODBmdmhfdjU3UklaekluM085QnlBd21EWW5hblpkVHJra2d2aDdfNzZKZVh4aTFTa1U1bFNlbTZmVE5WWndaYW9QUVg4QS12Zi1oVk1UV0pLRTlIMFMxNEFRN3AxeDNOV3dSYVhkNl9a?oc=5"
+        }
+      ],
+      "query": "vattkoppor"
+    },
+    {
+      "id": "aa035b425bfc",
+      "title": "Startar vaccininsats – detta sker från 1 januari - Jönköpings-Posten",
+      "published": "2026-12-08T04:00:00+00:00",
+      "summary": "Startar vaccininsats – detta sker från 1 januari&nbsp;&nbsp;Jönköpings-Posten",
+      "sources": [
+        {
+          "name": "Jönköpings-Posten",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSGotcnhQX3JlQ2ZDZjJ1M1RydWcwRWlaaHdWSXZmb3h3TnFZX2tyb21UNW9lUU80VHI0TG5mRVVwTFVCVHlaTlY5dFBiaXpPLUNyY3BFV2JNSUVmUEQwUlJ0V20tQWZVRUJaR25UQ2ZNeXIyR0NrV3J0YmlPR3RhZy1n?oc=5"
+        }
+      ],
+      "query": "vattkoppor"
+    },
+    {
+      "id": "c511f3e1f8ad",
+      "title": "Nu börjar barn vaccineras mot vattkoppor - SkLT",
+      "published": "2026-12-07T11:51:14+00:00",
+      "summary": "Nu börjar barn vaccineras mot vattkoppor&nbsp;&nbsp;SkLT",
+      "sources": [
+        {
+          "name": "SkLT",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaEVuWDhIU3FTdzdwM1M3aXd1NU9NMHJKN3g4U0ZBZVo2M1hXSVJPRFFmbEhEaG9nZmNQMmgwU2RWRlhSZWlwXzJ5OGh2ZG9EVC14blFkSmlQTDNhMzR2ZDg3ZURxQm5aRUwzLVdVS1FfSnBVNXVQa0tWdDJVU3FTTHljbmR5SGFlQWVKUF9Odw?oc=5"
+        }
+      ],
+      "query": "vattkoppor"
+    },
+    {
+      "id": "cb50807f752c",
+      "title": "Barnen som får gratisvaccin mot vattkoppor - Borås Tidning",
+      "published": "2026-12-06T10:45:31+00:00",
+      "summary": "Barnen som får gratisvaccin mot vattkoppor&nbsp;&nbsp;Borås Tidning",
       "sources": [
         {
           "name": "Borås Tidning",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iSV9DazUxTU9OSGh0TFBuS2ZhUkVxeEgwdjUxSG5LWEw0QTNEWjhrdlFXY3hpaVh2V1NvN0tkT3FjakVmZEJBR0FWU0MtajRiN1hyT042Q096UmlYOUlSN0ptR1A2TmxxMnc5enRGbk5nY2VtWTNCc2phd1c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZNVNJSG9qaGhDUFQ0czNQTmpzOU44X1ZGTzkwUTl2MURudVBxOE9FdG1yRUVMRzdpSzZLY3dQdHFka1ZHbGEwN1BMRGpfemlsNHVSVnI0anNJbmpmTjhjb2hnSjNnN3J3Vml5NE1yaTNNaTB4UUE?oc=5"
         }
       ],
-      "query": "håravfall"
+      "query": "vattkoppor"
     },
     {
-      "id": "407075c9e398",
-      "title": "Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård” - TV4 Nyheterna",
-      "published": "2026-12-03T19:15:16+00:00",
-      "summary": "Doktor Mikael svarar på frågor om håravfall: ”Då ska man söka vård”&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "60894bcd38a9",
+      "title": "Nu blir vaccin mot vattkoppor gratis för barn - Sveriges Radio",
+      "published": "2026-12-06T04:56:24+00:00",
+      "summary": "Nu blir vaccin mot vattkoppor gratis för barn&nbsp;&nbsp;Sveriges Radio",
       "sources": [
         {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5"
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGx4VGtMME1ZbWFERzRUX2JKVHB0YWtraUtldnhhMnNoT0JiX0NNVDJKVUY5M3ZnVkRoY0txSzhONVZyWlZvTGRRRENiZTlQbGRTb0NXaDZ5cVllUjlpS00ycm9vYkE0bmdmM2ZKWk1sYzBETllkbnJBU0ZOekRIMEc3VUQzZDhDa3c?oc=5"
         }
       ],
-      "query": "håravfall"
+      "query": "vattkoppor"
     },
     {
-      "id": "e279d5dd0753",
-      "title": "Schampo bäst i test 2026 – våra favoriter för olika hårtyper - testix.se",
-      "published": "2026-12-03T15:29:57+00:00",
-      "summary": "Schampo bäst i test 2026 – våra favoriter för olika hårtyper&nbsp;&nbsp;testix.se",
+      "id": "2b7c561d92ca",
+      "title": "Blodprov för blodförtunnande läkemedel: INR och säkerhet för anti-Xa - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "Blodprov för blodförtunnande läkemedel: INR och säkerhet för anti-Xa&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9Gd04wT0daT1RKV1ZoM0Y4bjJwdE9XUGVZV29BV05ZNWtqQ0xjcUp4MG8tLTNDVFNGbHZ5Y0RRMHNDQXJZ?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3ROU0VZMXRIUnNzdFlKNV9KQ2dCMHZsUEdLWlhvMHRfWWJGaXlodS00aUg3WERWdDBTN1hwbWxvRmtVRktvVTNLYU15SnRQZ24wanpPSkNtdG9yTExiVDZ2a2phU3p2ZVo5dUFMeTU1MmJKbE55bHBBYTkyN3h4TjR0T3g4YzZQdTRYM2hWWk9GekxGSGpn?oc=5"
         }
       ],
-      "query": "håravfall"
+      "query": "venös tromboembolism"
     },
     {
-      "id": "38a9af51a9b0",
-      "title": "Hårserum bäst i test 2026 – recensioner & prisjämförelse - testix.se",
-      "published": "2026-12-03T15:29:33+00:00",
-      "summary": "Hårserum bäst i test 2026 – recensioner & prisjämförelse&nbsp;&nbsp;testix.se",
-      "sources": [
-        {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Va2ZKdS1hemtMUHFYSUxNSVJ0MFkyZnhFLU9HUGZuVGprNGdULUZSVUdpakhUREhJVkdIWUN4LUVUMjdPQXc?oc=5"
-        }
-      ],
-      "query": "håravfall"
-    },
-    {
-      "id": "ba2bb6d16f27",
-      "title": "Hårbottenvård bäst i test 2026 – våra favoriter för frisk hårbotten - testix.se",
-      "published": "2026-12-03T15:29:28+00:00",
-      "summary": "Hårbottenvård bäst i test 2026 – våra favoriter för frisk hårbotten&nbsp;&nbsp;testix.se",
-      "sources": [
-        {
-          "name": "testix.se",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jb2dQTUs4M3BVQTBibDljTkFwQUtSM05hZ2ZLdmFOMkFGMFFqaFFHQWRZNjU1Q1EzRWtuekM0YjB3dk56UnVTMmQxbS0?oc=5"
-        }
-      ],
-      "query": "håravfall"
-    },
-    {
-      "id": "b490d82a6973",
-      "title": "En 34-årig man fick diagnosen kolorektal cancer eftersom han ignorerade varningssignaler. - Vietnam.vn",
-      "published": "2026-12-06T00:28:07+00:00",
-      "summary": "En 34-årig man fick diagnosen kolorektal cancer eftersom han ignorerade varningssignaler.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0cfabf22ac3e",
+      "title": "Att förlita sig på hemmet under en turbulent period. - Vietnam.vn",
+      "published": "2026-12-06T05:20:46+00:00",
+      "summary": "Att förlita sig på hemmet under en turbulent period.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cVJMX3dHbkF3NEVPSFZfYWlBNlpfaUFJTWNCUDNFXzdyQXFpMXVpZlp5ZlplY2taN3JBRVpMbWV0VXBuZVhQeTBNc3NFZXBTZmZYLXExMnlieGV5UGpQNlFqRW5rNVBfX1hwV3hjOFprdEE2bE1OMnZYZkhaaDZMSlhkZ01BYjIxMDBFaFZTQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3cE1zZW9xSDVxLWZEUGxEVGJiTDVydFUxX1hmYVFfekJPSXo3VGdGRVVJbzQ1V2pVOUh5QjQ0b2NqYmg3OG11N0JrZEg1aldRdHRHOE9FbFEzbEJaNk1BS284TUVfMVVHZGdXclBWd2hVaEk?oc=5"
         }
       ],
-      "query": "irritabel tarm"
+      "query": "Ångestsyndrom"
     },
     {
-      "id": "af0b09803ee9",
-      "title": "Surkål – hälsoeffekter och betydelse för tarmfloran - Tidningen Mikroskop",
-      "published": "2026-12-04T09:58:07+00:00",
-      "summary": "Surkål – hälsoeffekter och betydelse för tarmfloran&nbsp;&nbsp;Tidningen Mikroskop",
+      "id": "4f8e8589bad1",
+      "title": "Tidiga tecken på försämrad arbetsförmåga kan upptäckas i företagshälsovårdens besöksuppgifter - Työterveyslaitos",
+      "published": "2026-12-07T04:00:00+00:00",
+      "summary": "Tidiga tecken på försämrad arbetsförmåga kan upptäckas i företagshälsovårdens besöksuppgifter&nbsp;&nbsp;Työterveyslaitos",
       "sources": [
         {
-          "name": "Tidningen Mikroskop",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EYVY0QWxlbmkzZVZZdjE5NjZiUFlWbUluNi10eVV6TzBNT3h2aVZST0xLUG1KY1VCcDdTV0ZDYzNQUEwyZ3cwZEtmU1UwLUdNNWs0VU51OUV6MDlmdlR4UQ?oc=5"
+          "name": "Työterveyslaitos",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTXhoSDNhWEdCeHhrOFRmck00RjdEa29Ocy1rdWhvVXlTQy13TUFyQ0ZEV2p0SXg1eVBRa2xCQUhzcGNEZGVsM0FtUm56eVBOaUt6SVJlbVVhdTR2LXo1eThIQXNkbVd6QmI0bFJCWXVzMWxYTlhxVTdCdnBQelBYT1RreEt1MFFrV3MwRVVUb05PMDREVjNueHhlRlNjZk1kel9RQUlNMmhiM3dqS2R2Zk5IRU9TUkhMNTNQOUlGeXFQNFpjSEh3REFUZjRtbDFJN3BKeW5ybw?oc=5"
         }
       ],
-      "query": "irritabel tarm"
+      "query": "ångeststörning"
     },
     {
-      "id": "09eb6dfbcd4b",
-      "title": "Medicinsk nyhetsuppdatering 7 december: Hudcancer upptäckt från ett litet blåmärke runt nageln. - Vietnam.vn",
-      "published": "2026-12-07T04:48:27+00:00",
-      "summary": "Medicinsk nyhetsuppdatering 7 december: Hudcancer upptäckt från ett litet blåmärke runt nageln.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f80e4a9ae036",
+      "title": "Höll blind hund instängd i källare: ”Ren misär” - Nya Wermlands-Tidningen",
+      "published": "2026-12-04T11:59:30+00:00",
+      "summary": "Höll blind hund instängd i källare: ”Ren misär”&nbsp;&nbsp;Nya Wermlands-Tidningen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlh2bWtvTk8xOU5nNkw3d2ZfeVZuSGVGRm9tWWxQS2RQWmYzNXRKbFhSaGlGM01KQWhGQmpNd1JHWk1wNGQzX3gzQTA4QjFSZlZjRklqbkN2NDEyWFdMMkwtVUwtb3ptV1o5blVTRElFbHJ0aldHTHpyZG5TS0djUDhkWGRRaEYyQlRleURvN2l3c3hjZ1NEQ2QzV2JzU3la?oc=5"
+          "name": "Nya Wermlands-Tidningen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGRzU29qMmd0Qy1lZWxDMlc0RTdYazUzNGZ3N0hTVmlFWWNzWkJzeWkyRzhqdGZYaTFCUWtoZU1jZGRYWkdMa09leTBnLVhSU2lEcU5pRm9GN1dscUhSd2Q4VjdST0pBMjhNQmpfR3UzMkdKOTBOaG5FdEx6Uk5wYXNBbDJLM3Q5TTRHa0lGTVV1OGhSemc?oc=5"
         }
       ],
-      "query": "kronisk bihåleinflammation"
-    },
-    {
-      "id": "c899ca20e9d3",
-      "title": "Vaccination för vuxna och riskgrupper - Janusinfo.se",
-      "published": "2026-12-07T06:56:24+00:00",
-      "summary": "Vaccination för vuxna och riskgrupper&nbsp;&nbsp;Janusinfo.se",
-      "sources": [
-        {
-          "name": "Janusinfo.se",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPa2l4NU1EMjhERnQ1bWFnXzN2SlBjMmtHdGl2NnFuQWxDYTBJZk9vbzl1aWtrZWVpQmU2cTJPSGR4SlRjMkZRR281MklSaG9ldTBPTmFJU3JzbW9CSGdjb2FJc200V293amcyNlZpUTdIcl8yT1p3UjZsTXRyU1MyT2dDQ1VDZHVET3l4ZlFCdkIwTXA4ajRoVkZCb1ltUEw1LXJNdEdaMTFXUjRwT3BHVGVHR1JTMzhpb2J2azVabGctSV9ud0h5eEpUVzlwOGVvQ0JNUVNoaTJ4dHhjR25oc2dR?oc=5"
-        }
-      ],
-      "query": "kronisk hepatit C"
-    },
-    {
-      "id": "3081c7c2cf64",
-      "title": "Barnens oro – när Jim låg i koma: ”Kommer pappa dö?” - Norran",
-      "published": "2026-12-06T10:00:00+00:00",
-      "summary": "Barnens oro – när Jim låg i koma: ”Kommer pappa dö?”&nbsp;&nbsp;Norran",
-      "sources": [
-        {
-          "name": "Norran",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWYyM053MC0zRkk4Nzl0NnEzVzI5d1dITDVwQk4zeXFObGprN1g5clVBU3VvZlNWWnllaGxlcVlIOERTemZMWmtnaU1DUFNmbHl2NUNaOGJxejQ5RzJhTENoUkgzbUZwTVFoZWpWRE1pMVhCT0dhNXFRa1RpWUpxV0ktdEtFcXQ3NjhIOUpGWUR6eFpvWjZReVBXdlBnUQ?oc=5"
-        }
-      ],
-      "query": "körtelfeber"
-    },
-    {
-      "id": "8fb76d4aaf62",
-      "title": "Tortillaplatta i mayansk kungagrav tyder på att Teotihuacan kom en generation tidigare - Martin Cid Magazine",
-      "published": "2026-12-07T13:15:33+00:00",
-      "summary": "Tortillaplatta i mayansk kungagrav tyder på att Teotihuacan kom en generation tidigare&nbsp;&nbsp;Martin Cid Magazine",
-      "sources": [
-        {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVpuQUJUTWEtNnJtZFpLemg4eXFyX1N5akdqRVFBa3lfWDhHOTk2SkRhbkd3QzVORmNSR2VtZERXbDVvVkgzdTNvMnd0MG5XUVNLVElnVm5maUdGWmhFcmMtMHFuZEZTbWdmeUYtdzVHY0Q4WVZ3Mi1TRGhoSlp6RTJNd0lZZHdpNW9fSlpqRVVKZGpnYVgwbnZtNmRJVngzazNhYU1IaVYyUExZR2lBQUc4Z3FyYXVNRnFRTzNNUmk?oc=5"
-        }
-      ],
-      "query": "long covid"
+      "query": "öroninflammation"
     }
   ]
 }

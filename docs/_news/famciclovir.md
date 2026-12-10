@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (14)
+## Relaterade nyheter (16)
+
+### [Vattkoppor hos vuxna: Var inte självbelåten.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTjFQQ05PbWszTXpFR0xEMTNHMWpwVXlTZU1BdEtNWEZla2FRT1k3RUEzcS14bklmVEx0Qk10OS1VTGtfbmNLNXowcU5sQ2ZNQjduN1RKN0pETTBMM21nNkc2LWx6djdpbVNnY2otQ3Z4eDQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTjFQQ05PbWszTXpFR0xEMTNHMWpwVXlTZU1BdEtNWEZla2FRT1k3RUEzcS14bklmVEx0Qk10OS1VTGtfbmNLNXowcU5sQ2ZNQjduN1RKN0pETTBMM21nNkc2LWx6djdpbVNnY2otQ3Z4eDQ?oc=5)
+
+---
+
+### [Nu börjar barn vaccineras mot vattkoppor](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaEVuWDhIU3FTdzdwM1M3aXd1NU9NMHJKN3g4U0ZBZVo2M1hXSVJPRFFmbEhEaG9nZmNQMmgwU2RWRlhSZWlwXzJ5OGh2ZG9EVC14blFkSmlQTDNhMzR2ZDg3ZURxQm5aRUwzLVdVS1FfSnBVNXVQa0tWdDJVU3FTTHljbmR5SGFlQWVKUF9Odw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [SkLT](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaEVuWDhIU3FTdzdwM1M3aXd1NU9NMHJKN3g4U0ZBZVo2M1hXSVJPRFFmbEhEaG9nZmNQMmgwU2RWRlhSZWlwXzJ5OGh2ZG9EVC14blFkSmlQTDNhMzR2ZDg3ZURxQm5aRUwzLVdVS1FfSnBVNXVQa0tWdDJVU3FTTHljbmR5SGFlQWVKUF9Odw?oc=5)
+
+---
 
 ### [Barnen som får gratisvaccin mot vattkoppor - Borås Tidning](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZNVNJSG9qaGhDUFQ0czNQTmpzOU44X1ZGTzkwUTl2MURudVBxOE9FdG1yRUVMRzdpSzZLY3dQdHFka1ZHbGEwN1BMRGpfemlsNHVSVnI0anNJbmpmTjhjb2hnSjNnN3J3Vml5NE1yaTNNaTB4UUE?oc=5)
 
