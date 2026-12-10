@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om beroende (substance abuse/dependence)"
+title: "Nyheter om missbruk (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 22 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om missbruk (substance abuse/dependence). 25 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# Nyheter om beroende (substance abuse/dependence)
+# Nyheter om missbruk (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
+<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (22)
+## Relaterade nyheter (25)
+
+### [Finansierar missbruk med brott - får stanna i Sverige](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vMTZORkEtalU3b1d3ZUhmdk80NE5BQWRZQXp3NU9uVGNKdGZtaTJva29Bc1Y4NDRNNTJrbXozSEZKUGlfeUV2eHJwekpmZnJWS0dCbU5CWVRRVTRDS3NJRjc5czczdTJkenZoUHBsRnB0ajNIODVPd1JCVQ?oc=5)
+
+2026-12-10
+
+Källa: [Bulletin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vMTZORkEtalU3b1d3ZUhmdk80NE5BQWRZQXp3NU9uVGNKdGZtaTJva29Bc1Y4NDRNNTJrbXozSEZKUGlfeUV2eHJwekpmZnJWS0dCbU5CWVRRVTRDS3NJRjc5czczdTJkenZoUHBsRnB0ajNIODVPd1JCVQ?oc=5)
+
+---
+
+### [Klagomål mot lärarutnämningar i Esbo och Helsingfors var missbruk av besvärsrätt](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1KQ1NnVUxheTE0ZkRxb2Vad2daVDN1dkdCRnByeUg4VGVjMG51X1kzYzg5Ykx1ZTViemZrZWRoZXo?oc=5)
+
+2026-12-10
+
+Källa: [Yle](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1KQ1NnVUxheTE0ZkRxb2Vad2daVDN1dkdCRnByeUg4VGVjMG51X1kzYzg5Ykx1ZTViemZrZWRoZXo?oc=5)
+
+---
+
+### [Lam Dong-polisen intensifierar sina insatser för att bekämpa försäkringsbedrägerier och missbruk.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFQ4YzFKYllwR05hSU5mZFdyR1NXVi1vVUdIYXBweTJvbk1LaW5ob3hhY05Db1pUUk03RFVOQ3pnOTNkMnpxNTMxTVpfNmZ6NW9MN1diWklXYUtoX0NwWWJVY2JlU0NSbGg2Tzl1ams5YkdNOUpFX1VhUHBZaGs3MHlmZ2hsdFJCTERXNmFTQlFtOG04dVU5ZkJLeXBid0JJM3hFSw?oc=5)
+
+2026-12-09
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFQ4YzFKYllwR05hSU5mZFdyR1NXVi1vVUdIYXBweTJvbk1LaW5ob3hhY05Db1pUUk03RFVOQ3pnOTNkMnpxNTMxTVpfNmZ6NW9MN1diWklXYUtoX0NwWWJVY2JlU0NSbGg2Tzl1ams5YkdNOUpFX1VhUHBZaGs3MHlmZ2hsdFJCTERXNmFTQlFtOG04dVU5ZkJLeXBid0JJM3hFSw?oc=5)
+
+---
 
 ### [Video: Kan man vara beroende av shopping?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zMlQyMF9DVEZFUWZQMWJaT2szN2FnM2pCelBnVG1ERzhMOFVfRGZhd3RUbDNZTXhDcUdSTk1hY1RLc0dLRmZ4OExZOE1BSWJvcEFGb1VHTXg0Y2lldW5RdDRZVQ?oc=5)
 

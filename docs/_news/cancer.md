@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om tumör (cancer)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om tumör (cancer). 27 artiklar, 15 relaterade läkemedel."
+description: "Hälsonyheter om tumör (cancer). 28 artiklar, 15 relaterade läkemedel."
 permalink: /news/cancer/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om tumör (cancer)?">
-<strong>tumör (cancer)</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 15 relaterade läkemedel.
+<strong>tumör (cancer)</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 15 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”tumör” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (27)
+## Relaterade nyheter (28)
 
 ### [AI upptäcker njurtumörer som läkare förbiser, vilket öppnar upp möjligheter till tidig upptäckt av cancer.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcTFKN2VsNDNBb2l4aUt2M2RFdVczdUJIcUV2NkpNU3cxTDdZR3g0UnltNlJFZEhzcS1oUVY2cTNRcE4xT0xmUDVSVmZQQTZGT0VoRXRtSnl2QmVkVVBHaFlpeklObmxZdEdQNVJkSWlkcmNqLWJnOVVzMW9lNEx1eFB4VUpoaDVyWjhYWEpOUzQwai1jRGxraGVpNzJ5Ty01b0stTTNRZTdhTDBRZ1E?oc=5)
 
@@ -147,6 +147,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUVlGck
 2026-12-07
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5)
+
+---
+
+### [Cancer eller skav? Sjukhusets tandläkare Jenny Öhman söker svar i vävnadsprover](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2MxWWVBZzZwWmFGZGtkcWlsUXNGN1pCRVVwSnk1VHV1RHlzY2F0X3pYR29kSklBVmlpRlFFYWdwRDlyYUhwU0JaemR1NE90bmhPSE90bm1vdEpVMVlQTWNYZjBFWmhUMEVYTUI0YWEzMUoxOXZSQkVlcHNIZW1wYnBKdVhLNF9Takw3aUtpTzVDTWpXOHdjUEtBcmpFZDI3ZEE2b2IyR0Q?oc=5)
+
+2026-12-07
+
+Källa: [Sahlgrenskaliv](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2MxWWVBZzZwWmFGZGtkcWlsUXNGN1pCRVVwSnk1VHV1RHlzY2F0X3pYR29kSklBVmlpRlFFYWdwRDlyYUhwU0JaemR1NE90bmhPSE90bm1vdEpVMVlQTWNYZjBFWmhUMEVYTUI0YWEzMUoxOXZSQkVlcHNIZW1wYnBKdVhLNF9Takw3aUtpTzVDTWpXOHdjUEtBcmpFZDI3ZEE2b2IyR0Q?oc=5)
 
 ---
 

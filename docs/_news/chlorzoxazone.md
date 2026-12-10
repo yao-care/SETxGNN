@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Chlorzoxazone. 8 förutsagda indikationer."
 permalink: /news/chlorzoxazone/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Nyheter om Chlorzoxazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Chlorzoxazone?">
-<strong>Chlorzoxazone</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Chlorzoxazone</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,15 +40,25 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Chlorzoxazone me
 <p><a href="{{ '/drugs/chlorzoxazone/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
 
 ### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
 
-2026-12-03 <span class="news-indication-tag">migrän</span>
+2026-12-09 <span class="news-indication-tag">migrän</span>
 
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
+
+---
+
+### [Lundbeck höjer förväntningarna inom migrän](https://news.google.com/rss/articles/CBMie0FVX3lxTFBVWHRqYTVxVlRwTmhnUHprMTRoZ1E2a2xkYmJRdmExMnJpOGJWdjExNG1QQUJyOTRFb1h2SEdKQm9WeWxsMU0zWmdveERwYnV0WjBuMkFkaGVhSUdEV2F3TmJpWGtvVHJzaWRMUEt2a0RpajFkNXFpUkZTWQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Biostock](https://news.google.com/rss/articles/CBMie0FVX3lxTFBVWHRqYTVxVlRwTmhnUHprMTRoZ1E2a2xkYmJRdmExMnJpOGJWdjExNG1QQUJyOTRFb1h2SEdKQm9WeWxsMU0zWmdveERwYnV0WjBuMkFkaGVhSUdEV2F3TmJpWGtvVHJzaWRMUEt2a0RpajFkNXFpUkZTWQ?oc=5)
 
 ---
 
