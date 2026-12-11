@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Desogestrel. 10 förutsagda indikationer."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Nyheter om Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Desogestrel?">
-<strong>Desogestrel</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Desogestrel</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Desogestrel med 
 <li>fat necrosis of breast</li>
 <li>lactation disease</li>
 <li>breast adenosis</li>
-<li>primary ovarian failure</li>
+<li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 tidigt klimakterium</span></li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Nina drabbades av tidigt klimakterium: ”Trodde att jag var gravid” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxORzhKakdFaUxHQldnTVpwSzM4cF9RbDllX2Q0anowTVpKeHFlMWVsTXZiVmItcXVwc1lFY1NheGZmUkZQMkw3b3ktSFJKSkJCbzFPUF9pV3BIZWF0VTNDbnlGdmQ5Y3lLS056RURmMEZxcmMtdW9VaVZlTjRXUVFTUG9DT1hDU0lMWmE3NFA5TTBuWHBlb2VWckVFUVdBX2d3T1ZGb1ZHQnk4eHhPTjBUYmR3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tidigt klimakterium</span>
+
+<span class="news-basis">Koppling: “tidigt klimakterium” → förutsagd indikation ”primary ovarian failure” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxORzhKakdFaUxHQldnTVpwSzM4cF9RbDllX2Q0anowTVpKeHFlMWVsTXZiVmItcXVwc1lFY1NheGZmUkZQMkw3b3ktSFJKSkJCbzFPUF9pV3BIZWF0VTNDbnlGdmQ5Y3lLS056RURmMEZxcmMtdW9VaVZlTjRXUVFTUG9DT1hDU0lMWmE3NFA5TTBuWHBlb2VWckVFUVdBX2d3T1ZGb1ZHQnk4eHhPTjBUYmR3?oc=5)
+
+---
 
 ### [15 minuter från Uutiset – Fashionabla finnar finnes - SVT Play](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5)
 

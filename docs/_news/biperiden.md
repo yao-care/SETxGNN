@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Biperiden. 10 förutsagda indikationer."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Nyheter om Biperiden
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Biperiden?">
-<strong>Biperiden</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Biperiden</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Biperiden med de
 <p><a href="{{ '/drugs/biperiden/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (23)
+
+### [Ny bok förenar kognitionsvetenskap och pedagogik vid adhd och autism](https://news.google.com/rss/articles/CBMivwJBVV95cUxPU1FOZ09oMmVqeUtYbHgzM1I1LTBpRk9JZE11X3g3Ql92aUNLUlJ4SDBhZlVmVy1qX180Sm9jUW1WblBMeG1Dc1E3Mm4yNlcxcUItZEVSdmJqZy1jaVhUT3ZsaWZBd19yZDVJblhYekhXYWRoUE9adDlmbGJMZlBkTjc0YnBXVTVCVnktQXQ4Y0RMOG5XM3Q4NUVWdk0tNVNFSzZJbDB0VXF6SFAzTVZtWmdFWENibHMtSG8yZlJpaHhMRjFDb3E1SXU4R3ByOElFVUR4Wlo2YlFfeEtkQzBOMjlIX241dV9uNDktLW5STTliTXJyZ0lkemRMQ2pydk5BZDBNc3NacldNUWc1aUFVQ3otaEM2SFdTY0hxWEZyd0w1ZUowYjFBbGNTNHVPa1d5d3QtdUpXRzhfV25LN3Vj?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMivwJBVV95cUxPU1FOZ09oMmVqeUtYbHgzM1I1LTBpRk9JZE11X3g3Ql92aUNLUlJ4SDBhZlVmVy1qX180Sm9jUW1WblBMeG1Dc1E3Mm4yNlcxcUItZEVSdmJqZy1jaVhUT3ZsaWZBd19yZDVJblhYekhXYWRoUE9adDlmbGJMZlBkTjc0YnBXVTVCVnktQXQ4Y0RMOG5XM3Q4NUVWdk0tNVNFSzZJbDB0VXF6SFAzTVZtWmdFWENibHMtSG8yZlJpaHhMRjFDb3E1SXU4R3ByOElFVUR4Wlo2YlFfeEtkQzBOMjlIX241dV9uNDktLW5STTliTXJyZ0lkemRMQ2pydk5BZDBNc3NacldNUWc1aUFVQ3otaEM2SFdTY0hxWEZyd0w1ZUowYjFBbGNTNHVPa1d5d3QtdUpXRzhfV25LN3Vj?oc=5)
+
+---
+
+### [ADHD på jobbet när allt ska bli klart före jul](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTRPUk5ZUllBSHN0dzNRSFUtbkZVNS1pZE9LYWQ5NGFwMnVOQ1B2ZHd4M2ZTeUFKSUFqdjJyQlc0SHFrczBkSjZxNjh3RTh1YUROd1dwUFVGcjRlc2xEYThMWkJybzFwRjJPcGllcEFvMHhnMG5FVDl0S09QaW9JNVl0cw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Örebronyheter](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTRPUk5ZUllBSHN0dzNRSFUtbkZVNS1pZE9LYWQ5NGFwMnVOQ1B2ZHd4M2ZTeUFKSUFqdjJyQlc0SHFrczBkSjZxNjh3RTh1YUROd1dwUFVGcjRlc2xEYThMWkJybzFwRjJPcGllcEFvMHhnMG5FVDl0S09QaW9JNVl0cw?oc=5)
+
+---
+
+### [Blondinbella om adhd-diagnosen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
+
+---
+
+### [Högskolor missar autism och adhd bland forskare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRk5UcUREOWxUbzNCVVZ3U1BGUVBLbXBsQjRVY0ZURVhBbnJzRENPM0hMQkVQUjZvV3Q4QmFfTmRPV0czaEFaWEFuSUNwVjZDNTBKdmZnWERVeEY3VGxaT2tpQlY4OW5qWTk4RUVnMm0wM0FlQzV6RFhkMnBHdExLM1JVVm9KS09j?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Ingenjören](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRk5UcUREOWxUbzNCVVZ3U1BGUVBLbXBsQjRVY0ZURVhBbnJzRENPM0hMQkVQUjZvV3Q4QmFfTmRPV0czaEFaWEFuSUNwVjZDNTBKdmZnWERVeEY3VGxaT2tpQlY4OW5qWTk4RUVnMm0wM0FlQzV6RFhkMnBHdExLM1JVVm9KS09j?oc=5)
+
+---
+
+### [Här är det vanligast med adhd-medicin bland unga - Sveriges Radio](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOElkOUFMS3lna0JZUGpNbGRtY3hfRzJpQWNncTdNZ0xOdnJDVjhUN2F5aE14NXF1SzBCZ08teDVlWGFKRGpBeVJ6VWhUdWJDT1ZCRjIxc2xNcnFobExKTnQtcDZaNHFnUy13cl8zcWFENXJwNGJwNy1VaVNkZ05QazVHZFlRMmlIcVJWZnZB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOElkOUFMS3lna0JZUGpNbGRtY3hfRzJpQWNncTdNZ0xOdnJDVjhUN2F5aE14NXF1SzBCZ08teDVlWGFKRGpBeVJ6VWhUdWJDT1ZCRjIxc2xNcnFobExKTnQtcDZaNHFnUy13cl8zcWFENXJwNGJwNy1VaVNkZ05QazVHZFlRMmlIcVJWZnZB?oc=5)
+
+---
 
 ### [Allt fler vill ta bort sin adhd- eller autismdiagnos – därför - Metro Mode](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlYyZGRSYjhBc0gzZVQ4YmttNUMxVjlOU09kclYtOTVtY3RlR25XeFBibC1VVy1VLVl1N3lqazJyQlBxdDh0anBIUzdsNVEwTFpZX2hpaFpxVzhaX0tqRVR2cU5xc1dPUHBQV1M4YVh5REZOTzcwVHpOMFFGd1Exc05pbl9JZ2ZjVVVRWnJEQUZvUnFRWWdNMVJLSHBnNU02QjllQmpxUXQ?oc=5)
 
@@ -51,6 +101,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Biperiden med de
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Metro Mode](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlYyZGRSYjhBc0gzZVQ4YmttNUMxVjlOU09kclYtOTVtY3RlR25XeFBibC1VVy1VLVl1N3lqazJyQlBxdDh0anBIUzdsNVEwTFpZX2hpaFpxVzhaX0tqRVR2cU5xc1dPUHBQV1M4YVh5REZOTzcwVHpOMFFGd1Exc05pbl9JZ2ZjVVVRWnJEQUZvUnFRWWdNMVJLSHBnNU02QjllQmpxUXQ?oc=5)
+
+---
+
+### [Här är de vanligaste missuppfattningarna om adhd - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxNakMzVFoxeW9vTmVGZUxQODFTZUZEa3ZPWUM0T0wwUDgtLUg2SDhCZXFOdHZPMW5nQkExdTBTLVpwNDRGRm9mOW94WEtLMF9XN29oRlNfMUhGdW1VRExpRFVlbEUtWnJ6SXdnS0ptVGJqTVFDZEZ4WUtIUnhDdUdiX3RoOERaTEx5Nl9YX3dR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxNakMzVFoxeW9vTmVGZUxQODFTZUZEa3ZPWUM0T0wwUDgtLUg2SDhCZXFOdHZPMW5nQkExdTBTLVpwNDRGRm9mOW94WEtLMF9XN29oRlNfMUhGdW1VRExpRFVlbEUtWnJ6SXdnS0ptVGJqTVFDZEZ4WUtIUnhDdUdiX3RoOERaTEx5Nl9YX3dR?oc=5)
 
 ---
 

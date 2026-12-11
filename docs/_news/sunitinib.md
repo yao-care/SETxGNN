@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Sunitinib. 5 förutsagda indikationer."
 permalink: /news/sunitinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Nyheter om Sunitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Sunitinib?">
-<strong>Sunitinib</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 5 förutsagda indikationer.
+<strong>Sunitinib</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 5 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Sunitinib med de
 <p><a href="{{ '/drugs/sunitinib/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (29)
+
+### [Livsviktiga ord faller bort i journalsystem: ”inga tecken på tumör”](https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdDbWJQbGRaVGc4eUtUT2daRV9xd3FJVU1fQk51UXhvYjkxQUZpOGRXNENsYTJUQjIxaDVUU0VRNnM0M1loZHlMUWhPNXpSQk9sOFF4RC1odlRqWXZtWUxwU2pMeDNuRUVHQTc3TDNFVEFiekgxY1RONkJINy1fVFY4cmVaWXZWWjNrQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
+
+Källa: [Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdDbWJQbGRaVGc4eUtUT2daRV9xd3FJVU1fQk51UXhvYjkxQUZpOGRXNENsYTJUQjIxaDVUU0VRNnM0M1loZHlMUWhPNXpSQk9sOFF4RC1odlRqWXZtWUxwU2pMeDNuRUVHQTc3TDNFVEFiekgxY1RONkJINy1fVFY4cmVaWXZWWjNrQQ?oc=5)
+
+---
 
 ### [AI upptäcker njurtumörer som läkare förbiser, vilket öppnar upp möjligheter till tidig upptäckt av cancer.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcTFKN2VsNDNBb2l4aUt2M2RFdVczdUJIcUV2NkpNU3cxTDdZR3g0UnltNlJFZEhzcS1oUVY2cTNRcE4xT0xmUDVSVmZQQTZGT0VoRXRtSnl2QmVkVVBHaFlpeklObmxZdEdQNVJkSWlkcmNqLWJnOVVzMW9lNEx1eFB4VUpoaDVyWjhYWEpOUzQwai1jRGxraGVpNzJ5Ty01b0stTTNRZTdhTDBRZ1E?oc=5)
 
@@ -79,7 +89,7 @@ Källa: [Mölndals-Posten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQ
 
 ---
 
-### [Två sjukhus samarbetade för att ta bort en tumör nära ögonlocket på en 18-årig flicka.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjFSUzlVX3Z1M1o4M2o1X1RtS0p2cFgyOGRkZjNuZmNhaEJBb0dfUFhJNDJJNUd0MVNiLXJzSFNBcHl4aGgtTTFKNnZ3aTYzQ1lpMWFLalI2Rm5FRGlZc2NSVEdvU3Zadk0wU3NjV3U2cEd3UG84MDhQd0FJcnhXUHk2SURhTWljVHBQRlFCdVNRZw?oc=5)
+### [Två sjukhus samarbetade för att avlägsna en tumör nära ögonlocket på en 18-årig flicka.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjFSUzlVX3Z1M1o4M2o1X1RtS0p2cFgyOGRkZjNuZmNhaEJBb0dfUFhJNDJJNUd0MVNiLXJzSFNBcHl4aGgtTTFKNnZ3aTYzQ1lpMWFLalI2Rm5FRGlZc2NSVEdvU3Zadk0wU3NjV3U2cEd3UG84MDhQd0FJcnhXUHk2SURhTWljVHBQRlFCdVNRZw?oc=5)
 
 2026-12-08 <span class="news-indication-tag">tumör</span>
 

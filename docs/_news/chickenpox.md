@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 13 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 15 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Nyheter om vattkoppor (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (13)
+## Relaterade nyheter (15)
+
+### [Nu erbjuds barn i Västerbotten vaccin mot vattkoppor - SVT Nyheter](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0xGMHVHbjgtT3Z6OHJxTnJfWjllNmwyUUwybU9VTVJGdjdZZ1Q1ODZRTWcydVBDQ2Q3MFlLOVAzTS0wdUx3bzZ2RmVoWFRIZ1JOZWZsSGhzSExzTFNKNnVGVXhwUXBRc05jOEZ4VEZncXY1SUpjS0IzTWV3YWFrZ255LUtyTVpJTHh5emVWWmxjVEJhNHUtYVJsT1lHcFFHamY1Y283Zw?oc=5)
+
+2026-12-11
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0xGMHVHbjgtT3Z6OHJxTnJfWjllNmwyUUwybU9VTVJGdjdZZ1Q1ODZRTWcydVBDQ2Q3MFlLOVAzTS0wdUx3bzZ2RmVoWFRIZ1JOZWZsSGhzSExzTFNKNnVGVXhwUXBRc05jOEZ4VEZncXY1SUpjS0IzTWV3YWFrZ255LUtyTVpJTHh5emVWWmxjVEJhNHUtYVJsT1lHcFFHamY1Y283Zw?oc=5)
+
+---
+
+### [Vaccin mot vattkoppor införs i vaccinationsprogrammet för barn](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNay1EX24tYlFPRVRNV0VzNlVEamxwa3JmcFNITkRpWmZQUGRKUHRzdGJ5c2JoSTVQX0ExYmhHZXQtQ0tQd3V1TnFFT0pxZkxSSURSOEFuNkR4cVpQVmFNT2F1cjZpdDljVmJRa21YZXlhSmF1MjhLdmhuTU1mVUlKTDIxWVBPekl2LXAyZVgtY3pGeGhCQktheEplcVA4NWk3cEtRcVB3alMyQXhJTDRlbmVnXzNudUxnMzBrdzhQZDM1R2NGUXdyRkZmelN5ZEpv?oc=5)
+
+2026-12-11
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNay1EX24tYlFPRVRNV0VzNlVEamxwa3JmcFNITkRpWmZQUGRKUHRzdGJ5c2JoSTVQX0ExYmhHZXQtQ0tQd3V1TnFFT0pxZkxSSURSOEFuNkR4cVpQVmFNT2F1cjZpdDljVmJRa21YZXlhSmF1MjhLdmhuTU1mVUlKTDIxWVBPekl2LXAyZVgtY3pGeGhCQktheEplcVA4NWk3cEtRcVB3alMyQXhJTDRlbmVnXzNudUxnMzBrdzhQZDM1R2NGUXdyRkZmelN5ZEpv?oc=5)
+
+---
 
 ### [Vattkoppor hos vuxna: Var inte självbelåten.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTjFQQ05PbWszTXpFR0xEMTNHMWpwVXlTZU1BdEtNWEZla2FRT1k3RUEzcS14bklmVEx0Qk10OS1VTGtfbmNLNXowcU5sQ2ZNQjduN1RKN0pETTBMM21nNkc2LWx6djdpbVNnY2otQ3Z4eDQ?oc=5)
 
