@@ -35,6 +35,18 @@
       "count": 8
     }
   ],
+  "/drugs/amsacrine/": [
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "Nyheter om multipelt myelom (plasma cell myeloma)",
+      "count": 2
+    },
+    {
+      "url": "/news/amsacrine/",
+      "title": "Nyheter om Amsacrine",
+      "count": 1
+    }
+  ],
   "/drugs/apixaban/": [
     {
       "url": "/news/apixaban/",
@@ -241,7 +253,7 @@
     {
       "url": "/news/clonidine/",
       "title": "Nyheter om Clonidine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
@@ -251,7 +263,7 @@
     {
       "url": "/news/obesity-disorder/",
       "title": "Nyheter om obesitas (obesity disorder)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -574,12 +586,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Nyheter om Epinephrine",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om obstruktiv lungsjukdom (obstructive lung disease)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/ethambutol/": [
@@ -646,7 +658,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nyheter om Famciclovir",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/chickenpox/",
@@ -656,7 +668,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nyheter om postcovid (sequela of covid-19)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/famotidine/": [
@@ -699,12 +711,17 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nyheter om Fludarabine",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
       "count": 29
+    },
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "Nyheter om multipelt myelom (plasma cell myeloma)",
+      "count": 2
     }
   ],
   "/drugs/fluoxetine/": [

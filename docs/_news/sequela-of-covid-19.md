@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om postcovid (sequela of covid-19)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om postcovid (sequela of covid-19). 3 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om postcovid (sequela of covid-19). 6 artiklar, 1 relaterade läkemedel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om postcovid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om postcovid (sequela of covid-19)?">
-<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Den här sidan samlar de senaste hälsonyheterna om ”postcovid” och listar s
 </ul>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (6)
+
+### [Novo utvärderar semaglutid mot postcovid](https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2hpQ3EwVU0tNmJIQXFybnJYNjJkVEVYelk4WnNSbnFMbTFnS3R6Zllqd2pUU2xOMjF6LWRBOTBiYlZ6YVg2eW1ReEotcERPQjlQMTVtZFhtaE55RGhremVRbjNzX1l3RmxOQ3I5a3F4cURBWEJKUGtsZENaYmNXOG1BUQ?oc=5)
+
+2026-12-10
+
+Källa: [Affärsvärlden](https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2hpQ3EwVU0tNmJIQXFybnJYNjJkVEVYelk4WnNSbnFMbTFnS3R6Zllqd2pUU2xOMjF6LWRBOTBiYlZ6YVg2eW1ReEotcERPQjlQMTVtZFhtaE55RGhremVRbjNzX1l3RmxOQ3I5a3F4cURBWEJKUGtsZENaYmNXOG1BUQ?oc=5)
+
+---
+
+### [Rätt till sjukersättning för postcovid– trots avstådd operation - Dagens Juridik](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY24tN0RqSllNWVpfU2F5RkJHUEZXYzhoam5Rc0lyaDQ1Z2xQSkozRFVjNFRlRVNSVkFOZVZmQjNKYlhnUnlzOXl0a3NScEl3Ri1neG1tSUY4ckc0YzhRdXlvSmF5aXhvWGN2VlBoWm5GdV9xelVEVHd2NExDODVMSGFXSlFMaHpLY1l5WV90VHkwdzBtZzJfSjB6cDhJem5DMzhsdVNjZ20yNlp6Q3B0ODA5LVM2aFl6QzZLaQ?oc=5)
+
+2026-12-10
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY24tN0RqSllNWVpfU2F5RkJHUEZXYzhoam5Rc0lyaDQ1Z2xQSkozRFVjNFRlRVNSVkFOZVZmQjNKYlhnUnlzOXl0a3NScEl3Ri1neG1tSUY4ckc0YzhRdXlvSmF5aXhvWGN2VlBoWm5GdV9xelVEVHd2NExDODVMSGFXSlFMaHpLY1l5WV90VHkwdzBtZzJfSjB6cDhJem5DMzhsdVNjZ20yNlp6Q3B0ODA5LVM2aFl6QzZLaQ?oc=5)
+
+---
+
+### [Hemmaträning för postcovid - TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeG5iWVdzdVR5bGx2UWp3bG9hRDlpYzBkak1HdXJnd2k2ZmktNk5CMFhFU1dtTm5KdHF3eFpkX1BCMEQxdnBkSjBkMGZDazlET0IycHpoc0hoRWZlYkhlZWs5Sm1BUXBUaHQ4anAwNUl0eWZhRHhDM3paV1Ixai1qRw?oc=5)
+
+2026-12-07
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeG5iWVdzdVR5bGx2UWp3bG9hRDlpYzBkak1HdXJnd2k2ZmktNk5CMFhFU1dtTm5KdHF3eFpkX1BCMEQxdnBkSjBkMGZDazlET0IycHpoc0hoRWZlYkhlZWs5Sm1BUXBUaHQ4anAwNUl0eWZhRHhDM3paV1Ixai1qRw?oc=5)
+
+---
 
 ### [Ger råd vid PEM i ny vägledning om postcovid](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5)
 

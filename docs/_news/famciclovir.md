@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (18)
+## Relaterade nyheter (21)
 
 ### [Nu erbjuds barn i Västerbotten vaccin mot vattkoppor - SVT Nyheter](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0xGMHVHbjgtT3Z6OHJxTnJfWjllNmwyUUwybU9VTVJGdjdZZ1Q1ODZRTWcydVBDQ2Q3MFlLOVAzTS0wdUx3bzZ2RmVoWFRIZ1JOZWZsSGhzSExzTFNKNnVGVXhwUXBRc05jOEZ4VEZncXY1SUpjS0IzTWV3YWFrZ255LUtyTVpJTHh5emVWWmxjVEJhNHUtYVJsT1lHcFFHamY1Y283Zw?oc=5)
 
@@ -63,6 +63,26 @@ Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNay1EX2
 
 ---
 
+### [Novo utvärderar semaglutid mot postcovid](https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2hpQ3EwVU0tNmJIQXFybnJYNjJkVEVYelk4WnNSbnFMbTFnS3R6Zllqd2pUU2xOMjF6LWRBOTBiYlZ6YVg2eW1ReEotcERPQjlQMTVtZFhtaE55RGhremVRbjNzX1l3RmxOQ3I5a3F4cURBWEJKUGtsZENaYmNXOG1BUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [Affärsvärlden](https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2hpQ3EwVU0tNmJIQXFybnJYNjJkVEVYelk4WnNSbnFMbTFnS3R6Zllqd2pUU2xOMjF6LWRBOTBiYlZ6YVg2eW1ReEotcERPQjlQMTVtZFhtaE55RGhremVRbjNzX1l3RmxOQ3I5a3F4cURBWEJKUGtsZENaYmNXOG1BUQ?oc=5)
+
+---
+
+### [Rätt till sjukersättning för postcovid– trots avstådd operation - Dagens Juridik](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY24tN0RqSllNWVpfU2F5RkJHUEZXYzhoam5Rc0lyaDQ1Z2xQSkozRFVjNFRlRVNSVkFOZVZmQjNKYlhnUnlzOXl0a3NScEl3Ri1neG1tSUY4ckc0YzhRdXlvSmF5aXhvWGN2VlBoWm5GdV9xelVEVHd2NExDODVMSGFXSlFMaHpLY1l5WV90VHkwdzBtZzJfSjB6cDhJem5DMzhsdVNjZ20yNlp6Q3B0ODA5LVM2aFl6QzZLaQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY24tN0RqSllNWVpfU2F5RkJHUEZXYzhoam5Rc0lyaDQ1Z2xQSkozRFVjNFRlRVNSVkFOZVZmQjNKYlhnUnlzOXl0a3NScEl3Ri1neG1tSUY4ckc0YzhRdXlvSmF5aXhvWGN2VlBoWm5GdV9xelVEVHd2NExDODVMSGFXSlFMaHpLY1l5WV90VHkwdzBtZzJfSjB6cDhJem5DMzhsdVNjZ20yNlp6Q3B0ODA5LVM2aFl6QzZLaQ?oc=5)
+
+---
+
 ### [Vattkoppor hos vuxna: Var inte självbelåten.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTjFQQ05PbWszTXpFR0xEMTNHMWpwVXlTZU1BdEtNWEZla2FRT1k3RUEzcS14bklmVEx0Qk10OS1VTGtfbmNLNXowcU5sQ2ZNQjduN1RKN0pETTBMM21nNkc2LWx6djdpbVNnY2otQ3Z4eDQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">vattkoppor</span>
@@ -70,6 +90,16 @@ Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNay1EX2
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTjFQQ05PbWszTXpFR0xEMTNHMWpwVXlTZU1BdEtNWEZla2FRT1k3RUEzcS14bklmVEx0Qk10OS1VTGtfbmNLNXowcU5sQ2ZNQjduN1RKN0pETTBMM21nNkc2LWx6djdpbVNnY2otQ3Z4eDQ?oc=5)
+
+---
+
+### [Hemmaträning för postcovid - TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeG5iWVdzdVR5bGx2UWp3bG9hRDlpYzBkak1HdXJnd2k2ZmktNk5CMFhFU1dtTm5KdHF3eFpkX1BCMEQxdnBkSjBkMGZDazlET0IycHpoc0hoRWZlYkhlZWs5Sm1BUXBUaHQ4anAwNUl0eWZhRHhDM3paV1Ixai1qRw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeG5iWVdzdVR5bGx2UWp3bG9hRDlpYzBkak1HdXJnd2k2ZmktNk5CMFhFU1dtTm5KdHF3eFpkX1BCMEQxdnBkSjBkMGZDazlET0IycHpoc0hoRWZlYkhlZWs5Sm1BUXBUaHQ4anAwNUl0eWZhRHhDM3paV1Ixai1qRw?oc=5)
 
 ---
 

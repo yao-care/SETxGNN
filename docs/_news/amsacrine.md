@@ -1,16 +1,96 @@
 ---
-layout: id_redirect
-permalink: /news/amsacrine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Amsacrine"
+parent: Hälsonyheter
 nav_exclude: true
+description: "Hälsonyheter om Amsacrine. 5 förutsagda indikationer."
+permalink: /news/amsacrine/
+last_modified_at: 2026-12-12
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/amsacrine/">
-<meta http-equiv="refresh" content="0; url=/drugs/amsacrine/">
-<script>location="/drugs/amsacrine/"</script>
-<a href="/drugs/amsacrine/">/drugs/amsacrine/</a>
-</html>
+
+# Nyheter om Amsacrine
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Amsacrine?">
+<strong>Amsacrine</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 5 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Amsacrine med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Förutsagda indikationer (5)</strong>:<ul>
+<li>hypertyreos (hyperthyroidism)</li>
+<li class="indication-matched">plasma cell myeloma<span class="indication-tag">📰 multipelt myelom</span></li>
+<li>indolent plasma cell myeloma</li>
+<li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
+<li>bronkit (bronchitis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/amsacrine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (1)
+
+### [Johnson & Johnson får nya FDA-godkännanden inom multipelt myelom](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYk5BRGFOOEtGMmxqMUdnbDJPNEpleVFieDdPT1pUZ29NZk1TYXRkUkpqTXphR3M4UjMzcnZUZnpjanI5a09NV3pMMXJaSS00SFBQTFpkZ1I1ek9RMzBxdUpQcFpsNkEzcDhOZ28xZnp4ZjUtaExNaDhBSWlVWHdnS2JpNXNQSHJpNkhqUFdfeWF3V1dlY2hwTFhMTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">multipelt myelom</span>
+
+<span class="news-basis">Koppling: “multipelt myelom” → förutsagd indikation ”plasma cell myeloma” (L5)</span>
+
+Källa: [Börsvärlden](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYk5BRGFOOEtGMmxqMUdnbDJPNEpleVFieDdPT1pUZ29NZk1TYXRkUkpqTXphR3M4UjMzcnZUZnpjanI5a09NV3pMMXJaSS00SFBQTFpkZ1I1ek9RMzBxdUpQcFpsNkEzcDhOZ28xZnp4ZjUtaExNaDhBSWlVWHdnS2JpNXNQSHJpNkhqUFdfeWF3V1dlY2hwTFhMTQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonidine. 10 förutsagda indikationer."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonidine?">
-<strong>Clonidine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Clonidine</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (7)
 
 ### [Företag söker förmån ”igen” för liraglutid vid obesitas - Dagens Medicin](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWticFBQaUg2RnlzbHZqOVhPMGVoZzJLR0xhZkVXbWIxZ05hZ0djV2pNQ1dIcXJpYkdaX001V3N4WFJIYzQ1RG5teXhtUlpSc0pPREZ2RU5TT3czNC1oSldEdjBPLVpmQW9WY2FndGF2ZGR6OHFzaF9XQm82ZGc5a0p5VWJBQmtiUjJmQmVPYUp6eVJFektlaHRlRUIwQ19OWVRiZjJZRFcwUQ?oc=5)
 
@@ -71,6 +71,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjl
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
 
 Källa: [Biostock](https://news.google.com/rss/articles/CBMie0FVX3lxTFBVWHRqYTVxVlRwTmhnUHprMTRoZ1E2a2xkYmJRdmExMnJpOGJWdjExNG1QQUJyOTRFb1h2SEdKQm9WeWxsMU0zWmdveERwYnV0WjBuMkFkaGVhSUdEV2F3TmJpWGtvVHJzaWRMUEt2a0RpajFkNXFpUkZTWQ?oc=5)
+
+---
+
+### [”Obesitas­vården behöver både läkare och farmaceuter” - Svensk Farmaci](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3JncHFUY0t3anBkbzAyYXdkMEhWajB1TFI1bnlnQjd0dTNvVXVUN3V2cWhydHV1SjA3ZVMtUTI2aXZFUzZFTFhtRXZzeTR6a21rRGl2aEdsXzJRMlNFSkF6RHJRbXZfTmFqYUFVSzV6SWVYOWFvNHVaR3lfcmp4TXVFOTF6SWpLYm5RcDVRNF9JYXZKTGc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [Svensk Farmaci](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3JncHFUY0t3anBkbzAyYXdkMEhWajB1TFI1bnlnQjd0dTNvVXVUN3V2cWhydHV1SjA3ZVMtUTI2aXZFUzZFTFhtRXZzeTR6a21rRGl2aEdsXzJRMlNFSkF6RHJRbXZfTmFqYUFVSzV6SWVYOWFvNHVaR3lfcmp4TXVFOTF6SWpLYm5RcDVRNF9JYXZKTGc?oc=5)
 
 ---
 

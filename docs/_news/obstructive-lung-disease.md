@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om obstruktiv lungsjukdom (obstructive lung disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om obstruktiv lungsjukdom (obstructive lung disease). 2 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om obstruktiv lungsjukdom (obstructive lung disease). 4 artiklar, 1 relaterade läkemedel."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om obstruktiv lungsjukdom (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om obstruktiv lungsjukdom (obstructive lung disease)?">
-<strong>obstruktiv lungsjukdom (obstructive lung disease)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>obstruktiv lungsjukdom (obstructive lung disease)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”obstruktiv lungsjukdom”
 </ul>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (4)
+
+### [Kroniskt obstruktiv lungsjukdom (KOL) är en betydande belastning för kroppen, och de flesta patienter diagnostiseras sent.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQLW5wMUtuMW5FdGlXOWhUUXlTOXp1VmEycWZNd3BFUnMtb2hkQXFPdENwRHdOcndvUHlSNnAzWWVpbzhteHczR2hULU1Bd2RHazdWdDVsc2VCQ2JoRDN6MEVxcUFPbnJ0NnJjVkF0VV92RlpLOXhVenNsMTRISG1uaExMb3JzRENQUmYxNVB5NVZ1ZkRUbVNtenNnOEgwcXBQT2xIbmVpQ1FHN0doNEFNYw?oc=5)
+
+2026-12-12
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQLW5wMUtuMW5FdGlXOWhUUXlTOXp1VmEycWZNd3BFUnMtb2hkQXFPdENwRHdOcndvUHlSNnAzWWVpbzhteHczR2hULU1Bd2RHazdWdDVsc2VCQ2JoRDN6MEVxcUFPbnJ0NnJjVkF0VV92RlpLOXhVenNsMTRISG1uaExMb3JzRENQUmYxNVB5NVZ1ZkRUbVNtenNnOEgwcXBQT2xIbmVpQ1FHN0doNEFNYw?oc=5)
+
+---
+
+### [Främja strategier för att hantera kroniskt obstruktiv lungsjukdom.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPckowLUMxN3E0QXpwRDZYWlZmeXRXbTE2VnYzLUdObS1KdE00Y0gwalIxOUNPT2t0dU9BSzVjWF9TTDFhTVVlSkt1TFBvQzVzWmRwaDlfU2QtWHgzWmZsQ041QVBxSUpEZjdpYVZpUEtEb2d3V3Atb1ZxdmVLOF8xc3plWndBcV9uVDNHblRINA?oc=5)
+
+2026-12-11
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPckowLUMxN3E0QXpwRDZYWlZmeXRXbTE2VnYzLUdObS1KdE00Y0gwalIxOUNPT2t0dU9BSzVjWF9TTDFhTVVlSkt1TFBvQzVzWmRwaDlfU2QtWHgzWmZsQ041QVBxSUpEZjdpYVZpUEtEb2d3V3Atb1ZxdmVLOF8xc3plWndBcV9uVDNHblRINA?oc=5)
+
+---
 
 ### [Farliga komplikationer för personer med kronisk obstruktiv lungsjukdom.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZU0zX3VJS0tzRC0wRFdnal9qWkl3bTQ5VXpPZGxSd09oal80dVR1V0w3WHNua1NieFBGZ2lUdDNqZkZpMzhQT3kxTWRCMWFBeVkwY09aQXN0UWN3ZjA0TXlJZFBuMEp1c1UtcXFrSEJOMVp1U0hOMHlIUHJqUlJOdjBocUpFT1lJQUhybEduSGkxd21oYTRjYg?oc=5)
 

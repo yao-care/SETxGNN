@@ -1,7 +1,470 @@
 {
-  "generated": "2026-12-11T12:17:33.160271+00:00",
-  "count": 166,
+  "generated": "2026-12-12T06:05:52.947262+00:00",
+  "count": 174,
   "news": [
+    {
+      "id": "ce44afb6c8a9",
+      "title": "Kroniskt obstruktiv lungsjukdom (KOL) är en betydande belastning för kroppen, och de flesta patienter diagnostiseras sent.",
+      "published": "2026-12-12T04:32:48+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLW5wMUtuMW5FdGlXOWhUUXlTOXp1VmEycWZNd3BFUnMtb2hkQXFPdENwRHdOcndvUHlSNnAzWWVpbzhteHczR2hULU1Bd2RHazdWdDVsc2VCQ2JoRDN6MEVxcUFPbnJ0NnJjVkF0VV92RlpLOXhVenNsMTRISG1uaExMb3JzRENQUmYxNVB5NVZ1ZkRUbVNtenNnOEgwcXBQT2xIbmVpQ1FHN0doNEFNYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "obstruktiv lungsjukdom",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f9bf12b1adb",
+      "title": "Främja strategier för att hantera kroniskt obstruktiv lungsjukdom.",
+      "published": "2026-12-11T08:21:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckowLUMxN3E0QXpwRDZYWlZmeXRXbTE2VnYzLUdObS1KdE00Y0gwalIxOUNPT2t0dU9BSzVjWF9TTDFhTVVlSkt1TFBvQzVzWmRwaDlfU2QtWHgzWmZsQ041QVBxSUpEZjdpYVZpUEtEb2d3V3Atb1ZxdmVLOF8xc3plWndBcV9uVDNHblRINA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "obstruktiv lungsjukdom",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0dfc0720388",
+      "title": "Johnson & Johnson får nya FDA-godkännanden inom multipelt myelom",
+      "published": "2026-12-11T05:28:00+00:00",
+      "sources": [
+        {
+          "name": "Börsvärlden",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYk5BRGFOOEtGMmxqMUdnbDJPNEpleVFieDdPT1pUZ29NZk1TYXRkUkpqTXphR3M4UjMzcnZUZnpjanI5a09NV3pMMXJaSS00SFBQTFpkZ1I1ek9RMzBxdUpQcFpsNkEzcDhOZ28xZnp4ZjUtaExNaDhBSWlVWHdnS2JpNXNQSHJpNkhqUFdfeWF3V1dlY2hwTFhMTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multipelt myelom",
+          "related_drugs": [
+            {
+              "slug": "amsacrine",
+              "name": "Amsacrine",
+              "url": "/drugs/amsacrine/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f981c702ad63",
+      "title": "FDA godkänner TALVEY-kombinationer vid myelom i andra linjen",
+      "published": "2026-12-10T22:30:49+00:00",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0RoNmxLZlNHczV2SkU3aW43T2h1VFJZeHNpeUJ0TEpVMUh4WkM5QkMwWGdsb0NhR3dpWnFjZ3g1eGNvdWxsZjI5REtHbHRKN0UyQXR5SDFWT0FLaFdlX3FMYVV3ZTdCbXdacjZwSGhJVlU4Ni1IUlZnMnhJZDAyYTVZTU1IUmx0QkFrM3NsZkhRQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myelom",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa15bdc07906",
+      "title": "Novo utvärderar semaglutid mot postcovid",
+      "published": "2026-12-10T14:56:53+00:00",
+      "sources": [
+        {
+          "name": "Affärsvärlden",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2hpQ3EwVU0tNmJIQXFybnJYNjJkVEVYelk4WnNSbnFMbTFnS3R6Zllqd2pUU2xOMjF6LWRBOTBiYlZ6YVg2eW1ReEotcERPQjlQMTVtZFhtaE55RGhremVRbjNzX1l3RmxOQ3I5a3F4cURBWEJKUGtsZENaYmNXOG1BUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ccbc22b727ff",
+      "title": "APAAACI 2026 Internationellt medicinskt forum: Long Chau introducerar en modell för förebyggande och behandling av bronkialastma.",
+      "published": "2026-12-10T13:11:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0tJR0lRaE44Y1RaNHhGNF9LT0ZaS0Nma053YVQ4cVVPLVg2Qnk1SEtPSjh1d1JOUEtHVGtQWXgtWkY0dGRuVXQtdFlCQ2ZTMXg0czU5YmpxemJqWnEyNlNJeTNtTy1EMnloaFExbTlmNWc2OFVYYlg5aEwxcjlJbkxVLXE1c3JNRUJpVzBQYVdza0lrYzdKbFFfV3pwTE9TdFhsSy1HVllvajUzUlFsdzZfaXVVcFVrMnVDdExiZS1IQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "bronkialastma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6fe7333d02db",
+      "title": "Doktor Mikael om njursten: \"Sitter en sten i vägen blir det kramp\" - TV4 Nyheterna",
+      "published": "2026-12-10T09:04:13+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "njursten",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "472ff336c562",
+      "title": "Rätt till sjukersättning för postcovid– trots avstådd operation - Dagens Juridik",
+      "published": "2026-12-10T06:47:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Juridik",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY24tN0RqSllNWVpfU2F5RkJHUEZXYzhoam5Rc0lyaDQ1Z2xQSkozRFVjNFRlRVNSVkFOZVZmQjNKYlhnUnlzOXl0a3NScEl3Ri1neG1tSUY4ckc0YzhRdXlvSmF5aXhvWGN2VlBoWm5GdV9xelVEVHd2NExDODVMSGFXSlFMaHpLY1l5WV90VHkwdzBtZzJfSjB6cDhJem5DMzhsdVNjZ20yNlp6Q3B0ODA5LVM2aFl6QzZLaQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65f7e706857c",
+      "title": "Företag söker förmån ”igen” för liraglutid vid obesitas - Dagens Medicin",
+      "published": "2026-12-10T00:58:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWticFBQaUg2RnlzbHZqOVhPMGVoZzJLR0xhZkVXbWIxZ05hZ0djV2pNQ1dIcXJpYkdaX001V3N4WFJIYzQ1RG5teXhtUlpSc0pPREZ2RU5TT3czNC1oSldEdjBPLVpmQW9WY2FndGF2ZGR6OHFzaF9XQm82ZGc5a0p5VWJBQmtiUjJmQmVPYUp6eVJFektlaHRlRUIwQ19OWVRiZjJZRFcwUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1157344fa41f",
+      "title": "Att implementera förebyggande åtgärder och behandling vid \"kontaktpunkter i samhället\" bidrar till att minska dödligheten i astma.",
+      "published": "2026-12-09T09:33:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSW9LYXk1ZWZrWlpXeVRudWcweFFUNmpocHZjLW9TaVM4TkJsaXF0Tm1SQTd4U1BfRnUtejljMEZ1dFA1TXdBTklfb19hRGpFRjhaeUZLNVVsc2E5bXhqb2RDWVFIZm5OT2hYeEVZUDQ4b2o2MmRWN0daQzMzejd5M1hjMGZnaFRINzJCVXVTcTBBd0Rhc0h6cjZRb2I0SGNHQ2Mtb3pySU5MdVhGMmtnZDFVeW9BQzVmVjBaQjNjNUhQQ00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "astma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "edf466899009",
+      "title": "”Obesitas­vården behöver både läkare och farmaceuter” - Svensk Farmaci",
+      "published": "2026-12-08T08:44:03+00:00",
+      "sources": [
+        {
+          "name": "Svensk Farmaci",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3JncHFUY0t3anBkbzAyYXdkMEhWajB1TFI1bnlnQjd0dTNvVXVUN3V2cWhydHV1SjA3ZVMtUTI2aXZFUzZFTFhtRXZzeTR6a21rRGl2aEdsXzJRMlNFSkF6RHJRbXZfTmFqYUFVSzV6SWVYOWFvNHVaR3lfcmp4TXVFOTF6SWpLYm5RcDVRNF9JYXZKTGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6bae081664a",
+      "title": "Hemmaträning för postcovid - TV4 Nyheterna",
+      "published": "2026-12-07T13:45:46+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeG5iWVdzdVR5bGx2UWp3bG9hRDlpYzBkak1HdXJnd2k2ZmktNk5CMFhFU1dtTm5KdHF3eFpkX1BCMEQxdnBkSjBkMGZDazlET0IycHpoc0hoRWZlYkhlZWs5Sm1BUXBUaHQ4anAwNUl0eWZhRHhDM3paV1Ixai1qRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "529c39d50294",
+      "title": "Cancer eller skav? Sjukhusets tandläkare Jenny Öhman söker svar i vävnadsprover",
+      "published": "2026-12-07T08:03:27+00:00",
+      "sources": [
+        {
+          "name": "Sahlgrenskaliv",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2MxWWVBZzZwWmFGZGtkcWlsUXNGN1pCRVVwSnk1VHV1RHlzY2F0X3pYR29kSklBVmlpRlFFYWdwRDlyYUhwU0JaemR1NE90bmhPSE90bm1vdEpVMVlQTWNYZjBFWmhUMEVYTUI0YWEzMUoxOXZSQkVlcHNIZW1wYnBKdVhLNF9Takw3aUtpTzVDTWpXOHdjUEtBcmpFZDI3ZEE2b2IyR0Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "aed807f43a35",
       "title": "Livsviktiga ord faller bort i journalsystem: ”inga tecken på tumör”",
@@ -1123,100 +1586,6 @@
       ]
     },
     {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ccbc22b727ff",
-      "title": "APAAACI 2026 Internationellt medicinskt forum: Long Chau introducerar en modell för förebyggande och behandling av bronkialastma.",
-      "published": "2026-12-10T13:11:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0tJR0lRaE44Y1RaNHhGNF9LT0ZaS0Nma053YVQ4cVVPLVg2Qnk1SEtPSjh1d1JOUEtHVGtQWXgtWkY0dGRuVXQtdFlCQ2ZTMXg0czU5YmpxemJqWnEyNlNJeTNtTy1EMnloaFExbTlmNWc2OFVYYlg5aEwxcjlJbkxVLXE1c3JNRUJpVzBQYVdza0lrYzdKbFFfV3pwTE9TdFhsSy1HVllvajUzUlFsdzZfaXVVcFVrMnVDdExiZS1IQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "bronkialastma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "2c076a4f2a20",
       "title": "Finansierar missbruk med brott - får stanna i Sverige",
       "published": "2026-12-10T11:14:17+00:00",
@@ -1267,56 +1636,6 @@
       ]
     },
     {
-      "id": "6fe7333d02db",
-      "title": "Doktor Mikael om njursten: \"Sitter en sten i vägen blir det kramp\" - TV4 Nyheterna",
-      "published": "2026-12-10T09:04:13+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "njursten",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "65f7e706857c",
-      "title": "Företag söker förmån ”igen” för liraglutid vid obesitas - Dagens Medicin",
-      "published": "2026-12-10T00:58:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWticFBQaUg2RnlzbHZqOVhPMGVoZzJLR0xhZkVXbWIxZ05hZ0djV2pNQ1dIcXJpYkdaX001V3N4WFJIYzQ1RG5teXhtUlpSc0pPREZ2RU5TT3czNC1oSldEdjBPLVpmQW9WY2FndGF2ZGR6OHFzaF9XQm82ZGc5a0p5VWJBQmtiUjJmQmVPYUp6eVJFektlaHRlRUIwQ19OWVRiZjJZRFcwUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c154ee155ce2",
       "title": "Lam Dong-polisen intensifierar sina insatser för att bekämpa försäkringsbedrägerier och missbruk.",
       "published": "2026-12-09T21:13:15+00:00",
@@ -1338,25 +1657,6 @@
               "url": "/drugs/thiopental/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "1157344fa41f",
-      "title": "Att implementera förebyggande åtgärder och behandling vid \"kontaktpunkter i samhället\" bidrar till att minska dödligheten i astma.",
-      "published": "2026-12-09T09:33:38+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSW9LYXk1ZWZrWlpXeVRudWcweFFUNmpocHZjLW9TaVM4TkJsaXF0Tm1SQTd4U1BfRnUtejljMEZ1dFA1TXdBTklfb19hRGpFRjhaeUZLNVVsc2E5bXhqb2RDWVFIZm5OT2hYeEVZUDQ4b2o2MmRWN0daQzMzejd5M1hjMGZnaFRINzJCVXVTcTBBd0Rhc0h6cjZRb2I0SGNHQ2Mtb3pySU5MdVhGMmtnZDFVeW9BQzVmVjBaQjNjNUhQQ00?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "astma",
-          "related_drugs": []
         }
       ]
     },
@@ -1715,101 +2015,6 @@
               "slug": "urofollitropin",
               "name": "Urofollitropin",
               "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "529c39d50294",
-      "title": "Cancer eller skav? Sjukhusets tandläkare Jenny Öhman söker svar i vävnadsprover",
-      "published": "2026-12-07T08:03:27+00:00",
-      "sources": [
-        {
-          "name": "Sahlgrenskaliv",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2MxWWVBZzZwWmFGZGtkcWlsUXNGN1pCRVVwSnk1VHV1RHlzY2F0X3pYR29kSklBVmlpRlFFYWdwRDlyYUhwU0JaemR1NE90bmhPSE90bm1vdEpVMVlQTWNYZjBFWmhUMEVYTUI0YWEzMUoxOXZSQkVlcHNIZW1wYnBKdVhLNF9Takw3aUtpTzVDTWpXOHdjUEtBcmpFZDI3ZEE2b2IyR0Q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
