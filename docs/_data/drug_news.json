@@ -136,6 +136,18 @@
       "count": 23
     }
   ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "Nyheter om Budesonide",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis-atopic/",
+      "title": "Nyheter om atopisk dermatit (dermatitis, atopic)",
+      "count": 1
+    }
+  ],
   "/drugs/bupropion/": [
     {
       "url": "/news/bupropion/",
@@ -199,6 +211,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 4
+    }
+  ],
+  "/drugs/ciclesonide/": [
+    {
+      "url": "/news/ciclesonide/",
+      "title": "Nyheter om Ciclesonide",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis-atopic/",
+      "title": "Nyheter om atopisk dermatit (dermatitis, atopic)",
+      "count": 1
     }
   ],
   "/drugs/cilastatin/": [
@@ -487,17 +511,17 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nyheter om Dorzolamide",
-      "count": 7
+      "count": 8
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Nyheter om andningssvikt (respiratory failure)",
+      "count": 4
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
       "count": 4
-    },
-    {
-      "url": "/news/respiratory-failure/",
-      "title": "Nyheter om andningssvikt (respiratory failure)",
-      "count": 3
     }
   ],
   "/drugs/doxorubicin/": [
@@ -1082,12 +1106,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Nyheter om Niclosamide",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nyheter om hjärtsjukdom (heart disease)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/nortriptyline/": [
@@ -1255,12 +1279,12 @@
     {
       "url": "/news/pyrazinamide/",
       "title": "Nyheter om Pyrazinamide",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/lyme-disease/",
       "title": "Nyheter om borrelia (lyme disease)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/rifabutin/": [
@@ -1467,12 +1491,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Nyheter om Thiopental",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nyheter om missbruk (substance abuse/dependence)",
-      "count": 25
+      "title": "Nyheter om beroende (substance abuse/dependence)",
+      "count": 28
     },
     {
       "url": "/news/migraine-disorder/",

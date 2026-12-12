@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om borrelia (lyme disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om borrelia (lyme disease). 1 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om borrelia (lyme disease). 3 artiklar, 1 relaterade läkemedel."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om borrelia (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om borrelia (lyme disease)?">
-<strong>borrelia (lyme disease)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>borrelia (lyme disease)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”borrelia” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (3)
+
+### [Tom fick borrelia och TBE samtidigt: ”En mardröm” - Sveriges Radio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVdSSmxkYnRITk1STnNjc1F5Z1g3a2hMdWV5NmJGNFYzdjloTDdyeEl1RV8wZm5hR3ViQTdDTEVrSDRwOTdUVWk2aXAwM1JYVkw1NWQyTXVYc0xTZDZpNzd2cFYtUnVWTHJnM3A0V21TaVdQRk16V2Z6Q0QwOVpyREJQaGNUcWJBMnE0?oc=5)
+
+2026-12-12
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVdSSmxkYnRITk1STnNjc1F5Z1g3a2hMdWV5NmJGNFYzdjloTDdyeEl1RV8wZm5hR3ViQTdDTEVrSDRwOTdUVWk2aXAwM1JYVkw1NWQyTXVYc0xTZDZpNzd2cFYtUnVWTHJnM3A0V21TaVdQRk16V2Z6Q0QwOVpyREJQaGNUcWJBMnE0?oc=5)
+
+---
+
+### [Geografiska skillnader för risken att smittas av borrelia - Region Jönköpings län](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjl2ZGdHTWs2ZmZFT1hIempDQWN3cDRpWVhwUlRPV1pNX2xwaGhMWHBFQnYzdy1TaXE5YVRzTUtNUDVTal82MmVXS3dxbVhaeG1jY0xMQUJ6ZHFFMFdZaWFlYTlwc2twbzB3aWFHU3JlLWlLYW14Y19LMEN5UE1RYVVZN0ItRWlldGNpekdjMlJILVZCSU00SkJNSXB0NnVtbFFnUE1HN2JTV1N1WUxCVEZrTmlZN0hFcWdVcG93?oc=5)
+
+2026-12-10
+
+Källa: [Region Jönköpings län](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjl2ZGdHTWs2ZmZFT1hIempDQWN3cDRpWVhwUlRPV1pNX2xwaGhMWHBFQnYzdy1TaXE5YVRzTUtNUDVTal82MmVXS3dxbVhaeG1jY0xMQUJ6ZHFFMFdZaWFlYTlwc2twbzB3aWFHU3JlLWlLYW14Y19LMEN5UE1RYVVZN0ItRWlldGNpekdjMlJILVZCSU00SkJNSXB0NnVtbFFnUE1HN2JTV1N1WUxCVEZrTmlZN0hFcWdVcG93?oc=5)
+
+---
 
 ### [Anders fick borrelia efter bromsbett - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2I5ZzFLcjRCYTZoRkxxQVVza2drZDJnS3JZbHh6aG1sbGhYN3pSV21OYXJpVVRoV1dBQWZZbEIyMkV6UFdwdmN2dWtWb25oUnpDWlJzenhoNW1lVm00VDZUeWlhT0tkcDhYX0QtbVRSRTRPbUF3R2d2UjhDU0dSaHRBaHRRS1RyQWs5WHln?oc=5)
 

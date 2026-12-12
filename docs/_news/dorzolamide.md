@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dorzolamide. 7 förutsagda indikationer."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (8)
+
+### [Akut andningssvikt efter 2 dagars influensa A-infektion.](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQ3ZadlBFTUtqNE9wM201dDFTaTVOVmloZnRVcjV2UFlBQlIydkR5RFJJWnJkc3ZQd014TTUwY19MZk4weWkwczdxUkE0U1YtU1A3LXBzZjk3UDBTaC16TURCMlFQT0RiZTE3elRB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">andningssvikt</span>
+
+<span class="news-basis">Koppling: “andningssvikt” → förutsagd indikation ”respiratory failure” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQ3ZadlBFTUtqNE9wM201dDFTaTVOVmloZnRVcjV2UFlBQlIydkR5RFJJWnJkc3ZQd014TTUwY19MZk4weWkwczdxUkE0U1YtU1A3LXBzZjk3UDBTaC16TURCMlFQT0RiZTE3elRB?oc=5)
+
+---
 
 ### [Edsbroman drog kvinna i håret – fick håravfall - Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNjhtZ3UzV1p2RnJMMXdqNVJIeXlPZ2VBTy0yZjRnZUlySEhFblFlbDNLZW1sem5vSDF3UGhkM2RkUGtrSjNwWTFNNkVGMVh0MXQyemdGelNBZ2FlLWNHWGRKVHhjTkgwMUVjenNTUll4LWdNTXVPTFN1MEE?oc=5)
 

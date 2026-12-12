@@ -1,7 +1,337 @@
 {
-  "generated": "2026-12-12T06:05:52.947262+00:00",
-  "count": 174,
+  "generated": "2026-12-12T22:40:58.097944+00:00",
+  "count": 182,
   "news": [
+    {
+      "id": "c71e1fc40c21",
+      "title": "Tom fick borrelia och TBE samtidigt: ”En mardröm” - Sveriges Radio",
+      "published": "2026-12-12T17:30:12+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVdSSmxkYnRITk1STnNjc1F5Z1g3a2hMdWV5NmJGNFYzdjloTDdyeEl1RV8wZm5hR3ViQTdDTEVrSDRwOTdUVWk2aXAwM1JYVkw1NWQyTXVYc0xTZDZpNzd2cFYtUnVWTHJnM3A0V21TaVdQRk16V2Z6Q0QwOVpyREJQaGNUcWJBMnE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "borrelia",
+          "related_drugs": [
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f89625cd6462",
+      "title": "INSÄNDARE: De i Stockholm förstår inte hur beroende vi är av motorvärmare",
+      "published": "2026-12-12T02:46:00+00:00",
+      "sources": [
+        {
+          "name": "Kuriren",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "898068b337f5",
+      "title": "Svensk elmotor kan bryta bilindustrins beroende av Kina - Svenska Epoch Times",
+      "published": "2026-12-12T02:37:07+00:00",
+      "sources": [
+        {
+          "name": "Svenska Epoch Times",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8afd73e8833",
+      "title": "Akut andningssvikt efter 2 dagars influensa A-infektion.",
+      "published": "2026-12-11T18:45:48+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQ3ZadlBFTUtqNE9wM201dDFTaTVOVmloZnRVcjV2UFlBQlIydkR5RFJJWnJkc3ZQd014TTUwY19MZk4weWkwczdxUkE0U1YtU1A3LXBzZjk3UDBTaC16TURCMlFQT0RiZTE3elRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "andningssvikt",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41dc1774a6b4",
+      "title": "Tillväxtmarknader – Balanserat, trots stort IT-beroende",
+      "published": "2026-12-11T08:00:11+00:00",
+      "sources": [
+        {
+          "name": "Aktiellt",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5df45d52ead",
+      "title": "Tillgång till lösningar för att stödja hanteringen av atopisk dermatit hos barn.",
+      "published": "2026-12-11T05:19:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1VBb3h0UTF4UDd2RnJac3JHVDA4bHdEcVQwdUJxeW5tS0tHVHVuR3hMWUxvemtxN3hYcFVRSWZqN0d3cnlGNmVERHo5SWxEZEVPdW1uN1ZrOW1xemJOVi15U2xxNkFMTy04NVNoMFE1TVF2RnlwZm9fRlRUTEJPTndfdXdoeFRfZU5wbGxQWElnTFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis, atopic",
+          "keyword": "atopisk dermatit",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff7bbc0b6f3e",
+      "title": "Geografiska skillnader för risken att smittas av borrelia - Region Jönköpings län",
+      "published": "2026-12-10T12:10:30+00:00",
+      "sources": [
+        {
+          "name": "Region Jönköpings län",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjl2ZGdHTWs2ZmZFT1hIempDQWN3cDRpWVhwUlRPV1pNX2xwaGhMWHBFQnYzdy1TaXE5YVRzTUtNUDVTal82MmVXS3dxbVhaeG1jY0xMQUJ6ZHFFMFdZaWFlYTlwc2twbzB3aWFHU3JlLWlLYW14Y19LMEN5UE1RYVVZN0ItRWlldGNpekdjMlJILVZCSU00SkJNSXB0NnVtbFFnUE1HN2JTV1N1WUxCVEZrTmlZN0hFcWdVcG93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "borrelia",
+          "related_drugs": [
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2275a4c8b23",
+      "title": "Vattkoppor hos vuxna: Var inte självbelåten.",
+      "published": "2026-12-09T01:33:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTjFQQ05PbWszTXpFR0xEMTNHMWpwVXlTZU1BdEtNWEZla2FRT1k3RUEzcS14bklmVEx0Qk10OS1VTGtfbmNLNXowcU5sQ2ZNQjduN1RKN0pETTBMM21nNkc2LWx6djdpbVNnY2otQ3Z4eDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5eef636d4bf1",
+      "title": "En 15-åring som diagnostiserades med högt blodtryck under en hälsokontroll är i kritiskt tillstånd på grund av hjärtsjukdom.",
+      "published": "2026-12-08T13:06:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNsZ3VoQ21SVXU5cE5SWk5CVFNYX1JDOExrWjBNTlJFTE1vTWtOYkJPOXI5MHFGcnItY1dJTGZJWjFOZExmb3VhcFZnd1hJbmR6djEtZGtRc0JEbjB4NVZtd2NqbmVNMDVYQTZ2SHhCT2ZUdzFWdVpGaWJ6MjdVOTFqY1g4Skh0N1F3OGhEXzM1cUpyd3VDbWwwcnBFLTNfTUFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsjukdom",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67b0b04a8a80",
+      "title": "Pojke överlever efter att allvarlig hjärtsjukdom upptäckts under landsomfattande hälsokontroll.",
+      "published": "2026-12-08T03:37:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2x3Y2tSdEYzTEk3YV9kdTB0Q3BKRkFCRGdSenM2RUFZMU9zYTVBU3JuODhFcXZKTVd6RThsVlhGTHJaWmxYc0hlNTNXNl9JVXpGeXZKMFQ4aUF4eXR0b2hTR1N5SHlBX2dfNHFWcTBqUlJER0RlbUZ3TG5Jbllack8yZFNCZG9lMVhFQTBjMHdzcnpzX2dWSjgzQjJES2Vu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsjukdom",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ce44afb6c8a9",
       "title": "Kroniskt obstruktiv lungsjukdom (KOL) är en betydande belastning för kroppen, och de flesta patienter diagnostiseras sent.",
@@ -385,81 +715,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -880,31 +1135,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b2275a4c8b23",
-      "title": "Vattkoppor hos vuxna: Var inte självbelåten.",
-      "published": "2026-12-09T01:33:59+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTjFQQ05PbWszTXpFR0xEMTNHMWpwVXlTZU1BdEtNWEZla2FRT1k3RUEzcS14bklmVEx0Qk10OS1VTGtfbmNLNXowcU5sQ2ZNQjduN1RKN0pETTBMM21nNkc2LWx6djdpbVNnY2otQ3Z4eDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "vattkoppor",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -3409,31 +3639,6 @@
               "slug": "urofollitropin",
               "name": "Urofollitropin",
               "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "67b0b04a8a80",
-      "title": "Pojke överlever efter att allvarlig hjärtsjukdom upptäckts under landsomfattande hälsokontroll.",
-      "published": "2026-12-08T03:37:57+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2x3Y2tSdEYzTEk3YV9kdTB0Q3BKRkFCRGdSenM2RUFZMU9zYTVBU3JuODhFcXZKTVd6RThsVlhGTHJaWmxYc0hlNTNXNl9JVXpGeXZKMFQ4aUF4eXR0b2hTR1N5SHlBX2dfNHFWcTBqUlJER0RlbUZ3TG5Jbllack8yZFNCZG9lMVhFQTBjMHdzcnpzX2dWSjgzQjJES2Vu?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärtsjukdom",
-          "related_drugs": [
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>33 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (30)
+## Relaterade nyheter (33)
+
+### [INSÄNDARE: De i Stockholm förstår inte hur beroende vi är av motorvärmare](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Kuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
+
+---
+
+### [Svensk elmotor kan bryta bilindustrins beroende av Kina - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
+
+2026-12-12 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
+
+---
+
+### [Tillväxtmarknader – Balanserat, trots stort IT-beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Aktiellt](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5)
+
+---
 
 ### [Finansierar missbruk med brott - får stanna i Sverige](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vMTZORkEtalU3b1d3ZUhmdk80NE5BQWRZQXp3NU9uVGNKdGZtaTJva29Bc1Y4NDRNNTJrbXozSEZKUGlfeUV2eHJwekpmZnJWS0dCbU5CWVRRVTRDS3NJRjc5czczdTJkenZoUHBsRnB0ajNIODVPd1JCVQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om missbruk (substance abuse/dependence)"
+title: "Nyheter om beroende (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om missbruk (substance abuse/dependence). 25 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om beroende (substance abuse/dependence). 28 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
-# Nyheter om missbruk (substance abuse/dependence)
+# Nyheter om beroende (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
-<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
+<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (25)
+## Relaterade nyheter (28)
+
+### [INSÄNDARE: De i Stockholm förstår inte hur beroende vi är av motorvärmare](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
+
+2026-12-12
+
+Källa: [Kuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
+
+---
+
+### [Svensk elmotor kan bryta bilindustrins beroende av Kina - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
+
+2026-12-12
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
+
+---
+
+### [Tillväxtmarknader – Balanserat, trots stort IT-beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5)
+
+2026-12-11
+
+Källa: [Aktiellt](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5)
+
+---
 
 ### [Finansierar missbruk med brott - får stanna i Sverige](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vMTZORkEtalU3b1d3ZUhmdk80NE5BQWRZQXp3NU9uVGNKdGZtaTJva29Bc1Y4NDRNNTJrbXozSEZKUGlfeUV2eHJwekpmZnJWS0dCbU5CWVRRVTRDS3NJRjc5czczdTJkenZoUHBsRnB0ajNIODVPd1JCVQ?oc=5)
 

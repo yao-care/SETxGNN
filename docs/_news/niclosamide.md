@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (8)
+
+### [En 15-åring som diagnostiserades med högt blodtryck under en hälsokontroll är i kritiskt tillstånd på grund av hjärtsjukdom.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNsZ3VoQ21SVXU5cE5SWk5CVFNYX1JDOExrWjBNTlJFTE1vTWtOYkJPOXI5MHFGcnItY1dJTGZJWjFOZExmb3VhcFZnd1hJbmR6djEtZGtRc0JEbjB4NVZtd2NqbmVNMDVYQTZ2SHhCT2ZUdzFWdVpGaWJ6MjdVOTFqY1g4Skh0N1F3OGhEXzM1cUpyd3VDbWwwcnBFLTNfTUFR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hjärtsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNsZ3VoQ21SVXU5cE5SWk5CVFNYX1JDOExrWjBNTlJFTE1vTWtOYkJPOXI5MHFGcnItY1dJTGZJWjFOZExmb3VhcFZnd1hJbmR6djEtZGtRc0JEbjB4NVZtd2NqbmVNMDVYQTZ2SHhCT2ZUdzFWdVpGaWJ6MjdVOTFqY1g4Skh0N1F3OGhEXzM1cUpyd3VDbWwwcnBFLTNfTUFR?oc=5)
+
+---
 
 ### [Pojke överlever efter att allvarlig hjärtsjukdom upptäckts under landsomfattande hälsokontroll.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2x3Y2tSdEYzTEk3YV9kdTB0Q3BKRkFCRGdSenM2RUFZMU9zYTVBU3JuODhFcXZKTVd6RThsVlhGTHJaWmxYc0hlNTNXNl9JVXpGeXZKMFQ4aUF4eXR0b2hTR1N5SHlBX2dfNHFWcTBqUlJER0RlbUZ3TG5Jbllack8yZFNCZG9lMVhFQTBjMHdzcnpzX2dWSjgzQjJES2Vu?oc=5)
 
