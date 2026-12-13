@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Droperidol. 10 förutsagda indikationer."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Droperidol?">
-<strong>Droperidol</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Droperidol</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 <li>Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis)</li>
 <li>ADHD (attention deficit-hyperactivity disorder)</li>
 <li>Huvudvärkssjukdom (headache disorder)</li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 förkylning</span></li>
 <li>Hypertrikos (hypertrichosis (disease))</li>
 <li>specifik utvecklingsstörning (specific developmental disorder)</li>
 </ul></li>
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (24)
+## Relaterade nyheter (25)
+
+### [Experten sågar populära husmorsknepet mot förkylning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
+
+---
 
 ### [Ny bok förenar kognitionsvetenskap och pedagogik vid adhd och autism](https://news.google.com/rss/articles/CBMivwJBVV95cUxPU1FOZ09oMmVqeUtYbHgzM1I1LTBpRk9JZE11X3g3Ql92aUNLUlJ4SDBhZlVmVy1qX180Sm9jUW1WblBMeG1Dc1E3Mm4yNlcxcUItZEVSdmJqZy1jaVhUT3ZsaWZBd19yZDVJblhYekhXYWRoUE9adDlmbGJMZlBkTjc0YnBXVTVCVnktQXQ4Y0RMOG5XM3Q4NUVWdk0tNVNFSzZJbDB0VXF6SFAzTVZtWmdFWENibHMtSG8yZlJpaHhMRjFDb3E1SXU4R3ByOElFVUR4Wlo2YlFfeEtkQzBOMjlIX241dV9uNDktLW5STTliTXJyZ0lkemRMQ2pydk5BZDBNc3NacldNUWc1aUFVQ3otaEM2SFdTY0hxWEZyd0w1ZUowYjFBbGNTNHVPa1d5d3QtdUpXRzhfV25LN3Vj?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Theophylline. 6 förutsagda indikationer."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Theophylline?">
-<strong>Theophylline</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 6 förutsagda indikationer.
+<strong>Theophylline</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 6 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Theophylline med
 <li><strong>Förutsagda indikationer (6)</strong>:<ul>
 <li>Trombotisk sjukdom (thrombotic disease)</li>
 <li>Nasal sjukdom (nasal cavity disease)</li>
-<li>laryngotracheitis</li>
+<li class="indication-matched">laryngotracheitis<span class="indication-tag">📰 falsk krupp</span></li>
 <li>tracheal disease</li>
 <li>Faryngit (pharyngitis)</li>
 <li>acute laryngopharyngitis</li>
@@ -38,7 +38,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Theophylline med
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Så gör du när barnet får "falsk krupp" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1ZfR2FKbTlrRXA1NUItMkJtMGVVV1FUSmR2Nnd6SGhOcjJoNkJCN3h6UGZFQXZDNHBHSU1SQ2QtYVRFQjh2WV9mXzVfNkxWQkpGdy1VQlIzdjRDTWVoWmlKbGR0ZHdYb1VqdFRVTnJDTnRsWFNPNE1TUkRkajlTWW9XYTcxZjZFMnEyZVRn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">falsk krupp</span>
+
+<span class="news-basis">Koppling: “falsk krupp” → förutsagd indikation ”laryngotracheitis” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1ZfR2FKbTlrRXA1NUItMkJtMGVVV1FUSmR2Nnd6SGhOcjJoNkJCN3h6UGZFQXZDNHBHSU1SQ2QtYVRFQjh2WV9mXzVfNkxWQkpGdy1VQlIzdjRDTWVoWmlKbGR0ZHdYb1VqdFRVTnJDTnRsWFNPNE1TUkRkajlTWW9XYTcxZjZFMnEyZVRn?oc=5)
+
+---
 
 ### [APAAACI 2026 Internationellt medicinskt forum: Long Chau introducerar en modell för förebyggande och behandling av bronkialastma.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0tJR0lRaE44Y1RaNHhGNF9LT0ZaS0Nma053YVQ4cVVPLVg2Qnk1SEtPSjh1d1JOUEtHVGtQWXgtWkY0dGRuVXQtdFlCQ2ZTMXg0czU5YmpxemJqWnEyNlNJeTNtTy1EMnloaFExbTlmNWc2OFVYYlg5aEwxcjlJbkxVLXE1c3JNRUJpVzBQYVdza0lrYzdKbFFfV3pwTE9TdFhsSy1HVllvajUzUlFsdzZfaXVVcFVrMnVDdExiZS1IQQ?oc=5)
 

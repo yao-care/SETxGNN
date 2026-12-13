@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dexketoprofen. 10 förutsagda indikationer."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dexketoprofen?">
-<strong>Dexketoprofen</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Dexketoprofen</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dexketoprofen me
 <li><strong>Evidensnivå</strong>: L5</li>
 <li><strong>Förutsagda indikationer (10)</strong>:<ul>
 <li>tendinitis</li>
-<li>fibromyalgia</li>
+<li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgi</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
 <li>reumatoid artrit (rheumatoid arthritis)</li>
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dexketoprofen me
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Professor Eva Kosek om fibromyalgi: ”Vi har sett tecken på inflammation i hjärnan” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">fibromyalgi</span>
+
+<span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
+
+---
 
 ### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
 

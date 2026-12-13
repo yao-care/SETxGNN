@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fulvestrant. 10 förutsagda indikationer."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Fulvestrant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Fulvestrant?">
-<strong>Fulvestrant</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Fulvestrant</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fulvestrant med 
 <p><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (10)
+## Relaterade nyheter (11)
+
+### [Finnar i Sverige har svårt att rösta - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">finnar</span>
+
+<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
+
+---
 
 ### [Ho Chi Minh-staden ger stöd på 3–7 miljoner VND/månad till teamet som vårdar personer med funktionsnedsättning och HIV/AIDS-patienter.](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT01QY2pfbU55Z2RjcGZCN0pYcUQ1cXZNSk9Jd0Z0RVd0VkpqYTU3S1VNY2VGQ0ZzQnRCTkg1cE83TVhMMWk1Ti1LSjByRnZvZ2x6UnpTZ0QzZHRIWHFKeFQ4UDJ4ZkdhaDhXU0tmTDZlQjBvQmg4ODJSek4tZmlncGRvTXpjZjFMZTAzc09MTUtHaFdNY2N6UzhhQ0xJUC1tdUdWWGZUSTlyNG9uTUlaTG5mMmlzSUtMaUE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (8)
+## Relaterade nyheter (10)
+
+### [Ingen ska behöva lida av hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdWRBNXR6VzRJU3M4Y3FGcDJGTHZMTnFZUVJOWVRIMmxtUGFsdUUxOWxJTkNmc1FvYXRYMm9ITjIzaXRkeHg4c0FJcE1pcF9XUHJOeTZyRmRGT3VIZFhWemIwWVJlNzVjMHhMZDg2Y0dmZlVIMkZYbmFn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hjärt-kärlsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärt-kärlsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdWRBNXR6VzRJU3M4Y3FGcDJGTHZMTnFZUVJOWVRIMmxtUGFsdUUxOWxJTkNmc1FvYXRYMm9ITjIzaXRkeHg4c0FJcE1pcF9XUHJOeTZyRmRGT3VIZFhWemIwWVJlNzVjMHhMZDg2Y0dmZlVIMkZYbmFn?oc=5)
+
+---
+
+### [Två 42-åriga män drabbades av hjärtattacker i rad: Ett varningstecken på hjärt-kärlsjukdom hos unga människor.](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJERGZ2ZFZfZmhLTkhoYmtoVHJMM2l6ZHlJR3gwbFdVUXQxaUU3c2Qya0NBMzVEeGpzbnZQYVBGTkdQWERnR0NITmhLcy1LdFhGemVmNUx3ZTB4N1JSRUZ3S1M0Vnd0VGJPaWhRSktlWW1YSHI1LVBQV2hxYlZSYW1nY3ltMktBMTdhVWZDVEp6ODRGX1BzT3JmVENZYmhOOHlIanJKMnluTmx6bGVUMzB3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hjärt-kärlsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärt-kärlsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJERGZ2ZFZfZmhLTkhoYmtoVHJMM2l6ZHlJR3gwbFdVUXQxaUU3c2Qya0NBMzVEeGpzbnZQYVBGTkdQWERnR0NITmhLcy1LdFhGemVmNUx3ZTB4N1JSRUZ3S1M0Vnd0VGJPaWhRSktlWW1YSHI1LVBQV2hxYlZSYW1nY3ltMktBMTdhVWZDVEp6ODRGX1BzT3JmVENZYmhOOHlIanJKMnluTmx6bGVUMzB3?oc=5)
+
+---
 
 ### [En 15-åring som diagnostiserades med högt blodtryck under en hälsokontroll är i kritiskt tillstånd på grund av hjärtsjukdom.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNsZ3VoQ21SVXU5cE5SWk5CVFNYX1JDOExrWjBNTlJFTE1vTWtOYkJPOXI5MHFGcnItY1dJTGZJWjFOZExmb3VhcFZnd1hJbmR6djEtZGtRc0JEbjB4NVZtd2NqbmVNMDVYQTZ2SHhCT2ZUdzFWdVpGaWJ6MjdVOTFqY1g4Skh0N1F3OGhEXzM1cUpyd3VDbWwwcnBFLTNfTUFR?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om fobi (phobic disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om fobi (phobic disorder). 4 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om fobi (phobic disorder). 6 artiklar, 1 relaterade läkemedel."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om fobi (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om fobi (phobic disorder)?">
-<strong>fobi (phobic disorder)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>fobi (phobic disorder)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”fobi” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (6)
+
+### [Så kan du hjälpa ditt barn med fobi : ”Viktigt att inte förlöjliga” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHZZZzRvU2J4RHNNeE01ZlZwSjJNU3JIZ19nYUNmTXREdWg2NGVYdjYxdG9fTXRVWUxmd1Z6T194ODB0SFpTWDV5ZjNlaURsUUI1cFJhaGhVaU1uOUhhLUU4VWZGc3lqUy1NbGl0Y0otWHF5T21ObEVObTRwQ0d6TkJZa29McGtsSHFkemltQkpUY0Z5Vm5TOUdVakpiZm4xaGoxQ2JoRDd3OVZUMmFLSHRR?oc=5)
+
+2026-12-11
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHZZZzRvU2J4RHNNeE01ZlZwSjJNU3JIZ19nYUNmTXREdWg2NGVYdjYxdG9fTXRVWUxmd1Z6T194ODB0SFpTWDV5ZjNlaURsUUI1cFJhaGhVaU1uOUhhLUU4VWZGc3lqUy1NbGl0Y0otWHF5T21ObEVObTRwQ0d6TkJZa29McGtsSHFkemltQkpUY0Z5Vm5TOUdVakpiZm4xaGoxQ2JoRDd3OVZUMmFLSHRR?oc=5)
+
+---
+
+### [Här är alla fobier Mergim avslöjat att han har - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmdYT3BLRU9DZ3NILUF1Z1BBV3pvd0JINHRqMm9MYmdEZk1IMUNWeXJHbnFTbWFKOXBybXpUNHpyQWNqSXJuT2NLVlBUY04yMms5bDljZjhLcmlvZVZQYl9wb2hEX2VURDNYTnhydk5TMW84LTR3TUJXdEdNNkthakttb2pVVk1QazdyS0N3Z0NOYkV1SDI2VWFHRQ?oc=5)
+
+2026-12-10
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmdYT3BLRU9DZ3NILUF1Z1BBV3pvd0JINHRqMm9MYmdEZk1IMUNWeXJHbnFTbWFKOXBybXpUNHpyQWNqSXJuT2NLVlBUY04yMms5bDljZjhLcmlvZVZQYl9wb2hEX2VURDNYTnhydk5TMW84LTR3TUJXdEdNNkthakttb2pVVk1QazdyS0N3Z0NOYkV1SDI2VWFHRQ?oc=5)
+
+---
 
 ### [David Lindgren utmanar sin orm-fobi i Fortet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVprTWNXdHJPMU9KdDdwYV9ZZXd5aU14dGpsWG5SUjhUYmFCcW9nQXNxdlNoWl9MOUNoMGZLN2dLSVRHMnBRQVhLTDR4dXV6bUZKUnpUamlfUE5UYXJlLU5wNWl3UERYOVNiTVBMdXVFX3A1X0ZBOFAwM2JnM1RpSWh5TzFCYUlFYW9HSWRTbHktOG93clI4cQ?oc=5)
 

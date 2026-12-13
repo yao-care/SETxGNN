@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Entecavir. 9 förutsagda indikationer."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Entecavir?">
-<strong>Entecavir</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Entecavir</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Entecavir med de
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (11)
+
+### [Blodtjänst började testa blodgivare för hepatit E](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk9GemtkNVRGU3AyYmFIY2pCZ0pabEdpalVPaTJ3YzF1QWpWUTgxV0s0clNtcG5Ob2N4ZFNvOUkwdWZNYTg0WTB5QXhwSU1FUjVMQkZBR1ZxMFprcXdXd2dCNlg4SGticF8tc0FfZUVqWFh5clRUV1BQNk9hcVNraGY0S0k0WDVNdk9xNDB2MGJhbXhVNkdn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatit E</span>
+
+<span class="news-basis">Koppling: “hepatit E” → förutsagd indikation ”hepatitis E virus infection” (L5)</span>
+
+Källa: [Veripalvelu](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk9GemtkNVRGU3AyYmFIY2pCZ0pabEdpalVPaTJ3YzF1QWpWUTgxV0s0clNtcG5Ob2N4ZFNvOUkwdWZNYTg0WTB5QXhwSU1FUjVMQkZBR1ZxMFprcXdXd2dCNlg4SGticF8tc0FfZUVqWFh5clRUV1BQNk9hcVNraGY0S0k0WDVNdk9xNDB2MGJhbXhVNkdn?oc=5)
+
+---
 
 ### [Ho Chi Minh-staden ger stöd på 3–7 miljoner VND/månad till teamet som vårdar personer med funktionsnedsättning och HIV/AIDS-patienter.](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT01QY2pfbU55Z2RjcGZCN0pYcUQ1cXZNSk9Jd0Z0RVd0VkpqYTU3S1VNY2VGQ0ZzQnRCTkg1cE83TVhMMWk1Ti1LSjByRnZvZ2x6UnpTZ0QzZHRIWHFKeFQ4UDJ4ZkdhaDhXU0tmTDZlQjBvQmg4ODJSek4tZmlncGRvTXpjZjFMZTAzc09MTUtHaFdNY2N6UzhhQ0xJUC1tdUdWWGZUSTlyNG9uTUlaTG5mMmlzSUtMaUE?oc=5)
 
@@ -80,6 +90,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTBaVF
 <span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDlWamdjcVl0QnNiUWhHWkpqRWhKMkdNM0RoZ1VaR1drV3luV1BwbEpfVklVSGItb3dFc1VGUVV4a2M1V05Fcnptd1lJZm1rRkh5YWFrUXFfQWpBTkR1VDREa2FBTHBnZUd2OUFKRDA3Qk9Pd2d5ZjlYVkFoTDB6el93?oc=5)
+
+---
+
+### [Blodtjänst börjar testa blodgivare för hepatit E](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDJkdkM4QUVoVm11VjRjd09CbUJZYWswaktTSjE5Nnk4ZXJzMkRqQ0NWZ1RHSS1LZVdlTzAtWjR2ekU5TS05eVJwV0Nvc2JlRnRpRmVuemU0S3hacEkyamhZNXhrUXBuZERnTGhKdzZyZGN5UmlDeXB6dEoyZ0RQVUdPRktwUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatit E</span>
+
+<span class="news-basis">Koppling: “hepatit E” → förutsagd indikation ”hepatitis E virus infection” (L5)</span>
+
+Källa: [Veripalvelu](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDJkdkM4QUVoVm11VjRjd09CbUJZYWswaktTSjE5Nnk4ZXJzMkRqQ0NWZ1RHSS1LZVdlTzAtWjR2ekU5TS05eVJwV0Nvc2JlRnRpRmVuemU0S3hacEkyamhZNXhrUXBuZERnTGhKdzZyZGN5UmlDeXB6dEoyZ0RQVUdPRktwUQ?oc=5)
 
 ---
 

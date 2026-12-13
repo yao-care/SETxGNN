@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Desogestrel. 10 förutsagda indikationer."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Desogestrel?">
-<strong>Desogestrel</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Desogestrel</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Desogestrel med 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Finnar i Sverige har svårt att rösta - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">finnar</span>
+
+<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
+
+---
 
 ### [Nina drabbades av tidigt klimakterium: ”Trodde att jag var gravid” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxORzhKakdFaUxHQldnTVpwSzM4cF9RbDllX2Q0anowTVpKeHFlMWVsTXZiVmItcXVwc1lFY1NheGZmUkZQMkw3b3ktSFJKSkJCbzFPUF9pV3BIZWF0VTNDbnlGdmQ5Y3lLS056RURmMEZxcmMtdW9VaVZlTjRXUVFTUG9DT1hDU0lMWmE3NFA5TTBuWHBlb2VWckVFUVdBX2d3T1ZGb1ZHQnk4eHhPTjBUYmR3?oc=5)
 

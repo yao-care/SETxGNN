@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om beroende (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 28 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om beroende (substance abuse/dependence). 29 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om beroende (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (29)
 
 ### [INSÄNDARE: De i Stockholm förstår inte hur beroende vi är av motorvärmare](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
 
@@ -101,6 +101,14 @@ Källa: [Dagens PS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUklySEV
 2026-12-08
 
 Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dVZ29tSVk2SXVFQ1B0ZHpFNm1CLVJoYW1SS3VmVmhaNFNuQVhYVzllVi1EdUR6N1Zxb2JERHYwVFFZWklfQmVRR2VvZExxamZvd2M5T1pHZDUxSlRLS1FoZDgxRkFUdGNLazF4UnhjODdfRHZyU3V4ZC14UmJrQWdSUTJRRlczNXA2Mg?oc=5) · [SVT Nyheter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2pmUHI5bkFjb2RsSUl3Vm1XZlJFQzZYSGNneUZZRm52aC1kalRrY1lvSUtGNWJZUHNlQ1ZlcE9OaGRwb2hRSXN3ZTBVRWlSa2dFZWFBSUg0TjR6QXEzSkxFS0FyMlZzZ0lRcFdOTk53ZFhidE5kVDM5MDQzYTZ3N1lrNnR3MzBU?oc=5)
+
+---
+
+### [Injicering av narkotika och skadligt bruk och beroende av opioider i Sverige](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcUV5WmdVczVXNUhFQWw3Z3JOLTdWNnZ1WFVKcy12WHY5dGhCajk4dGhaZWtPdnJnckZCWmF0V2ZVZFZaeEhXTW9vYjBnbTFxWS0wSzF0X3BEZjFWcFVBdkMyMVE2cm9sb3NQMmVHS3ZnNW4zVWV6UHpTX3hYbmlCOF9QTjVTVTlfc05qc01FOUdJaENacXExZDBJWDQxdUw3cmZNWFo4d0NSS2kxcmdrQzZSLTdrSktNdGJGSnBiNXJkbEtfcW1fbEtvV01qU2g5bFZtY21HeUZqbllWUE5tNWV4VmJzY0FZUGpyX1c0MWFldUFldlRDU3kyUWQ?oc=5)
+
+2026-12-07
+
+Källa: [Folkhälsomyndigheten](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcUV5WmdVczVXNUhFQWw3Z3JOLTdWNnZ1WFVKcy12WHY5dGhCajk4dGhaZWtPdnJnckZCWmF0V2ZVZFZaeEhXTW9vYjBnbTFxWS0wSzF0X3BEZjFWcFVBdkMyMVE2cm9sb3NQMmVHS3ZnNW4zVWV6UHpTX3hYbmlCOF9QTjVTVTlfc05qc01FOUdJaENacXExZDBJWDQxdUw3cmZNWFo4d0NSS2kxcmdrQzZSLTdrSktNdGJGSnBiNXJkbEtfcW1fbEtvV01qU2g5bFZtY21HeUZqbllWUE5tNWV4VmJzY0FZUGpyX1c0MWFldUFldlRDU3kyUWQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fluoxetine. 8 förutsagda indikationer."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Fluoxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Fluoxetine?">
-<strong>Fluoxetine</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Fluoxetine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fluoxetine med d
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (6)
+
+### [Så kan du hjälpa ditt barn med fobi : ”Viktigt att inte förlöjliga” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHZZZzRvU2J4RHNNeE01ZlZwSjJNU3JIZ19nYUNmTXREdWg2NGVYdjYxdG9fTXRVWUxmd1Z6T194ODB0SFpTWDV5ZjNlaURsUUI1cFJhaGhVaU1uOUhhLUU4VWZGc3lqUy1NbGl0Y0otWHF5T21ObEVObTRwQ0d6TkJZa29McGtsSHFkemltQkpUY0Z5Vm5TOUdVakpiZm4xaGoxQ2JoRDd3OVZUMmFLSHRR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">fobi</span>
+
+<span class="news-basis">Koppling: “fobi” → förutsagd indikation ”phobic disorder” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHZZZzRvU2J4RHNNeE01ZlZwSjJNU3JIZ19nYUNmTXREdWg2NGVYdjYxdG9fTXRVWUxmd1Z6T194ODB0SFpTWDV5ZjNlaURsUUI1cFJhaGhVaU1uOUhhLUU4VWZGc3lqUy1NbGl0Y0otWHF5T21ObEVObTRwQ0d6TkJZa29McGtsSHFkemltQkpUY0Z5Vm5TOUdVakpiZm4xaGoxQ2JoRDd3OVZUMmFLSHRR?oc=5)
+
+---
+
+### [Här är alla fobier Mergim avslöjat att han har - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmdYT3BLRU9DZ3NILUF1Z1BBV3pvd0JINHRqMm9MYmdEZk1IMUNWeXJHbnFTbWFKOXBybXpUNHpyQWNqSXJuT2NLVlBUY04yMms5bDljZjhLcmlvZVZQYl9wb2hEX2VURDNYTnhydk5TMW84LTR3TUJXdEdNNkthakttb2pVVk1QazdyS0N3Z0NOYkV1SDI2VWFHRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fobier</span>
+
+<span class="news-basis">Koppling: “fobier” → förutsagd indikation ”phobic disorder” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmdYT3BLRU9DZ3NILUF1Z1BBV3pvd0JINHRqMm9MYmdEZk1IMUNWeXJHbnFTbWFKOXBybXpUNHpyQWNqSXJuT2NLVlBUY04yMms5bDljZjhLcmlvZVZQYl9wb2hEX2VURDNYTnhydk5TMW84LTR3TUJXdEdNNkthakttb2pVVk1QazdyS0N3Z0NOYkV1SDI2VWFHRQ?oc=5)
+
+---
 
 ### [David Lindgren utmanar sin orm-fobi i Fortet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVprTWNXdHJPMU9KdDdwYV9ZZXd5aU14dGpsWG5SUjhUYmFCcW9nQXNxdlNoWl9MOUNoMGZLN2dLSVRHMnBRQVhLTDR4dXV6bUZKUnpUamlfUE5UYXJlLU5wNWl3UERYOVNiTVBMdXVFX3A1X0ZBOFAwM2JnM1RpSWh5TzFCYUlFYW9HSWRTbHktOG93clI4cQ?oc=5)
 
