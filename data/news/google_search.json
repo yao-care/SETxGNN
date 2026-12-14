@@ -1,343 +1,889 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-14T02:08:57.669985+00:00",
-  "count": 21,
+  "fetched_at": "2026-12-14T17:56:39.650488+00:00",
+  "count": 63,
   "queries": [
-    "vulvovaginit",
-    "Ångestsyndrom",
-    "ärftlig bröst- och äggstockscancer",
-    "ärftlig trombofili",
-    "ärftligt angioödem",
-    "åldersvårta",
-    "åldersvårtor",
-    "ångeststörning",
-    "ögoninflammation",
-    "ökad blodproppsbenägenhet",
-    "öppenvinkelglaukom",
-    "öroninflammation",
-    "öroninflammation med vätska",
-    "överaktiv sköldkörtel",
-    "övre urinvägsinfektion",
-    "16p11.2-deletion",
-    "ACE-hämmarinducerat angioödem",
-    "ADHD",
-    "APBD",
-    "ARVC",
-    "Aarskogs syndrom",
-    "Akne",
-    "Akut pulmonell hjärtsjukdom",
-    "Akut smittsam konjunktivit",
-    "Ambras syndrom",
-    "Ambras typ av hypertrichosis universalis congenita",
-    "Anorektal striktur",
-    "BPES",
-    "Bechterews sjukdom",
-    "Benign prostatahyperplasi",
-    "Beta-ketotiolasbrist",
-    "Brennertumör",
-    "Bröstvårtscancer",
-    "CETP-brist",
-    "CPVT",
-    "Carney-komplex",
-    "Carneys komplex",
-    "Cauda equina-syndrom",
-    "Caudaequinaneoplasm",
-    "D-vitaminbrist",
-    "Diffus skleroderma",
-    "Dunbars syndrom",
-    "Duodenal obstruktion",
-    "Ewing-sarkom",
-    "Ewings sarkom",
-    "FNAIT",
-    "Familjär horisontell blickpares med progressiv skolios",
-    "Faryngit",
-    "Fibromatos i tandköttet",
-    "Fokalt stelbensyndrom",
-    "Förhöjt plasmazink",
-    "Förvärvat angioödem",
-    "GAPPS",
-    "Gastropares",
-    "Gikt",
-    "Glanzmanns trombasteni",
-    "Griscellis syndrom",
-    "HBOC",
-    "HIV-sjukdom",
-    "Hirayamas sjukdom"
+    "föråldrad D-vitaminbrist",
+    "galaktosemi",
+    "gallgångscancer",
+    "gallreflux",
+    "gallvägscancer",
+    "gastroduodenit",
+    "giftstruma",
+    "gingival fibromatos",
+    "gingival retraktion",
+    "gingivit",
+    "glaukom",
+    "glykogeninlagringssjukdom",
+    "glykogenos",
+    "glykogenos typ 1",
+    "godartad prostataförstoring",
+    "graviditetsassocierad osteoporos",
+    "grenblock",
+    "grön starr",
+    "gula stafylokocker",
+    "hallucinogenmissbruk",
+    "halsfluss",
+    "havandeskapsförgiftning",
+    "hemangioendoteliom",
+    "hemofili",
+    "hemofili C",
+    "hemoglobinopati",
+    "hemoglobinopatier",
+    "hemolytiskt uremiskt syndrom",
+    "heparinkofaktor 2-brist",
+    "hepatisk porfyri",
+    "hepatit A",
+    "hepatit A-infektion",
+    "hepatit C",
+    "hepatit C-infektion",
+    "hepatit E",
+    "hepatopulmonellt syndrom",
+    "herpes zoster ophthalmicus",
+    "hiv-infektion",
+    "hjärnaneurysm",
+    "hjärnblödning",
+    "hjärninfarkt",
+    "hjärnstamsinfarkt",
+    "hjärnstamsstroke",
+    "hjärt-kärlsjukdom",
+    "hjärtischemi",
+    "hjärtklaffsinflammation",
+    "hjärtmuskelsjukdom",
+    "hjärtmyxom",
+    "hjärtsjukdom",
+    "hjärtsjukdomar",
+    "hjärtsvikt",
+    "homozygot familjär hyperkolesterolemi",
+    "hudflik",
+    "huvud och halscancer",
+    "huvud- och halscancer",
+    "hyperamylasemi",
+    "hypertrofisk kardiomyopati",
+    "hypertyreos",
+    "hypofosfatemisk rakit",
+    "hypokalemisk periodisk paralys"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "4f8e8589bad1",
-      "title": "Tidiga tecken på försämrad arbetsförmåga kan upptäckas i företagshälsovårdens besöksuppgifter - Työterveyslaitos",
-      "published": "2026-12-07T04:00:00+00:00",
-      "summary": "Tidiga tecken på försämrad arbetsförmåga kan upptäckas i företagshälsovårdens besöksuppgifter&nbsp;&nbsp;Työterveyslaitos",
+      "id": "c1d953863436",
+      "title": "Tappade rösten – hyllas nu för sin insats för unga - Barometern-OT",
+      "published": "2026-12-11T16:00:00+00:00",
+      "summary": "Tappade rösten – hyllas nu för sin insats för unga&nbsp;&nbsp;Barometern-OT",
       "sources": [
         {
-          "name": "Työterveyslaitos",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTXhoSDNhWEdCeHhrOFRmck00RjdEa29Ocy1rdWhvVXlTQy13TUFyQ0ZEV2p0SXg1eVBRa2xCQUhzcGNEZGVsM0FtUm56eVBOaUt6SVJlbVVhdTR2LXo1eThIQXNkbVd6QmI0bFJCWXVzMWxYTlhxVTdCdnBQelBYT1RreEt1MFFrV3MwRVVUb05PMDREVjNueHhlRlNjZk1kel9RQUlNMmhiM3dqS2R2Zk5IRU9TUkhMNTNQOUlGeXFQNFpjSEh3REFUZjRtbDFJN3BKeW5ybw?oc=5"
+          "name": "Barometern-OT",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakJ1cU1ySUhqcXlZc19GLXE5SHJSX0RBMXFyd3BsVDFsdVM3MmpHNGViQ0kwd2ZDYmp0eXFCUjhVZnMxaDBEQTZWbzZUYnJVS0k4Y0h2SVNhV2JNNW9BUFRadUVRcW1hT1NkVzEzTHVCYVZWTkFPb0piWkpBTmNrUTNKRTdDODZOZkFNYVRn?oc=5"
         }
       ],
-      "query": "ångeststörning"
+      "query": "giftstruma"
     },
     {
-      "id": "9bf3eed0e28a",
-      "title": "30-åring död – efter råd från 1177 - Marcus Oscarsson",
-      "published": "2026-12-08T08:00:00+00:00",
-      "summary": "30-åring död – efter råd från 1177&nbsp;&nbsp;Marcus Oscarsson",
+      "id": "bd0d0a07369f",
+      "title": "Läkare utfärdar en varning för pickleball. - Vietnam.vn",
+      "published": "2026-12-10T00:35:12+00:00",
+      "summary": "Läkare utfärdar en varning för pickleball.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Marcus Oscarsson",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bmk2eTk0YWpVc21qQWxnWHpYOUlkSjhJbXRhLUhnRktZRW5BLW1renUzNFh0QXNWZVFmTmxQZ3NtX2JZWGloT25HWGI5dWtXV2FMSTBEaDNEd3pScnk3NmU3dnZfYW8yMzVKUg?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VTXp5MEx6Y3Bub2RkSU1vWVVvVVJKaDRUYWdZS0t1eTFPX2VWQXhONU9xckRFcWhQdXlFeDBtNEJUR2k2dFBGYzFIVDRPVExwbU02OFA0THNLc3ZkcWV1U2NSbHN3RnRNM0R6U1ZuN09wVGpFSlJQNUJn?oc=5"
         }
       ],
-      "query": "öroninflammation"
+      "query": "glaukom"
     },
     {
-      "id": "4eaa6dd267a4",
-      "title": "Ny forskning: Fler vill få sina diagnoser avskrivna - TV4 Nyheterna",
-      "published": "2026-12-13T09:24:57+00:00",
-      "summary": "Ny forskning: Fler vill få sina diagnoser avskrivna&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "9e5c293e2f1c",
+      "title": "Hörselpatienter får hjälp på hemmaplan – slipper resa till Stockholm - Region Norrbotten",
+      "published": "2026-12-08T08:02:10+00:00",
+      "summary": "Hörselpatienter får hjälp på hemmaplan – slipper resa till Stockholm&nbsp;&nbsp;Region Norrbotten",
       "sources": [
         {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGZLX0Vpd182Z0E1Q0FoYk91TE93ZlpGeHRsMmRrLXBuekNlczVibUhvZk8zRzlKMHJoVzFCS1hjUzVwN0FDVE1aV3FkOUI4SXdNSVpsUi1QTElobUp6SkhpTFV0VFE3eFlDLTBkd2YzcVZiaGhUZnp2Tm1qQkJKSlBVLVQxc1VOV1N2cTRBakM2V0dpMGxjZ0tDd1NERjlpOFBYMHZrNm1Gdw?oc=5"
+          "name": "Region Norrbotten",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVVlQ29BNW16dnhjX2d1THZhTDRvYnJoQzh1SFdfUTZNQ3dBa1A5czh5NUExVkV0NVNyd0NJT09Obi02U0p6T3AzMmw2TW90U29VenUxZW5aOWZNTTZLSXFSaTBFZjJhMG40UXlIMFcxbTVQN05fWUNZUzNlOXFBelowS0FnR09QSFZOZWZKWG4xTHlZd1pzZXFTbUpkdEJ2YkxZTVlkSWtFNUF6dzltM0QyZldfUXA3eDh5dVBaSDJJZw?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "godartad prostataförstoring"
     },
     {
-      "id": "57e8911945c0",
-      "title": "Läraren: Så kan AI bli en superkraft för dig med ADHD - Sveriges Radio",
-      "published": "2026-12-13T04:54:23+00:00",
-      "summary": "Läraren: Så kan AI bli en superkraft för dig med ADHD&nbsp;&nbsp;Sveriges Radio",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXJ3TVE2Y3BjYkVORmZiYTM5QjVWdk1QZlQ4elNtbGJzbjZkZHBlZnlqRzkzOGd2MmYzSTlNNHg3enVCWmZIOUthZkwtZ29lZ1ozZ0pDUjd2YmxFX2Q0Z2dmZHo3WWtVNERtcVNfalBGZExiMWJ2cDFPcUg5TnN3NzFfd1JIY1pFRVpYUl9FTGwzQ3M?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "9fe6da8aca2b",
-      "title": "Blondinbella om adhd-diagnosen - TV4 Nyheterna",
-      "published": "2026-12-12T07:51:28+00:00",
-      "summary": "Blondinbella om adhd-diagnosen&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "e79704d44d7e",
+      "title": "Barn dog av streptokocker – smittskyddsläkaren: ”Extremt sällsynt“ - TV4 Nyheterna",
+      "published": "2026-12-12T06:39:50+00:00",
+      "summary": "Barn dog av streptokocker – smittskyddsläkaren: ”Extremt sällsynt“&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRVNoUnNNUDM2Q0kxTTVtRmZINTR1MGdLTzV1RGpiY2k1ZmFGNW9HbFdHOWE5OXFxa0lFamFvdk5wUkg0Z3hfdDJrMWF1ME5ndUJZM0NwSlBQVkxDb19XaG1EX0VzLVdodlVHV05iRGg1WG1ORFVnSUJ1cXFfX3VzT0Y4VXVFZkoydjROZWd5aXVycUlFUHJIUWJHWTktelBUSXM3NnFRWkhTb19BSVRuQTNiSnJSaHNu?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "halsfluss"
     },
     {
-      "id": "564a936e419d",
-      "title": "Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna",
-      "published": "2026-12-12T02:57:36+00:00",
-      "summary": "Så klarar du relationen när ena partner har ADHD och bipolär sjukdom&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "f77f80b91d9e",
+      "title": "Akut kejsarsnitt avbröts – hennes livmoder vred sig - Kristianstadsbladet",
+      "published": "2026-12-13T04:00:00+00:00",
+      "summary": "Akut kejsarsnitt avbröts – hennes livmoder vred sig&nbsp;&nbsp;Kristianstadsbladet",
+      "sources": [
+        {
+          "name": "Kristianstadsbladet",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTdHcDNjWFpiSzZCX0dYZUxKVFJBQzN4MXdrWjF1aVhKTVFLaVZQVDRZSFJmM2pFd3J6Q3ZFcWVVc1NiUHdQNVpzSFhYVTVYMjc0M3YzcGJrN1Y4Mm5ENGN4Mktzc2hpYVdGY1UwZXM3U25vWFFDR1dZR0VMRE9tRGY4Z2NRRHJDYWdGckg0SnRzaU1fMkpv?oc=5"
+        }
+      ],
+      "query": "havandeskapsförgiftning"
+    },
+    {
+      "id": "29d67bb88191",
+      "title": "Visar du symptom på havandeskapsförgiftning? Sök vård fort - TV4 Nyheterna",
+      "published": "2026-12-08T07:37:22+00:00",
+      "summary": "Visar du symptom på havandeskapsförgiftning? Sök vård fort&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdW9JR040cy1YZDJadVNZVjBDNHl5WnEwX2tHZDR6ckd6aDdIUF9QaVpyeGFOcEZJX3MzNmlSMHJjbXoya2ppU243RjhnSXlsWkk0MTFCMVl4QnlzNVRWT0Y2bWNhMTNaTFRzR2ZNaEpsWGdmUWpkR2tCamRlQ25rY0FwQjZEOUtlX1FLQkNiaHRFREZSNkJUT3JjVFdlaF9HTVpNOWpCMlhYZw?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "havandeskapsförgiftning"
     },
     {
-      "id": "4197e9223023",
-      "title": "Unga vill bli av med diagnoserna ADHD och autism - Sveriges Radio",
-      "published": "2026-12-11T13:14:20+00:00",
-      "summary": "Unga vill bli av med diagnoserna ADHD och autism&nbsp;&nbsp;Sveriges Radio",
+      "id": "f9ce50c60794",
+      "title": "Den främsta orsaken till levercancer, läkare påpekar varningssignalerna. - Vietnam.vn",
+      "published": "2026-12-13T15:05:59+00:00",
+      "summary": "Den främsta orsaken till levercancer, läkare påpekar varningssignalerna.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2lWTmlQcFphNkhCRWhlSUY4SkpkbjQ2bHRaRWQ5aXBMR011Z1liNHJzZTdLb1pLd0p6WTBucVZTcWNHdmg2enBzQXdCSFNRek9uYTJSNWtHNGpnb3daUnpVcS1mdElFYUdzeEJUMW9WTGZOOFdVRFlmbUZtS2xzRDRtY3BoMC1fUTZPanVn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1BleDY1WFo0MTk3UEV2T285Q0QzZWxRTGtWcG85a2pubGdhUHF5bnZ2emQ2cnV4OXlrQ0ZXMkUxcUZiSG1RUjB1OXNMaUpkeHNmaWlXVWVaMy10aEFrOWlyMzhfSzF4WUVHUWNhTWxMYXFrVkRES3RsYVJNcGFkb2ttQ2hOSEJ3M2E2bTVpazBQVnhXTHNn?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "hepatit A"
     },
     {
-      "id": "548bdb9a34f5",
-      "title": "Vill hjälpa barn att förstå det som känns svårt - | Special Nest",
-      "published": "2026-12-11T02:00:00+00:00",
-      "summary": "Vill hjälpa barn att förstå det som känns svårt&nbsp;&nbsp;| Special Nest",
+      "id": "273dafb2c487",
+      "title": "Vaccinpriser 2027 – jämför Sveriges vaccinationsmottagningar - HurBra.se",
+      "published": "2026-12-11T12:08:10+00:00",
+      "summary": "Vaccinpriser 2027 – jämför Sveriges vaccinationsmottagningar&nbsp;&nbsp;HurBra.se",
       "sources": [
         {
-          "name": "| Special Nest",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZGJ5ZzRDRGRCRFVzaHBkXzh6aVNqdDdqaGN2ZHdDWi1RVDRZZGk3YjAwMDBYMk9aOGlPWjR4Q0paWU8xQWtwUmtRZ2VrQUtJRkd1Nmdtb0gwYktBWTFZbGViandkYlRsbWFrOHNIWGFJcVRqSVNtWDliMDlWOFZvUk9scXlDajYydkE?oc=5"
+          "name": "HurBra.se",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CVlcwdHFkRmJRbDNfdjJLRzBObkRTNmhOeUl4RTBVRXFyenU5MjUzcjJxemtZc2dmb0tweDh6M1NFUkR0UHc?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "hepatit A"
     },
     {
-      "id": "b06dc146bdd9",
-      "title": "Ny bok förenar kognitionsvetenskap och pedagogik vid adhd och autism - Mynewsdesk",
-      "published": "2026-12-10T07:00:00+00:00",
-      "summary": "Ny bok förenar kognitionsvetenskap och pedagogik vid adhd och autism&nbsp;&nbsp;Mynewsdesk",
+      "id": "ae8939efb4a2",
+      "title": "Blodtjänst började testa blodgivare för hepatit E - Veripalvelu",
+      "published": "2026-12-09T16:56:07+00:00",
+      "summary": "Blodtjänst började testa blodgivare för hepatit E&nbsp;&nbsp;Veripalvelu",
+      "sources": [
+        {
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk9GemtkNVRGU3AyYmFIY2pCZ0pabEdpalVPaTJ3YzF1QWpWUTgxV0s0clNtcG5Ob2N4ZFNvOUkwdWZNYTg0WTB5QXhwSU1FUjVMQkZBR1ZxMFprcXdXd2dCNlg4SGticF8tc0FfZUVqWFh5clRUV1BQNk9hcVNraGY0S0k0WDVNdk9xNDB2MGJhbXhVNkdn?oc=5"
+        }
+      ],
+      "query": "hepatit A"
+    },
+    {
+      "id": "d58f5a2a76fb",
+      "title": "Över hela landet får fler än 192 000 hiv-smittade personer ARV-behandling. - Vietnam.vn",
+      "published": "2026-12-14T10:55:14+00:00",
+      "summary": "Över hela landet får fler än 192 000 hiv-smittade personer ARV-behandling.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdS1ERXNaOWxlS19fdHA5czdySkF6cHpKQm5UZzdrcUZVNXlOLVcyNk1RbjRWeWs5MWt1NldlTF85cWZ2S2ZGeVprYWRiV29mVzZGdTVxeWpMTlB2WURCRmVfVlNNTnVxcHJuVmNma29IMG1CMlNEUGxoRDAxUUE0d1RpdzZHNFRucnc?oc=5"
+        }
+      ],
+      "query": "hepatit C"
+    },
+    {
+      "id": "65b03286a035",
+      "title": "Ett pilotprogram kommer att genomföras för att täcka vissa förebyggande sjukförsäkringstjänster. - Vietnam.vn",
+      "published": "2026-12-14T10:31:13+00:00",
+      "summary": "Ett pilotprogram kommer att genomföras för att täcka vissa förebyggande sjukförsäkringstjänster.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmRvcDR1Z29ZNkVDTFNnOFl4LTFfWk1JU2pjMGo3aWJQdE5kbmNreThzMTJtNDhUcGRPTFI4S3V4Q0lVRnJPS2pRRGdtSVR2M0dlQ2pvUVQ0TFBQTDRVbWFiTGEwX0QtTGYybi03QlNsTFFXd2p0MTlUdEs4cl82MUhHcDJIVHF3OHJtaHN3?oc=5"
+        }
+      ],
+      "query": "hepatit C"
+    },
+    {
+      "id": "ec83e04fe1ff",
+      "title": "Här är årets främsta forskningsnyheter - Dagens Medicin",
+      "published": "2026-12-13T20:00:00+00:00",
+      "summary": "Här är årets främsta forskningsnyheter&nbsp;&nbsp;Dagens Medicin",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOExuQ2hhOTJIUUVDcW5aS2xQeno2cW1IMlVxb1dORmtnUGZQOWZOTHZ4ZG5OcS1YUzZuYmpzMzNLZkNQd01qRDNKQ2lXWkFac3dfY1JyY2hSZ2Z5Vk9ZVm5yelBUZVVva1VIREpUMXRXbWxwN3RiSnYxMDVxQlh6dXY4blNUN3p4S21NX0dON3BpUUc5Unk5bG11UFZWdw?oc=5"
+        }
+      ],
+      "query": "hepatit C"
+    },
+    {
+      "id": "262eecc246aa",
+      "title": "Transparent läkemedelsprissättning, ökade fördelar för patienterna. - Vietnam.vn",
+      "published": "2026-12-13T15:06:01+00:00",
+      "summary": "Transparent läkemedelsprissättning, ökade fördelar för patienterna.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03N0xEN0M1endtYWhMbWV4MERFVndBR0hLVEZJMWhtSjFMdFhKb2dGWVU5VUFxV3FlOGNNRHZnaWJHTW1sa19PdUdDRU9ocWt4SGgwQjRIS3N5d29CamE2X0F6cE5MUzJlaWx5dFdnNlZSOEhpOHR1V1FrSQ?oc=5"
+        }
+      ],
+      "query": "hepatit C"
+    },
+    {
+      "id": "b66681fded17",
+      "title": "Nu stärks vården för personer som lever i hemlöshet - Medicinsk Access",
+      "published": "2026-12-11T10:37:08+00:00",
+      "summary": "Nu stärks vården för personer som lever i hemlöshet&nbsp;&nbsp;Medicinsk Access",
+      "sources": [
+        {
+          "name": "Medicinsk Access",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT3dTQ19hb1hzVmN3NjJyd18tUXF6SjBwLWMxaWtQMlhlc1VVY1llZzZ3elI2cWllamdiVlNBWnhKemlUQ1hlcnBhd1J1MzdVWF8wREQ0M3ZSVXczaG14QVNVUXFjazZrVmlKVjEtSkVTY3ZvMWs3SUxmWGQzeEx2TXpsU25IbUJWZk1CUDM0RmNwMzVGUVBB?oc=5"
+        }
+      ],
+      "query": "hepatit C"
+    },
+    {
+      "id": "b798372d9ec6",
+      "title": "Nu stärks vården för personer som lever i hemlöshet - Mynewsdesk",
+      "published": "2026-12-11T09:00:15+00:00",
+      "summary": "Nu stärks vården för personer som lever i hemlöshet&nbsp;&nbsp;Mynewsdesk",
       "sources": [
         {
           "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPU1FOZ09oMmVqeUtYbHgzM1I1LTBpRk9JZE11X3g3Ql92aUNLUlJ4SDBhZlVmVy1qX180Sm9jUW1WblBMeG1Dc1E3Mm4yNlcxcUItZEVSdmJqZy1jaVhUT3ZsaWZBd19yZDVJblhYekhXYWRoUE9adDlmbGJMZlBkTjc0YnBXVTVCVnktQXQ4Y0RMOG5XM3Q4NUVWdk0tNVNFSzZJbDB0VXF6SFAzTVZtWmdFWENibHMtSG8yZlJpaHhMRjFDb3E1SXU4R3ByOElFVUR4Wlo2YlFfeEtkQzBOMjlIX241dV9uNDktLW5STTliTXJyZ0lkemRMQ2pydk5BZDBNc3NacldNUWc1aUFVQ3otaEM2SFdTY0hxWEZyd0w1ZUowYjFBbGNTNHVPa1d5d3QtdUpXRzhfV25LN3Vj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZUNyZ3BjWTd6LWx1WlZ6YjZPbHEzdDZNZjczQ3p1RGJubG5aT2djLVNLYnNLX00zeXhPN28ybFllTno0UlVNenNHUHhfRVBCdTA5anRYbE9uTkZmLUp1Z2huUFN3a0kzTmI3eWw0YkFMZlBFbkdKd3JjRFB3SXE0STZQeHA4emQ5U2xPSkcwN3RHcXpOckphYjdUSE41d3RIQ2VzRGpjWktEN3g5YWpVX1hEdDZZQ0ZjX0ZjN3FsclloaktsUVVFV1FpZ3NjRm83aGtiY2hDelRaQ3JkdFg0Z2RTQ1pCRi1jNUZ4TXBvNGdNSWtYX3BadVB6Y19acUtTQzExUkU5eWVva20yZ0t4NFd5M1MwYkpvT1Yyd1YyT3hqVmNLUHhBNE5jNmJSaWk5b0ZwbmJYVUE?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "hepatit C"
     },
     {
-      "id": "b6e40288fb1b",
-      "title": "Ska vi skicka 15 av 100 barn till Bup? | Peder Björling - Svenska Dagbladet",
-      "published": "2026-12-10T05:01:45+00:00",
-      "summary": "Ska vi skicka 15 av 100 barn till Bup? | Peder Björling&nbsp;&nbsp;Svenska Dagbladet",
+      "id": "aef64e6fbc82",
+      "title": "TIME:s Person of the Year är orolig över just den teknologi han skapade. - Vietnam.vn",
+      "published": "2026-12-11T01:38:03+00:00",
+      "summary": "TIME:s Person of the Year är orolig över just den teknologi han skapade.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Svenska Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FZEp0UHV5X2xXMFc1bi12WTBjMC05WjhzYW1RdThnc3pESUVuclJWUGQ2d01DallaSWo2c3ljN1AyMGRlNU1iMF9GSGVuMkdnaEdzeVlWQlVJV0E5dVNyb25BT19UaHBoRUtEM0M2alU2T1lV?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXRlVXl0Sl9sc19uMkUxV3drdzN2SlRtY1ROWmtVcGhCLW90ZFlCU0cwdWhpeDhxX0VlcE9pNG1OWEZKVl9aVWVTajdiZ0FmTG5nYmgxMnVBVW9tX2IxeWRac3lvRFhyaXdUeXpKR2xJOEg3Y1JZMjFkT3hyb0hJV3F2R2UwWC16ZFVfeEpXaldIbVc3?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "hepatit C"
     },
     {
-      "id": "af15d7cfd8bc",
-      "title": "ADHD på jobbet när allt ska bli klart före jul - Örebronyheter",
-      "published": "2026-12-09T09:37:08+00:00",
-      "summary": "ADHD på jobbet när allt ska bli klart före jul&nbsp;&nbsp;Örebronyheter",
+      "id": "00f6386a2b4f",
+      "title": "Blodgivare behövs för att trygga blodförsörjningen under julen - Veripalvelu",
+      "published": "2026-12-10T06:57:42+00:00",
+      "summary": "Blodgivare behövs för att trygga blodförsörjningen under julen&nbsp;&nbsp;Veripalvelu",
       "sources": [
         {
-          "name": "Örebronyheter",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTRPUk5ZUllBSHN0dzNRSFUtbkZVNS1pZE9LYWQ5NGFwMnVOQ1B2ZHd4M2ZTeUFKSUFqdjJyQlc0SHFrczBkSjZxNjh3RTh1YUROd1dwUFVGcjRlc2xEYThMWkJybzFwRjJPcGllcEFvMHhnMG5FVDl0S09QaW9JNVl0cw?oc=5"
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXcxeW5iY2hhOFFVTGFmdnBFT2NaY29UNUVHV2F5dTE4a1ZSa0w4YzM5dTBlY0dCS2FEbDFRejM5Zk1uVDFiVVl3dzdGOE5MRVhDaXBuQWN6enJWS1I4eGdLSnJSNlJfQkVac0JpRTlxRW9temg5MlpsaExoV1p3RjJiMGo3RWllXzNkX241OWlQN0FFUlNqc2dfVQ?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "hepatit E"
     },
     {
-      "id": "fff1b3fe76da",
-      "title": "Adhd hos tjejer: ”Hyperaktiviteten är inte så framträdande” - TV4 Nyheterna",
-      "published": "2026-12-09T01:36:57+00:00",
-      "summary": "Adhd hos tjejer: ”Hyperaktiviteten är inte så framträdande”&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "c931210bc29b",
+      "title": "Blodtjänsts biobank och Switchpoint Bio samarbetar för att kartlägga sjukdomsbiologi i blod - Veripalvelu",
+      "published": "2026-12-09T07:31:09+00:00",
+      "summary": "Blodtjänsts biobank och Switchpoint Bio samarbetar för att kartlägga sjukdomsbiologi i blod&nbsp;&nbsp;Veripalvelu",
       "sources": [
         {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1l4VVp0MFZhYl9hblNkVkN1X1h3dDg1Q25uQ19WalB2YnJqQ290V2xSUXB6ank5dXZVM2dFWWVtM3ZpcGdfZ3dVa0pWek1TM3JCMXhBcklHb29DUXdZUi1lVW9PSWkwdXpsdEYtUGtzaVpFSnV6ZGJtU1o2eUV4Uk9CMXlpd01FMUVJWFBqZHdpYzRCV0dtVw?oc=5"
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHVWeGpWM3k3dWxodkpzam1RV1JDZTBQODZYYnVqYkJ5UWp3LXY4aTUzWXg1NWkwVFZaWGNhemtTM2ktam1vM2J1azdxTDEtZHoxajAwVFlKb2dUazJxV1VFTEtxVURLbzFrOWw4Ri1QRkpqMy1fd0QxSTctT2xGZDZ2N1h1YklNcjRTNVhkZC14MG5jOFB1em5qcXVkOWY2NGNlVWtTcUI2VE1iSDhCMTU4Y0dwM2Zic1FvOVltRQ?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "hepatit E"
     },
     {
-      "id": "a5691610faa5",
-      "title": "Efter flera hjärtrusningar – ovissa beskedet till Hanna: ”Mådde pyton” - Expressen",
-      "published": "2026-12-12T10:00:01+00:00",
-      "summary": "Efter flera hjärtrusningar – ovissa beskedet till Hanna: ”Mådde pyton”&nbsp;&nbsp;Expressen",
+      "id": "f3f6228335b2",
+      "title": "Den manliga studenten brast i gråt när han fick sina blodprovsresultat. - Vietnam.vn",
+      "published": "2026-12-09T04:33:34+00:00",
+      "summary": "Den manliga studenten brast i gråt när han fick sina blodprovsresultat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVm9JWWUzckJPZmloVzVYMDV3WE50Zy1WZWJQTURGSlNDd0dzMWZRQ2QxU3lXRUQ0bWhTbHpTVThzX3Z3OG9oNjYwLU44RlIxOTcxNjlIX0VIY2Zzb0pWa3ZSRWFjQUZjSjBjVEw2SmZRTWpLNmRqTFhaLVdUZWxOSg?oc=5"
+        }
+      ],
+      "query": "hiv-infektion"
+    },
+    {
+      "id": "93b3efb1fd42",
+      "title": "Svår huvudvärk, svimning: Se upp för komplikationer från ett rupturerat hjärnaneurysm. - Vietnam.vn",
+      "published": "2026-12-14T10:55:13+00:00",
+      "summary": "Svår huvudvärk, svimning: Se upp för komplikationer från ett rupturerat hjärnaneurysm.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYm5PeWlmM2dsVVhQYWQzZ1JqZ1FnR25vR2ROYnJNRURXS1F5Q1dKYnZ1VGhnbU5LSlFnU2ZGQ1h5LUx3elo1a1ZQVlpNbjJoOUlINVR0V2hEV2xyclNIWW9rN1A0cTM3dk5OZzg2OGxKTmhCMDJ5SU5Ja0tTVUplVExkaEZ2NXotUXc0S1NCc25GRFJnMjNWWHNIcGY0dw?oc=5"
+        }
+      ],
+      "query": "hjärnaneurysm"
+    },
+    {
+      "id": "d98c98c18a7a",
+      "title": "Ali Jammali i Medina drabbad av hjärnblödning - Sveriges Radio",
+      "published": "2026-12-14T16:56:57+00:00",
+      "summary": "Ali Jammali i Medina drabbad av hjärnblödning&nbsp;&nbsp;Sveriges Radio",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHdBUTYzTEI1UURUR3lSQ2xpZjZBYzhhUDR1eE1WNno3WkFPM0l6VUZzZndsRmRYY3RONlZkeWdyb3lFVnRTRWdQeGR4aGJ0UGt2dTlJMURCaXExZlBSaVROaTlZT20zUWRhQmRmYTh0Q24yZkZTeXJjYXUydTNyZkFOOGo3Y3lpcmc?oc=5"
+        }
+      ],
+      "query": "hjärnblödning"
+    },
+    {
+      "id": "b2316ff1f900",
+      "title": "Medinastjärnan drabbad av hjärnblödning • Berättar själv - Expressen",
+      "published": "2026-12-14T16:36:23+00:00",
+      "summary": "Medinastjärnan drabbad av hjärnblödning • Berättar själv&nbsp;&nbsp;Expressen",
       "sources": [
         {
           "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWFhpRjBpV3ItYzBzdmN6WmNpWTdJcmdRV0tqdGE2RTdiWUc2R09PY2dEa2lCM0tJbktjMWdkWVhaeVd3Y2NSRF9FMmV2NFJJZnNQWnVwQmhQblMydEhCLWc5QnE1d1VfTmViUjZLTm5zS09lY0VCaUhvWndQdXE1eDJFVlp1QnQ5SE1UMXR0Y25qV3BUNU1TbWVxYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPazFUZUY4aUMxejBUTHVHVTRaUjUweEhwSkY5SXN5dXJNMDhHem9vTjJieDlqbVBfUXV5QlptSUJEOVNmSHYzX2FYQjExZWVhVHkycFBVRFBRUFdGdFlJQ3FHWS1lOWhCZUdVc2gtT0ZYS1JXOXpLVlZObUJpWlh3OW1R?oc=5"
         }
       ],
-      "query": "ARVC"
+      "query": "hjärnblödning"
     },
     {
-      "id": "f2c60fb013c8",
-      "title": "Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna",
-      "published": "2026-12-12T06:36:44+00:00",
-      "summary": "Egenbehandling eller medicin? – så behandlar du din akne&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "209e8a137ca1",
+      "title": "Mellostjärnan drabbad av hjärnblödning: ”Kan inte le” - Omni – Alla nyheter. Alla perspektiv.",
+      "published": "2026-12-14T16:22:51+00:00",
+      "summary": "Mellostjärnan drabbad av hjärnblödning: ”Kan inte le”&nbsp;&nbsp;Omni – Alla nyheter. Alla perspektiv.",
+      "sources": [
+        {
+          "name": "Omni – Alla nyheter. Alla perspektiv.",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDFxYlpQYm9GdHBhS1VqMzEzSDdKTFRFZFJQazlFZ0gyOGo3Q3FOdU5XWDZjVU1wcEd0UVFHOXdhbTZfR3ZZWHJGTnBlcTdFLXE2enJabWZJM3NIVi1fTThvN0JyT2Z3REFMcUdGbGMxcFF0eE1QRnhHUVdtSU9CMHNNTDFETlVVaXc?oc=5"
+        }
+      ],
+      "query": "hjärnblödning"
+    },
+    {
+      "id": "ca58969b28db",
+      "title": "Medina-stjärnan drabbad av hjärnblödning - Göteborgs-Posten",
+      "published": "2026-12-14T15:53:02+00:00",
+      "summary": "Medina-stjärnan drabbad av hjärnblödning&nbsp;&nbsp;Göteborgs-Posten",
+      "sources": [
+        {
+          "name": "Göteborgs-Posten",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEptR0k0LWlud0JNaHZPOTJhbFdHUlc1SWpBdm5hYnlwU0VKZjZJWEFnX3AtN0tMU0l5blBkYVpXUEY3clBjMkduUzZvM283MWpaSWhuckFPYXpfQW93ZTdYM3E0U2VPNU5TY2pOVGYzNzFndGpJZnhmeFc3dlRZWUZpNHJTYW9pSDhONGFPMFFKZmVYWjlJRmNuS0tJelJpcUF6Yw?oc=5"
+        }
+      ],
+      "query": "hjärnblödning"
+    },
+    {
+      "id": "1bd9734e1fbf",
+      "title": "Medina-stjärnan drabbad av hjärnblödning - SVT Nyheter",
+      "published": "2026-12-14T15:46:37+00:00",
+      "summary": "Medina-stjärnan drabbad av hjärnblödning&nbsp;&nbsp;SVT Nyheter",
+      "sources": [
+        {
+          "name": "SVT Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5"
+        }
+      ],
+      "query": "hjärnblödning"
+    },
+    {
+      "id": "2304d7cb2d11",
+      "title": "Medina-stjärnan drabbad av hjärnblödning: \"Varit brutalt\" - Svensk Damtidning",
+      "published": "2026-12-14T15:39:23+00:00",
+      "summary": "Medina-stjärnan drabbad av hjärnblödning: \"Varit brutalt\"&nbsp;&nbsp;Svensk Damtidning",
+      "sources": [
+        {
+          "name": "Svensk Damtidning",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkpRLWtwZzE4QmFCY3otVmpaNzd5UXFzZFowVlNtSjFSNE1CblhMbHQtSElRa21YeFozdFVONUxCSG00QmFYRGQ5ZG5SVDU0WFpYMHF5N0F1ODJCQXFGSXVkVlQ5aHpjcGcxMk5MOFNpVGxwRk1ieEJsLUUxcmxWRUtubjM0dFJzOWpnMFpqTG5tc1UxdktzYg?oc=5"
+        }
+      ],
+      "query": "hjärnblödning"
+    },
+    {
+      "id": "506be529bac9",
+      "title": "Svenska rapparen drabbad av en allvarlig hjärnblödning - Nyheter24",
+      "published": "2026-12-14T15:35:00+00:00",
+      "summary": "Svenska rapparen drabbad av en allvarlig hjärnblödning&nbsp;&nbsp;Nyheter24",
+      "sources": [
+        {
+          "name": "Nyheter24",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObC1STEt1RGtramRKTklySjVCbXVoSERpRG1mUjNNbVBRY2RZNk5qTzVtVFp4Szh6SHc1WWJMeGxZSzhCcUs5VFpYbGJCQnpJMnlpYm50c0tSczVFSFdvTHJjcEZtbFMySXJoVlY0RHkzS0xfQ3Z2cFVBMGdoUXpaVTRxSU9mOHRfbFFkd3BNdVZ5MENCVW9wNjhHQ3VQdmlpWjhjQ1lLblhmaTA?oc=5"
+        }
+      ],
+      "query": "hjärnblödning"
+    },
+    {
+      "id": "084bea8d763a",
+      "title": "Medina-Ali drabbad av allvarlig hjärnblödning: “Fånge i sin egen kropp” - Hänt",
+      "published": "2026-12-14T15:31:53+00:00",
+      "summary": "Medina-Ali drabbad av allvarlig hjärnblödning: “Fånge i sin egen kropp”&nbsp;&nbsp;Hänt",
+      "sources": [
+        {
+          "name": "Hänt",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0dsRkNwcVV4Z25DR2xOOGxqcThWeTFfWWhncnNYU21mSENoa0M1LUhfakdZMWhoTVBOOVJBUnhpbTI5bDJSblh4T2tNaHdwNjlJMFlUcDhXWUVTTkQ4VElWMnd5amg1NUdkN1FZOEpuamtseGZRU3NINE8zZ2lxZEFkR0dDLTBCSF9JTEoteEhKYXZHeUlkcmk1SWt5dlJWNFdiYQ?oc=5"
+        }
+      ],
+      "query": "hjärnblödning"
+    },
+    {
+      "id": "b735987b1948",
+      "title": "Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna",
+      "published": "2026-12-14T15:29:30+00:00",
+      "summary": "Medina-stjärnan drabbad av hjärnblödning&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3VOMXV5dVR3Ym1DZ29ZTUVCaUtaOFVfNURSWksxLTRjVkZWZzdPZW4xQndjWVBnNDY2R1lPU1ZFNXJYMWFfcWxEa1M2aUdjbUdwTllfZVZuV2F5ZVpOQnpudlRpMUhNX0RMcHBXc3BVUzlsclBCemlvdGszUGF0N0hkNVZOdkxOQnM0TE5ONE9XQzVY?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "hjärnblödning"
     },
     {
-      "id": "4c3737d42e6b",
-      "title": "Fint damm täcker Hanoi: Varning från ett ledande dermatologiskt sjukhus. - Vietnam.vn",
-      "published": "2026-12-11T15:42:43+00:00",
-      "summary": "Fint damm täcker Hanoi: Varning från ett ledande dermatologiskt sjukhus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2af9aa32651e",
+      "title": "Medina-stjärnan drabbad av hjärnblödning - Aftonbladet",
+      "published": "2026-12-14T15:26:36+00:00",
+      "summary": "Medina-stjärnan drabbad av hjärnblödning&nbsp;&nbsp;Aftonbladet",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV19xZWVCYUd1XzFVZ3RXanVleTBBdTh3ZlFCQWo2TVZ3MHFPZVhZR1Q2U2JoaF9NT2RPb1V1cHRSLVEwVm5hV0V5a0FlQzRlVzJDeFE0NE96eEpOTmtnZk1MbkZrV2JxODlQOVhiQUFqLUhfdmJQRVRyeklZZWkxODB6TTJDcW5sTlVIQzZBeWhFUQ?oc=5"
+        }
+      ],
+      "query": "hjärnblödning"
+    },
+    {
+      "id": "e17267126cc7",
+      "title": "Konserveringsmedel kan skada hjärtat – så minskar du ditt intag - hemtrevligt",
+      "published": "2026-12-14T10:11:00+00:00",
+      "summary": "Konserveringsmedel kan skada hjärtat – så minskar du ditt intag&nbsp;&nbsp;hemtrevligt",
+      "sources": [
+        {
+          "name": "hemtrevligt",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xUkhUdmZocGxPYlJueWR6c1NmTTNIQTNCVlRoSHlxNUxtTXZSeGZNVjZCZ2V0TEFyOW8tZ0Zmc25uUUlraFlrT0lWZXhPa1o3R3NHa2pTTUNIem5IaFNDVFVObnluSGxCWS1waTRwTTZaRVBrOE94VUd3?oc=5"
+        }
+      ],
+      "query": "hjärt-kärlsjukdom"
+    },
+    {
+      "id": "7f42725da69f",
+      "title": "Forskning om sambandet mellan vaccination mot bältros och hjärt-kärlhälsa. - Vietnam.vn",
+      "published": "2026-12-12T05:57:21+00:00",
+      "summary": "Forskning om sambandet mellan vaccination mot bältros och hjärt-kärlhälsa.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORHpCU0JYeC1BbkdUT0I5dUJJX2hXYlpRQnJSLWZRa0Znd3FxLWNZQkxQa3Myak9HV2lIWUlGRVVzVFpiTjU5M3JLWkNYWkJpMEdFRGZoUVlueUczcm5TTHpEaWhhZTJmdDlmRXlNMVo0TG5YUnFhUC1KWDNNWFlfVlI2cW8tWjg2MGI2MXhxekptdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS25vZDZPb2lmUWhNOE9sTnFCQk0zbS0tdk8wYlBaV2tMNnQ2LUk4cVZ6SW91Q1QtS0haSlJCZkhwSGJSMl9zQXc5ZDhJU2gxVnN6LV9Nd0YtbHhTRTNDZ09fQ0t5V1kycEpIVkJIUHBORENxQzl4aElFWVg5WUU5VU5CcmlRMl96T3JrQmJ1dDdteHdX?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "hjärt-kärlsjukdom"
     },
     {
-      "id": "a5b914ecb42b",
-      "title": "Cảnh báo: Đừng chăm sóc da mụn mùa đông như hè nếu không muốn da tệ hơn - Vietnam.vn",
-      "published": "2026-12-11T04:16:09+00:00",
-      "summary": "Cảnh báo: Đừng chăm sóc da mụn mùa đông như hè nếu không muốn da tệ hơn&nbsp;&nbsp;Vietnam.vn",
+      "id": "4dc160d05757",
+      "title": "Bältrosvaccinet testas för att kontrollera dess potential att minska stroke. - Vietnam.vn",
+      "published": "2026-12-12T04:32:54+00:00",
+      "summary": "Bältrosvaccinet testas för att kontrollera dess potential att minska stroke.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTRmdjBOeEtDWkxKNWJvYlNKNkd3NjVfSTM5TTdEWTJleFZKeUxUcWRhQ1BWVXV0cTRIa2NNaVpEbVRZakVmeEZsOUxHR18wRERkN0RRQ0cwenZvTGNCNkc2NVA4d092U1dXaDJuWURyaW1SelRhQnhSbnBWSmp2NG1lTHQyc0ktMHcwdmE4ZXJ1d1JJUUZPY1h6UU4?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamp0SHUyVDVJTG1NRnlVOTVSRl9yQm1GQ0syMEdHMWdRLWFPNzIwOUNwdzQ1TGJobDlJakdvelU2M1UybG9tWmtPZlVMWmNkem9tZzl4RzdUbUpXb2U2bUprVTJjZGJrZWd2VkxOdVc0NnhibUZCd1ljclA1TW56MnpTbDFLcUFVZUNwcFVheWNfakJIVklYZXVhbGhUM0E?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "hjärt-kärlsjukdom"
     },
     {
-      "id": "26ca299cbb08",
-      "title": "Mat i säsong: 10 svenska råvaror du kan äta i mars - Land.se",
+      "id": "7926e8fdc4e6",
+      "title": "Nya risken med covid - Aftonbladet",
+      "published": "2026-12-11T14:26:12+00:00",
+      "summary": "Nya risken med covid&nbsp;&nbsp;Aftonbladet",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WcEQyMUR4R1EwQmlzZ0tvaTR6U3RfTDlUSS1peDZSLW1IX3ZZbDIxTlNQSXZIZGZwM0xYc2RVbFBSZ2kwSHhXMHB2UkxHYTdvUWU3bGNhN29VQWNkcU5BYVM4WjZlZw?oc=5"
+        }
+      ],
+      "query": "hjärt-kärlsjukdom"
+    },
+    {
+      "id": "c2ca0a45cb11",
+      "title": "Tillämpa AI på smarta armband för tidig screening av hjärt-kärlsjukdomar. - Vietnam.vn",
+      "published": "2026-12-09T09:41:32+00:00",
+      "summary": "Tillämpa AI på smarta armband för tidig screening av hjärt-kärlsjukdomar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd1N0TlZ0c3RaQ28zZlJvZ056c2ZVNWNHSUs1elFfdFoxQk51bkRKNkhYUTZZLTJuRFJPNlJ0bVU5Rjc0MjByT1czMHBfbkNydnNqQ0lJNTRJcnhwS1JWNExiUG1PckNoRkxta2ZZODdGYTAyYWRHYXpKQ253VUtzUEFBM0loaE4wb2praHZVc0xwSHNpR0tvTjRVZVBwTm8?oc=5"
+        }
+      ],
+      "query": "hjärt-kärlsjukdom"
+    },
+    {
+      "id": "5b3005504452",
+      "title": "Så kan du minska risken för hjärtinfarkt och stroke - Oskarshamns-Nytt",
+      "published": "2026-12-09T08:31:41+00:00",
+      "summary": "Så kan du minska risken för hjärtinfarkt och stroke&nbsp;&nbsp;Oskarshamns-Nytt",
+      "sources": [
+        {
+          "name": "Oskarshamns-Nytt",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGsxNDBpb3ZEYUdmRWJJSVRoXzliUDRZdkhBTEVaTk1MZlkzVFM3U0FIN0dsazNaYVBrTEFMcmJWTWw1SGpxUExMa2N0TVp5YzVsRk03Q2dsQnpGR0ZfQ1lVVmVhdUdpb3JKaWZhWm12MnJkMEFiTEdrTHNSTVd1STJGTm03bEh2Z01xNA?oc=5"
+        }
+      ],
+      "query": "hjärt-kärlsjukdom"
+    },
+    {
+      "id": "f5b8ea19fcde",
+      "title": "5,4 miljoner till forskning om kvinnors hälsa efter graviditetsdiabetes | Universitetssjukhuset Örebro - Via TT",
+      "published": "2026-12-09T07:15:00+00:00",
+      "summary": "5,4 miljoner till forskning om kvinnors hälsa efter graviditetsdiabetes | Universitetssjukhuset Örebro&nbsp;&nbsp;Via TT",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWEtQOEkwMmNlNWtRWnlWcWdQcGZITjRMeVNNVWZmUEQwUFI3VFBTYzFyejZ6ZjUyeTl6ZjBNYjI2SjY1ZXhDUk5IUnBmTlY5dnFvZkx5NmQzbmNqZkVOWThLalpyaEdJaGktS0dZWjdrcGR5VHdCNFZjWVlGLXp4VU5nclNCRzdLVmRyTDk3MDV4OW5HNFJCVm1fQjJ0WUZsOVJmekNFWUlCYmdiZ1JGOVZPd0QzcHRqcFZOUko4a1czZnNCRjNCdVZ2a3dEWEdaZ3FDSjVYbw?oc=5"
+        }
+      ],
+      "query": "hjärt-kärlsjukdom"
+    },
+    {
+      "id": "7e02a9e489a4",
+      "title": "Ingen ska behöva lida av hjärt-kärlsjukdom - Mynewsdesk",
+      "published": "2026-12-09T05:03:00+00:00",
+      "summary": "Ingen ska behöva lida av hjärt-kärlsjukdom&nbsp;&nbsp;Mynewsdesk",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdWRBNXR6VzRJU3M4Y3FGcDJGTHZMTnFZUVJOWVRIMmxtUGFsdUUxOWxJTkNmc1FvYXRYMm9ITjIzaXRkeHg4c0FJcE1pcF9XUHJOeTZyRmRGT3VIZFhWemIwWVJlNzVjMHhMZDg2Y0dmZlVIMkZYbmFn?oc=5"
+        }
+      ],
+      "query": "hjärt-kärlsjukdom"
+    },
+    {
+      "id": "f9edc8ef8ac4",
+      "title": "Två 42-åriga män drabbades av hjärtattacker i rad: Ett varningstecken på hjärt-kärlsjukdom hos unga människor. - Vietnam.vn",
+      "published": "2026-12-09T04:33:25+00:00",
+      "summary": "Två 42-åriga män drabbades av hjärtattacker i rad: Ett varningstecken på hjärt-kärlsjukdom hos unga människor.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJERGZ2ZFZfZmhLTkhoYmtoVHJMM2l6ZHlJR3gwbFdVUXQxaUU3c2Qya0NBMzVEeGpzbnZQYVBGTkdQWERnR0NITmhLcy1LdFhGemVmNUx3ZTB4N1JSRUZ3S1M0Vnd0VGJPaWhRSktlWW1YSHI1LVBQV2hxYlZSYW1nY3ltMktBMTdhVWZDVEp6ODRGX1BzT3JmVENZYmhOOHlIanJKMnluTmx6bGVUMzB3?oc=5"
+        }
+      ],
+      "query": "hjärt-kärlsjukdom"
+    },
+    {
+      "id": "b183f549376d",
+      "title": "Lovande resultat när pensionskapital finansierar förebyggande vård - Cision News",
+      "published": "2026-12-08T07:00:00+00:00",
+      "summary": "Lovande resultat när pensionskapital finansierar förebyggande vård&nbsp;&nbsp;Cision News",
+      "sources": [
+        {
+          "name": "Cision News",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTnBHem83b054UWhaV0VqWDkyaUQ0d2gtVG5naXY2d2xyVDVYU1c2UmkwQ05uVzRYTGtub3pHMHQ4QktOUDkyQ2N1eDhjUzNsZkRUWlNnQ1lkOXZacmpNaWo5RWJ1bmhndU8ybHlIaUY1Y05MVFh1QzZiXzRpaUdIa1h3Y3I0a3FmSk10amVWUGFhSk9TekE3U1d2N3pnTmtxVVdxYWFaazZLNkFGeF9ISC1R?oc=5"
+        }
+      ],
+      "query": "hjärt-kärlsjukdom"
+    },
+    {
+      "id": "0de097763fe1",
+      "title": "Transkateter hjärtklaffsbyte räddar 73-årig man med allvarlig hjärtsjukdom. - Vietnam.vn",
+      "published": "2026-12-14T10:55:15+00:00",
+      "summary": "Transkateter hjärtklaffsbyte räddar 73-årig man med allvarlig hjärtsjukdom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21vU3hxR04zcDl2bEVRUkNMaEJwOHZNczVIdUpfbzVhLUxrMnNNZUhQYkIzSEpqQ1pmcHUxcTFCZ1J6Z2ktRUVFaWdCS3VTaGc5d0xqalVPbWhlYi1QOFd0NktNY3ZwaDJFQTdEbUhWdURlMlBzVVBZYlRPS0xwSWdhMHg2QXM5ZVE?oc=5"
+        }
+      ],
+      "query": "hjärtsjukdom"
+    },
+    {
+      "id": "d82bc1453a25",
+      "title": "Fem riskfaktorer kan skada ditt hjärta – ”Det viktigaste du kan göra” - News55",
+      "published": "2026-12-13T14:00:00+00:00",
+      "summary": "Fem riskfaktorer kan skada ditt hjärta – ”Det viktigaste du kan göra”&nbsp;&nbsp;News55",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWdxSGxySHc0T281Z2tnVkVta1ZJRTc5aGxRX3VvdkRVYVk1UWNjT21BVjJQME0yX0lqd2g3b2dQTDk4Z3pUMlViN0Y2VU1lcHd0V09nd2JwZ0trUm9OelZtSVRjQXBuUXMyNjhSdGdReTkxZ21sd0ZIdmhLNU16c0RYNDdfZXJLZEZLcmIzVXM4RHZsRS05UGV3?oc=5"
+        }
+      ],
+      "query": "hjärtsjukdom"
+    },
+    {
+      "id": "1e750c6166b7",
+      "title": "Artisten Don McLean är död - Borås Tidning",
+      "published": "2026-12-11T08:18:00+00:00",
+      "summary": "Artisten Don McLean är död&nbsp;&nbsp;Borås Tidning",
+      "sources": [
+        {
+          "name": "Borås Tidning",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91MVZwUWtOOTFDV0Y2S2JuZWp1cnlwcjlhY3VmaXJpb2pmN0RsNHpXVWlmdzFqR3djTTZISVVPXzA2RlM4NkJ0RnZMRVlqOWxHUWppQmM2ZmdlZUtDWXE4?oc=5"
+        }
+      ],
+      "query": "hjärtsjukdom"
+    },
+    {
+      "id": "f898f37b5eb0",
+      "title": "Don McLean är död, 81 år - https://morgonbladet.se/",
+      "published": "2026-12-10T21:43:33+00:00",
+      "summary": "Don McLean är död, 81 år&nbsp;&nbsp;https://morgonbladet.se/",
+      "sources": [
+        {
+          "name": "https://morgonbladet.se/",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wWi1uOXFjVGhlUFRMOFhWUWRvd3hyY3dnVy0yLUxFcnRxY1EweTZFSl93ZkMyc0R2R1RUUDZHUktjRHQwWjhlSkxCTURiRy1qOW9SalFDZl9WYm9vQVpNSjM2emhWMlpIalRr?oc=5"
+        }
+      ],
+      "query": "hjärtsjukdom"
+    },
+    {
+      "id": "8b923da287e0",
+      "title": "”American Pie”-sångaren Don McLean är död - Omni – Alla nyheter. Alla perspektiv.",
+      "published": "2026-12-10T21:28:33+00:00",
+      "summary": "”American Pie”-sångaren Don McLean är död&nbsp;&nbsp;Omni – Alla nyheter. Alla perspektiv.",
+      "sources": [
+        {
+          "name": "Omni – Alla nyheter. Alla perspektiv.",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MQzVqZTVjd1lIZ256REd2SXB6ZWJXUm1waTFiV0psWHU5V2JZRjVHTnpxY3E3T3FBTDRqbUZQTVhjeUpVeUNDN2xtQTdDTzdzSW1nSA?oc=5"
+        }
+      ],
+      "query": "hjärtsjukdom"
+    },
+    {
+      "id": "dfbec3e50308",
+      "title": "Livsmedelsverkets expert: ”Att minska på saltet kan rädda liv” - Land.se",
       "published": "2026-12-08T08:00:00+00:00",
-      "summary": "Mat i säsong: 10 svenska råvaror du kan äta i mars&nbsp;&nbsp;Land.se",
+      "summary": "Livsmedelsverkets expert: ”Att minska på saltet kan rädda liv”&nbsp;&nbsp;Land.se",
       "sources": [
         {
           "name": "Land.se",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lTW5qWXFrcW9malNxTVc5dTg2bkFqUUVVY19MZEtsX1FlWWIwdDZ3Q2w4NTVGa0RLY2tmdHpwT2pKOXJQNlRxUEI0LTY5QzNsX1JKeHpCQnExWnpFMzM1MnN5VGllR1dtaUtZdXVwNmhTeTluWTc5RkNwNFU5UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0dqZzdJY25kSG9vcVFsazg5RE5UOU44aWE0Z3FfWnRSeVJQVlp4dDhRRWp3bTduejQ5aXA1MkdEMXJPbEM0dFAwMEVPSTY0M1QwczJEX3B0enFEREE1ZmpIN3R4YWFKcXJxRmpkR3gzR1Z5VUpYUDF0RVdYeC14cVZLY0h3NS1fX0hhck5WZkk?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "hjärtsjukdom"
     },
     {
-      "id": "7fe9e44483ee",
-      "title": "D-vitaminbrist är kopplad till dålig sömn hos äldre vuxna. - Vietnam.vn",
-      "published": "2026-12-09T18:31:46+00:00",
-      "summary": "D-vitaminbrist är kopplad till dålig sömn hos äldre vuxna.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3305910e1bc9",
+      "title": "Hjärtläkare om lucias sjukdom: ”Flesta fall lindriga” - Hufvudstadsbladet – HBL",
+      "published": "2026-12-14T17:16:00+00:00",
+      "summary": "Hjärtläkare om lucias sjukdom: ”Flesta fall lindriga”&nbsp;&nbsp;Hufvudstadsbladet – HBL",
+      "sources": [
+        {
+          "name": "Hufvudstadsbladet – HBL",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHZzbXVobC14RE9NSGU2dWgtQmoydV8wVEZ0OVFiSlN4UF9wS2Vfb3NQNEVWV05YQTNuOUpBWUNxenUzbWhwZWtRMm5HNmFWeXUySnFmUFYzSUhDeW4wMlpzSXJ3YTV4UTdadlZoWE1oaENoMW9ralE2ZC04Yjc0bFJya1c?oc=5"
+        }
+      ],
+      "query": "hjärtsjukdomar"
+    },
+    {
+      "id": "19fb1033be43",
+      "title": "Vilka vanor är bäst för att skydda ditt hjärta? Ny forskning avslöjar överraskande resultat. - Vietnam.vn",
+      "published": "2026-12-11T08:05:10+00:00",
+      "summary": "Vilka vanor är bäst för att skydda ditt hjärta? Ny forskning avslöjar överraskande resultat.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnFELURQdzJyd1R4OU56VnZLVVpCUW84WER6UWI5ZG1kdzJGaWJrQnV6U3ItYTQ0NmV6WGk1UUxBYk43aHNwWHZpdWpFUGxIVlJhYk1vX2liTGF2dmJ2cXZ4UWJWdjJhNjZHUjVzVkhEdVZReGl6eEtGZFNQN2VjOWFEU0pxTEdPOHJKaV9uU3JJQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeWtiaFVFajIzYVFvX1dIU3RaUWNGb096cmZpSWxUaFVZa2MzNnIwcGF3TGlxYU9RYmNSdjNjeFhTTEQyUlVKc1AwcmNlR0k1bjBvWG5kR0kwMmpXZGE5Xy1PUldvZ1g5TEU5YTlTOXpOdVYyWTFFT3RDcG1VaEs2RTJsTEc1SjA3Z0FVamdWelE2VGFvRExQUTMtVzZQcWc?oc=5"
         }
       ],
-      "query": "D-vitaminbrist"
+      "query": "hjärtsjukdomar"
     },
     {
-      "id": "823ca8c9206b",
-      "title": "Patienter med gikt utvecklar leddeformiteter och binjureinsufficiens på grund av självmedicinering. - Vietnam.vn",
-      "published": "2026-12-11T15:49:18+00:00",
-      "summary": "Patienter med gikt utvecklar leddeformiteter och binjureinsufficiens på grund av självmedicinering.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0067c4f262a6",
+      "title": "Att äta stora mängder av den här typen av kött ökar risken att dö av cancer. - Vietnam.vn",
+      "published": "2026-12-10T14:04:39+00:00",
+      "summary": "Att äta stora mängder av den här typen av kött ökar risken att dö av cancer.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzA0MTNiN3dDWVVWNDNPYjNwMF9rWG95SFZTbnc3SHp0MUlFQ0FvWUtXVXhJb2dLTGxJVHVzY3MzSElxSFRuSmRrZGtvZFAtUmc3NkQ4ek9DWmQ0WTRUQkVpdFBjRWVGc2M4X29taWk3ajNBUU00RXo4bTdzeFB5LUdDbUYyTlNyazZtd0lWbTF2TnNqR1R6cnRkTQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5"
         }
       ],
-      "query": "Gikt"
+      "query": "hjärtsjukdomar"
     },
     {
-      "id": "824d82111aaa",
-      "title": "Läkare varnar: Man lider av leddeformitet av självmedicinering mot gikt. - Vietnam.vn",
-      "published": "2026-12-11T11:57:56+00:00",
-      "summary": "Läkare varnar: Man lider av leddeformitet av självmedicinering mot gikt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f312e6d7f8d2",
+      "title": "Dliê Ya förstärker åtgärderna för att förebygga och kontrollera utbrott av denguefeber. - Vietnam.vn",
+      "published": "2026-12-08T10:39:08+00:00",
+      "summary": "Dliê Ya förstärker åtgärderna för att förebygga och kontrollera utbrott av denguefeber.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONnJMRWEwTVRTTU5ic0g3MndBVXB6alVNZ3RMTjdKMF9wNWp2YjBMZ0NmeHRRUmNhMVhwQXJ0a0NsRjBNRlFCX3k0a0pzNGhIU0lJYlVpRlpISl9GYk5BenJjVXpyQlA5NDdKcW9aaG1iZTVmVzJPMFFNVDJoYW5mNTRhZGRERzRBc1BiYk8wdWNzS1pBT0kteWxYdEI?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVpLQkVSLTg2RUo1NXU4N21LZWQ4Zm1udnpiRjQzSWJXYko5UU0yc005QldCeWktTTN0ZUs1TW5UQWZKT0E5SnY3NmpHM3MzTE51VExlRER6R0JkS214SHFnQnkyZXlGSGpZQTFpWGJMNEw4cV9GclBSYm83cEFIbTVhWUxQck1QNVQwbE1iVEE3STNI?oc=5"
         }
       ],
-      "query": "Gikt"
+      "query": "hjärtsjukdomar"
     },
     {
-      "id": "d184656e7a22",
-      "title": "Vad står UA för? Guide till förkortningar för UA-labbet - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T08:42:28+00:00",
-      "summary": "Vad står UA för? Guide till förkortningar för UA-labbet&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "42bdd269bf67",
+      "title": "Krông Năng mobiliserar hela det politiska systemet för att genomföra universella hälsokontroller. - Vietnam.vn",
+      "published": "2026-12-08T04:15:49+00:00",
+      "summary": "Krông Năng mobiliserar hela det politiska systemet för att genomföra universella hälsokontroller.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbG9YQVF3Um1COUtnRUxncXJfZzVOUmRyZzBWdnFEMVJPTEFySURZeWU1ZjFCNDloVWNQQ1BfQktGTjdRQl96b3o3T2RrSTVoQ05qbG02RXAxSEtHU2Q1aVhsUE5NSHBYMWtQMldzeGFnQ2xQdlhnLVJmVHZyQ2o5NWpPa20?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0plbThwRGhvQ0JES093ZDQ4LTRFNU5XYjBnMXY1MlNxUHdZb3ZLd0RNMU5SLWJfeFdodWFaeFVLUG81S2pQeFYyM0k4Z0FsZWJ6c0NqVWczM3haUlRCWlJJWGIxdXdNNE9iRjhuYXlYcUxLRzBVWURjNzNWd2Rib3l5ejBMRTRyN2hNcXctMTE0YTRRNnVLUkh0VDl5a1ZXd1E?oc=5"
         }
       ],
-      "query": "Gikt"
+      "query": "hjärtsjukdomar"
+    },
+    {
+      "id": "118333d4217e",
+      "title": "Säsongsinfluensa kan orsaka hjärt- och hjärnkomplikationer och hota livet. - Vietnam.vn",
+      "published": "2026-12-14T06:59:35+00:00",
+      "summary": "Säsongsinfluensa kan orsaka hjärt- och hjärnkomplikationer och hota livet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2JiRXF6cDZyclRndGdEZlNzUXVoR3V5dkZYYlpGYkVvRWxEVXlRZVdzVnBLaW04VkJ6R21RU0VXRlpnR2ZiU0VmQ0pWWmZocHZXbDhLaHBYYVpZWUVIUkhLYWloek9EcnFTWXVxS1BrMHB0eFZhWlI4Z3RSdmN6OXNnRHFfbW8?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "5c9c836011e6",
+      "title": "15 nya preparat på Kloka listan 2027 - Dagens Medicin",
+      "published": "2026-12-14T05:16:00+00:00",
+      "summary": "15 nya preparat på Kloka listan 2027&nbsp;&nbsp;Dagens Medicin",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2szbV85WWd5eUhIeDR5RTJ1czl1ZnBNYWhnNDVzOFdIcUF6M0NNWWVFS0tEUHE4MnJpLTV3MWpORWNiSjMwZzlRd3Q4aEpGNjNkTVp2enZROU9aRmJjTEZJeUx3c1pTNGkyZVA2TEp5QUZPWVF2dGxVNVJUUnVtcEE1Ry1xdW00LTM4TWdtdDJ3YWc?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "f2e73c156047",
+      "title": "Efter bara två dagar med feber och hosta utvecklade kvinnan svår hjärtsvikt, med dålig prognos. - Vietnam.vn",
+      "published": "2026-12-13T10:08:54+00:00",
+      "summary": "Efter bara två dagar med feber och hosta utvecklade kvinnan svår hjärtsvikt, med dålig prognos.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZESlVPM2RPWUJzQ2hXYzdYWlVhYXNLVGJ4QlNUazBfQVMtYjA2S3dlNlpOeTRILWE2eUVhWjYyR1hVMW14Q3V2WVctYlBjS2hsM3hYYmM1eFpHTVFqcFB5amQ4Y3NYNTR1Qmx6dDdxR2lFdFlUWjdTdWtNNlVWV0NKczJkOHFGQUl6WG1oeldxMFVKZUxz?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "6886bcfbbd1c",
+      "title": "Alice, 4, har fått ett nytt hjärta - TV4 Nyheterna",
+      "published": "2026-12-12T23:55:37+00:00",
+      "summary": "Alice, 4, har fått ett nytt hjärta&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzFMSUlTV2pMNWhlX1dSLXZmRkNTQWxNS2pPeTZ0OWk0WGRic1pxTzI0aXlnUk9vYVQ4WXUtbnJvcEZ3cm5heHJNNUVPVzZ3LVFDazVrMF9aQnBaZHRyaFRDUkFYUDNmbG45N0lGakR5b2ZCUThPSVJ0QjNkOWlQTUppdVpBYnRCNGZJ?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "d8afd73e8833",
+      "title": "Akut andningssvikt efter 2 dagars influensa A-infektion. - Vietnam.vn",
+      "published": "2026-12-11T18:45:48+00:00",
+      "summary": "Akut andningssvikt efter 2 dagars influensa A-infektion.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQ3ZadlBFTUtqNE9wM201dDFTaTVOVmloZnRVcjV2UFlBQlIydkR5RFJJWnJkc3ZQd014TTUwY19MZk4weWkwczdxUkE0U1YtU1A3LXBzZjk3UDBTaC16TURCMlFQT0RiZTE3elRB?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "4c346e11cbd3",
+      "title": "Galens vaskulära missbildning: 17 månader gammalt barn genomgår specialintervention. - Vietnam.vn",
+      "published": "2026-12-11T09:24:34+00:00",
+      "summary": "Galens vaskulära missbildning: 17 månader gammalt barn genomgår specialintervention.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVZka05faUotZkQ2UUNIOHVMZDRQUFppeVZESWNnNWI5NktxT1R5TW1CbTBDWTVKaFMzR20wN2xVZlZoRWVaU1lKX0hjUTBnRU56RU9YUS1EUllfWUJOalZMSzF5T3Jfd1RmUDJkVVFUX0MxdGswTU44X3haMGdkUjB1andRa0FnMjdSeVFVZjJ2bmlMb2REWFBmbjdZZTg?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "854b9d281062",
+      "title": "Doktor Mikaels hjärtskola: Därför drabbas du av hjärtsvikt - TV4 Nyheterna",
+      "published": "2026-12-11T08:33:16+00:00",
+      "summary": "Doktor Mikaels hjärtskola: Därför drabbas du av hjärtsvikt&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazNucXJITTR3dkZYU2RvX0lQRTYzZEExTnVWSHJrYkJZWElLa25QeURFZXhPVEFab2FrY2ZhNl9BalJ5Q1NzdV9DTWVNT0t4SHkyV2ppRFJaSEU1RDEybmVWYWtWdmdVWXZSSmh6QjUwbU41U0h4cVl0aUlUb2d1RnM4LWl4eThBUThWbU15SUlrRm1VaktwLWNqb0VqWTJFaGI3dVRwYlI0QQ?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "f1298b0c85c6",
+      "title": "Layer Health ska utöka registerarbetet med AI-stöd vid Penn Medicine - Unite.AI",
+      "published": "2026-12-10T13:45:04+00:00",
+      "summary": "Layer Health ska utöka registerarbetet med AI-stöd vid Penn Medicine&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmVmYkRJai1hd1g0WjQ2S3pfVzUtdkRxQzU0bmlnN1BlQmtXc0hWOFNmY1Vxa1ZnMnVOV0tZOVQtYkxXQ1lvdTk0MnI3RkRmTHJlbjducncwNzJfU1piSWhsWjNlNURnVlZNUkNVODBTejZjQmNOd3FMM2F1MzlYYnJpbThfenVrcVNES3hOTnRPVUdp?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "ce8398f65651",
+      "title": "Topikal behandling förstahandsval vid artros i Kloka listan 2027 - Janusinfo.se",
+      "published": "2026-12-08T12:35:58+00:00",
+      "summary": "Topikal behandling förstahandsval vid artros i Kloka listan 2027&nbsp;&nbsp;Janusinfo.se",
+      "sources": [
+        {
+          "name": "Janusinfo.se",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVUwzSWk4RGduYTRGb3ZIYVFmWEZYc29YTjhENXQ0T19RaDQwRDkxMU9kTVBGWFlTNEgybloxVVZ2SFJjSm1BNmVyQUgwYUE5Q1N4dFNxN0JaTi1RUUlXNHJEQUs2X3JVb0pEUnNuOHVrOEhMbGVPanJIelVEUVk5cEUzQTAtTTZ6d2tDeXNPem9aelFKdGlDaDAzY3U0RXRfZDFTNWJYR3dONmR3eTlGOGxrMXVpenBhQlRqdG0zUUJJOFN0NENYUTBB?oc=5"
+        }
+      ],
+      "query": "hjärtsvikt"
+    },
+    {
+      "id": "d3b7936847f0",
+      "title": "Donationer från läsare till stöd för Mr. Nguyen Van Hoa. - Vietnam.vn",
+      "published": "2026-12-11T00:06:56+00:00",
+      "summary": "Donationer från läsare till stöd för Mr. Nguyen Van Hoa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGMGJiWFJqV3ZfTE4xMkRDaWtKcHlwVWw4ZDJfQm5md1BvWG9tbzQteDNGcEVPa2I2cXQxZ0JBLWQ1c3FmTW1kTEJ2ZFBYeERqVGt2Z1ZCX0VDQXdkcms2QmVlOGR2SWt4U3ZfMFVReDJjUW1tVF8wMA?oc=5"
+        }
+      ],
+      "query": "huvud och halscancer"
+    },
+    {
+      "id": "92748a47b38e",
+      "title": "Ökad medvetenhet om benvävnad som dör i käkar och ansikte efter strålbehandling – syfte med internationellt symposium på Akademiska - Medicinsk Access",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Ökad medvetenhet om benvävnad som dör i käkar och ansikte efter strålbehandling – syfte med internationellt symposium på Akademiska&nbsp;&nbsp;Medicinsk Access",
+      "sources": [
+        {
+          "name": "Medicinsk Access",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZDVqOUNrNUEwNzhmRk5ydzVNNjB1cDlyV2s4eFdqV2RLRENWdVdEN050VmJ6VUJFNUd3RjBEYTlOajg3dy1zRml6UVhyUnJIbnF0SGRIdE9Fdk5ZeThQenM2ZGtLRGxaU09IM2JQcGhLUkhPYXZWM0JiYlFTZUhrcjZJSjJpVFdsbTZMY2x0MjFwNnVJa0ZVYk93ZlNYdlpYWnc0SnFncUtUaUs3SnlyUUp2T1IwNzFHaFZyMGVydE5SbTRxY2FMX1lmSmdPUnpaUEcxdnFSRkR6TlJxN2xSZ3h0dThOMWpuVHYxRWZPZkdmQmFmcmNCblpXc2FPcjRoT0tKUVB6a3Y3b2hNUlFycHZR?oc=5"
+        }
+      ],
+      "query": "huvud och halscancer"
+    },
+    {
+      "id": "9fc6408e00d0",
+      "title": "Ökad medvetenhet om benvävnad som dör i käkar och ansikte efter strålbehandling – syfte med internationellt symposium på Akademiska - Via TT",
+      "published": "2026-12-10T07:00:00+00:00",
+      "summary": "Ökad medvetenhet om benvävnad som dör i käkar och ansikte efter strålbehandling – syfte med internationellt symposium på Akademiska&nbsp;&nbsp;Via TT",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPWXZyRU1zakQ4MFBKQTNYZmFHVTB4Y2RXdk05d0lCdTFocVM4Q0pBVDRnMTk4bGNkSDBjZV9uOVJFNjhLdmxIMzJOc0ZnaWp5UTNBTUI3aHVNWW9fMG1yTExSc3JHVjhNS2NqUzhZaWh3NDhySFRfZkFJLWpPMG9QR2dnREZYWEpEWDR3VVF6bngzLXhwdWxvcDBKVVdXWU1aQmI5R1dhSnM3RUtUb19PMXhvN2xjXzAya0ZYNVNmT1dRMTFGYVNvdjFCbWxoOTNBWktEdjNRR1R6WU9adHAwNUVKaDNQYWxwazJGbGFTeHpRcTFPVVRKeUxEUS1QMk4tY0xsOFgwS1NZSk5zbi1ncWJEaFFyMXlmTjQ2YnRKZlRqcmUyS1E?oc=5"
+        }
+      ],
+      "query": "huvud och halscancer"
     }
   ]
 }

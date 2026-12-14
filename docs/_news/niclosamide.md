@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (10)
+## Relaterade nyheter (13)
+
+### [Transkateter hjärtklaffsbyte räddar 73-årig man med allvarlig hjärtsjukdom.](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21vU3hxR04zcDl2bEVRUkNMaEJwOHZNczVIdUpfbzVhLUxrMnNNZUhQYkIzSEpqQ1pmcHUxcTFCZ1J6Z2ktRUVFaWdCS3VTaGc5d0xqalVPbWhlYi1QOFd0NktNY3ZwaDJFQTdEbUhWdURlMlBzVVBZYlRPS0xwSWdhMHg2QXM5ZVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärtsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21vU3hxR04zcDl2bEVRUkNMaEJwOHZNczVIdUpfbzVhLUxrMnNNZUhQYkIzSEpqQ1pmcHUxcTFCZ1J6Z2ktRUVFaWdCS3VTaGc5d0xqalVPbWhlYi1QOFd0NktNY3ZwaDJFQTdEbUhWdURlMlBzVVBZYlRPS0xwSWdhMHg2QXM5ZVE?oc=5)
+
+---
+
+### [Efter bara två dagar med feber och hosta utvecklade kvinnan svår hjärtsvikt, med dålig prognos.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZESlVPM2RPWUJzQ2hXYzdYWlVhYXNLVGJ4QlNUazBfQVMtYjA2S3dlNlpOeTRILWE2eUVhWjYyR1hVMW14Q3V2WVctYlBjS2hsM3hYYmM1eFpHTVFqcFB5amQ4Y3NYNTR1Qmx6dDdxR2lFdFlUWjdTdWtNNlVWV0NKczJkOHFGQUl6WG1oeldxMFVKZUxz?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZESlVPM2RPWUJzQ2hXYzdYWlVhYXNLVGJ4QlNUazBfQVMtYjA2S3dlNlpOeTRILWE2eUVhWjYyR1hVMW14Q3V2WVctYlBjS2hsM3hYYmM1eFpHTVFqcFB5amQ4Y3NYNTR1Qmx6dDdxR2lFdFlUWjdTdWtNNlVWV0NKczJkOHFGQUl6WG1oeldxMFVKZUxz?oc=5)
+
+---
+
+### [Doktor Mikaels hjärtskola: Därför drabbas du av hjärtsvikt - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazNucXJITTR3dkZYU2RvX0lQRTYzZEExTnVWSHJrYkJZWElLa25QeURFZXhPVEFab2FrY2ZhNl9BalJ5Q1NzdV9DTWVNT0t4SHkyV2ppRFJaSEU1RDEybmVWYWtWdmdVWXZSSmh6QjUwbU41U0h4cVl0aUlUb2d1RnM4LWl4eThBUThWbU15SUlrRm1VaktwLWNqb0VqWTJFaGI3dVRwYlI0QQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazNucXJITTR3dkZYU2RvX0lQRTYzZEExTnVWSHJrYkJZWElLa25QeURFZXhPVEFab2FrY2ZhNl9BalJ5Q1NzdV9DTWVNT0t4SHkyV2ppRFJaSEU1RDEybmVWYWtWdmdVWXZSSmh6QjUwbU41U0h4cVl0aUlUb2d1RnM4LWl4eThBUThWbU15SUlrRm1VaktwLWNqb0VqWTJFaGI3dVRwYlI0QQ?oc=5)
+
+---
 
 ### [Ingen ska behöva lida av hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdWRBNXR6VzRJU3M4Y3FGcDJGTHZMTnFZUVJOWVRIMmxtUGFsdUUxOWxJTkNmc1FvYXRYMm9ITjIzaXRkeHg4c0FJcE1pcF9XUHJOeTZyRmRGT3VIZFhWemIwWVJlNzVjMHhMZDg2Y0dmZlVIMkZYbmFn?oc=5)
 

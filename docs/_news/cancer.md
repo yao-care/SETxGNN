@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om tumör (cancer)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om tumör (cancer). 29 artiklar, 15 relaterade läkemedel."
+description: "Hälsonyheter om tumör (cancer). 30 artiklar, 15 relaterade läkemedel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om tumör (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om tumör (cancer)?">
-<strong>tumör (cancer)</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 15 relaterade läkemedel.
+<strong>tumör (cancer)</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 15 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -44,13 +44,21 @@ Den här sidan samlar de senaste hälsonyheterna om ”tumör” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (29)
+## Relaterade nyheter (30)
 
 ### [Livsviktiga ord faller bort i journalsystem: ”inga tecken på tumör”](https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdDbWJQbGRaVGc4eUtUT2daRV9xd3FJVU1fQk51UXhvYjkxQUZpOGRXNENsYTJUQjIxaDVUU0VRNnM0M1loZHlMUWhPNXpSQk9sOFF4RC1odlRqWXZtWUxwU2pMeDNuRUVHQTc3TDNFVEFiekgxY1RONkJINy1fVFY4cmVaWXZWWjNrQQ?oc=5)
 
 2026-12-11
 
 Källa: [Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdDbWJQbGRaVGc4eUtUT2daRV9xd3FJVU1fQk51UXhvYjkxQUZpOGRXNENsYTJUQjIxaDVUU0VRNnM0M1loZHlMUWhPNXpSQk9sOFF4RC1odlRqWXZtWUxwU2pMeDNuRUVHQTc3TDNFVEFiekgxY1RONkJINy1fVFY4cmVaWXZWWjNrQQ?oc=5)
+
+---
+
+### [Att äta stora mängder av den här typen av kött ökar risken att dö av cancer.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5)
+
+2026-12-10
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5)
 
 ---
 
