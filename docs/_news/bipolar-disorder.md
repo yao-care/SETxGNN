@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om bipolär sjukdom (bipolar disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om bipolär sjukdom (bipolar disorder). 1 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om bipolär sjukdom (bipolar disorder). 2 artiklar, 1 relaterade läkemedel."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om bipolär sjukdom (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om bipolär sjukdom (bipolar disorder)?">
-<strong>bipolär sjukdom (bipolar disorder)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>bipolär sjukdom (bipolar disorder)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”bipolär sjukdom” och l
 </ul>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+2026-12-12
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+---
 
 ### [Gustav Mandelmann: ”Jag har bipolär sjukdom” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5)
 

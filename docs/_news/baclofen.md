@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Baclofen. 2 förutsagda indikationer."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Baclofen?">
-<strong>Baclofen</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 2 förutsagda indikationer.
+<strong>Baclofen</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 2 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Baclofen med de 
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (24)
+## Relaterade nyheter (28)
+
+### [Läraren: Så kan AI bli en superkraft för dig med ADHD - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXJ3TVE2Y3BjYkVORmZiYTM5QjVWdk1QZlQ4elNtbGJzbjZkZHBlZnlqRzkzOGd2MmYzSTlNNHg3enVCWmZIOUthZkwtZ29lZ1ozZ0pDUjd2YmxFX2Q0Z2dmZHo3WWtVNERtcVNfalBGZExiMWJ2cDFPcUg5TnN3NzFfd1JIY1pFRVpYUl9FTGwzQ3M?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXJ3TVE2Y3BjYkVORmZiYTM5QjVWdk1QZlQ4elNtbGJzbjZkZHBlZnlqRzkzOGd2MmYzSTlNNHg3enVCWmZIOUthZkwtZ29lZ1ozZ0pDUjd2YmxFX2Q0Z2dmZHo3WWtVNERtcVNfalBGZExiMWJ2cDFPcUg5TnN3NzFfd1JIY1pFRVpYUl9FTGwzQ3M?oc=5)
+
+---
+
+### [Blondinbella om adhd-diagnosen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
+
+---
+
+### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolär sjukdom</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+---
+
+### [Unga vill bli av med diagnoserna ADHD och autism - Sveriges Radio](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2lWTmlQcFphNkhCRWhlSUY4SkpkbjQ2bHRaRWQ5aXBMR011Z1liNHJzZTdLb1pLd0p6WTBucVZTcWNHdmg2enBzQXdCSFNRek9uYTJSNWtHNGpnb3daUnpVcS1mdElFYUdzeEJUMW9WTGZOOFdVRFlmbUZtS2xzRDRtY3BoMC1fUTZPanVn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2lWTmlQcFphNkhCRWhlSUY4SkpkbjQ2bHRaRWQ5aXBMR011Z1liNHJzZTdLb1pLd0p6WTBucVZTcWNHdmg2enBzQXdCSFNRek9uYTJSNWtHNGpnb3daUnpVcS1mdElFYUdzeEJUMW9WTGZOOFdVRFlmbUZtS2xzRDRtY3BoMC1fUTZPanVn?oc=5)
+
+---
 
 ### [Ny bok förenar kognitionsvetenskap och pedagogik vid adhd och autism](https://news.google.com/rss/articles/CBMivwJBVV95cUxPU1FOZ09oMmVqeUtYbHgzM1I1LTBpRk9JZE11X3g3Ql92aUNLUlJ4SDBhZlVmVy1qX180Sm9jUW1WblBMeG1Dc1E3Mm4yNlcxcUItZEVSdmJqZy1jaVhUT3ZsaWZBd19yZDVJblhYekhXYWRoUE9adDlmbGJMZlBkTjc0YnBXVTVCVnktQXQ4Y0RMOG5XM3Q4NUVWdk0tNVNFSzZJbDB0VXF6SFAzTVZtWmdFWENibHMtSG8yZlJpaHhMRjFDb3E1SXU4R3ByOElFVUR4Wlo2YlFfeEtkQzBOMjlIX241dV9uNDktLW5STTliTXJyZ0lkemRMQ2pydk5BZDBNc3NacldNUWc1aUFVQ3otaEM2SFdTY0hxWEZyd0w1ZUowYjFBbGNTNHVPa1d5d3QtdUpXRzhfV25LN3Vj?oc=5)
 
@@ -56,13 +96,13 @@ Källa: [Örebronyheter](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUT
 
 ---
 
-### [Blondinbella om adhd-diagnosen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
+### [Adhd hos tjejer: ”Hyperaktiviteten är inte så framträdande” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1l4VVp0MFZhYl9hblNkVkN1X1h3dDg1Q25uQ19WalB2YnJqQ290V2xSUXB6ank5dXZVM2dFWWVtM3ZpcGdfZ3dVa0pWek1TM3JCMXhBcklHb29DUXdZUi1lVW9PSWkwdXpsdEYtUGtzaVpFSnV6ZGJtU1o2eUV4Uk9CMXlpd01FMUVJWFBqZHdpYzRCV0dtVw?oc=5)
 
-2026-12-08 <span class="news-indication-tag">ADHD</span>
+2026-12-09 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1l4VVp0MFZhYl9hblNkVkN1X1h3dDg1Q25uQ19WalB2YnJqQ290V2xSUXB6ank5dXZVM2dFWWVtM3ZpcGdfZ3dVa0pWek1TM3JCMXhBcklHb29DUXdZUi1lVW9PSWkwdXpsdEYtUGtzaVpFSnV6ZGJtU1o2eUV4Uk9CMXlpd01FMUVJWFBqZHdpYzRCV0dtVw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Alitretinoin. 10 förutsagda indikationer."
 permalink: /news/alitretinoin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Alitretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Alitretinoin?">
-<strong>Alitretinoin</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Alitretinoin</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Alitretinoin med
 <p><a href="{{ '/drugs/alitretinoin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Koppling: “Akne” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
+
+---
 
 ### [Finnar i Sverige har svårt att rösta - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
 

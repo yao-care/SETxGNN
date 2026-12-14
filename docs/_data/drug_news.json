@@ -15,24 +15,24 @@
     {
       "url": "/news/acitretin/",
       "title": "Nyheter om Acitretin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/alitretinoin/": [
     {
       "url": "/news/alitretinoin/",
       "title": "Nyheter om Alitretinoin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/amikacin/": [
@@ -45,6 +45,18 @@
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
       "count": 8
+    }
+  ],
+  "/drugs/amiodarone/": [
+    {
+      "url": "/news/amiodarone/",
+      "title": "Nyheter om Amiodarone",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nyheter om Gikt (gout)",
+      "count": 2
     }
   ],
   "/drugs/amlodipine/": [
@@ -83,6 +95,18 @@
       "count": 4
     }
   ],
+  "/drugs/articaine/": [
+    {
+      "url": "/news/articaine/",
+      "title": "Nyheter om Articaine",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nyheter om Gikt (gout)",
+      "count": 2
+    }
+  ],
   "/drugs/atomoxetine/": [
     {
       "url": "/news/atomoxetine/",
@@ -111,17 +135,29 @@
     {
       "url": "/news/baclofen/",
       "title": "Nyheter om Baclofen",
-      "count": 24
+      "count": 28
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/nicotine-dependence/",
       "title": "Nyheter om nikotinberoende (nicotine dependence)",
       "count": 1
+    }
+  ],
+  "/drugs/balsalazide/": [
+    {
+      "url": "/news/balsalazide/",
+      "title": "Nyheter om Balsalazide",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nyheter om Gikt (gout)",
+      "count": 2
     }
   ],
   "/drugs/bendamustine/": [
@@ -152,12 +188,24 @@
     {
       "url": "/news/biperiden/",
       "title": "Nyheter om Biperiden",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
+    }
+  ],
+  "/drugs/bosentan/": [
+    {
+      "url": "/news/bosentan/",
+      "title": "Nyheter om Bosentan",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nyheter om Gikt (gout)",
+      "count": 2
     }
   ],
   "/drugs/budesonide/": [
@@ -176,12 +224,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nyheter om Bupropion",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     }
   ],
   "/drugs/busulfan/": [
@@ -294,12 +342,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nyheter om Clomipramine",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     }
   ],
   "/drugs/clonidine/": [
@@ -340,33 +388,33 @@
     {
       "url": "/news/clotrimazole/",
       "title": "Nyheter om Clotrimazole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
       "title": "Nyheter om Clozapine",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nyheter om Tourettes syndrom (tourette syndrome)",
-      "count": 1
+      "count": 27
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "Nyheter om bipolär sjukdom (bipolar disorder)",
+      "count": 2
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nyheter om Tourettes syndrom (tourette syndrome)",
       "count": 1
     }
   ],
@@ -406,6 +454,18 @@
       "count": 4
     }
   ],
+  "/drugs/daptomycin/": [
+    {
+      "url": "/news/daptomycin/",
+      "title": "Nyheter om Daptomycin",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nyheter om Gikt (gout)",
+      "count": 2
+    }
+  ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
@@ -434,12 +494,12 @@
     {
       "url": "/news/desogestrel/",
       "title": "Nyheter om Desogestrel",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     },
     {
       "url": "/news/primary-ovarian-failure/",
@@ -480,12 +540,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Nyheter om Diazepam",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     }
   ],
   "/drugs/dienogest/": [
@@ -586,12 +646,12 @@
     {
       "url": "/news/droperidol/",
       "title": "Nyheter om Droperidol",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/common-cold/",
@@ -743,12 +803,12 @@
     {
       "url": "/news/famotidine/",
       "title": "Nyheter om Famotidine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/felypressin/": [
@@ -837,7 +897,7 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Nyheter om Fulvestrant",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -846,8 +906,8 @@
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/granisetron/": [
@@ -900,12 +960,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Nyheter om Ketoconazole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/lacosamide/": [
@@ -970,12 +1030,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Nyheter om Levonorgestrel",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/lisdexamfetamine/": [
@@ -1018,12 +1078,12 @@
     {
       "url": "/news/mebendazol/",
       "title": "Nyheter om Mebendazol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/memantine/": [
@@ -1107,12 +1167,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Nyheter om Midodrine",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     }
   ],
   "/drugs/milrinone/": [
@@ -1168,16 +1228,28 @@
       "count": 10
     }
   ],
+  "/drugs/nitrofurantoin/": [
+    {
+      "url": "/news/nitrofurantoin/",
+      "title": "Nyheter om Nitrofurantoin",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nyheter om Gikt (gout)",
+      "count": 2
+    }
+  ],
   "/drugs/nortriptyline/": [
     {
       "url": "/news/nortriptyline/",
       "title": "Nyheter om Nortriptyline",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     }
   ],
   "/drugs/olsalazine/": [
@@ -1300,6 +1372,18 @@
       "count": 4
     }
   ],
+  "/drugs/probenecid/": [
+    {
+      "url": "/news/probenecid/",
+      "title": "Nyheter om Probenecid",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nyheter om Gikt (gout)",
+      "count": 2
+    }
+  ],
   "/drugs/procaine/": [
     {
       "url": "/news/procaine/",
@@ -1374,7 +1458,7 @@
     {
       "url": "/news/rifampicin/",
       "title": "Nyheter om Rifampicin",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1383,20 +1467,25 @@
     },
     {
       "url": "/news/acne/",
-      "title": "Nyheter om finnar (acne)",
-      "count": 2
+      "title": "Nyheter om Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/rivaroxaban/": [
     {
       "url": "/news/rivaroxaban/",
       "title": "Nyheter om Rivaroxaban",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nyheter om aids (hiv infectious disease)",
       "count": 9
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nyheter om Gikt (gout)",
+      "count": 2
     }
   ],
   "/drugs/rocuronium/": [
@@ -1415,12 +1504,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nyheter om Ropinirole",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/schizophrenia/",
@@ -1444,12 +1533,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 27
     },
     {
       "url": "/news/schizophrenia/",

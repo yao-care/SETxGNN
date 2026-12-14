@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rivaroxaban. 4 förutsagda indikationer."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rivaroxaban?">
-<strong>Rivaroxaban</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 4 förutsagda indikationer.
+<strong>Rivaroxaban</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 4 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rivaroxaban med 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (11)
+
+### [Patienter med gikt utvecklar leddeformiteter och binjureinsufficiens på grund av självmedicinering.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzA0MTNiN3dDWVVWNDNPYjNwMF9rWG95SFZTbnc3SHp0MUlFQ0FvWUtXVXhJb2dLTGxJVHVzY3MzSElxSFRuSmRrZGtvZFAtUmc3NkQ4ek9DWmQ0WTRUQkVpdFBjRWVGc2M4X29taWk3ajNBUU00RXo4bTdzeFB5LUdDbUYyTlNyazZtd0lWbTF2TnNqR1R6cnRkTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gikt</span>
+
+<span class="news-basis">Koppling: “Gikt” → förutsagd indikation ”Gikt (gout)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzA0MTNiN3dDWVVWNDNPYjNwMF9rWG95SFZTbnc3SHp0MUlFQ0FvWUtXVXhJb2dLTGxJVHVzY3MzSElxSFRuSmRrZGtvZFAtUmc3NkQ4ek9DWmQ0WTRUQkVpdFBjRWVGc2M4X29taWk3ajNBUU00RXo4bTdzeFB5LUdDbUYyTlNyazZtd0lWbTF2TnNqR1R6cnRkTQ?oc=5)
+
+---
+
+### [Läkare varnar: Man lider av leddeformitet av självmedicinering mot gikt.](https://news.google.com/rss/articles/CBMinAFBVV95cUxONnJMRWEwTVRTTU5ic0g3MndBVXB6alVNZ3RMTjdKMF9wNWp2YjBMZ0NmeHRRUmNhMVhwQXJ0a0NsRjBNRlFCX3k0a0pzNGhIU0lJYlVpRlpISl9GYk5BenJjVXpyQlA5NDdKcW9aaG1iZTVmVzJPMFFNVDJoYW5mNTRhZGRERzRBc1BiYk8wdWNzS1pBT0kteWxYdEI?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gikt</span>
+
+<span class="news-basis">Koppling: “Gikt” → förutsagd indikation ”Gikt (gout)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxONnJMRWEwTVRTTU5ic0g3MndBVXB6alVNZ3RMTjdKMF9wNWp2YjBMZ0NmeHRRUmNhMVhwQXJ0a0NsRjBNRlFCX3k0a0pzNGhIU0lJYlVpRlpISl9GYk5BenJjVXpyQlA5NDdKcW9aaG1iZTVmVzJPMFFNVDJoYW5mNTRhZGRERzRBc1BiYk8wdWNzS1pBT0kteWxYdEI?oc=5)
+
+---
 
 ### [Ho Chi Minh-staden ger stöd på 3–7 miljoner VND/månad till teamet som vårdar personer med funktionsnedsättning och HIV/AIDS-patienter.](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT01QY2pfbU55Z2RjcGZCN0pYcUQ1cXZNSk9Jd0Z0RVd0VkpqYTU3S1VNY2VGQ0ZzQnRCTkg1cE83TVhMMWk1Ti1LSjByRnZvZ2x6UnpTZ0QzZHRIWHFKeFQ4UDJ4ZkdhaDhXU0tmTDZlQjBvQmg4ODJSek4tZmlncGRvTXpjZjFMZTAzc09MTUtHaFdNY2N6UzhhQ0xJUC1tdUdWWGZUSTlyNG9uTUlaTG5mMmlzSUtMaUE?oc=5)
 
