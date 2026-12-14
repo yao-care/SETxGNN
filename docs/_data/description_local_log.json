@@ -167,9 +167,9 @@
       "date": "2026-11-19"
     },
     "bendamustine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "bendroflumethiazide": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)",
@@ -407,9 +407,9 @@
       "date": "2026-11-19"
     },
     "clozapine": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 13)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 15)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-12-01"
+      "date": "2026-12-14"
     },
     "colchicine": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)",
@@ -452,9 +452,9 @@
       "date": "2026-12-07"
     },
     "darunavir": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 10)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-12-07"
+      "date": "2026-12-14"
     },
     "dasatinib": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): minst 20",
@@ -692,9 +692,9 @@
       "date": "2026-11-19"
     },
     "ethosuximide": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "etofenamate": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -1187,9 +1187,9 @@
       "date": "2026-11-19"
     },
     "metronidazol": {
-      "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)",
+      "tail": "I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 14)",
       "original": "Ursprunglig indikation: Inte angiven i de lokala uppgifterna",
-      "date": "2026-11-25"
+      "date": "2026-12-14"
     },
     "metyrapone": {
       "tail": "I Sverige, godkännanden (Läkemedelsverket): 1 (giltiga: 1)",
@@ -5708,6 +5708,41 @@
       "date": "2026-12-07",
       "from": "\"Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 5)\"",
       "to": "\"Plerixafor: predikterad ny indikation CMM7 (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bendamustine.md",
+      "date": "2026-12-14",
+      "from": "\"Bendamustine: predikterad ny indikation Mantelcellslymfom (mantle cell lymphoma) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)\"",
+      "to": "\"Bendamustine: predikterad ny indikation Mantelcellslymfom (mantle cell lymphoma) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clozapine.md",
+      "date": "2026-12-14",
+      "from": "\"Clozapine: predikterad ny indikation Manisk bipolär sjukdom (manic bipolar affective disorder) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 13)\"",
+      "to": "\"Clozapine: predikterad ny indikation Manisk bipolär sjukdom (manic bipolar affective disorder) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 15)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/darunavir.md",
+      "date": "2026-12-14",
+      "from": "\"Darunavir: predikterad ny indikation Simianskt immunbristvirus-infektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)\"",
+      "to": "\"Darunavir: predikterad ny indikation Simianskt immunbristvirus-infektion (simian immunodeficiency virus infection) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ethosuximide.md",
+      "date": "2026-12-14",
+      "from": "\"Ethosuximide: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)\"",
+      "to": "\"Ethosuximide: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metronidazol.md",
+      "date": "2026-12-14",
+      "from": "\"Metronidazol: predikterad ny indikation Pneumocystos (pneumocystosis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)\"",
+      "to": "\"Metronidazol: predikterad ny indikation Pneumocystos (pneumocystosis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 14)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

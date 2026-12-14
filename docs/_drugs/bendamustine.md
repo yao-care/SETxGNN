@@ -7,8 +7,8 @@ evidence_level: L1
 indication_count: 10
 monitor_inn: "bendamustine"
 predicted_indications: ["mantle cell lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Hodgkins lymphoma", "small intestinal Burkitt lymphoma", "small intestinal mucosa-associated lymphoid tissue lymphoma", "thyroid gland mucosa-associated lymphoid tissue lymphoma", "breast mucosa-associated lymphoid tissue lymphoma", "tonsillar lymphoma", "MALT lymphoma", "relapsing-remitting multiple sclerosis"]
-last_modified_at: 2026-11-24
-description: "Bendamustine: predikterad ny indikation Mantelcellslymfom (mantle cell lymphoma) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 4)"
+last_modified_at: 2026-12-15
+description: "Bendamustine: predikterad ny indikation Mantelcellslymfom (mantle cell lymphoma) (evidensnivå L1). I Sverige, godkännanden (Läkemedelsverket): 4 (giltiga: 3)"
 ---
 
 # Bendamustine
@@ -52,8 +52,8 @@ Bendamustin är ett alkylerande cytostatikum med purinanalogliknande egenskaper 
 | Förutsagd ny indikation | Mantelcellslymfom (mantle cell lymphoma) |
 | TxGNN-förutsägelsepoäng | 0,9963 |
 | Evidensnivå | L1 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 4 av 4) |
-| Antal godkännanden | 4 (giltiga: 4) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 4) |
+| Antal godkännanden | 4 (giltiga: 3) |
 | Rekommenderat beslut | Gå vidare med försiktighet |
 
 ---
@@ -109,7 +109,7 @@ Ett urval av de mest relevanta prövningarna (upp till 10):
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 53300 | Bendamustine Accord | Pulver till koncentrat till infusionsvätska, lösning | Accord Healthcare B.V. | Godkänd |
-| 53297 | Bendamustin Actavis | Pulver till koncentrat till infusionsvätska, lösning | Actavis Group PTC ehf. | Godkänd |
+| 53297 | Bendamustin Actavis | Pulver till koncentrat till infusionsvätska, lösning | Actavis Group PTC ehf. | Avregistrerad |
 | 53296 | Bendamustine medac | Pulver till koncentrat till infusionsvätska, lösning | medac Gesellschaft fr klinische Spezialpräparate mbH | Godkänd |
 | 55146 | Bendamustine Fresenius Kabi | Pulver till koncentrat till infusionsvätska, lösning | Fresenius Kabi AB | Godkänd |
 
