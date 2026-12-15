@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om tumör (cancer)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om tumör (cancer). 36 artiklar, 15 relaterade läkemedel."
+description: "Hälsonyheter om tumör (cancer). 41 artiklar, 15 relaterade läkemedel."
 permalink: /news/cancer/
 last_modified_at: 2026-12-15
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om tumör (cancer)?">
-<strong>tumör (cancer)</strong> har för närvarande <strong>36 nyhetsartiklar</strong> och 15 relaterade läkemedel.
+<strong>tumör (cancer)</strong> har för närvarande <strong>41 nyhetsartiklar</strong> och 15 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,47 @@ Den här sidan samlar de senaste hälsonyheterna om ”tumör” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (36)
+## Relaterade nyheter (41)
+
+### [Gjorde TV-spel om cancer efter att hans 5-åriga barn dog - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNTNucWFscnowajdtcmFHSG8xWms4OTNwaWU1LXZ4YlN2dlFVV2dpdEJ0Q3M2OWw2dXQxTldQeUFpaTZ4amRHbXpQUWJZMjJfT3pta05Lb0FOOXIwYjNLcWFHT3N1eDdvTnhKbFBJRWt0djYtdlJ6aFZ5aHJ5Ym9pNUc4SHdFWEtobGRrcGcyNkFYMXNETzljREtmTW5wU1lNTlZTUWNlVjI?oc=5)
+
+2026-12-15
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNTNucWFscnowajdtcmFHSG8xWms4OTNwaWU1LXZ4YlN2dlFVV2dpdEJ0Q3M2OWw2dXQxTldQeUFpaTZ4amRHbXpQUWJZMjJfT3pta05Lb0FOOXIwYjNLcWFHT3N1eDdvTnhKbFBJRWt0djYtdlJ6aFZ5aHJ5Ym9pNUc4SHdFWEtobGRrcGcyNkFYMXNETzljREtmTW5wU1lNTlZTUWNlVjI?oc=5)
+
+---
+
+### [Expert på pension om livets viktigaste beslut: ”Pappa dog i cancer”](https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1V6YVlfU3Y1Ym5MR2RsWDZKeEVwQ1MzanFYeFBCWUl0S2ZEOWtLcVd4c09xM1ZYMVFFZGFsclIzajJwb3NMQ3hfQ1IxT2dHY1Y1QXFqOXdFdk1xaENYRFU0TmQ4ZHZ3Y1dKdjk2QnhSTzB1b0h5QUtlRFJIekxKNkVNRWVCaGlFVm95b2tlMG1wSnNPV3FwaXktYVpLNkpkR2sw?oc=5)
+
+2026-12-15
+
+Källa: [News55](https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1V6YVlfU3Y1Ym5MR2RsWDZKeEVwQ1MzanFYeFBCWUl0S2ZEOWtLcVd4c09xM1ZYMVFFZGFsclIzajJwb3NMQ3hfQ1IxT2dHY1Y1QXFqOXdFdk1xaENYRFU0TmQ4ZHZ3Y1dKdjk2QnhSTzB1b0h5QUtlRFJIekxKNkVNRWVCaGlFVm95b2tlMG1wSnNPV3FwaXktYVpLNkpkR2sw?oc=5)
+
+---
+
+### [Årets Bästa Händelser: Från Cancer till Kattungar!](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnJJVGctM2RPeGtBMEFabWlmSzlKaVJEMU1rNEEtOGllalpWcEJwLWZoQjc3Um0xamZ4S254d09CT19xUE9IdF9OWDllb1p5LXRUSDdyTG82dzNmd2RfNERJT3lpYzd4THJwT1B5SEtEa3RpMkZ0ODRRejRzZTdIMW0wRDNNVnd6bHV3Zmpn?oc=5)
+
+2026-12-15
+
+Källa: [femina.se](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnJJVGctM2RPeGtBMEFabWlmSzlKaVJEMU1rNEEtOGllalpWcEJwLWZoQjc3Um0xamZ4S254d09CT19xUE9IdF9OWDllb1p5LXRUSDdyTG82dzNmd2RfNERJT3lpYzd4THJwT1B5SEtEa3RpMkZ0ODRRejRzZTdIMW0wRDNNVnd6bHV3Zmpn?oc=5)
+
+---
+
+### [Blodgrupp med högst risk att utveckla cancer](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoYnljbi12cGwzUjVpTzhOV0w5WUo2RVhSYW10cVhBTmo4TXZEYnBYNGwyakhEdlBVMi1hNVAzRFpnSWRzaWlaeWxvWEFRVUhMb09YNFk0aW1sSHB5LS0wOVgtNmZBMHM5dEJHSDNaVVN6bXJE?oc=5)
+
+2026-12-15
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoYnljbi12cGwzUjVpTzhOV0w5WUo2RVhSYW10cVhBTmo4TXZEYnBYNGwyakhEdlBVMi1hNVAzRFpnSWRzaWlaeWxvWEFRVUhMb09YNFk0aW1sSHB5LS0wOVgtNmZBMHM5dEJHSDNaVVN6bXJE?oc=5)
+
+---
+
+### [Hälsocentral missade cancer – kvinna dog kort efter diagnosen](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGhjdEZrdVYwVDkzRXQzNDNLd29Dc1hlZzVwMFBkbWh3RDRPeVByM3UyV1A0Z2RHX1k3Qk1CWUVXMklNOXlGQU1STnhvcDY3ZmlQXzdKVzdFVTdUYVlvLUJiUGtiMEJYZGI5ajVBSkZsckh5Mk5HdUROLWxJeUFvZk1TNmxPTTh3RmZQTEFHYy1DM2Z6U3dXUmJ3?oc=5)
+
+2026-12-15
+
+Källa: [Ölandsbladet](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGhjdEZrdVYwVDkzRXQzNDNLd29Dc1hlZzVwMFBkbWh3RDRPeVByM3UyV1A0Z2RHX1k3Qk1CWUVXMklNOXlGQU1STnhvcDY3ZmlQXzdKVzdFVTdUYVlvLUJiUGtiMEJYZGI5ajVBSkZsckh5Mk5HdUROLWxJeUFvZk1TNmxPTTh3RmZQTEFHYy1DM2Z6U3dXUmJ3?oc=5)
+
+---
 
 ### [Anders har cancer – för tredje gången](https://news.google.com/rss/articles/CBMif0FVX3lxTE11QUJObE9LU2ZLZ2hIamVxT2U4R3hlNFZBcEFEelhfdTNJV3V4TmVnOXVKUlowdjdhckVsN2J4czFST3NjUFhFT1BvYmg2cFBQSTUtbFVqcWF2cnBrcGtfWVJZTTdtT2xsZUlpVjlvd0ZfanRucmlDWGptaExQR2s?oc=5)
 

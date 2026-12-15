@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>37 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>40 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (37)
+## Relaterade nyheter (40)
+
+### [DeepSeek AI tränas för första gången på Huawei Ascend-chip när Kina minskar sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOWZuVlBRR2NsVnRWaEFKOGxZNEZ0dVlUS1RVZFBMeVBUVzZYUDc3bXpVN1dmbkFsbldqM2t2VXZEZW1kX2JkQUEtc1kzQmxDZGE1ZHFmQzZyclBnU1RSdVUwWGttbmw0WElqdnhqa2tVN2Y1bnZnN3FGRGZkTE11dldCejAzQ0pnRklGYzNDbzlYXzl0bUtfS1VTTmhLMUJaUHVWSUxxQU0tWklQdGdWYXJ3TDBZOXlycmpvX2VIY2VxQ0NCQTB1VVR2djRGZmVob2NCeG5yMkV3RG53VjN1YnZqVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [notebookcheck.se](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOWZuVlBRR2NsVnRWaEFKOGxZNEZ0dVlUS1RVZFBMeVBUVzZYUDc3bXpVN1dmbkFsbldqM2t2VXZEZW1kX2JkQUEtc1kzQmxDZGE1ZHFmQzZyclBnU1RSdVUwWGttbmw0WElqdnhqa2tVN2Y1bnZnN3FGRGZkTE11dldCejAzQ0pnRklGYzNDbzlYXzl0bUtfS1VTTmhLMUJaUHVWSUxxQU0tWklQdGdWYXJ3TDBZOXlycmpvX2VIY2VxQ0NCQTB1VVR2djRGZmVob2NCeG5yMkV3RG53VjN1YnZqVQ?oc=5)
+
+---
+
+### [Forskare fördröjde AI-hackningsrobotar genom att göra dem beroende av Tetris och Pong](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHpzVkFBY2NNMkN1azZTTUsxazlHOGttMkdPTHN3RXdkenFuUXpyZ2tJTnVxTjhKOUxZZnloWHN3SHA2dE5UQTZFbG1uN0NpS3ZLTkd3d25IYmJieXZQanR3RW1USmNOMmVlN0pWTHJEUEdRS1hqY3J5dW1IR092czJXdzRlWTROMldzZU05TzlPVU02RUcxQkRlLUpENjNJSWN5TXc4ZTh5MGdKcmdDdVlmYjU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Dagens.se](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHpzVkFBY2NNMkN1azZTTUsxazlHOGttMkdPTHN3RXdkenFuUXpyZ2tJTnVxTjhKOUxZZnloWHN3SHA2dE5UQTZFbG1uN0NpS3ZLTkd3d25IYmJieXZQanR3RW1USmNOMmVlN0pWTHJEUEdRS1hqY3J5dW1IR092czJXdzRlWTROMldzZU05TzlPVU02RUcxQkRlLUpENjNJSWN5TXc4ZTh5MGdKcmdDdVlmYjU?oc=5)
+
+---
+
+### [LEDARE: Olofström har inte råd att vara beroende av Volvo - Blekinge Läns Tidning](https://news.google.com/rss/articles/CBMiggFBVV95cUxQem95YnpUMEN1ZGZLT1d0UXNvNElzUnV4NFpyWGtha04wMUIxYUVodkVvc1NtaW01TXhNdWdKdkF2emhDR21hODdxdl9oVVJrUGJHNHZHTEhGbGFzbm0zNjJiVEFKSE44WnI3UU15b3RtQUJoSGd5NUpqbTRENklLT1Fn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Blekinge Läns Tidning](https://news.google.com/rss/articles/CBMiggFBVV95cUxQem95YnpUMEN1ZGZLT1d0UXNvNElzUnV4NFpyWGtha04wMUIxYUVodkVvc1NtaW01TXhNdWdKdkF2emhDR21hODdxdl9oVVJrUGJHNHZHTEhGbGFzbm0zNjJiVEFKSE44WnI3UU15b3RtQUJoSGd5NUpqbTRENklLT1Fn?oc=5)
+
+---
 
 ### [En ungdom från Giang går samman för att bekämpa drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkkzdDkwMERrTzkzNDZiRTVLYm9yTDVTNERBdjRJTHl4aVNuU1Z0dFlVM0tZb1dRb2ZMc3pVa1FYdDFRSEZobEk5QWJyYWdDbHExZXJWMWdna3FnUnlSV3NoMHF3MFc1a2poZ2h1VHUxZlRZbzNjNldzVzdYZTJRUUlIOXFmdFJx?oc=5)
 

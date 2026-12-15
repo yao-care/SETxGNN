@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clozapine. 9 förutsagda indikationer."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Nyheter om Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clozapine?">
-<strong>Clozapine</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Clozapine</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clozapine med de
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (29)
+## Relaterade nyheter (30)
 
 ### [Läraren: Så kan AI bli en superkraft för dig med ADHD - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXJ3TVE2Y3BjYkVORmZiYTM5QjVWdk1QZlQ4elNtbGJzbjZkZHBlZnlqRzkzOGd2MmYzSTlNNHg3enVCWmZIOUthZkwtZ29lZ1ozZ0pDUjd2YmxFX2Q0Z2dmZHo3WWtVNERtcVNfalBGZExiMWJ2cDFPcUg5TnN3NzFfd1JIY1pFRVpYUl9FTGwzQ3M?oc=5)
 
@@ -80,6 +80,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2lWTmlQcFphNkhCRWhlSUY4SkpkbjQ2bHRaRWQ5aXBMR011Z1liNHJzZTdLb1pLd0p6WTBucVZTcWNHdmg2enBzQXdCSFNRek9uYTJSNWtHNGpnb3daUnpVcS1mdElFYUdzeEJUMW9WTGZOOFdVRFlmbUZtS2xzRDRtY3BoMC1fUTZPanVn?oc=5)
+
+---
+
+### [Han höll sin bipolaritet hemlig i 12 år: ”Allt tolkades negativt och kändes glädjelöst” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEFoNzU2UGNXcXpEUXp4Y016bFFiN3N4SFdWYTlzQVY1Qno2dnVwMi1jNXRoLUtkUWstT2I0R1pfbjdfZkNFY0FrU283RU5GUFRWenRsbHlxUzRBbURYMjlrTUxhTjBpc1R4N0VFN3B5ck5HZ2RGcGF2T2JlaU9XYVl5dEU3TnVMQUxtSnltV2cyM0tMazRUamdFUnRJSGk4SWNYTE9uWFVEaTlTUW42VUp5aXdwUzRyRFltMnZSbEJraVlVRWNRcmJFQ0RDZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bipolaritet</span>
+
+<span class="news-basis">Koppling: “bipolaritet” → förutsagd indikation ”bipolar disorder” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEFoNzU2UGNXcXpEUXp4Y016bFFiN3N4SFdWYTlzQVY1Qno2dnVwMi1jNXRoLUtkUWstT2I0R1pfbjdfZkNFY0FrU283RU5GUFRWenRsbHlxUzRBbURYMjlrTUxhTjBpc1R4N0VFN3B5ck5HZ2RGcGF2T2JlaU9XYVl5dEU3TnVMQUxtSnltV2cyM0tMazRUamdFUnRJSGk4SWNYTE9uWFVEaTlTUW42VUp5aXdwUzRyRFltMnZSbEJraVlVRWNRcmJFQ0RDZw?oc=5)
 
 ---
 

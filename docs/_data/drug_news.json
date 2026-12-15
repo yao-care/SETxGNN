@@ -86,8 +86,8 @@
   "/drugs/amsacrine/": [
     {
       "url": "/news/plasma-cell-myeloma/",
-      "title": "Nyheter om multipelt myelom (plasma cell myeloma)",
-      "count": 2
+      "title": "Nyheter om myelom (plasma cell myeloma)",
+      "count": 3
     },
     {
       "url": "/news/amsacrine/",
@@ -176,12 +176,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nyheter om Bendamustine",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/bimatoprost/": [
@@ -412,7 +412,7 @@
     {
       "url": "/news/clozapine/",
       "title": "Nyheter om Clozapine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -422,7 +422,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Nyheter om bipolär sjukdom (bipolar disorder)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -446,12 +446,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/dalbavancin/": [
@@ -494,12 +494,12 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nyheter om Dasatinib",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/deferasirox/": [
@@ -617,12 +617,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nyheter om Docetaxel",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/dorzolamide/": [
@@ -646,12 +646,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Nyheter om Doxorubicin",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/dronedarone/": [
@@ -786,12 +786,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nyheter om Everolimus",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/exemestane/": [
@@ -863,17 +863,17 @@
     {
       "url": "/news/fludarabine/",
       "title": "Nyheter om Fludarabine",
-      "count": 38
+      "count": 44
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/plasma-cell-myeloma/",
-      "title": "Nyheter om multipelt myelom (plasma cell myeloma)",
-      "count": 2
+      "title": "Nyheter om myelom (plasma cell myeloma)",
+      "count": 3
     }
   ],
   "/drugs/fluoxetine/": [
@@ -948,6 +948,18 @@
     {
       "url": "/news/cold-urticaria/",
       "title": "Nyheter om köldallergi (cold urticaria)",
+      "count": 1
+    }
+  ],
+  "/drugs/hemin/": [
+    {
+      "url": "/news/hemin/",
+      "title": "Nyheter om Hemin",
+      "count": 1
+    },
+    {
+      "url": "/news/hemophilia/",
+      "title": "Nyheter om blödarsjuka (hemophilia)",
       "count": 1
     }
   ],
@@ -1030,24 +1042,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Nyheter om Lenalidomide",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nyheter om Lenvatinib",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/levonorgestrel/": [
@@ -1078,12 +1090,12 @@
     {
       "url": "/news/lomustine/",
       "title": "Nyheter om Lomustine",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/lynestrenol/": [
@@ -1138,12 +1150,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/methadone/": [
@@ -1292,12 +1304,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Nyheter om Oxaliplatin",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/oxybutynin/": [
@@ -1340,12 +1352,12 @@
     {
       "url": "/news/pazopanib/",
       "title": "Nyheter om Pazopanib",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/prasugrel/": [
@@ -1632,12 +1644,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nyheter om Sunitinib",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/tamsulosin/": [
@@ -1709,12 +1721,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Nyheter om Thiopental",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nyheter om drogmissbruk (substance abuse/dependence)",
-      "count": 32
+      "title": "Nyheter om beroende (substance abuse/dependence)",
+      "count": 35
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1772,12 +1784,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Nyheter om Vinblastine",
-      "count": 36
+      "count": 41
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
-      "count": 36
+      "count": 41
     }
   ],
   "/drugs/xylitol/": [

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om multipelt myelom (plasma cell myeloma)"
+title: "Nyheter om myelom (plasma cell myeloma)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om multipelt myelom (plasma cell myeloma). 2 artiklar, 2 relaterade läkemedel."
+description: "Hälsonyheter om myelom (plasma cell myeloma). 3 artiklar, 2 relaterade läkemedel."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
-# Nyheter om multipelt myelom (plasma cell myeloma)
+# Nyheter om myelom (plasma cell myeloma)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om multipelt myelom (plasma cell myeloma)?">
-<strong>multipelt myelom (plasma cell myeloma)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 2 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om myelom (plasma cell myeloma)?">
+<strong>myelom (plasma cell myeloma)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 2 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”multipelt myelom” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”myelom” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”multipelt myelom” och l
 </ul>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Ensam antikropp övertygar i tidigare linje vid myelom - Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5)
+
+2026-12-15
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5)
+
+---
 
 ### [Johnson & Johnson får nya FDA-godkännanden inom multipelt myelom](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYk5BRGFOOEtGMmxqMUdnbDJPNEpleVFieDdPT1pUZ29NZk1TYXRkUkpqTXphR3M4UjMzcnZUZnpjanI5a09NV3pMMXJaSS00SFBQTFpkZ1I1ek9RMzBxdUpQcFpsNkEzcDhOZ28xZnp4ZjUtaExNaDhBSWlVWHdnS2JpNXNQSHJpNkhqUFdfeWF3V1dlY2hwTFhMTQ?oc=5)
 
