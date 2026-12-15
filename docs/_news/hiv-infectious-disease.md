@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om aids (hiv infectious disease)"
+title: "Nyheter om hiv-infektion (hiv infectious disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om aids (hiv infectious disease). 9 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om hiv-infektion (hiv infectious disease). 11 artiklar, 11 relaterade läkemedel."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
-# Nyheter om aids (hiv infectious disease)
+# Nyheter om hiv-infektion (hiv infectious disease)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om aids (hiv infectious disease)?">
-<strong>aids (hiv infectious disease)</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om hiv-infektion (hiv infectious disease)?">
+<strong>hiv-infektion (hiv infectious disease)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”aids” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”hiv-infektion” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”aids” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (11)
+
+### [Stärka insatserna för att förebygga HIV-infektion.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
+
+2026-12-15
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
+
+---
+
+### [Många människor förbiser lätt de tidiga symptomen på HIV-infektion.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5)
+
+2026-12-15
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5)
+
+---
 
 ### [Ho Chi Minh-staden ger stöd på 3–7 miljoner VND/månad till teamet som vårdar personer med funktionsnedsättning och HIV/AIDS-patienter.](https://news.google.com/rss/articles/CBMiugFBVV95cUxOT01QY2pfbU55Z2RjcGZCN0pYcUQ1cXZNSk9Jd0Z0RVd0VkpqYTU3S1VNY2VGQ0ZzQnRCTkg1cE83TVhMMWk1Ti1LSjByRnZvZ2x6UnpTZ0QzZHRIWHFKeFQ4UDJ4ZkdhaDhXU0tmTDZlQjBvQmg4ODJSek4tZmlncGRvTXpjZjFMZTAzc09MTUtHaFdNY2N6UzhhQ0xJUC1tdUdWWGZUSTlyNG9uTUlaTG5mMmlzSUtMaUE?oc=5)
 

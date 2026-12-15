@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Tamsulosin. 10 förutsagda indikationer."
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Nyheter om Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Tamsulosin?">
-<strong>Tamsulosin</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Tamsulosin</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Tamsulosin med d
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Så kan du förhindra manligt håravfall - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjF0R1JvdDBwTXFjeUNLUTBWR0xReEJFbHJjU3JjaGd2U0R1WURpU3hhMG4xUmNxWEI1cGxhTDJfbldFNkFWSW0wSDNaX0dyejVpNHplem1ZdU04LWVaTTBCT2pkbWJXeHJnT01tTE9NbnZPOUF2VkpZczI3dzRIQVRNb3JldTdJUXN6VVBfbw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjF0R1JvdDBwTXFjeUNLUTBWR0xReEJFbHJjU3JjaGd2U0R1WURpU3hhMG4xUmNxWEI1cGxhTDJfbldFNkFWSW0wSDNaX0dyejVpNHplem1ZdU04LWVaTTBCT2pkbWJXeHJnT01tTE9NbnZPOUF2VkpZczI3dzRIQVRNb3JldTdJUXN6VVBfbw?oc=5)
+
+---
 
 ### [Edsbroman drog kvinna i håret – fick håravfall - Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNjhtZ3UzV1p2RnJMMXdqNVJIeXlPZ2VBTy0yZjRnZUlySEhFblFlbDNLZW1sem5vSDF3UGhkM2RkUGtrSjNwWTFNNkVGMVh0MXQyemdGelNBZ2FlLWNHWGRKVHhjTkgwMUVjenNTUll4LWdNTXVPTFN1MEE?oc=5)
 

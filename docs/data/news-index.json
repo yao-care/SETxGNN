@@ -1,7 +1,1006 @@
 {
-  "generated": "2026-12-15T02:42:02.028177+00:00",
-  "count": 227,
+  "generated": "2026-12-15T14:22:46.272269+00:00",
+  "count": 237,
   "news": [
+    {
+      "id": "c704bd2a48f3",
+      "title": "Stärka insatserna för att förebygga HIV-infektion.",
+      "published": "2026-12-15T12:18:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "hiv-infektion",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f221cb42556f",
+      "title": "Obesitas har ökat med 50 procent sedan början av 2000-talet",
+      "published": "2026-12-15T07:20:51+00:00",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHdtUnktWjlGczI1d193SkNWUllHaEthM2JXcXROYmIwZnRiM2hmR0JFaTlrR1NKV1JuZDBNSmNoaXVLREpFemJIQ2Zqby1valVKS1ZNZXFxRGJGbTd5VlJHc3JwRTRxTEhmaC1jeVNjand2YmFEYWxweXpCaG1NLVRmVHRXN2hvOEpjNjl6SlhIN0Q2XzBXRkRReVJYR3RlZUlXQUh1Y1B4Y2ctekx6Z3FmbTNPQUcwdjZ6dU1PY20xVWtWRXJIMEt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14caf095ad5d",
+      "title": "Nytt kunskapsstöd för läkemedelsbehandling av obesitas | Läkemedelsverket - Via TT",
+      "published": "2026-12-15T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1bd6bf08474",
+      "title": "Många människor förbiser lätt de tidiga symptomen på HIV-infektion.",
+      "published": "2026-12-15T04:06:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "hiv-infektion",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2316ff1f900",
+      "title": "Medinastjärnan drabbad av hjärnblödning • Berättar själv",
+      "published": "2026-12-14T20:20:19+00:00",
+      "sources": [
+        {
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPazFUZUY4aUMxejBUTHVHVTRaUjUweEhwSkY5SXN5dXJNMDhHem9vTjJieDlqbVBfUXV5QlptSUJEOVNmSHYzX2FYQjExZWVhVHkycFBVRFBRUFdGdFlJQ3FHWS1lOWhCZUdVc2gtT0ZYS1JXOXpLVlZObUJpWlh3OW1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "638e283d4a8e",
+      "title": "Stjärnan drabbad av hjärnblödning - Svenska Dagbladet",
+      "published": "2026-12-14T18:29:55+00:00",
+      "sources": [
+        {
+          "name": "Svenska Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpb0NNSkZsUnlub24yZ2pxWHBQdVQwcVk5YzJQcDBRb1c3MHUtTjZVQlI0WGRVUWFTbE5YRVdIczVMTWVDY2JlMFRlVnhaRFpfbWRvV045QS1ET0pyZDM0Y2NLOGoyX09SdXV1WG1IdTFNcHNMazVJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b29972836418",
+      "title": "Ali Jammali i Medina drabbad av allvarlig hjärnblödning",
+      "published": "2026-12-14T16:43:51+00:00",
+      "sources": [
+        {
+          "name": "https://morgonbladet.se/",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXZsczhPVU5jUldNa0l0eERtTzhObEFFYXdzcU9JOWFoa2JfdHBoeElvYUhSZFUwelluUDhxYzRLWWk4cVV1NXVUclhRQUM1emhIMDl2WUlYRzF0bk9kb3F3M0xfMkZjNHBaemZYajRvSHhlYUFsR3l3LTdaRm85b0hDMkI3ZmZxaDVIYzN4SWxwbVB5UFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09d4ccd5051e",
+      "title": "Medina-stjärnan drabbad av hjärnblödning - TV4 Play",
+      "published": "2026-12-14T15:46:37+00:00",
+      "sources": [
+        {
+          "name": "TV4 Play",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXlNUGV3ZmJQRVpxeURwbm1ObV9iZ0xYM1lyb1JhQVNtN2hyalAyYk80bE5PdHdfSTRtMmZVQnd0MFF1OTlMelAtUV9hZmtMSkkzTWs5Rm1lT1A2NjJQLVRYcHhOTG5jdHNqcFRkbnRtbXIxR1ZXYXZvdGJaWFlTcWNHTFkxRng1alUxbHo5ZVBha3JMN1dQVzlTSXhqLTJiS2dMV3VzLUxWMHlWTnh4c3hPNURJaU1NdkpSU25Hbi0?oc=5"
+        },
+        {
+          "name": "SVT Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3d64970b750",
+      "title": "Mellostjärnan drabbad av hjärnblödning: ”Kan inte le” - Omni – Alla nyheter. Alla perspektiv.",
+      "published": "2026-12-14T16:22:51+00:00",
+      "sources": [
+        {
+          "name": "Omni – Alla nyheter. Alla perspektiv.",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSDJJSkNxVjVHbGp5X055Nl91bUxZcVVXX0tCeGFCN2dMT0F5akFnT2RlRVJjQlBkdFdDSlBlc2R0aENQQVdfckRrVHBWNlpSMHBYOHlJcTZOS19ZWGVxOG92UUZKXzNSaW5lSG9zcGZqU0NYNEx3NnBwM2hDUzZPQw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d98c98c18a7a",
+      "title": "Ali Jammali i Medina drabbad av hjärnblödning - Sveriges Radio",
+      "published": "2026-12-14T15:46:26+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHdBUTYzTEI1UURUR3lSQ2xpZjZBYzhhUDR1eE1WNno3WkFPM0l6VUZzZndsRmRYY3RONlZkeWdyb3lFVnRTRWdQeGR4aGJ0UGt2dTlJMURCaXExZlBSaVROaTlZT20zUWRhQmRmYTh0Q24yZkZTeXJjYXUydTNyZkFOOGo3Y3lpcmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f42f53b90b8e",
+      "title": "Ali ”Alibrorsh” Jammali i Medina drabbad av hjärnblödning - TV4 Nyheterna",
+      "published": "2026-12-14T15:44:41+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2304d7cb2d11",
+      "title": "Medina-stjärnan drabbad av hjärnblödning: \"Varit brutalt\" - Svensk Damtidning",
+      "published": "2026-12-14T15:39:23+00:00",
+      "sources": [
+        {
+          "name": "Svensk Damtidning",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkpRLWtwZzE4QmFCY3otVmpaNzd5UXFzZFowVlNtSjFSNE1CblhMbHQtSElRa21YeFozdFVONUxCSG00QmFYRGQ5ZG5SVDU0WFpYMHF5N0F1ODJCQXFGSXVkVlQ5aHpjcGcxMk5MOFNpVGxwRk1ieEJsLUUxcmxWRUtubjM0dFJzOWpnMFpqTG5tc1UxdktzYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0de097763fe1",
+      "title": "Transkateter hjärtklaffsbyte räddar 73-årig man med allvarlig hjärtsjukdom.",
+      "published": "2026-12-14T10:55:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21vU3hxR04zcDl2bEVRUkNMaEJwOHZNczVIdUpfbzVhLUxrMnNNZUhQYkIzSEpqQ1pmcHUxcTFCZ1J6Z2ktRUVFaWdCS3VTaGc5d0xqalVPbWhlYi1QOFd0NktNY3ZwaDJFQTdEbUhWdURlMlBzVVBZYlRPS0xwSWdhMHg2QXM5ZVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsjukdom",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93b3efb1fd42",
+      "title": "Svår huvudvärk, svimning: Se upp för komplikationer från ett rupturerat hjärnaneurysm.",
+      "published": "2026-12-14T10:55:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYm5PeWlmM2dsVVhQYWQzZ1JqZ1FnR25vR2ROYnJNRURXS1F5Q1dKYnZ1VGhnbU5LSlFnU2ZGQ1h5LUx3elo1a1ZQVlpNbjJoOUlINVR0V2hEV2xyclNIWW9rN1A0cTM3dk5OZzg2OGxKTmhCMDJ5SU5Ja0tTVUplVExkaEZ2NXotUXc0S1NCc25GRFJnMjNWWHNIcGY0dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "hjärnaneurysm",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f94733448e29",
+      "title": "Granne om villabranden där tre omkom: ”Som ett hål i hjärtat” - TV4 Nyheterna",
+      "published": "2026-12-13T12:18:52+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGQ0WS0tSUNTbEIxcG1XVDBBbnFITFlhSkJOanZkRy1QSGlXdkRVVlhKcktJaEhqNmhDQVA4amJEODZ2VzIycUViVF9GcVRZWGZETXJieU1kRURUMGt5UjgySmctbG1xOTItOTI3eHc5V1FkWm5vcTNFa1pMMFBiRjQ3N1paUVpQZnZxR21ySkF5UWlGRHRjd01xWU5UWC1wbUNIMjhoZDE5S28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart septal defect",
+          "keyword": "hål i hjärtat",
+          "related_drugs": [
+            {
+              "slug": "alprostadil",
+              "name": "Alprostadil",
+              "url": "/drugs/alprostadil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2e73c156047",
+      "title": "Efter bara två dagar med feber och hosta utvecklade kvinnan svår hjärtsvikt, med dålig prognos.",
+      "published": "2026-12-13T10:08:54+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZESlVPM2RPWUJzQ2hXYzdYWlVhYXNLVGJ4QlNUazBfQVMtYjA2S3dlNlpOeTRILWE2eUVhWjYyR1hVMW14Q3V2WVctYlBjS2hsM3hYYmM1eFpHTVFqcFB5amQ4Y3NYNTR1Qmx6dDdxR2lFdFlUWjdTdWtNNlVWV0NKczJkOHFGQUl6WG1oeldxMFVKZUxz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsvikt",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4dc160d05757",
+      "title": "Bältrosvaccinet testas för att kontrollera dess potential att minska stroke.",
+      "published": "2026-12-12T04:32:54+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamp0SHUyVDVJTG1NRnlVOTVSRl9yQm1GQ0syMEdHMWdRLWFPNzIwOUNwdzQ1TGJobDlJakdvelU2M1UybG9tWmtPZlVMWmNkem9tZzl4RzdUbUpXb2U2bUprVTJjZGJrZWd2VkxOdVc0NnhibUZCd1ljclA1TW56MnpTbDFLcUFVZUNwcFVheWNfakJIVklYZXVhbGhUM0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59fa313d88a7",
+      "title": "Så kan du förhindra manligt håravfall - TV4 Nyheterna",
+      "published": "2026-12-11T19:10:45+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjF0R1JvdDBwTXFjeUNLUTBWR0xReEJFbHJjU3JjaGd2U0R1WURpU3hhMG4xUmNxWEI1cGxhTDJfbldFNkFWSW0wSDNaX0dyejVpNHplem1ZdU04LWVaTTBCT2pkbWJXeHJnT01tTE9NbnZPOUF2VkpZczI3dzRIQVRNb3JldTdJUXN6VVBfbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "håravfall",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8afd73e8833",
+      "title": "Akut andningssvikt efter 2 dagars influensa A-infektion.",
+      "published": "2026-12-11T18:45:48+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQ3ZadlBFTUtqNE9wM201dDFTaTVOVmloZnRVcjV2UFlBQlIydkR5RFJJWnJkc3ZQd014TTUwY19MZk4weWkwczdxUkE0U1YtU1A3LXBzZjk3UDBTaC16TURCMlFQT0RiZTE3elRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "andningssvikt",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "854b9d281062",
+      "title": "Doktor Mikaels hjärtskola: Därför drabbas du av hjärtsvikt - TV4 Nyheterna",
+      "published": "2026-12-11T08:33:16+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazNucXJITTR3dkZYU2RvX0lQRTYzZEExTnVWSHJrYkJZWElLa25QeURFZXhPVEFab2FrY2ZhNl9BalJ5Q1NzdV9DTWVNT0t4SHkyV2ppRFJaSEU1RDEybmVWYWtWdmdVWXZSSmh6QjUwbU41U0h4cVl0aUlUb2d1RnM4LWl4eThBUThWbU15SUlrRm1VaktwLWNqb0VqWTJFaGI3dVRwYlI0QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsvikt",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0067c4f262a6",
+      "title": "Att äta stora mängder av den här typen av kött ökar risken att dö av cancer.",
+      "published": "2026-12-10T14:04:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae8939efb4a2",
+      "title": "Blodtjänst började testa blodgivare för hepatit E",
+      "published": "2026-12-09T16:56:07+00:00",
+      "sources": [
+        {
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk9GemtkNVRGU3AyYmFIY2pCZ0pabEdpalVPaTJ3YzF1QWpWUTgxV0s0clNtcG5Ob2N4ZFNvOUkwdWZNYTg0WTB5QXhwSU1FUjVMQkZBR1ZxMFprcXdXd2dCNlg4SGticF8tc0FfZUVqWFh5clRUV1BQNk9hcVNraGY0S0k0WDVNdk9xNDB2MGJhbXhVNkdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis e virus infection",
+          "keyword": "hepatit E",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b3005504452",
+      "title": "Så kan du minska risken för hjärtinfarkt och stroke",
+      "published": "2026-12-09T08:31:41+00:00",
+      "sources": [
+        {
+          "name": "Oskarshamns-Nytt",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGsxNDBpb3ZEYUdmRWJJSVRoXzliUDRZdkhBTEVaTk1MZlkzVFM3U0FIN0dsazNaYVBrTEFMcmJWTWw1SGpxUExMa2N0TVp5YzVsRk03Q2dsQnpGR0ZfQ1lVVmVhdUdpb3JKaWZhWm12MnJkMEFiTEdrTHNSTVd1STJGTm03bEh2Z01xNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e02a9e489a4",
+      "title": "Ingen ska behöva lida av hjärt-kärlsjukdom",
+      "published": "2026-12-09T05:03:00+00:00",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdWRBNXR6VzRJU3M4Y3FGcDJGTHZMTnFZUVJOWVRIMmxtUGFsdUUxOWxJTkNmc1FvYXRYMm9ITjIzaXRkeHg4c0FJcE1pcF9XUHJOeTZyRmRGT3VIZFhWemIwWVJlNzVjMHhMZDg2Y0dmZlVIMkZYbmFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärt-kärlsjukdom",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9edc8ef8ac4",
+      "title": "Två 42-åriga män drabbades av hjärtattacker i rad: Ett varningstecken på hjärt-kärlsjukdom hos unga människor.",
+      "published": "2026-12-09T04:33:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJERGZ2ZFZfZmhLTkhoYmtoVHJMM2l6ZHlJR3gwbFdVUXQxaUU3c2Qya0NBMzVEeGpzbnZQYVBGTkdQWERnR0NITmhLcy1LdFhGemVmNUx3ZTB4N1JSRUZ3S1M0Vnd0VGJPaWhRSktlWW1YSHI1LVBQV2hxYlZSYW1nY3ltMktBMTdhVWZDVEp6ODRGX1BzT3JmVENZYmhOOHlIanJKMnluTmx6bGVUMzB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärt-kärlsjukdom",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ec3f96fdca9e",
       "title": "Anders har cancer – för tredje gången",
@@ -723,159 +1722,6 @@
       ]
     },
     {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d98c98c18a7a",
-      "title": "Ali Jammali i Medina drabbad av hjärnblödning - Sveriges Radio",
-      "published": "2026-12-14T16:56:57+00:00",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHdBUTYzTEI1UURUR3lSQ2xpZjZBYzhhUDR1eE1WNno3WkFPM0l6VUZzZndsRmRYY3RONlZkeWdyb3lFVnRTRWdQeGR4aGJ0UGt2dTlJMURCaXExZlBSaVROaTlZT20zUWRhQmRmYTh0Q24yZkZTeXJjYXUydTNyZkFOOGo3Y3lpcmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hjärnblödning",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b2316ff1f900",
-      "title": "Medinastjärnan drabbad av hjärnblödning • Berättar själv",
-      "published": "2026-12-14T15:26:36+00:00",
-      "sources": [
-        {
-          "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPazFUZUY4aUMxejBUTHVHVTRaUjUweEhwSkY5SXN5dXJNMDhHem9vTjJieDlqbVBfUXV5QlptSUJEOVNmSHYzX2FYQjExZWVhVHkycFBVRFBRUFdGdFlJQ3FHWS1lOWhCZUdVc2gtT0ZYS1JXOXpLVlZObUJpWlh3OW1R?oc=5"
-        },
-        {
-          "name": "Göteborgs-Posten",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEptR0k0LWlud0JNaHZPOTJhbFdHUlc1SWpBdm5hYnlwU0VKZjZJWEFnX3AtN0tMU0l5blBkYVpXUEY3clBjMkduUzZvM283MWpaSWhuckFPYXpfQW93ZTdYM3E0U2VPNU5TY2pOVGYzNzFndGpJZnhmeFc3dlRZWUZpNHJTYW9pSDhONGFPMFFKZmVYWjlJRmNuS0tJelJpcUF6Yw?oc=5"
-        },
-        {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV19xZWVCYUd1XzFVZ3RXanVleTBBdTh3ZlFCQWo2TVZ3MHFPZVhZR1Q2U2JoaF9NT2RPb1V1cHRSLVEwVm5hV0V5a0FlQzRlVzJDeFE0NE96eEpOTmtnZk1MbkZrV2JxODlQOVhiQUFqLUhfdmJQRVRyeklZZWkxODB6TTJDcW5sTlVIQzZBeWhFUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hjärnblödning",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "209e8a137ca1",
       "title": "Mellostjärnan drabbad av hjärnblödning: ”Kan inte le” - Omni – Alla nyheter. Alla perspektiv.",
       "published": "2026-12-14T16:22:51+00:00",
@@ -883,80 +1729,6 @@
         {
           "name": "Omni – Alla nyheter. Alla perspektiv.",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDFxYlpQYm9GdHBhS1VqMzEzSDdKTFRFZFJQazlFZ0gyOGo3Q3FOdU5XWDZjVU1wcEd0UVFHOXdhbTZfR3ZZWHJGTnBlcTdFLXE2enJabWZJM3NIVi1fTThvN0JyT2Z3REFMcUdGbGMxcFF0eE1QRnhHUVdtSU9CMHNNTDFETlVVaXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hjärnblödning",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1bd9734e1fbf",
-      "title": "Medina-stjärnan drabbad av hjärnblödning - SVT Nyheter",
-      "published": "2026-12-14T15:29:30+00:00",
-      "sources": [
-        {
-          "name": "SVT Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5"
-        },
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3VOMXV5dVR3Ym1DZ29ZTUVCaUtaOFVfNURSWksxLTRjVkZWZzdPZW4xQndjWVBnNDY2R1lPU1ZFNXJYMWFfcWxEa1M2aUdjbUdwTllfZVZuV2F5ZVpOQnpudlRpMUhNX0RMcHBXc3BVUzlsclBCemlvdGszUGF0N0hkNVZOdkxOQnM0TE5ONE9XQzVY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hjärnblödning",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2304d7cb2d11",
-      "title": "Medina-stjärnan drabbad av hjärnblödning: \"Varit brutalt\" - Svensk Damtidning",
-      "published": "2026-12-14T15:39:23+00:00",
-      "sources": [
-        {
-          "name": "Svensk Damtidning",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkpRLWtwZzE4QmFCY3otVmpaNzd5UXFzZFowVlNtSjFSNE1CblhMbHQtSElRa21YeFozdFVONUxCSG00QmFYRGQ5ZG5SVDU0WFpYMHF5N0F1ODJCQXFGSXVkVlQ5aHpjcGcxMk5MOFNpVGxwRk1ieEJsLUUxcmxWRUtubjM0dFJzOWpnMFpqTG5tc1UxdktzYg?oc=5"
         }
       ],
       "keywords": [
@@ -1049,351 +1821,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0de097763fe1",
-      "title": "Transkateter hjärtklaffsbyte räddar 73-årig man med allvarlig hjärtsjukdom.",
-      "published": "2026-12-14T10:55:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21vU3hxR04zcDl2bEVRUkNMaEJwOHZNczVIdUpfbzVhLUxrMnNNZUhQYkIzSEpqQ1pmcHUxcTFCZ1J6Z2ktRUVFaWdCS3VTaGc5d0xqalVPbWhlYi1QOFd0NktNY3ZwaDJFQTdEbUhWdURlMlBzVVBZYlRPS0xwSWdhMHg2QXM5ZVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärtsjukdom",
-          "related_drugs": [
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "93b3efb1fd42",
-      "title": "Svår huvudvärk, svimning: Se upp för komplikationer från ett rupturerat hjärnaneurysm.",
-      "published": "2026-12-14T10:55:13+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYm5PeWlmM2dsVVhQYWQzZ1JqZ1FnR25vR2ROYnJNRURXS1F5Q1dKYnZ1VGhnbU5LSlFnU2ZGQ1h5LUx3elo1a1ZQVlpNbjJoOUlINVR0V2hEV2xyclNIWW9rN1A0cTM3dk5OZzg2OGxKTmhCMDJ5SU5Ja0tTVUplVExkaEZ2NXotUXc0S1NCc25GRFJnMjNWWHNIcGY0dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "hjärnaneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f2e73c156047",
-      "title": "Efter bara två dagar med feber och hosta utvecklade kvinnan svår hjärtsvikt, med dålig prognos.",
-      "published": "2026-12-13T10:08:54+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZESlVPM2RPWUJzQ2hXYzdYWlVhYXNLVGJ4QlNUazBfQVMtYjA2S3dlNlpOeTRILWE2eUVhWjYyR1hVMW14Q3V2WVctYlBjS2hsM3hYYmM1eFpHTVFqcFB5amQ4Y3NYNTR1Qmx6dDdxR2lFdFlUWjdTdWtNNlVWV0NKczJkOHFGQUl6WG1oeldxMFVKZUxz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärtsvikt",
-          "related_drugs": [
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4dc160d05757",
-      "title": "Bältrosvaccinet testas för att kontrollera dess potential att minska stroke.",
-      "published": "2026-12-12T04:32:54+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamp0SHUyVDVJTG1NRnlVOTVSRl9yQm1GQ0syMEdHMWdRLWFPNzIwOUNwdzQ1TGJobDlJakdvelU2M1UybG9tWmtPZlVMWmNkem9tZzl4RzdUbUpXb2U2bUprVTJjZGJrZWd2VkxOdVc0NnhibUZCd1ljclA1TW56MnpTbDFLcUFVZUNwcFVheWNfakJIVklYZXVhbGhUM0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d8afd73e8833",
-      "title": "Akut andningssvikt efter 2 dagars influensa A-infektion.",
-      "published": "2026-12-11T18:45:48+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQ3ZadlBFTUtqNE9wM201dDFTaTVOVmloZnRVcjV2UFlBQlIydkR5RFJJWnJkc3ZQd014TTUwY19MZk4weWkwczdxUkE0U1YtU1A3LXBzZjk3UDBTaC16TURCMlFQT0RiZTE3elRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "andningssvikt",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "854b9d281062",
-      "title": "Doktor Mikaels hjärtskola: Därför drabbas du av hjärtsvikt - TV4 Nyheterna",
-      "published": "2026-12-11T08:33:16+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazNucXJITTR3dkZYU2RvX0lQRTYzZEExTnVWSHJrYkJZWElLa25QeURFZXhPVEFab2FrY2ZhNl9BalJ5Q1NzdV9DTWVNT0t4SHkyV2ppRFJaSEU1RDEybmVWYWtWdmdVWXZSSmh6QjUwbU41U0h4cVl0aUlUb2d1RnM4LWl4eThBUThWbU15SUlrRm1VaktwLWNqb0VqWTJFaGI3dVRwYlI0QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärtsvikt",
-          "related_drugs": [
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0067c4f262a6",
-      "title": "Att äta stora mängder av den här typen av kött ökar risken att dö av cancer.",
-      "published": "2026-12-10T14:04:39+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ae8939efb4a2",
-      "title": "Blodtjänst började testa blodgivare för hepatit E",
-      "published": "2026-12-09T16:56:07+00:00",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk9GemtkNVRGU3AyYmFIY2pCZ0pabEdpalVPaTJ3YzF1QWpWUTgxV0s0clNtcG5Ob2N4ZFNvOUkwdWZNYTg0WTB5QXhwSU1FUjVMQkZBR1ZxMFprcXdXd2dCNlg4SGticF8tc0FfZUVqWFh5clRUV1BQNk9hcVNraGY0S0k0WDVNdk9xNDB2MGJhbXhVNkdn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis e virus infection",
-          "keyword": "hepatit E",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5b3005504452",
-      "title": "Så kan du minska risken för hjärtinfarkt och stroke",
-      "published": "2026-12-09T08:31:41+00:00",
-      "sources": [
-        {
-          "name": "Oskarshamns-Nytt",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGsxNDBpb3ZEYUdmRWJJSVRoXzliUDRZdkhBTEVaTk1MZlkzVFM3U0FIN0dsazNaYVBrTEFMcmJWTWw1SGpxUExMa2N0TVp5YzVsRk03Q2dsQnpGR0ZfQ1lVVmVhdUdpb3JKaWZhWm12MnJkMEFiTEdrTHNSTVd1STJGTm03bEh2Z01xNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7e02a9e489a4",
-      "title": "Ingen ska behöva lida av hjärt-kärlsjukdom",
-      "published": "2026-12-09T05:03:00+00:00",
-      "sources": [
-        {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdWRBNXR6VzRJU3M4Y3FGcDJGTHZMTnFZUVJOWVRIMmxtUGFsdUUxOWxJTkNmc1FvYXRYMm9ITjIzaXRkeHg4c0FJcE1pcF9XUHJOeTZyRmRGT3VIZFhWemIwWVJlNzVjMHhMZDg2Y0dmZlVIMkZYbmFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärt-kärlsjukdom",
-          "related_drugs": [
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f9edc8ef8ac4",
-      "title": "Två 42-åriga män drabbades av hjärtattacker i rad: Ett varningstecken på hjärt-kärlsjukdom hos unga människor.",
-      "published": "2026-12-09T04:33:25+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJERGZ2ZFZfZmhLTkhoYmtoVHJMM2l6ZHlJR3gwbFdVUXQxaUU3c2Qya0NBMzVEeGpzbnZQYVBGTkdQWERnR0NITmhLcy1LdFhGemVmNUx3ZTB4N1JSRUZ3S1M0Vnd0VGJPaWhRSktlWW1YSHI1LVBQV2hxYlZSYW1nY3ltMktBMTdhVWZDVEp6ODRGX1BzT3JmVENZYmhOOHlIanJKMnluTmx6bGVUMzB3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärt-kärlsjukdom",
-          "related_drugs": [
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
             }
           ]
         }

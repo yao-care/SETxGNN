@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rifampicin. 10 förutsagda indikationer."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Nyheter om Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rifampicin?">
-<strong>Rifampicin</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Rifampicin</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rifampicin med d
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (12)
+## Relaterade nyheter (14)
+
+### [Stärka insatserna för att förebygga HIV-infektion.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hiv-infektion</span>
+
+<span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
+
+---
+
+### [Många människor förbiser lätt de tidiga symptomen på HIV-infektion.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hiv-infektion</span>
+
+<span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5)
+
+---
 
 ### [Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
 
