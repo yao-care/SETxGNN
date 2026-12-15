@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Nyheter om Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>34 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>37 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (34)
+## Relaterade nyheter (37)
+
+### [En ungdom från Giang går samman för att bekämpa drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkkzdDkwMERrTzkzNDZiRTVLYm9yTDVTNERBdjRJTHl4aVNuU1Z0dFlVM0tZb1dRb2ZMc3pVa1FYdDFRSEZobEk5QWJyYWdDbHExZXJWMWdna3FnUnlSV3NoMHF3MFc1a2poZ2h1VHUxZlRZbzNjNldzVzdYZTJRUUlIOXFmdFJx?oc=5)
+
+2026-12-14 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkkzdDkwMERrTzkzNDZiRTVLYm9yTDVTNERBdjRJTHl4aVNuU1Z0dFlVM0tZb1dRb2ZMc3pVa1FYdDFRSEZobEk5QWJyYWdDbHExZXJWMWdna3FnUnlSV3NoMHF3MFc1a2poZ2h1VHUxZlRZbzNjNldzVzdYZTJRUUlIOXFmdFJx?oc=5)
+
+---
+
+### [Klustret av gymnasieskolor i Chau Doc-distriktet vann första pris i tävlingen för att bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUtoRmFCYlVfQmpaeDh4ODViaHJQOWpXSDI2RGV0aVRPTlNzSUMyVVVwcmI4blBiZnJBdVBEOFNzU2NaNTZLdG82Q2dQeVVFd0xFdnNmemNtQzJjdjZZWWc2aTI1RUhrRHpVUml0dDlpQnRuLXlUVEV3Z0l3T2tYRTFESjloNERDbkh3dmtqeTI5Z1lpcnpjTDJ4Zw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUtoRmFCYlVfQmpaeDh4ODViaHJQOWpXSDI2RGV0aVRPTlNzSUMyVVVwcmI4blBiZnJBdVBEOFNzU2NaNTZLdG82Q2dQeVVFd0xFdnNmemNtQzJjdjZZWWc2aTI1RUhrRHpVUml0dDlpQnRuLXlUVEV3Z0l3T2tYRTFESjloNERDbkh3dmtqeTI5Z1lpcnpjTDJ4Zw?oc=5)
+
+---
+
+### [An Giang: Att bygga ett starkt "folkligt stöd" för att bekämpa och avvärja drogmissbruk.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZllSdU1Eb1pFYUFmV2hBcS1BbjJoampwTnAxeDRIRTdPSExFNDNBY2hVdkstQkpxV1ZJSGdTTy1FemQxb1RLVWFjNS1lSjd6TWFhZ0lZMndJeXFoT3JoZG5xcDRLYVFIM2hXTDNYOWZaaHlvN1JmdnM2NjNVellOY2wxVC1KX3dWOTJfbGdxTVRQV2prWlFEYy1ZM01ScUtvZ3RKYkNB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZllSdU1Eb1pFYUFmV2hBcS1BbjJoampwTnAxeDRIRTdPSExFNDNBY2hVdkstQkpxV1ZJSGdTTy1FemQxb1RLVWFjNS1lSjd6TWFhZ0lZMndJeXFoT3JoZG5xcDRLYVFIM2hXTDNYOWZaaHlvN1JmdnM2NjNVellOY2wxVC1KX3dWOTJfbGdxTVRQV2prWlFEYy1ZM01ScUtvZ3RKYkNB?oc=5)
+
+---
 
 ### [INSÄNDARE: De i Stockholm förstår inte hur beroende vi är av motorvärmare](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lomustine. 3 förutsagda indikationer."
 permalink: /news/lomustine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Nyheter om Lomustine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lomustine?">
-<strong>Lomustine</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+<strong>Lomustine</strong> har för närvarande <strong>36 nyhetsartiklar</strong> och 3 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,67 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lomustine med de
 <p><a href="{{ '/drugs/lomustine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (30)
+## Relaterade nyheter (36)
+
+### [Anders har cancer – för tredje gången](https://news.google.com/rss/articles/CBMif0FVX3lxTE11QUJObE9LU2ZLZ2hIamVxT2U4R3hlNFZBcEFEelhfdTNJV3V4TmVnOXVKUlowdjdhckVsN2J4czFST3NjUFhFT1BvYmg2cFBQSTUtbFVqcWF2cnBrcGtfWVJZTTdtT2xsZUlpVjlvd0ZfanRucmlDWGptaExQR2s?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Lymfosarkom (lymphosarcoma)” (L3)</span>
+
+Källa: [Allehanda.se](https://news.google.com/rss/articles/CBMif0FVX3lxTE11QUJObE9LU2ZLZ2hIamVxT2U4R3hlNFZBcEFEelhfdTNJV3V4TmVnOXVKUlowdjdhckVsN2J4czFST3NjUFhFT1BvYmg2cFBQSTUtbFVqcWF2cnBrcGtfWVJZTTdtT2xsZUlpVjlvd0ZfanRucmlDWGptaExQR2s?oc=5)
+
+---
+
+### [Milja, 11, har cancer – går i skola på sjukhuset](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWtyYzhnNkhhdW5BSmNGQU1tVG04Vnk1YXZsLVpyNlpVSmQ3MmVQUHVCMmtWM1kteWZLMTFtaHd1UjRrRkpwYm4tOC16UTB6MktLcUNtN0hUWTBkQmpud2hIcTBPbXBZSVZzVWdxT3pjV0VaR0dTbERyaE4zenBkVnZFeHkzYUYydjRuZHptZE44bDVwYVJrVzhIWVFybzdLaFA5MkZXY1FzUFU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Lymfosarkom (lymphosarcoma)” (L3)</span>
+
+Källa: [Norran](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWtyYzhnNkhhdW5BSmNGQU1tVG04Vnk1YXZsLVpyNlpVSmQ3MmVQUHVCMmtWM1kteWZLMTFtaHd1UjRrRkpwYm4tOC16UTB6MktLcUNtN0hUWTBkQmpud2hIcTBPbXBZSVZzVWdxT3pjV0VaR0dTbERyaE4zenBkVnZFeHkzYUYydjRuZHptZE44bDVwYVJrVzhIWVFybzdLaFA5MkZXY1FzUFU?oc=5)
+
+---
+
+### [Tillsammans mot cancer 2027: Sofia Wistam leder galan – och här är artisterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWEzQ1VWT0hzQUJMaUY2anZXZ3Y5NFVNYWU1THRvNlVfeXhmX0t0ek5nZ1ZpRUJRdzA1N1BNLVNLMWJ0RlE4ZUFKRnRpZGVUQUVZYTlFZ0tDaEZZTlAwUEplV2RyRE9xVmVqd2F3eGdUQkpfVlNVQUszVUt5WUdGZkdkbmp2Z3ZGVUhBMGtWR1V0UXhydFVnaGtpR09NWG9pTWJBU3BOU0Q2WFdxNEtVTmNIcmJjZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Lymfosarkom (lymphosarcoma)” (L3)</span>
+
+Källa: [Realitytopp](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWEzQ1VWT0hzQUJMaUY2anZXZ3Y5NFVNYWU1THRvNlVfeXhmX0t0ek5nZ1ZpRUJRdzA1N1BNLVNLMWJ0RlE4ZUFKRnRpZGVUQUVZYTlFZ0tDaEZZTlAwUEplV2RyRE9xVmVqd2F3eGdUQkpfVlNVQUszVUt5WUdGZkdkbmp2Z3ZGVUhBMGtWR1V0UXhydFVnaGtpR09NWG9pTWJBU3BOU0Q2WFdxNEtVTmNIcmJjZw?oc=5)
+
+---
+
+### ["Den vackraste kvinnan" kämpade en gång mot cancer: Vid 52 års ålder är hon fortfarande ungdomlig och vacker, och hennes nuvarande liv väcker uppmärksamhet.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRk1CbloyZmczY1FWQm9iWlE3TkFkbzhQYVhfMHpnTHo0Vl82ZS11TlZyWVNsTnV6WjEyZElpZzJNLVBMeFVxdGlEaEthdE5Ec0xab2dVN252VHFGNlhuMjZvb3pldlRZb3hiSnZNVkFMNmVPZTZvM1ZNYjVKcDNLdTdVZ2tqYkVzVWdyei1yNmVZUEk1ck9Na0J2ZjhGYXRNSjB1OUxn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Lymfosarkom (lymphosarcoma)” (L3)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRk1CbloyZmczY1FWQm9iWlE3TkFkbzhQYVhfMHpnTHo0Vl82ZS11TlZyWVNsTnV6WjEyZElpZzJNLVBMeFVxdGlEaEthdE5Ec0xab2dVN252VHFGNlhuMjZvb3pldlRZb3hiSnZNVkFMNmVPZTZvM1ZNYjVKcDNLdTdVZ2tqYkVzVWdyei1yNmVZUEk1ck9Na0J2ZjhGYXRNSjB1OUxn?oc=5)
+
+---
+
+### [Pokémonödlan kan inte få cancer – så kan den hjälpa medicinforskningen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGVJdXlVdHVNcXJCaGJzd1had3k4MGdCNC1LSl9FX1FtZ0p0QTRudXAxczNEWUZfbFJLbGFGM1RvTlhvc0wtTWVaajNqUDdIRTJ5UGRmSW9Kc3NoLV9Dd2pXSEY3LURwYW1OaFhMLXhkZzMwWDRBQWxDUzJMbUdwelpVY0wxUkM3RE1iS19pZ2ZrbHZBQlZNMzcxZ0VKOG5wMjFtU1JQVUZHWXdlS05MQnowSE9sLXFj?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Lymfosarkom (lymphosarcoma)” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGVJdXlVdHVNcXJCaGJzd1had3k4MGdCNC1LSl9FX1FtZ0p0QTRudXAxczNEWUZfbFJLbGFGM1RvTlhvc0wtTWVaajNqUDdIRTJ5UGRmSW9Kc3NoLV9Dd2pXSEY3LURwYW1OaFhMLXhkZzMwWDRBQWxDUzJMbUdwelpVY0wxUkM3RE1iS19pZ2ZrbHZBQlZNMzcxZ0VKOG5wMjFtU1JQVUZHWXdlS05MQnowSE9sLXFj?oc=5)
+
+---
+
+### [TV4 och Cancerfonden samlar Sverige i Tillsammans mot cancer den 11 januari - Metro Mode](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0FJdUFTTENoMjlDNnZLc24zcGVFSUpoLVRVM2VKbFI2VVE3UUt2R1JXd2lCLWNVWjc1UHdBcGdBTU9NcndMZXlQRDhOU0dzeU0xVFVUUnhPZ2RuQ3VVdWxBd3Q5OWJseGF1RW1OYWY3M2NfN2hZRTE0UEF5dmtQaDU1VXBaS1RvYVNwSDhnS29lY0NJVDM3QjNSSktvempwMUxkcWdoOEk4YUxZNFE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Lymfosarkom (lymphosarcoma)” (L3)</span>
+
+Källa: [Metro Mode](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0FJdUFTTENoMjlDNnZLc24zcGVFSUpoLVRVM2VKbFI2VVE3UUt2R1JXd2lCLWNVWjc1UHdBcGdBTU9NcndMZXlQRDhOU0dzeU0xVFVUUnhPZ2RuQ3VVdWxBd3Q5OWJseGF1RW1OYWY3M2NfN2hZRTE0UEF5dmtQaDU1VXBaS1RvYVNwSDhnS29lY0NJVDM3QjNSSktvempwMUxkcWdoOEk4YUxZNFE?oc=5)
+
+---
 
 ### [Livsviktiga ord faller bort i journalsystem: ”inga tecken på tumör”](https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdDbWJQbGRaVGc4eUtUT2daRV9xd3FJVU1fQk51UXhvYjkxQUZpOGRXNENsYTJUQjIxaDVUU0VRNnM0M1loZHlMUWhPNXpSQk9sOFF4RC1odlRqWXZtWUxwU2pMeDNuRUVHQTc3TDNFVEFiekgxY1RONkJINy1fVFY4cmVaWXZWWjNrQQ?oc=5)
 
