@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om hiv-infektion (hiv infectious disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hiv-infektion (hiv infectious disease). 15 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om hiv-infektion (hiv infectious disease). 16 artiklar, 11 relaterade läkemedel."
 permalink: /news/hiv-infectious-disease/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hiv-infektion (hiv infectious disease)?">
-<strong>hiv-infektion (hiv infectious disease)</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>hiv-infektion (hiv infectious disease)</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”hiv-infektion” och list
 </ul>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (16)
+
+### [Innovativa insatser för att förebygga HIV-infektion i samhället.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzNDM3AtNldHS3VtT09NQ19ORk53MHA0cWFUZkdQVmdjQ19zR1plam8zRWphNUFqSzBycm96VjJ2OVdsdlhGdkF0OHJLOVJZVXJBR3ZxYzg3VEdITUE2VEhwem5hajdUOUREWDJjUGhQT1RxbHliMXVFVlJZWnVJLV80VWtDSVhT?oc=5)
+
+2026-12-16
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzNDM3AtNldHS3VtT09NQ19ORk53MHA0cWFUZkdQVmdjQ19zR1plam8zRWphNUFqSzBycm96VjJ2OVdsdlhGdkF0OHJLOVJZVXJBR3ZxYzg3VEdITUE2VEhwem5hajdUOUREWDJjUGhQT1RxbHliMXVFVlJZWnVJLV80VWtDSVhT?oc=5)
+
+---
 
 ### [Stärka insatserna för att förebygga HIV-infektion.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
 

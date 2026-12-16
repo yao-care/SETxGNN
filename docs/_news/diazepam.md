@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Diazepam. 10 förutsagda indikationer."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om Diazepam
@@ -44,6 +44,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Diazepam med de 
 
 ## Relaterade nyheter (27)
 
+### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolär sjukdom</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+---
+
 ### [Läraren: Så kan AI bli en superkraft för dig med ADHD - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXJ3TVE2Y3BjYkVORmZiYTM5QjVWdk1QZlQ4elNtbGJzbjZkZHBlZnlqRzkzOGd2MmYzSTlNNHg3enVCWmZIOUthZkwtZ29lZ1ozZ0pDUjd2YmxFX2Q0Z2dmZHo3WWtVNERtcVNfalBGZExiMWJ2cDFPcUg5TnN3NzFfd1JIY1pFRVpYUl9FTGwzQ3M?oc=5)
 
 2026-12-13 <span class="news-indication-tag">ADHD</span>
@@ -61,16 +71,6 @@ Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTX
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
-
----
-
-### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolär sjukdom</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
 
 ---
 

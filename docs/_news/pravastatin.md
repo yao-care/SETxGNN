@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Pravastatin?">
-<strong>Pravastatin</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 6 förutsagda indikationer.
+<strong>Pravastatin</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 6 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Pravastatin med 
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (16)
+
+### [Innovativa insatser för att förebygga HIV-infektion i samhället.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzNDM3AtNldHS3VtT09NQ19ORk53MHA0cWFUZkdQVmdjQ19zR1plam8zRWphNUFqSzBycm96VjJ2OVdsdlhGdkF0OHJLOVJZVXJBR3ZxYzg3VEdITUE2VEhwem5hajdUOUREWDJjUGhQT1RxbHliMXVFVlJZWnVJLV80VWtDSVhT?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hiv-infektion</span>
+
+<span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzNDM3AtNldHS3VtT09NQ19ORk53MHA0cWFUZkdQVmdjQ19zR1plam8zRWphNUFqSzBycm96VjJ2OVdsdlhGdkF0OHJLOVJZVXJBR3ZxYzg3VEdITUE2VEhwem5hajdUOUREWDJjUGhQT1RxbHliMXVFVlJZWnVJLV80VWtDSVhT?oc=5)
+
+---
 
 ### [Stärka insatserna för att förebygga HIV-infektion.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
 

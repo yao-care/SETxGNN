@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om tumör (cancer)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om tumör (cancer). 41 artiklar, 15 relaterade läkemedel."
+description: "Hälsonyheter om tumör (cancer). 42 artiklar, 15 relaterade läkemedel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om tumör (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om tumör (cancer)?">
-<strong>tumör (cancer)</strong> har för närvarande <strong>41 nyhetsartiklar</strong> och 15 relaterade läkemedel.
+<strong>tumör (cancer)</strong> har för närvarande <strong>42 nyhetsartiklar</strong> och 15 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”tumör” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (41)
+## Relaterade nyheter (42)
+
+### [En nästan 10 cm stor tumör brast i buken på en 6 månader gammal pojke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
+
+2026-12-16
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
+
+---
 
 ### [Gjorde TV-spel om cancer efter att hans 5-åriga barn dog - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNTNucWFscnowajdtcmFHSG8xWms4OTNwaWU1LXZ4YlN2dlFVV2dpdEJ0Q3M2OWw2dXQxTldQeUFpaTZ4amRHbXpQUWJZMjJfT3pta05Lb0FOOXIwYjNLcWFHT3N1eDdvTnhKbFBJRWt0djYtdlJ6aFZ5aHJ5Ym9pNUc4SHdFWEtobGRrcGcyNkFYMXNETzljREtmTW5wU1lNTlZTUWNlVjI?oc=5)
 
