@@ -1,7 +1,562 @@
 {
-  "generated": "2026-12-15T22:12:50.087651+00:00",
-  "count": 248,
+  "generated": "2026-12-16T07:09:14.352593+00:00",
+  "count": 255,
   "news": [
+    {
+      "id": "c704bd2a48f3",
+      "title": "Stärka insatserna för att förebygga HIV-infektion.",
+      "published": "2026-12-15T12:18:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "hiv-infektion",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14caf095ad5d",
+      "title": "Nytt kunskapsstöd för läkemedelsbehandling av obesitas | Läkemedelsverket - Via TT",
+      "published": "2026-12-15T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e36bfdded96",
+      "title": "Från resultat till handling: Globala fondens projekt fortsätter att främja målet att utrota aids senast 2030.",
+      "published": "2026-12-14T11:55:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGhqN1FWTDU3WXhMdXdJc212bmxKbHdoTU5IN0c5TzNHdmdfZFM4WUQ2dEQ3YTA3Zmx4S3BNRV9vUEhYaGxmdDRkS1VZWTU4TEtIZTY4amFXa000b2FzbThWWFJyRFZUNGNJblVieW1GOVM1SGJrUUgybjcyQ2NWR3FWdi1icldrdHZOY1hHMmdqd0c5b1Rkazc0Q25kZEFnMDFzdnNnMVJZazZlcUNmMzNSd3ZzbGRLUndmVG5GdWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0187b97ce2cc",
+      "title": "Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna",
+      "published": "2026-12-12T01:17:45+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1db06a8ad3b0",
+      "title": "Varannan kvinna får urinvägsinfektion minst en gång - TV4 Nyheterna",
+      "published": "2026-12-10T21:11:00+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUZjc3hnNzlnNWUzSEF0NEVxWklYRm5ORTNMb0hwZlVmZ2I5TFN6VUY1aWxpQVJtZVYya1drMzlWMmtCVHNfZU1YdTVLQVZ1X25BWGdvZ1dabFBDb29tZl9uNW9Qbk53a0J5MGQtMU1YX0RYbG9aakVzR2JSems5U2MwajlUR3dvdkNfVDN6RDdKOG4wTnEtT1RtbV9LbFdpM2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinvägsinfektion",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f86e3fc1e2fa",
+      "title": "De förlorade sin man och pappa i Aids: \"Vi är så utifrån styrda, istället för att lyssna inå... - TV4 Nyheterna",
+      "published": "2026-12-10T21:11:00+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSVdwQjNRZmt1TnFSSVF5bnFmQ2U2QjFCSnRocE5qSTdNeFRsZlhhcXE5WEhBNWR6ek9qVUVFSTJTU1Z1UU9JdnNIMUVUTEd4WlRHdDBZSWlYdjZ3QVFYMHROY3ptOHhOT29FcU1NLVhiLVhjdlhfU1RrTUIyeW1Pb2xXVXpMcFRObXJUaXhVTzZubzNHN2pETzZoUy1iYl8tVzZGRWZyODRDZnRUU2MzenBEc1FDUzNKTy1NUXNqNVNBUzQ0VU1qZWxjTldUeFlTQm5iUzFHTTVlWmhJTmVIcENXYlNQV1NadUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "006c04bd9204",
+      "title": "Finns två sorters urinvägsinfektion: ”Kan i värsta fall drabbas av blodförgiftning” - TV4 Nyheterna",
+      "published": "2026-12-10T13:22:14+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlIzSGNQZzhZLW0wM0cxbWszdnZ1dGVZMkVaMzFQVjN2dXdwWWFZZEdoOXFiczFTR09vUkphUmoySUlBRUpBNG9tY0JIbHZ3S29lUmM0bFZtYlh0SUdzOU9ZcHNyR2xYaFFleldVMF94SUppRGswWFZId2VPMU5QMUhrdUxzODk0UUdubzZSSHUyU25hTW5Nd0l3cl9tNHJFRktFdGpHdnRGZmVycjVQaUtfd05fXzFpVmlCU1VZdFgwQ1c1SEVxRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinvägsinfektion",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "562d242f5702",
+      "title": "Låt oss arbeta tillsammans för att få ett slut på AIDS-epidemin senast 2030.",
+      "published": "2026-12-10T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNekpiZHRhakxUTE92UWtlTlBTWjNYVWtKaktSamRDLU14UjNwT3ZuekJrRnZfWnBUY2dydzB0eWJJRnlSWnhJRVJGRmMzblBHUjBvQXJJRFc2RV9reEFsbWdEUVlWRzJYaU8ydGZHdWpxRFgzVmFDcG9oLXliRm5weG00T3NkRjhJa0JjYUlJN0NmM0wwMHl3dm1B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4916d7c557d",
+      "title": "Eliminera stigmatisering för att utöka möjligheterna att få ett slut på hiv/aids.",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmgzRHB1dFRVeEo1RWI1TWpvX19aX0RiQTRjV3dINm9RUVZZVFhzVU8xLXNRYWttdUJsdHIwTjFoZHk1czFpcU9yLTl4czVoX0d4eHpuOXZzZHo2b3VpZkYtdjRST3drQTNUdGFsMnRzRk1SWUNlbkZ2ZFlPNlZoVzFkaFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3381050fff16",
       "title": "Gjorde TV-spel om cancer efter att hans 5-åriga barn dog - TV4 Nyheterna",
@@ -458,31 +1013,6 @@
       ]
     },
     {
-      "id": "14caf095ad5d",
-      "title": "Nytt kunskapsstöd för läkemedelsbehandling av obesitas | Läkemedelsverket - Via TT",
-      "published": "2026-12-15T07:00:00+00:00",
-      "sources": [
-        {
-          "name": "Via TT",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "31fddebf3242",
       "title": "Novo Nordisk visar nya data för medicin mot blödarsjuka",
       "published": "2026-12-15T06:22:55+00:00",
@@ -839,156 +1369,6 @@
               "slug": "pyrazinamide",
               "name": "Pyrazinamide",
               "url": "/drugs/pyrazinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c704bd2a48f3",
-      "title": "Stärka insatserna för att förebygga HIV-infektion.",
-      "published": "2026-12-15T12:18:51+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hiv infectious disease",
-          "keyword": "hiv-infektion",
-          "related_drugs": [
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "Cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "deferasirox",
-              "name": "Deferasirox",
-              "url": "/drugs/deferasirox/"
-            },
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "flutamide",
-              "name": "Flutamide",
-              "url": "/drugs/flutamide/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "pravastatin",
-              "name": "Pravastatin",
-              "url": "/drugs/pravastatin/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            },
-            {
-              "slug": "simvastatin",
-              "name": "Simvastatin",
-              "url": "/drugs/simvastatin/"
             }
           ]
         }

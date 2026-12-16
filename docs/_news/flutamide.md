@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Flutamide. 8 förutsagda indikationer."
 permalink: /news/flutamide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om Flutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Flutamide?">
-<strong>Flutamide</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Flutamide</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Flutamide med de
 <p><a href="{{ '/drugs/flutamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (15)
 
 ### [Stärka insatserna för att förebygga HIV-infektion.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
 
@@ -59,6 +59,46 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWE
 <span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5)
+
+---
+
+### [Från resultat till handling: Globala fondens projekt fortsätter att främja målet att utrota aids senast 2030.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGhqN1FWTDU3WXhMdXdJc212bmxKbHdoTU5IN0c5TzNHdmdfZFM4WUQ2dEQ3YTA3Zmx4S3BNRV9vUEhYaGxmdDRkS1VZWTU4TEtIZTY4amFXa000b2FzbThWWFJyRFZUNGNJblVieW1GOVM1SGJrUUgybjcyQ2NWR3FWdi1icldrdHZOY1hHMmdqd0c5b1Rkazc0Q25kZEFnMDFzdnNnMVJZazZlcUNmMzNSd3ZzbGRLUndmVG5GdWM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGhqN1FWTDU3WXhMdXdJc212bmxKbHdoTU5IN0c5TzNHdmdfZFM4WUQ2dEQ3YTA3Zmx4S3BNRV9vUEhYaGxmdDRkS1VZWTU4TEtIZTY4amFXa000b2FzbThWWFJyRFZUNGNJblVieW1GOVM1SGJrUUgybjcyQ2NWR3FWdi1icldrdHZOY1hHMmdqd0c5b1Rkazc0Q25kZEFnMDFzdnNnMVJZazZlcUNmMzNSd3ZzbGRLUndmVG5GdWM?oc=5)
+
+---
+
+### [De förlorade sin man och pappa i Aids: "Vi är så utifrån styrda, istället för att lyssna inå... - TV4 Nyheterna](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSVdwQjNRZmt1TnFSSVF5bnFmQ2U2QjFCSnRocE5qSTdNeFRsZlhhcXE5WEhBNWR6ek9qVUVFSTJTU1Z1UU9JdnNIMUVUTEd4WlRHdDBZSWlYdjZ3QVFYMHROY3ptOHhOT29FcU1NLVhiLVhjdlhfU1RrTUIyeW1Pb2xXVXpMcFRObXJUaXhVTzZubzNHN2pETzZoUy1iYl8tVzZGRWZyODRDZnRUU2MzenBEc1FDUzNKTy1NUXNqNVNBUzQ0VU1qZWxjTldUeFlTQm5iUzFHTTVlWmhJTmVIcENXYlNQV1NadUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSVdwQjNRZmt1TnFSSVF5bnFmQ2U2QjFCSnRocE5qSTdNeFRsZlhhcXE5WEhBNWR6ek9qVUVFSTJTU1Z1UU9JdnNIMUVUTEd4WlRHdDBZSWlYdjZ3QVFYMHROY3ptOHhOT29FcU1NLVhiLVhjdlhfU1RrTUIyeW1Pb2xXVXpMcFRObXJUaXhVTzZubzNHN2pETzZoUy1iYl8tVzZGRWZyODRDZnRUU2MzenBEc1FDUzNKTy1NUXNqNVNBUzQ0VU1qZWxjTldUeFlTQm5iUzFHTTVlWmhJTmVIcENXYlNQV1NadUE?oc=5)
+
+---
+
+### [Låt oss arbeta tillsammans för att få ett slut på AIDS-epidemin senast 2030.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNekpiZHRhakxUTE92UWtlTlBTWjNYVWtKaktSamRDLU14UjNwT3ZuekJrRnZfWnBUY2dydzB0eWJJRnlSWnhJRVJGRmMzblBHUjBvQXJJRFc2RV9reEFsbWdEUVlWRzJYaU8ydGZHdWpxRFgzVmFDcG9oLXliRm5weG00T3NkRjhJa0JjYUlJN0NmM0wwMHl3dm1B?oc=5)
+
+2026-12-10 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNekpiZHRhakxUTE92UWtlTlBTWjNYVWtKaktSamRDLU14UjNwT3ZuekJrRnZfWnBUY2dydzB0eWJJRnlSWnhJRVJGRmMzblBHUjBvQXJJRFc2RV9reEFsbWdEUVlWRzJYaU8ydGZHdWpxRFgzVmFDcG9oLXliRm5weG00T3NkRjhJa0JjYUlJN0NmM0wwMHl3dm1B?oc=5)
+
+---
+
+### [Eliminera stigmatisering för att utöka möjligheterna att få ett slut på hiv/aids.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmgzRHB1dFRVeEo1RWI1TWpvX19aX0RiQTRjV3dINm9RUVZZVFhzVU8xLXNRYWttdUJsdHIwTjFoZHk1czFpcU9yLTl4czVoX0d4eHpuOXZzZHo2b3VpZkYtdjRST3drQTNUdGFsMnRzRk1SWUNlbkZ2ZFlPNlZoVzFkaFU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmgzRHB1dFRVeEo1RWI1TWpvX19aX0RiQTRjV3dINm9RUVZZVFhzVU8xLXNRYWttdUJsdHIwTjFoZHk1czFpcU9yLTl4czVoX0d4eHpuOXZzZHo2b3VpZkYtdjRST3drQTNUdGFsMnRzRk1SWUNlbkZ2ZFlPNlZoVzFkaFU?oc=5)
 
 ---
 
