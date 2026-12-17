@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Bimatoprost?">
-<strong>Bimatoprost</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Bimatoprost</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Bimatoprost med 
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (8)
+
+### [Vilka metoder mot håravfall fungerar? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFdzSWgyRUFZSkdmWEJ4cjNkeVJJZkNuRkg3LWR0eEk0VnNzUjZZMF8yaGpxWThpdTJ3SjZDblN1STB2S3lDSmk0ajZrd1BHLWQ5c3pIYzZsc1V5cUFWMmZrTEFBZ1kta0RKUWJqeklwRklBZFB3UE5JUDlvWTNEYWQwbFhZWEYwYzFUMGtR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFdzSWgyRUFZSkdmWEJ4cjNkeVJJZkNuRkg3LWR0eEk0VnNzUjZZMF8yaGpxWThpdTJ3SjZDblN1STB2S3lDSmk0ajZrd1BHLWQ5c3pIYzZsc1V5cUFWMmZrTEFBZ1kta0RKUWJqeklwRklBZFB3UE5JUDlvWTNEYWQwbFhZWEYwYzFUMGtR?oc=5)
+
+---
 
 ### [Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5)
 

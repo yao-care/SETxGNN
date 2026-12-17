@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hiv-infektion (hiv infectious disease)"
+title: "Nyheter om aids (hiv infectious disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hiv-infektion (hiv infectious disease). 16 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om aids (hiv infectious disease). 17 artiklar, 11 relaterade läkemedel."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# Nyheter om hiv-infektion (hiv infectious disease)
+# Nyheter om aids (hiv infectious disease)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om hiv-infektion (hiv infectious disease)?">
-<strong>hiv-infektion (hiv infectious disease)</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om aids (hiv infectious disease)?">
+<strong>aids (hiv infectious disease)</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”hiv-infektion” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”aids” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”hiv-infektion” och list
 </ul>
 </div>
 
-## Relaterade nyheter (16)
+## Relaterade nyheter (17)
+
+### ["Att få slut på AIDS börjar med tillgång."](https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2xjMS1lY3F2UkF0azllUTJmc2FyTWZQTko3ZnJnQ1ZqNlFtVm5oWmNqQUpkX05FbXJoVi01WnBfbFdqUzBTejlyNDB5MkhwXzNydXhfOEVpNmhuUDJOZDgwZ204bklDcWFuUnoyQjMySWZz?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2xjMS1lY3F2UkF0azllUTJmc2FyTWZQTko3ZnJnQ1ZqNlFtVm5oWmNqQUpkX05FbXJoVi01WnBfbFdqUzBTejlyNDB5MkhwXzNydXhfOEVpNmhuUDJOZDgwZ204bklDcWFuUnoyQjMySWZz?oc=5)
+
+---
 
 ### [Innovativa insatser för att förebygga HIV-infektion i samhället.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzNDM3AtNldHS3VtT09NQ19ORk53MHA0cWFUZkdQVmdjQ19zR1plam8zRWphNUFqSzBycm96VjJ2OVdsdlhGdkF0OHJLOVJZVXJBR3ZxYzg3VEdITUE2VEhwem5hajdUOUREWDJjUGhQT1RxbHliMXVFVlJZWnVJLV80VWtDSVhT?oc=5)
 

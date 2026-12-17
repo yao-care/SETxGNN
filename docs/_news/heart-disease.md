@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hjärtsjukdom (heart disease)"
+title: "Nyheter om hjärtsvikt (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärtsjukdom (heart disease). 13 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärtsvikt (heart disease). 15 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
-# Nyheter om hjärtsjukdom (heart disease)
+# Nyheter om hjärtsvikt (heart disease)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om hjärtsjukdom (heart disease)?">
-<strong>hjärtsjukdom (heart disease)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om hjärtsvikt (heart disease)?">
+<strong>hjärtsvikt (heart disease)</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”hjärtsjukdom” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”hjärtsvikt” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärtsjukdom” och list
 </ul>
 </div>
 
-## Relaterade nyheter (13)
+## Relaterade nyheter (15)
+
+### [Medfödda hjärtfel i vänster sida är förknippade med ökad risk för förmaksflimmer och hjärtsvikt](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJN0FGVkN0djhHMUdlMGlrTm0ycm0wQUdnS0FMdVBzVnBuOVI0LVdBVldCdkp3bmJuVEkw?oc=5)
+
+2026-12-17
+
+Källa: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJN0FGVkN0djhHMUdlMGlrTm0ycm0wQUdnS0FMdVBzVnBuOVI0LVdBVldCdkp3bmJuVEkw?oc=5)
+
+---
+
+### [Obesitas missas i vården – dubbelt så hög risk för hjärtsvikt](https://news.google.com/rss/articles/CBMizgFBVV95cUxPZThVeEVqR09sdDVjZ1pCMUtBaG5YLW5fR2hiWmtYVVVIZlViRmM5eGMtUnQ2X2JSUEFMUGhTYWNWTWdkdUNhby05M2NGT29KdUwweXJ5MVBxQXR2WUdWZVJyMHJiQUExSjFWeWQ1SXpFWVprN3V1MTFJZG5SdEtHQkFxTExxRFdpdGVtWjBScUpVZ3RSZEl1S1pPOU5yTXlMbW1zc2xWU0dJemc0ZTNFaktrU21LLXA4dmZRZUZlZFh0RGJOQkFHd2N6VWlDQQ?oc=5)
+
+2026-12-17
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMizgFBVV95cUxPZThVeEVqR09sdDVjZ1pCMUtBaG5YLW5fR2hiWmtYVVVIZlViRmM5eGMtUnQ2X2JSUEFMUGhTYWNWTWdkdUNhby05M2NGT29KdUwweXJ5MVBxQXR2WUdWZVJyMHJiQUExSjFWeWQ1SXpFWVprN3V1MTFJZG5SdEtHQkFxTExxRFdpdGVtWjBScUpVZ3RSZEl1S1pPOU5yTXlMbW1zc2xWU0dJemc0ZTNFaktrU21LLXA4dmZRZUZlZFh0RGJOQkFHd2N6VWlDQQ?oc=5)
+
+---
 
 ### [Transkateter hjärtklaffsbyte räddar 73-årig man med allvarlig hjärtsjukdom.](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21vU3hxR04zcDl2bEVRUkNMaEJwOHZNczVIdUpfbzVhLUxrMnNNZUhQYkIzSEpqQ1pmcHUxcTFCZ1J6Z2ktRUVFaWdCS3VTaGc5d0xqalVPbWhlYi1QOFd0NktNY3ZwaDJFQTdEbUhWdURlMlBzVVBZYlRPS0xwSWdhMHg2QXM5ZVE?oc=5)
 

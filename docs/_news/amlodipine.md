@@ -43,13 +43,23 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Amlodipine med d
 
 ## Relaterade nyheter (13)
 
+### [Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5) · [SVT Nyheter](https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5)
+
+---
+
 ### [Medinastjärnan drabbad av hjärnblödning • Berättar själv](https://news.google.com/rss/articles/CBMiggFBVV95cUxPazFUZUY4aUMxejBUTHVHVTRaUjUweEhwSkY5SXN5dXJNMDhHem9vTjJieDlqbVBfUXV5QlptSUJEOVNmSHYzX2FYQjExZWVhVHkycFBVRFBRUFdGdFlJQ3FHWS1lOWhCZUdVc2gtT0ZYS1JXOXpLVlZObUJpWlh3OW1R?oc=5)
 
 2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
 
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 
-Källa: [Expressen](https://news.google.com/rss/articles/CBMiggFBVV95cUxPazFUZUY4aUMxejBUTHVHVTRaUjUweEhwSkY5SXN5dXJNMDhHem9vTjJieDlqbVBfUXV5QlptSUJEOVNmSHYzX2FYQjExZWVhVHkycFBVRFBRUFdGdFlJQ3FHWS1lOWhCZUdVc2gtT0ZYS1JXOXpLVlZObUJpWlh3OW1R?oc=5)
+Källa: [Expressen](https://news.google.com/rss/articles/CBMiggFBVV95cUxPazFUZUY4aUMxejBUTHVHVTRaUjUweEhwSkY5SXN5dXJNMDhHem9vTjJieDlqbVBfUXV5QlptSUJEOVNmSHYzX2FYQjExZWVhVHkycFBVRFBRUFdGdFlJQ3FHWS1lOWhCZUdVc2gtT0ZYS1JXOXpLVlZObUJpWlh3OW1R?oc=5) · [Göteborgs-Posten](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEptR0k0LWlud0JNaHZPOTJhbFdHUlc1SWpBdm5hYnlwU0VKZjZJWEFnX3AtN0tMU0l5blBkYVpXUEY3clBjMkduUzZvM283MWpaSWhuckFPYXpfQW93ZTdYM3E0U2VPNU5TY2pOVGYzNzFndGpJZnhmeFc3dlRZWUZpNHJTYW9pSDhONGFPMFFKZmVYWjlJRmNuS0tJelJpcUF6Yw?oc=5)
 
 ---
 
@@ -100,16 +110,6 @@ Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/ar
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 
 Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDFxYlpQYm9GdHBhS1VqMzEzSDdKTFRFZFJQazlFZ0gyOGo3Q3FOdU5XWDZjVU1wcEd0UVFHOXdhbTZfR3ZZWHJGTnBlcTdFLXE2enJabWZJM3NIVi1fTThvN0JyT2Z3REFMcUdGbGMxcFF0eE1QRnhHUVdtSU9CMHNNTDFETlVVaXc?oc=5)
-
----
-
-### [Medina-stjärnan drabbad av hjärnblödning - TV4 Play](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXlNUGV3ZmJQRVpxeURwbm1ObV9iZ0xYM1lyb1JhQVNtN2hyalAyYk80bE5PdHdfSTRtMmZVQnd0MFF1OTlMelAtUV9hZmtMSkkzTWs5Rm1lT1A2NjJQLVRYcHhOTG5jdHNqcFRkbnRtbXIxR1ZXYXZvdGJaWFlTcWNHTFkxRng1alUxbHo5ZVBha3JMN1dQVzlTSXhqLTJiS2dMV3VzLUxWMHlWTnh4c3hPNURJaU1NdkpSU25Hbi0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
-
-<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
-
-Källa: [TV4 Play](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXlNUGV3ZmJQRVpxeURwbm1ObV9iZ0xYM1lyb1JhQVNtN2hyalAyYk80bE5PdHdfSTRtMmZVQnd0MFF1OTlMelAtUV9hZmtMSkkzTWs5Rm1lT1A2NjJQLVRYcHhOTG5jdHNqcFRkbnRtbXIxR1ZXYXZvdGJaWFlTcWNHTFkxRng1alUxbHo5ZVBha3JMN1dQVzlTSXhqLTJiS2dMV3VzLUxWMHlWTnh4c3hPNURJaU1NdkpSU25Hbi0?oc=5) · [SVT Nyheter](https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5)
 
 ---
 
