@@ -1,7 +1,712 @@
 {
-  "generated": "2026-12-16T18:18:42.711526+00:00",
-  "count": 262,
+  "generated": "2026-12-17T00:34:16.486257+00:00",
+  "count": 274,
   "news": [
+    {
+      "id": "5636451c7dd5",
+      "title": "Vitost återkallas – risk för salmonella",
+      "published": "2026-12-16T20:12:02+00:00",
+      "sources": [
+        {
+          "name": "Västerbottens-Kuriren",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0ZG9zTnU1c29oM25ZZEJXeEdDYUZxRTBSWXY2Szl4dDJ0cV9pRkR3QWZ4N3RQdWdUMVRfYUxnV0F6WWttZ2hjWVVkWjA2NHh2elhRUHU5RzR2Z3pZQWU0Rnl4Q3Z6NTNiQU5MemxwODVHU0owaDVQa2NUZ3I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7114c6ea573",
+      "title": "Vitost återkallas – risk för salmonella: \"Släng den direkt\"",
+      "published": "2026-12-16T20:12:00+00:00",
+      "sources": [
+        {
+          "name": "Nyheter24",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlhlZ1d4M0U5M19zS2Z2ZDltRXhGZHN3UC01dXJVbmw2VTNTZ1B5SEptUEJUZnF0ZGZxcGdJZUxIRzhtdlZwNzNaUGNCSllQWUlaYUZlWEw2Z3VPd0gxV05NTTAzUi1tVWk4QlJWTGJKem9UVFZzYUV3QjZua1lDa3JzMFdfOXpYdVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02d1e95681e6",
+      "title": "Kina utfärdar varning för risken för hjärtinfarkter och stroke på grund av kallt väder.",
+      "published": "2026-12-16T18:33:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0pCSnphNi1tVzF3TG1oZUVjcWdkR3AxNllQMlJfeHBRRUpsY0tDNmpFQW54a0N3eXQ4Q29sM2lxa0w2SmVYemVrTzRDbWhsNlIyZUdZcjg5MXppNG9waDRPVmJobzZiUWc2Zk9zOGlkbUl4YlVieDZVSy1aTTZ6cFFKaEtwbVE5S25DTFItckdka2hWbmZEWGRsWGtiQnhXdFpYdzRraFZudw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5038154d3884",
+      "title": "Varning för risken för stroke hos äldre vid kallt väder.",
+      "published": "2026-12-16T13:07:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeG5MVnNBQ3k2eWg0Q0RZVUt1c3pqS2gwSGNVQmtSeGt1OTBvRjBlQjJJdExNNWd5RTNzUlBkVW0tbC1ReWFZVjJfZk1MaFV4MXZITWwtSkVnM241Y2stRmR2ODg0TVVCdVFQbFl3RExVaXhVdGMyQkxIaDBYYi0zWEVzT01tNmFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a213a4e4bda7",
+      "title": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna",
+      "published": "2026-12-16T08:11:55+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            },
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acf97936bee9",
+      "title": "Prins Hitachi drabbad av stroke – vårdas på sjukhus - Allt om Kungligt",
+      "published": "2026-12-16T07:55:34+00:00",
+      "sources": [
+        {
+          "name": "Allt om Kungligt",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qQUxzOGFGRVhKeHpLMkxzTTdjNF83MkhNM3EtdERZWGlFM1IxVEwxVEZYcy1yWk9sa1d0RVM3TlJ2eGRJdEo3LUgwTE9ORHkwalJNdlctNi1oOXlISEZ3OEJ6aWtodw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9cd6561ddec7",
+      "title": "Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin",
+      "published": "2026-12-16T05:45:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a486c175b7b",
+      "title": "Mantelcellslymfom kan behandlas utan cytostatika - Dagens Medicin",
+      "published": "2026-12-16T05:14:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUdCWElWaThQeS1jSV9vc1NBMDNqMlJfbFVCV1JfVVVhUVBYUVpTdG1LM2wxY2NyVlZXbFczbVI2Ul9TY1IxWEdJdllnY2xoeVJZX25pTm1JMmRuUjFpeXdqWEFHb295eFZnUVR3RWdGWTRKVVR0M0UzNHpEdkt2MEUxUTZoa2dGcFNJX0JmaG5BZDFXbHE5Vl9qcm1KYlJfcnBfYkt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelcellslymfom",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bdd4afea4e83",
+      "title": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.",
+      "published": "2026-12-15T22:28:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "håravfall",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14caf095ad5d",
+      "title": "Nytt kunskapsstöd för läkemedelsbehandling av obesitas | Läkemedelsverket - Via TT",
+      "published": "2026-12-15T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Via TT",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef14fb40ac97",
+      "title": "Ensam antikropp övertygar i tidigare linje vid myelom - Dagens Medicin",
+      "published": "2026-12-15T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myelom",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be6fcdde1582",
+      "title": "ChatGPT upptäckte tecken på stroke hos en man genom några textmeddelanden.",
+      "published": "2026-12-15T01:18:14+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjlZMjRnSkF4MUlPNVZadXh6N1ZGTGtGNUNKYW53YVdKa0VTZEE0VkVOV0d3ZzVXdHhjeEdieTBIY09qLTRSd3pVTnRGSWtUWHg2eFdxNXBuLWpZRkJhdExYOGRfTDd2VURJdW5FT0gtdnhGU3FDVjVFd2d1SENiM0F1S1dXdEtRN3ZtNGJwZlY0X3dyM1duSlc4TlBpYUdZYVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2e5af96f7cb",
+      "title": "BMS shares slide as potential Eliquis successor fails stroke trial",
+      "published": "2026-12-14T20:03:57+00:00",
+      "sources": [
+        {
+          "name": "www.lifesciencefocus.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEVEbEtsbFE5MkQ0SUNmbjI5cGx0dnVHOUhGS0x1ZU5leGVJM00xcDBrVmJtdjQ4T0paNzN3elF2bjFqOVJ6bVM3MzkzWHFCY0daM0VPc2ViNDFVaUtVbEc3Rl9pdUM2YmNyVTBYblZBX21vZjNLMlM2MGdSbzFxOUcwdmFSWDlSWXIwaHVpWXBIR2xjaXR2bl9kRUxTelFOcjNrc2xBRmt3LUw4aXlaNmxmaFJELWNQeE9yeg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f33513765e5",
+      "title": "Obesitas får nytt kunskapsstöd om läkemedelsbehandling - Dagens Medicin",
+      "published": "2026-12-14T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f42f53b90b8e",
+      "title": "Ali ”Alibrorsh” Jammali i Medina drabbad av hjärnblödning - TV4 Nyheterna",
+      "published": "2026-12-14T17:23:07+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7cda670f004f",
+      "title": "Så förstod hjärnforskaren att hon hade schizofreni - TV4 Nyheterna",
+      "published": "2026-12-14T10:05:27+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnl2Ylp2N3JqLXFSMjAza0tXYzh3ZTVVZER4SzNpcXRLOVRKRk4wbTFjVUhobk9zUVRMd29KaFBBZC1nTFVQZEp2WFNQTDdWX2ZIX3dyUUM2V0RoeDM0TDlhQmU5b1VTWE9XREdVellJMktSQmdZcWEyYlpMaVRpbnZzVVRfeXlsTEUyZGlWRnhsR3RtcVR4NDN6RVdrYXJr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a72e63a0fc59",
+      "title": "Hoppet: Hårig kalv kan bota skallighet - TV4 Nyheterna",
+      "published": "2026-12-11T12:36:25+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWNHVV9mMjMtRHVfMm5XQ0UtUXNSVjN1YlhOS2ZGd21zZ3ZfMVozdXRGYUVidkI3RW1UU1N4ckZvQlRsTWNyQnk5OHBxb1FIMTY1TFQ1clVLQmZ3ZURzUUVlRUhHQTJ0dFJXZlZIN0t2V0s5MG5kVk9BLTdwYVp4ZUNuS0hNVHZaWTJHbDYyTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "skallighet",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5b7f6e3b3405",
       "title": "Miljonstöd till Luleås fjärrvärme – beroende av SSAB:s omställning - SVT Nyheter",
@@ -263,76 +968,6 @@
       ]
     },
     {
-      "id": "bdd4afea4e83",
-      "title": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.",
-      "published": "2026-12-15T22:28:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "håravfall",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ac85794eec55",
       "title": "Äldre man drabbas av svår anafylaktisk chock efter att ha blivit stucken av ett bi.",
       "published": "2026-12-15T13:17:19+00:00",
@@ -442,31 +1077,6 @@
               "slug": "simvastatin",
               "name": "Simvastatin",
               "url": "/drugs/simvastatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "14caf095ad5d",
-      "title": "Nytt kunskapsstöd för läkemedelsbehandling av obesitas | Läkemedelsverket - Via TT",
-      "published": "2026-12-15T07:00:00+00:00",
-      "sources": [
-        {
-          "name": "Via TT",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
             }
           ]
         }
@@ -884,81 +1494,6 @@
               "slug": "simvastatin",
               "name": "Simvastatin",
               "url": "/drugs/simvastatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -1600,31 +2135,6 @@
       ]
     },
     {
-      "id": "ef14fb40ac97",
-      "title": "Ensam antikropp övertygar i tidigare linje vid myelom - Dagens Medicin",
-      "published": "2026-12-15T04:30:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myelom",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "40470a366cae",
       "title": "Hälsocentral missade cancer – kvinna dog kort efter diagnosen",
       "published": "2026-12-15T04:00:00+00:00",
@@ -2081,41 +2591,6 @@
         {
           "name": "Sveriges Radio",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHdBUTYzTEI1UURUR3lSQ2xpZjZBYzhhUDR1eE1WNno3WkFPM0l6VUZzZndsRmRYY3RONlZkeWdyb3lFVnRTRWdQeGR4aGJ0UGt2dTlJMURCaXExZlBSaVROaTlZT20zUWRhQmRmYTh0Q24yZkZTeXJjYXUydTNyZkFOOGo3Y3lpcmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hjärnblödning",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f42f53b90b8e",
-      "title": "Ali ”Alibrorsh” Jammali i Medina drabbad av hjärnblödning - TV4 Nyheterna",
-      "published": "2026-12-14T15:44:41+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5"
         }
       ],
       "keywords": [
@@ -10709,46 +11184,6 @@
         {
           "name": "TV4 Nyheterna",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a213a4e4bda7",
-      "title": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna",
-      "published": "2026-12-03T13:19:08+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5"
         }
       ],
       "keywords": [

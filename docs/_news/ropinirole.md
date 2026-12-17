@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Ropinirole. 10 förutsagda indikationer."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Ropinirole?">
-<strong>Ropinirole</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Ropinirole</strong> har för närvarande <strong>31 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ropinirole med d
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (29)
+## Relaterade nyheter (31)
+
+### [Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L3)</span>
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5)
+
+---
 
 ### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
 
@@ -51,6 +61,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ropinirole med d
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L3)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+---
+
+### [Så förstod hjärnforskaren att hon hade schizofreni - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnl2Ylp2N3JqLXFSMjAza0tXYzh3ZTVVZER4SzNpcXRLOVRKRk4wbTFjVUhobk9zUVRMd29KaFBBZC1nTFVQZEp2WFNQTDdWX2ZIX3dyUUM2V0RoeDM0TDlhQmU5b1VTWE9XREdVellJMktSQmdZcWEyYlpMaVRpbnZzVVRfeXlsTEUyZGlWRnhsR3RtcVR4NDN6RVdrYXJr?oc=5)
+
+2026-12-14 <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Koppling: “schizofreni” → förutsagd indikation ”schizophrenia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnl2Ylp2N3JqLXFSMjAza0tXYzh3ZTVVZER4SzNpcXRLOVRKRk4wbTFjVUhobk9zUVRMd29KaFBBZC1nTFVQZEp2WFNQTDdWX2ZIX3dyUUM2V0RoeDM0TDlhQmU5b1VTWE9XREdVellJMktSQmdZcWEyYlpMaVRpbnZzVVRfeXlsTEUyZGlWRnhsR3RtcVR4NDN6RVdrYXJr?oc=5)
 
 ---
 

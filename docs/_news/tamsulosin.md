@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Tamsulosin. 10 förutsagda indikationer."
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Tamsulosin?">
-<strong>Tamsulosin</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Tamsulosin</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Tamsulosin med d
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (7)
 
 ### [Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5)
 
@@ -61,6 +61,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3
 <span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjF0R1JvdDBwTXFjeUNLUTBWR0xReEJFbHJjU3JjaGd2U0R1WURpU3hhMG4xUmNxWEI1cGxhTDJfbldFNkFWSW0wSDNaX0dyejVpNHplem1ZdU04LWVaTTBCT2pkbWJXeHJnT01tTE9NbnZPOUF2VkpZczI3dzRIQVRNb3JldTdJUXN6VVBfbw?oc=5)
+
+---
+
+### [Hoppet: Hårig kalv kan bota skallighet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWNHVV9mMjMtRHVfMm5XQ0UtUXNSVjN1YlhOS2ZGd21zZ3ZfMVozdXRGYUVidkI3RW1UU1N4ckZvQlRsTWNyQnk5OHBxb1FIMTY1TFQ1clVLQmZ3ZURzUUVlRUhHQTJ0dFJXZlZIN0t2V0s5MG5kVk9BLTdwYVp4ZUNuS0hNVHZaWTJHbDYyTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">skallighet</span>
+
+<span class="news-basis">Koppling: “skallighet” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWNHVV9mMjMtRHVfMm5XQ0UtUXNSVjN1YlhOS2ZGd21zZ3ZfMVozdXRGYUVidkI3RW1UU1N4ckZvQlRsTWNyQnk5OHBxb1FIMTY1TFQ1clVLQmZ3ZURzUUVlRUhHQTJ0dFJXZlZIN0t2V0s5MG5kVk9BLTdwYVp4ZUNuS0hNVHZaWTJHbDYyTQ?oc=5)
 
 ---
 

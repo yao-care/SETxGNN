@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om obesitas (obesity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om obesitas (obesity disorder). 4 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om obesitas (obesity disorder). 5 artiklar, 1 relaterade läkemedel."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om obesitas (obesity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om obesitas (obesity disorder)?">
-<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”obesitas” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
 
 ### [Obesitas har ökat med 50 procent sedan början av 2000-talet](https://news.google.com/rss/articles/CBMiygFBVV95cUxORHdtUnktWjlGczI1d193SkNWUllHaEthM2JXcXROYmIwZnRiM2hmR0JFaTlrR1NKV1JuZDBNSmNoaXVLREpFemJIQ2Zqby1valVKS1ZNZXFxRGJGbTd5VlJHc3JwRTRxTEhmaC1jeVNjand2YmFEYWxweXpCaG1NLVRmVHRXN2hvOEpjNjl6SlhIN0Q2XzBXRkRReVJYR3RlZUlXQUh1Y1B4Y2ctekx6Z3FmbTNPQUcwdjZ6dU1PY20xVWtWRXJIMEt3?oc=5)
 
@@ -45,6 +45,14 @@ Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMiygFBVV95cUxORHdtUn
 2026-12-15
 
 Källa: [Via TT](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5)
+
+---
+
+### [Obesitas får nytt kunskapsstöd om läkemedelsbehandling - Dagens Medicin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5)
+
+2026-12-14
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5)
 
 ---
 

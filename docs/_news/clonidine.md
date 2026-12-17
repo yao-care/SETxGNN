@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonidine. 10 förutsagda indikationer."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonidine?">
-<strong>Clonidine</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Clonidine</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (10)
 
 ### [Obesitas har ökat med 50 procent sedan början av 2000-talet](https://news.google.com/rss/articles/CBMiygFBVV95cUxORHdtUnktWjlGczI1d193SkNWUllHaEthM2JXcXROYmIwZnRiM2hmR0JFaTlrR1NKV1JuZDBNSmNoaXVLREpFemJIQ2Zqby1valVKS1ZNZXFxRGJGbTd5VlJHc3JwRTRxTEhmaC1jeVNjand2YmFEYWxweXpCaG1NLVRmVHRXN2hvOEpjNjl6SlhIN0Q2XzBXRkRReVJYR3RlZUlXQUh1Y1B4Y2ctekx6Z3FmbTNPQUcwdjZ6dU1PY20xVWtWRXJIMEt3?oc=5)
 
@@ -61,6 +61,16 @@ Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMiygFBVV95cUxORHdtUn
 <span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
 
 Källa: [Via TT](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5)
+
+---
+
+### [Obesitas får nytt kunskapsstöd om läkemedelsbehandling - Dagens Medicin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5)
 
 ---
 

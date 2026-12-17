@@ -51,12 +51,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheter om Amikacin",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/amiodarone/": [
@@ -147,12 +147,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Nyheter om Baclofen",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -176,36 +176,41 @@
     {
       "url": "/news/bendamustine/",
       "title": "Nyheter om Bendamustine",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
       "count": 42
+    },
+    {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Nyheter om Mantelcellslymfom (mantle cell lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/bimatoprost/": [
     {
       "url": "/news/bimatoprost/",
       "title": "Nyheter om Bimatoprost",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/biperiden/": [
     {
       "url": "/news/biperiden/",
       "title": "Nyheter om Biperiden",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/bosentan/": [
@@ -236,12 +241,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nyheter om Bupropion",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/busulfan/": [
@@ -272,12 +277,12 @@
     {
       "url": "/news/candesartan/",
       "title": "Nyheter om Candesartan",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
@@ -313,12 +318,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheter om Cilastatin",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/cisatracurium/": [
@@ -354,24 +359,24 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nyheter om Clomipramine",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/clonidine/": [
     {
       "url": "/news/clonidine/",
       "title": "Nyheter om Clonidine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "Nyheter om obesitas (obesity disorder)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
@@ -412,12 +417,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Nyheter om Clozapine",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -564,12 +569,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Nyheter om Diazepam",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/dienogest/": [
@@ -600,12 +605,12 @@
     {
       "url": "/news/dobutamine/",
       "title": "Nyheter om Dobutamine",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
@@ -629,12 +634,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nyheter om Dorzolamide",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/respiratory-failure/",
@@ -658,24 +663,24 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om stroke",
-      "count": 4
+      "count": 9
     }
   ],
   "/drugs/droperidol/": [
     {
       "url": "/news/droperidol/",
       "title": "Nyheter om Droperidol",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/common-cold/",
@@ -967,12 +972,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheter om Imipenem",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/ipratropium/": [
@@ -1215,24 +1220,24 @@
     {
       "url": "/news/midodrine/",
       "title": "Nyheter om Midodrine",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/milrinone/": [
     {
       "url": "/news/milrinone/",
       "title": "Nyheter om Milrinone",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1244,24 +1249,24 @@
     {
       "url": "/news/moxonidine/",
       "title": "Nyheter om Moxonidine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/naphazoline/": [
     {
       "url": "/news/naphazoline/",
       "title": "Nyheter om Naphazoline",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/niclosamide/": [
@@ -1292,24 +1297,24 @@
     {
       "url": "/news/nortriptyline/",
       "title": "Nyheter om Nortriptyline",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/olsalazine/": [
     {
       "url": "/news/olsalazine/",
       "title": "Nyheter om Olsalazine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -1557,17 +1562,17 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nyheter om Ropinirole",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ropivacaine/": [
@@ -1586,17 +1591,17 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/salbutamol/": [
@@ -1620,12 +1625,12 @@
     {
       "url": "/news/selegiline/",
       "title": "Nyheter om Selegiline",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/sevoflurane/": [
@@ -1690,12 +1695,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Nyheter om Tamsulosin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tapentadol/": [
@@ -1726,12 +1731,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Nyheter om Tenoxicam",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/theophylline/": [
@@ -1806,12 +1811,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nyheter om Vancomycin",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/vinblastine/": [

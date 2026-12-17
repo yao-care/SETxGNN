@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Telmisartan. 9 förutsagda indikationer."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Telmisartan
@@ -63,6 +63,16 @@ Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMid0FVX3lxTFB
 
 ---
 
+### [Ali ”Alibrorsh” Jammali i Medina drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5)
+
+---
+
 ### [Ali Jammali i Medina drabbad av allvarlig hjärnblödning](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXZsczhPVU5jUldNa0l0eERtTzhObEFFYXdzcU9JOWFoa2JfdHBoeElvYUhSZFUwelluUDhxYzRLWWk4cVV1NXVUclhRQUM1emhIMDl2WUlYRzF0bk9kb3F3M0xfMkZjNHBaemZYajRvSHhlYUFsR3l3LTdaRm85b0hDMkI3ZmZxaDVIYzN4SWxwbVB5UFE?oc=5)
 
 2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
@@ -110,16 +120,6 @@ Källa: [TV4 Play](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXlNUGV3
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 
 Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHdBUTYzTEI1UURUR3lSQ2xpZjZBYzhhUDR1eE1WNno3WkFPM0l6VUZzZndsRmRYY3RONlZkeWdyb3lFVnRTRWdQeGR4aGJ0UGt2dTlJMURCaXExZlBSaVROaTlZT20zUWRhQmRmYTh0Q24yZkZTeXJjYXUydTNyZkFOOGo3Y3lpcmc?oc=5)
-
----
-
-### [Ali ”Alibrorsh” Jammali i Medina drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
-
-<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5)
 
 ---
 

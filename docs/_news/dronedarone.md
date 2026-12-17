@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dronedarone. 9 förutsagda indikationer."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dronedarone?">
-<strong>Dronedarone</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Dronedarone</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dronedarone med 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (9)
+
+### [Kina utfärdar varning för risken för hjärtinfarkter och stroke på grund av kallt väder.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0pCSnphNi1tVzF3TG1oZUVjcWdkR3AxNllQMlJfeHBRRUpsY0tDNmpFQW54a0N3eXQ4Q29sM2lxa0w2SmVYemVrTzRDbWhsNlIyZUdZcjg5MXppNG9waDRPVmJobzZiUWc2Zk9zOGlkbUl4YlVieDZVSy1aTTZ6cFFKaEtwbVE5S25DTFItckdka2hWbmZEWGRsWGtiQnhXdFpYdzRraFZudw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0pCSnphNi1tVzF3TG1oZUVjcWdkR3AxNllQMlJfeHBRRUpsY0tDNmpFQW54a0N3eXQ4Q29sM2lxa0w2SmVYemVrTzRDbWhsNlIyZUdZcjg5MXppNG9waDRPVmJobzZiUWc2Zk9zOGlkbUl4YlVieDZVSy1aTTZ6cFFKaEtwbVE5S25DTFItckdka2hWbmZEWGRsWGtiQnhXdFpYdzRraFZudw?oc=5)
+
+---
+
+### [Varning för risken för stroke hos äldre vid kallt väder.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeG5MVnNBQ3k2eWg0Q0RZVUt1c3pqS2gwSGNVQmtSeGt1OTBvRjBlQjJJdExNNWd5RTNzUlBkVW0tbC1ReWFZVjJfZk1MaFV4MXZITWwtSkVnM241Y2stRmR2ODg0TVVCdVFQbFl3RExVaXhVdGMyQkxIaDBYYi0zWEVzT01tNmFU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeG5MVnNBQ3k2eWg0Q0RZVUt1c3pqS2gwSGNVQmtSeGt1OTBvRjBlQjJJdExNNWd5RTNzUlBkVW0tbC1ReWFZVjJfZk1MaFV4MXZITWwtSkVnM241Y2stRmR2ODg0TVVCdVFQbFl3RExVaXhVdGMyQkxIaDBYYi0zWEVzT01tNmFU?oc=5)
+
+---
+
+### [Prins Hitachi drabbad av stroke – vårdas på sjukhus - Allt om Kungligt](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qQUxzOGFGRVhKeHpLMkxzTTdjNF83MkhNM3EtdERZWGlFM1IxVEwxVEZYcy1yWk9sa1d0RVM3TlJ2eGRJdEo3LUgwTE9ORHkwalJNdlctNi1oOXlISEZ3OEJ6aWtodw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Allt om Kungligt](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qQUxzOGFGRVhKeHpLMkxzTTdjNF83MkhNM3EtdERZWGlFM1IxVEwxVEZYcy1yWk9sa1d0RVM3TlJ2eGRJdEo3LUgwTE9ORHkwalJNdlctNi1oOXlISEZ3OEJ6aWtodw?oc=5)
+
+---
+
+### [ChatGPT upptäckte tecken på stroke hos en man genom några textmeddelanden.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjlZMjRnSkF4MUlPNVZadXh6N1ZGTGtGNUNKYW53YVdKa0VTZEE0VkVOV0d3ZzVXdHhjeEdieTBIY09qLTRSd3pVTnRGSWtUWHg2eFdxNXBuLWpZRkJhdExYOGRfTDd2VURJdW5FT0gtdnhGU3FDVjVFd2d1SENiM0F1S1dXdEtRN3ZtNGJwZlY0X3dyM1duSlc4TlBpYUdZYVE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjlZMjRnSkF4MUlPNVZadXh6N1ZGTGtGNUNKYW53YVdKa0VTZEE0VkVOV0d3ZzVXdHhjeEdieTBIY09qLTRSd3pVTnRGSWtUWHg2eFdxNXBuLWpZRkJhdExYOGRfTDd2VURJdW5FT0gtdnhGU3FDVjVFd2d1SENiM0F1S1dXdEtRN3ZtNGJwZlY0X3dyM1duSlc4TlBpYUdZYVE?oc=5)
+
+---
+
+### [BMS shares slide as potential Eliquis successor fails stroke trial](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEVEbEtsbFE5MkQ0SUNmbjI5cGx0dnVHOUhGS0x1ZU5leGVJM00xcDBrVmJtdjQ4T0paNzN3elF2bjFqOVJ6bVM3MzkzWHFCY0daM0VPc2ViNDFVaUtVbEc3Rl9pdUM2YmNyVTBYblZBX21vZjNLMlM2MGdSbzFxOUcwdmFSWDlSWXIwaHVpWXBIR2xjaXR2bl9kRUxTelFOcjNrc2xBRmt3LUw4aXlaNmxmaFJELWNQeE9yeg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [www.lifesciencefocus.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEVEbEtsbFE5MkQ0SUNmbjI5cGx0dnVHOUhGS0x1ZU5leGVJM00xcDBrVmJtdjQ4T0paNzN3elF2bjFqOVJ6bVM3MzkzWHFCY0daM0VPc2ViNDFVaUtVbEc3Rl9pdUM2YmNyVTBYblZBX21vZjNLMlM2MGdSbzFxOUcwdmFSWDlSWXIwaHVpWXBIR2xjaXR2bl9kRUxTelFOcjNrc2xBRmt3LUw4aXlaNmxmaFJELWNQeE9yeg?oc=5)
+
+---
 
 ### [Bältrosvaccinet testas för att kontrollera dess potential att minska stroke.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOamp0SHUyVDVJTG1NRnlVOTVSRl9yQm1GQ0syMEdHMWdRLWFPNzIwOUNwdzQ1TGJobDlJakdvelU2M1UybG9tWmtPZlVMWmNkem9tZzl4RzdUbUpXb2U2bUprVTJjZGJrZWd2VkxOdVc0NnhibUZCd1ljclA1TW56MnpTbDFLcUFVZUNwcFVheWNfakJIVklYZXVhbGhUM0E?oc=5)
 
