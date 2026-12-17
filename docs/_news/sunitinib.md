@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Sunitinib. 5 förutsagda indikationer."
 permalink: /news/sunitinib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Sunitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Sunitinib?">
-<strong>Sunitinib</strong> har för närvarande <strong>42 nyhetsartiklar</strong> och 5 förutsagda indikationer.
+<strong>Sunitinib</strong> har för närvarande <strong>47 nyhetsartiklar</strong> och 5 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,57 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Sunitinib med de
 <p><a href="{{ '/drugs/sunitinib/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (42)
+## Relaterade nyheter (47)
+
+### [Smoking among Swedish children is rising – Swedish Cancer Society calls for action - Via TT](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXYzZ1VDWTIwOTU1ellIMjlxa0UwQmMyaUdWZkRwV3RfWW9kZkZMaHJfWFhnTjd6VE5VeWxlRTlObFZTU0dpU21XdWJHTl9Tc3p4OTdGVkVVVGNHT092ekZ1alk3MWVUc1Vhd250ZEZKUFVTdlJhYmNxdDczRnh6aldCOUR4c3I2WUxPbU05M0g3REgzaXlPYktkS0lJcUZCMndLekFSREtVdkhvY0oyMmx4TEZrUUkzSThmaWw1Yi1Rb1E4TmRURzEzWFdQZ1hPRzZHTndodUd4ME9uVlF2R1RVbWs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
+
+Källa: [Via TT](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXYzZ1VDWTIwOTU1ellIMjlxa0UwQmMyaUdWZkRwV3RfWW9kZkZMaHJfWFhnTjd6VE5VeWxlRTlObFZTU0dpU21XdWJHTl9Tc3p4OTdGVkVVVGNHT092ekZ1alk3MWVUc1Vhd250ZEZKUFVTdlJhYmNxdDczRnh6aldCOUR4c3I2WUxPbU05M0g3REgzaXlPYktkS0lJcUZCMndLekFSREtVdkhvY0oyMmx4TEZrUUkzSThmaWw1Yi1Rb1E4TmRURzEzWFdQZ1hPRzZHTndodUd4ME9uVlF2R1RVbWs?oc=5)
+
+---
+
+### [Larm om populära ostar – kan orsaka cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHg2VHVhVUszQ296Y3lDb191R1pPd1k3UXRmcVpYZFhuVFdUakVHUnRSZHdHT3EyZk5Wd1RoRXFYNmxpZmF2UUNvWW9NNVVoZ1BNWll4VVJqZTFsQ0tUbVRoQWZScENuQXJ2QnJnY1NmMXNtOVZuOEhTTGJNQzhlMlhaVTc2Uk5SQXZUc0VVNnBWVG9aQXhNOG5rMldiMDVRRFoyckxMOA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
+
+Källa: [Nyheter24](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHg2VHVhVUszQ296Y3lDb191R1pPd1k3UXRmcVpYZFhuVFdUakVHUnRSZHdHT3EyZk5Wd1RoRXFYNmxpZmF2UUNvWW9NNVVoZ1BNWll4VVJqZTFsQ0tUbVRoQWZScENuQXJ2QnJnY1NmMXNtOVZuOEhTTGJNQzhlMlhaVTc2Uk5SQXZUc0VVNnBWVG9aQXhNOG5rMldiMDVRRFoyckxMOA?oc=5)
+
+---
+
+### [Populära julosten kan ge dig cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFo1ZDlTTm5hN1Myc0x6VFpSa280djhJYWNRYjhyU1NWdFJtMUxUSUtsM0ZlSE15LUFtc1owUUZiYXpUU0hXc3hZajJTeVZuQVJ1bmY5UHdfOUVqbUVsQmVnSWQtMWZuektCUWhpTHh0NzdycThKc0FWT1p0RHFmcGxxZXUtWGl5MW5JZUln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFo1ZDlTTm5hN1Myc0x6VFpSa280djhJYWNRYjhyU1NWdFJtMUxUSUtsM0ZlSE15LUFtc1owUUZiYXpUU0hXc3hZajJTeVZuQVJ1bmY5UHdfOUVqbUVsQmVnSWQtMWZuektCUWhpTHh0NzdycThKc0FWT1p0RHFmcGxxZXUtWGl5MW5JZUln?oc=5)
+
+---
+
+### [TV4-läkaren: Födelsemärkena som kan vara cancer – dessa ska du kolla upp](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXJMcXA1ZUZrRWtHRC1DVjdLaEZ3UTVrR202TWY4OEJNdnp3X0NNanV0Umd2Qm50bHM0VGVKakt4aEE2elBlTm1XaXlSWlZZM1QyTm80U3RnMDA0V0FrZW9odFJpVjZxczZSRm12WUFnUlNEaVZvakg1aFBBOERzbEZ4SnI5UGRsU2I1SEl3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
+
+Källa: [Allas](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXJMcXA1ZUZrRWtHRC1DVjdLaEZ3UTVrR202TWY4OEJNdnp3X0NNanV0Umd2Qm50bHM0VGVKakt4aEE2elBlTm1XaXlSWlZZM1QyTm80U3RnMDA0V0FrZW9odFJpVjZxczZSRm12WUFnUlNEaVZvakg1aFBBOERzbEZ4SnI5UGRsU2I1SEl3?oc=5)
+
+---
+
+### [Cancer upptäckt i en födelsemärke i ett känsligt område; 9 månaders behandling kostade 700 miljoner dong.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmZtLUdBTmRwdlVSV3FfTENobThmY1VLNlFhWnRBQkFvOXl2SVNLMWw4cDkzTEw2NEtab2MzeS1TQmYxMFp5Y28waVptbEZVQ3F3WjE2cUpmVXI4NEt1enV1Nk9GQTltSmpYSzdiQjh5ekdERmwzTnZGdTA5N3dmYWJEQ0owa0dmN1Vwd3QtODFXWUY4c3psQ2NGTjZXY0tBVXZvZkpvdUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmZtLUdBTmRwdlVSV3FfTENobThmY1VLNlFhWnRBQkFvOXl2SVNLMWw4cDkzTEw2NEtab2MzeS1TQmYxMFp5Y28waVptbEZVQ3F3WjE2cUpmVXI4NEt1enV1Nk9GQTltSmpYSzdiQjh5ekdERmwzTnZGdTA5N3dmYWJEQ0owa0dmN1Vwd3QtODFXWUY4c3psQ2NGTjZXY0tBVXZvZkpvdUQ?oc=5)
+
+---
 
 ### [En nästan 10 cm stor tumör brast i buken på en 6 månader gammal pojke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
 

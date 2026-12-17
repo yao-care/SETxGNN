@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>42 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>43 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (42)
+## Relaterade nyheter (43)
+
+### [EU kräver rekordböter av Tiktok för design som kan skapa beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Börskollen](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
+
+---
 
 ### [Miljonstöd till Luleås fjärrvärme – beroende av SSAB:s omställning - SVT Nyheter](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQURpSUpNZHlyUEtXd1RiTkZBdzE3dzU2MzBiOU8tZnJfZzJKSWJPbkltYWpNNXB1a3pNRUVmdUpNV0dWcGlZUkZTZjI5S3BzVGNhYmJaY0xoVERUN3JQMHc1djJVTG10R2hUZGFza2I2MVp3d2FXS2JsNlgxNkRyc0paSFVTejVuTWE4OFB6ZHM5eWtfdF9jX0I0TUFtT3gxN3RzYjM5akYwY3gz?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om beroende (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 37 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om beroende (substance abuse/dependence). 38 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om beroende (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>37 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>38 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (37)
+## Relaterade nyheter (38)
+
+### [EU kräver rekordböter av Tiktok för design som kan skapa beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
+
+2026-12-17
+
+Källa: [Börskollen](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
+
+---
 
 ### [Miljonstöd till Luleås fjärrvärme – beroende av SSAB:s omställning - SVT Nyheter](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQURpSUpNZHlyUEtXd1RiTkZBdzE3dzU2MzBiOU8tZnJfZzJKSWJPbkltYWpNNXB1a3pNRUVmdUpNV0dWcGlZUkZTZjI5S3BzVGNhYmJaY0xoVERUN3JQMHc1djJVTG10R2hUZGFza2I2MVp3d2FXS2JsNlgxNkRyc0paSFVTejVuTWE4OFB6ZHM5eWtfdF9jX0I0TUFtT3gxN3RzYjM5akYwY3gz?oc=5)
 
