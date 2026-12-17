@@ -114,6 +114,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVU
 
 ---
 
+### [Experterna svarade på frågor om cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFFnbmlHLTlER0l5YW9NUjd5UXExRFIzX2Jhamp0RDRtTHFMLThrVnFvc1pVTklTR0g4Xy1Kd0t5RFNESkZTbXI3UGtVMDZHUFc1QlRjby1UNWdvTjJMMUhmYXJKckFuYUVqV01sSE8zNkxkTG1yYksxSGxjSk5YTmtqNFVlTUZBREVqcE5wVzh2NW1i?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFFnbmlHLTlER0l5YW9NUjd5UXExRFIzX2Jhamp0RDRtTHFMLThrVnFvc1pVTklTR0g4Xy1Kd0t5RFNESkZTbXI3UGtVMDZHUFc1QlRjby1UNWdvTjJMMUhmYXJKckFuYUVqV01sSE8zNkxkTG1yYksxSGxjSk5YTmtqNFVlTUZBREVqcE5wVzh2NW1i?oc=5)
+
+---
+
 ### [Gjorde TV-spel om cancer efter att hans 5-åriga barn dog - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNTNucWFscnowajdtcmFHSG8xWms4OTNwaWU1LXZ4YlN2dlFVV2dpdEJ0Q3M2OWw2dXQxTldQeUFpaTZ4amRHbXpQUWJZMjJfT3pta05Lb0FOOXIwYjNLcWFHT3N1eDdvTnhKbFBJRWt0djYtdlJ6aFZ5aHJ5Ym9pNUc4SHdFWEtobGRrcGcyNkFYMXNETzljREtmTW5wU1lNTlZTUWNlVjI?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
@@ -531,16 +541,6 @@ Källa: [Nerikes Allehanda](https://news.google.com/rss/articles/CBMiigFBVV95cUx
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS1QNG85X3NiSkFpM194WFZfcnlQNlFwLTNsZk5tRFJMSVd2d01mQUFsLTRIcmVDRzlMLWdMbUl3cGh6RUNELVU2b3V1MXlwak50d1gyWHBMOXFEeGdLQkxVSWEzRkhhZW9ydjZVelFDVkh1dEpRbk1hcTNvbENvWGtwVy1wS25FTXFVSUcxS0NZSEE?oc=5)
-
----
-
-### [Medan en ung man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5)
 
 ---
 

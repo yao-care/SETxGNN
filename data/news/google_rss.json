@@ -1,18 +1,8 @@
 {
-  "fetched_at": "2026-12-17T19:54:49.668295+00:00",
+  "fetched_at": "2026-12-17T23:47:50.745766+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
-    {
-      "id": "60090934d4ab",
-      "title": "”Hur kan något så viktigt bli så fel?” - Svensk Farmaci",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWtNcWFEWWFUamFiQzI5RkhFRWdpNVRONzBvWTVJNGVMRjM5bWp2enRtZVh6SU4yT3J2Qm1zS19RZ0xSblp4SzRJNVNyaUhSNS1yWGFkN3h3UTNaWjJHWk41OW1SS2dVcnpjSnhXQU9KVnlsVmd1eE5sU1E5U0pETXRn?oc=5",
-      "published": "2026-12-17T07:44:18+00:00",
-      "source": {
-        "name": "Svensk Farmaci",
-        "url": "https://www.svenskfarmaci.se"
-      }
-    },
     {
       "id": "f7c739f82d41",
       "title": "Medlet bromsar dödliga cancern – godkänt i EU - Aftonbladet",
@@ -24,10 +14,10 @@
       }
     },
     {
-      "id": "555bcc7e2ef3",
-      "title": "Nytt läkemedel ökar tolerans för solljus vid protoporfyri - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk5GLTBoQmZaTFNUZXY0VUlMOHcydXYyQW9xUEZYZ0JmbWN0SlJlWFBZQnhjOGNIVGlFWjR3ZlpNN3dmSGdCRWhRcU5ObGlvWEFpbVVGWXRCLUFGUTh6QVo2aW4ydGdLUVpCR3c5WmRrWlcxMGJLZUc5QUVGQWpiQTUtZ25MejBXLTFZZWRWSDlNY2dWMlA2aFVpeU96WkctWmN2MzFaS3hvTXdyQ0FN?oc=5",
-      "published": "2026-12-17T01:20:00+00:00",
+      "id": "fb4f8030bb74",
+      "title": "”Ge regionerna ett samlat ansvar för läkemedel i vården” - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkMtTVh4VVRjd3JvbnpmUmQ0ZVdRaWM2Z3pSTlQySm4zNHkyT185QXRPWFRIRGFjWXRjUkc4VDJDT3l6MmQ3WVBzZmVyRVdIUWpXX1NRUnpkTWZCWXozcjUyUkRVZ243NUJMMXBCdWl6NkdTZDZMY1k2ekdVenlDSFQ2d3VYQ3pfN2FpSlVFY1ZuMGRYZi1VajRhbjJNVlU1?oc=5",
+      "published": "2026-12-16T03:30:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -64,40 +54,10 @@
       }
     },
     {
-      "id": "fb4f8030bb74",
-      "title": "”Ge regionerna ett samlat ansvar för läkemedel i vården” - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkMtTVh4VVRjd3JvbnpmUmQ0ZVdRaWM2Z3pSTlQySm4zNHkyT185QXRPWFRIRGFjWXRjUkc4VDJDT3l6MmQ3WVBzZmVyRVdIUWpXX1NRUnpkTWZCWXozcjUyUkRVZ243NUJMMXBCdWl6NkdTZDZMY1k2ekdVenlDSFQ2d3VYQ3pfN2FpSlVFY1ZuMGRYZi1VajRhbjJNVlU1?oc=5",
-      "published": "2026-12-16T03:30:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "ce48b0209435",
-      "title": "NDI ett steg närmare – snart dags att ansluta på prov - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMEFrTjlCbFZVNlVFRmdlMDlrLVc5bDU0TkJydTAwckxyaUhsMXFvcUE4aEpqbi1qLVRUbnhLSFBnM2lpbThxZEloNkZaRmdkalloUVE2akItbDk1MDE4NkNJQVVLcXhhSTllRjhIdTlQVnEtOGZaWk9PeEZuUVotY0J4Vk80azR4ZDZFd3ZfaE9kbTVFYnRPaDM0aVB6ZWFtM1ctUVFtWXQ5NXRtLTctSFB3?oc=5",
-      "published": "2026-12-17T05:40:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "http://www.dagensmedicin.se"
-      }
-    },
-    {
       "id": "326d849cb7c5",
       "title": "Nya mätningar – kraftig ökning av influensavirus - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEpVRGFpSlFtS3dyWlBjNlNidk9NcXBURUU4dzJmY0RLR0swbHR5Z1BUZmt3MVc4N19MTElVU09jOGV2TkdodHpuclU0YTZJZVR0dzNhVThtT1E2SnFMc3pkZXEzNU44c05DSTZ5Z1o0dGFHUnhoLWdKbU1NRlMtQ1VHblh2bkxMWktwWDIwa3NkZ0t3WWxsYWx5WW52NkRBMk1nNGxkQQ?oc=5",
       "published": "2026-12-17T06:24:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "f86af1cbf8d1",
-      "title": "”Regelverket slår undan benen för patientorganisationerna” - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmhfa29LRndFdFNzdE4yajdRUWZfWmk2d3huUWR2XzEtai1fTFY4Nk1aMi1ham13djV2czU5dlZRZzF4Q3JxeUR6cVBMREJYR3V1aWZ3T1dGN3BKY21IbC1XdUFreXVnZjJnZVBiZ21aX1Y5eGFpV0lsbThxSjh1dUZQUzFXVllZMUR3cHIyOUd1cE1YN1BGeVltYUVhWFVZWGZF?oc=5",
-      "published": "2026-12-15T19:30:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -114,19 +74,39 @@
       }
     },
     {
-      "id": "88ec7056dfd6",
-      "title": "Avtalsrörelsen i gång – här är Vårdförbundets viktigaste krav - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGNfcVR6UENSQVlsbTRUa3dGWVNvREdENjB3ZHZNdWIzcXMtRXdPQS1mNERwSlpXaUJKSXNyQXVEMWphVDhiNVhseXBORUxlVlN0NWExSndnWmd4VHViQ2dXdXFVUGJZMUtmM1cwaXY5TGxVZUZ2ZFRadUU5VWtVZUViQjRwcml4N2NWWG5oNk5SMmFsbU5OaXRUd0szNlU0WnhGRGFQM2RLbGt5c0hRZ2Vjdw?oc=5",
-      "published": "2026-12-16T22:00:00+00:00",
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5",
+      "published": "2026-12-17T14:30:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
       }
     },
     {
-      "id": "b6413e0eb759",
-      "title": "Söktrycket på nivåer före pandemin på Stockholms akuter - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPblA4d0dTVmZVS1hWT2VyVWJxUmR4WWxVQjE3d1B2cDZZU2VvQkU2MGo3OVJoVzduTXZzRThIWGZBZGFaVTcwMUFiaXpaYTBma0JNSVlweWxodGJ1UFZCc0RXY0hxVG9lbGtlTG8tbVJpWXJ6NlNqdFcxLXZHMU9KUmlHeExQX1FwOVl6ZV9ta096bmZzZXVGQjlUZUpqR29GMzBLcWZFQ0tYcm8?oc=5",
+      "id": "f86af1cbf8d1",
+      "title": "”Regelverket slår undan benen för patientorganisationerna” - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmhfa29LRndFdFNzdE4yajdRUWZfWmk2d3huUWR2XzEtai1fTFY4Nk1aMi1ham13djV2czU5dlZRZzF4Q3JxeUR6cVBMREJYR3V1aWZ3T1dGN3BKY21IbC1XdUFreXVnZjJnZVBiZ21aX1Y5eGFpV0lsbThxSjh1dUZQUzFXVllZMUR3cHIyOUd1cE1YN1BGeVltYUVhWFVZWGZF?oc=5",
+      "published": "2026-12-15T19:30:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "4ba16c82279f",
+      "title": "NDI ett steg närmare – snart dags att ansluta på prov - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWV0eklHeUYyUHJnR0U4cGdYU0tpcEgybl8tdGRhTU9KQVRWelhTN2lMNUlha3J4bjdwUk5Bdm1aZDJZSmhWTE0tRE5ncjZpV1pETU0tR2dwZ1Q1OTRKX2JKc182M2NYY2lTdkx6S1dpc0htZ0RITnV0Z0xsYXlPcXp0WDIzQ0FmYTNuUVp4MXNWYVZJbUhQQXJna01nckRrSmxMcUo0QnpnQmpZNzB4eERpMA?oc=5",
+      "published": "2026-12-17T05:40:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "555bcc7e2ef3",
+      "title": "Nytt läkemedel ökar tolerans för solljus vid protoporfyri - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk5GLTBoQmZaTFNUZXY0VUlMOHcydXYyQW9xUEZYZ0JmbWN0SlJlWFBZQnhjOGNIVGlFWjR3ZlpNN3dmSGdCRWhRcU5ObGlvWEFpbVVGWXRCLUFGUTh6QVo2aW4ydGdLUVpCR3c5WmRrWlcxMGJLZUc5QUVGQWpiQTUtZ25MejBXLTFZZWRWSDlNY2dWMlA2aFVpeU96WkctWmN2MzFaS3hvTXdyQ0FN?oc=5",
       "published": "2026-12-17T01:20:00+00:00",
       "source": {
         "name": "Dagens Medicin",
@@ -138,6 +118,36 @@
       "title": "Genombrott för tablettbehandling vid AML - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGdiWXFKWmVvcklUbUNFSkw4bHJYYXlYWS1ObF9sa1pEZUlaaktnbmxYVG9NTkpLZGlHQ2o3bk14NVNRTWNCWEZXV3c0b05RX0VRYXBiLVBmTUs5N01CMnBYZ0RXUHg4czlEcE5tQkZ0Y3gwOXpxWXFPOXNXWmVzSXVJa0hJUWxYa2dGYzl0alZlaWQ2WDdzLWhB?oc=5",
       "published": "2026-12-17T00:44:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "5f33513765e5",
+      "title": "Obesitas får nytt kunskapsstöd om läkemedelsbehandling - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5",
+      "published": "2026-12-14T20:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "88ec7056dfd6",
+      "title": "Avtalsrörelsen i gång – här är Vårdförbundets viktigaste krav - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGNfcVR6UENSQVlsbTRUa3dGWVNvREdENjB3ZHZNdWIzcXMtRXdPQS1mNERwSlpXaUJKSXNyQXVEMWphVDhiNVhseXBORUxlVlN0NWExSndnWmd4VHViQ2dXdXFVUGJZMUtmM1cwaXY5TGxVZUZ2ZFRadUU5VWtVZUViQjRwcml4N2NWWG5oNk5SMmFsbU5OaXRUd0szNlU0WnhGRGFQM2RLbGt5c0hRZ2Vjdw?oc=5",
+      "published": "2026-12-16T22:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "c623d778346e",
+      "title": "Sjukhus i stabsläge efter stor ökning av covid - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2xKb3NVSmRmWmhLSUh5ZVlSTlNlTDdLc09pYnBvRzB3dl8wanJheUJCZDl2bXJxWElzVVNEMDBLVmpkaURINVd1S0liak9lLV9BZzRISWNITzZVX2ZQYi1MUThCOTVZYnhJTlpLMGk4Sy1wQWplRWhBZUJOT3FueDA2aW5BZTFzalJKOHlfRVhtWG9aN0k2cWplTUhLc3d5V2tza1h2Zw?oc=5",
+      "published": "2026-12-15T06:25:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -164,6 +174,36 @@
       }
     },
     {
+      "id": "ef14fb40ac97",
+      "title": "Ensam antikropp övertygar i tidigare linje vid myelom - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5",
+      "published": "2026-12-15T04:30:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "9d279f6a24c8",
+      "title": "”Epidemiläge” på sjukhuset i Uppsala - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOThKNzVoSnZ4VFpBY0xmY0xSMDg4VlRIa1dNdXZNVkNMb1h6V2xVc2V2c0EzT0RYZlhya2ltZlpsZDFhWVN5QlFKREhISWVEaTR2Qi1xWWhsRTM5aGpCbkh3akktYTZ3VzNaY1NKWC1hUGZUQ1dMSG5zb2IzRGZ2S2djNFBXM2RySW40WmU3dDM3Zk9aQ0VJ?oc=5",
+      "published": "2026-12-16T05:02:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "9cd6561ddec7",
+      "title": "Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5",
+      "published": "2026-12-16T05:45:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
       "id": "f4187d3d1560",
       "title": "Skulle du betala nära tre miljoner för att leva ett extra halvår? - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUNNTTg2cnRHTXR6akxBZVZzcUdPdU45Q0FaQ1poTFY0UGVFZTY4M1FOdUtvdGVNQlRMV1VsdTBHbW1TWGF6RHpwUkU0MTdsb05KU2JtTjg0b3YtWGNQS1hKYU1lUHR1NW4wMGRnTG5TdU1nVFNzaWpIZUVpM3cwTjFvcFZHZUhRMGZtbHA5bFFPUUs1V1plUllveHhhNy1Zel9tYV8xbDZhd29JS0E?oc=5",
@@ -184,30 +224,20 @@
       }
     },
     {
-      "id": "9cd6561ddec7",
-      "title": "Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5",
-      "published": "2026-12-16T05:45:00+00:00",
+      "id": "70c9fc5d5ff3",
+      "title": "Sverige kan behöva betala mer för läkemedel - Läkartidningen",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzRpYUxKMkM3bFZ0cmtwdTBkbFpXd3BlWXJOTm5CcHlnM2FHSmdyV1ROV1NpX3ZzeEVSYVE0bDc5MFV3OTNxNXdEM3NPSl82blZKcHpEVjkyWlRFLTROUmpFQXgyNmtqWDFRSWh1U2hOdF83T2pyRnU0QzUwZEo1bFhRZkU?oc=5",
+      "published": "2026-12-01T13:46:42+00:00",
       "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
+        "name": "Läkartidningen",
+        "url": "https://lakartidningen.se"
       }
     },
     {
-      "id": "9d279f6a24c8",
-      "title": "”Epidemiläge” på sjukhuset i Uppsala - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOThKNzVoSnZ4VFpBY0xmY0xSMDg4VlRIa1dNdXZNVkNMb1h6V2xVc2V2c0EzT0RYZlhya2ltZlpsZDFhWVN5QlFKREhISWVEaTR2Qi1xWWhsRTM5aGpCbkh3akktYTZ3VzNaY1NKWC1hUGZUQ1dMSG5zb2IzRGZ2S2djNFBXM2RySW40WmU3dDM3Zk9aQ0VJ?oc=5",
-      "published": "2026-12-16T05:02:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "b032da968287",
-      "title": "Sämre skydd av influensavaccin än väntat - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclVkcU5zMDBhNnlFNWVoUEVBNE5vX3V5MEViVlVqX1NLUEZmcWRIMnp1c1FBSl9aQ2VMc3RJd0x4MjlMTnpUcXlpLUhFZHZKbWRKRld2QjlSa1NrTDZfblhlR2lwV2tzUnFkZGJBVVdBc2VtSmVLMjRyVGFvOFF3dUdHYXRsdnhHZkU1Yy0yaGRDWmpnU2dRTzUxVThzXzA?oc=5",
-      "published": "2026-12-14T00:04:00+00:00",
+      "id": "4a48a64dc315",
+      "title": "Ny typ av kolesterolsänkare får begränsad subvention - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQldGM19vVkdRNDZ5NWRlQmI5Tjl4ZW4zTFhUYkhuSy0xd1Roams4MjZZUWlDdGdmOWQ1UjZSaEFvbmZVTW12bllHWjNUdndGSngzdmN1dTh4dGRVZWExZkRlOU5TVkY5SmlsNTBsTGdDQjU1V0JuaHlmejVFNzBvdHVqczA2UndFaFFSMzA5SU5kZFczWE01MHNMQ2FzdGczT0g0N1dFY2pTclZQTXFnQ0ZR?oc=5",
+      "published": "2026-12-14T03:03:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -224,46 +254,6 @@
       }
     },
     {
-      "id": "4a48a64dc315",
-      "title": "Ny typ av kolesterolsänkare får begränsad subvention - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQldGM19vVkdRNDZ5NWRlQmI5Tjl4ZW4zTFhUYkhuSy0xd1Roams4MjZZUWlDdGdmOWQ1UjZSaEFvbmZVTW12bllHWjNUdndGSngzdmN1dTh4dGRVZWExZkRlOU5TVkY5SmlsNTBsTGdDQjU1V0JuaHlmejVFNzBvdHVqczA2UndFaFFSMzA5SU5kZFczWE01MHNMQ2FzdGczT0g0N1dFY2pTclZQTXFnQ0ZR?oc=5",
-      "published": "2026-12-14T03:03:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "70c9fc5d5ff3",
-      "title": "Sverige kan behöva betala mer för läkemedel - Läkartidningen",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzRpYUxKMkM3bFZ0cmtwdTBkbFpXd3BlWXJOTm5CcHlnM2FHSmdyV1ROV1NpX3ZzeEVSYVE0bDc5MFV3OTNxNXdEM3NPSl82blZKcHpEVjkyWlRFLTROUmpFQXgyNmtqWDFRSWh1U2hOdF83T2pyRnU0QzUwZEo1bFhRZkU?oc=5",
-      "published": "2026-12-01T13:46:42+00:00",
-      "source": {
-        "name": "Läkartidningen",
-        "url": "https://lakartidningen.se"
-      }
-    },
-    {
-      "id": "3293700d26fb",
-      "title": "Kommer alla runt bordet att få fira jul igen? - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0hkbThZZkVUSENZVmJVNHYxZUZZWEtUYzBNcFI2WWM4N3o3QWhweUlXdWtEakp3azZzcmdQbE9iU09OaktXeUZLZFkxZW5UaWhwTFBKZG91T3BkYnJGS0JpQlQyTmFUSXUzd2JmcWtpUHBZcXBhb2tXeGVXOC1feV9JYTc2bWUwM095alRzUjVRT0I3ZVF2NVBLaTdGVVM5cUxXOA?oc=5",
-      "published": "2026-12-16T14:30:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "e84404598d15",
-      "title": "Ny lag hindrar äldre och sjuka att få sin medicin - Dagens PS",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDMwN0ZLMG9DcVFTLTBTTFB1MmpEV3VFbG93MW5MN0MtR3FpLUdkWERlOEdPVHdMLVprcXlQcmpPcVlBWUhvSE1RbzlIclRxMzBWV3g2blZ2TFNxWDZTa01tMjh3WDRlZ19wTHRaTHpWSDllR253ZXVlaHdoZExwZkNWcTNDMFE?oc=5",
-      "published": "2026-12-08T12:22:13+00:00",
-      "source": {
-        "name": "Dagens PS",
-        "url": "https://www.dagensps.se"
-      }
-    },
-    {
       "id": "5934cd66dd10",
       "title": "Livestreaming för försäljning av medicin är förbjudet för att skydda patienters hälsa. - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZW51WWNwWExWcHVqTEpORnVEVjEzUHNrSjJKRUxwdzIzM2d6ZnRfNDBYQVhvM2FEY0FsaWdneGN4bmc1YVAzUDdwTWhQMWdMTHlWQnlFM2szS1hJaFViQnNxaGlsdm95WTdObUd0WXpZMm9lZHJYSy0tRjR3TmtzN1NsMm1CQWs?oc=5",
@@ -274,30 +264,20 @@
       }
     },
     {
-      "id": "ef14fb40ac97",
-      "title": "Ensam antikropp övertygar i tidigare linje vid myelom - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5",
-      "published": "2026-12-15T04:30:00+00:00",
+      "id": "e84404598d15",
+      "title": "Ny lag hindrar äldre och sjuka att få sin medicin - Dagens PS",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDMwN0ZLMG9DcVFTLTBTTFB1MmpEV3VFbG93MW5MN0MtR3FpLUdkWERlOEdPVHdMLVprcXlQcmpPcVlBWUhvSE1RbzlIclRxMzBWV3g2blZ2TFNxWDZTa01tMjh3WDRlZ19wTHRaTHpWSDllR253ZXVlaHdoZExwZkNWcTNDMFE?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
       "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
+        "name": "Dagens PS",
+        "url": "https://www.dagensps.se"
       }
     },
     {
-      "id": "264df9aaa4c6",
-      "title": "Sobi byter vd – rekryterar toppnamn från amerikanskt bolag - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWm41SEZtaFVKTFYwT0w1UkVvc0pZQ2JRcWJ6Vmd4bkMzUG9RZXRPbEY4dkxfRzRfMkVWQ3E5cHV0SXFtOGJvZEdLb3dQMzgzaVVpQjBCREt5MVhoLTdac2J1NjlDNkRlNkhiZzJCcXdqRnN4NzJZUUU2cTJ5STlnTU9uZXZCSDZhbHNTeHlQTHVrVnBkNnJGWFJvb0pTQVdzSmltY0xjbnBVTlE?oc=5",
-      "published": "2026-12-14T02:01:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
-      "id": "ec83e04fe1ff",
-      "title": "Här är årets främsta forskningsnyheter - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOExuQ2hhOTJIUUVDcW5aS2xQeno2cW1IMlVxb1dORmtnUGZQOWZOTHZ4ZG5OcS1YUzZuYmpzMzNLZkNQd01qRDNKQ2lXWkFac3dfY1JyY2hSZ2Z5Vk9ZVm5yelBUZVVva1VIREpUMXRXbWxwN3RiSnYxMDVxQlh6dXY4blNUN3p4S21NX0dON3BpUUc5Unk5bG11UFZWdw?oc=5",
-      "published": "2026-12-13T20:00:00+00:00",
+      "id": "fd3fde24fcdf",
+      "title": "Prepandemiskt söktryck på Stockholms akuter - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGR2bThfbEJJMDdzVzU0TEhuZVBxbjhPNkY1akxKZkJHZS1BTy1TYTJlTDNLZ2JoQVpJdTJjNTVzRk1NU1RtNFVDNFhWSXZ1Tmltc21lcEs2NzVxLVE5LVJoQzJnZWIwYkMtVFNZckFMYmFCdTJBdVByREpYaGVfOGJvTUxQTDFEUmZ0RHFGdTBQR0lrVnBGMDV1Zw?oc=5",
+      "published": "2026-12-17T01:20:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -334,6 +314,16 @@
       }
     },
     {
+      "id": "b032da968287",
+      "title": "Sämre skydd av influensavaccin än väntat - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclVkcU5zMDBhNnlFNWVoUEVBNE5vX3V5MEViVlVqX1NLUEZmcWRIMnp1c1FBSl9aQ2VMc3RJd0x4MjlMTnpUcXlpLUhFZHZKbWRKRld2QjlSa1NrTDZfblhlR2lwV2tzUnFkZGJBVVdBc2VtSmVLMjRyVGFvOFF3dUdHYXRsdnhHZkU1Yy0yaGRDWmpnU2dRTzUxVThzXzA?oc=5",
+      "published": "2026-12-14T00:04:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
       "id": "b263f56fb04c",
       "title": "Fetmamedicin dödar glädjen över julbordet - e55.se",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXU3dkZ2c0Q1eVZ2UWlqazNhSFRtNjNrQjNvbFJCdUhMaEc4RGFvWE9jVjBMUHpVaUJoMUJCY05kNGZvY0p3ZFBNUzJjSm40MzdDNE9QakhtX2ktbGltN0J1d3ZYajFsM290M0Rna2I4ejhZSEJpc3dkT1E1aWhtaWZ1RVFVVTA?oc=5",
@@ -364,16 +354,6 @@
       }
     },
     {
-      "id": "bb813942a15b",
-      "title": "”Låt oss inte halka efter i forskning om kvinnors hälsa” - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdmhrYWhGNzNiU3NTNWpIUGxhcGVONEExU29xejBuUGJ1TlJIemNId0lOUHA1ZmN1SlNCWk5KT2l0Zl9QXzdFdGxMeGRPbldBb29uY2Y5S1ZyNEo5ampRQW5YVE5aUmtBcDAtc2VOczk3SDZIQ3l1cjlnaEtLU2tYNThEdnVNWXNvN3p5aTJ0TmUzdVo2RzFES1lFYVMzUUNh?oc=5",
-      "published": "2026-07-02T07:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
       "id": "0f9aafea0a18",
       "title": "Pappor med högre föräldraersättning har bättre psykisk hälsa - Forskning.se",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTFGOGk5MEdYN29yRHQtTVpDS1JXUXhFN1NwY2JkWUJNaFZmM2RIWFAxeXRPWTE3NGRnN0EtQjJrNlVmZkFpNnhwd0ZFWlhpdndNVFdsMlFaYXFBbzdVdTVSZDd6bWhCTDU0ZmdZRURDOVpkLS10eTc5QWJQaW91cVdzcGVGTW9HcHRVc1Brd0pyaGhaV2VaeQ?oc=5",
@@ -381,6 +361,16 @@
       "source": {
         "name": "Forskning.se",
         "url": "https://forskning.se"
+      }
+    },
+    {
+      "id": "bb813942a15b",
+      "title": "”Låt oss inte halka efter i forskning om kvinnors hälsa” - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdmhrYWhGNzNiU3NTNWpIUGxhcGVONEExU29xejBuUGJ1TlJIemNId0lOUHA1ZmN1SlNCWk5KT2l0Zl9QXzdFdGxMeGRPbldBb29uY2Y5S1ZyNEo5ampRQW5YVE5aUmtBcDAtc2VOczk3SDZIQ3l1cjlnaEtLU2tYNThEdnVNWXNvN3p5aTJ0TmUzdVo2RzFES1lFYVMzUUNh?oc=5",
+      "published": "2026-07-02T07:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -414,6 +404,16 @@
       }
     },
     {
+      "id": "8dbda4df84ea",
+      "title": "Avrådan från hostdämpande eller slemlösande läkemedel vid hosta - Region Blekinge",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQU2ZVNDM0VEZwX0FVVlNRSDRJNnMySmh5dnJBV0xqRGlvX1pkc3lVZG95RFFBR01VbXA2eU9MQlYzTE84MzFQMlBqWHQ0NzNLVUVIaUloMkFiX0l5WTUtQ3Nna0N1ajJoR3Awc1B4WjV3MTc0bWVNR3dSa1l2eE1mbHpQQzBIMF9pSmoxZy04NUhZWTBNUU1FQkpqNkpwTHhRSHotUG9FR1NoRFR0NUc4TzZZUDdhRmZ4bktwY3RseU5qYThvd19nUzdoSmdRd0xZekQ2NmtIVk1SNHVaMk9mSGxJNXZSblc1RHFwd1hoSjNydEhnbUhCcFR0a2c0enNYWTRzTUlkenphNV82UHFNeTl4bEJBdl9HN2dzdTFoS0J5c2NobWt4X3FUYU0wUExFMlZhNjJNWk50Q2EteTk2YzI0MW9uRzU5bDFWb1ZNSWFBYmc?oc=5",
+      "published": "2026-10-21T07:00:00+00:00",
+      "source": {
+        "name": "Region Blekinge",
+        "url": "https://regionblekinge.se"
+      }
+    },
+    {
       "id": "d1df9cd5cf8a",
       "title": "Nya läkemedel för viktminskning på väg - Forskning.se",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpU2NtTVBnR1gyekhwVGdzYldsMzhaS3l6d2FiR3JQVVlDZExMaUhLUzNmeW8xbE1uRkFJVVNxZlM2RG56Z3ZlOFgyc0FScUhSYllOd2RoaEdvNnRsUnA0dE8ySDZpZHRhRy1fN2ZZSnVyUQ?oc=5",
@@ -431,16 +431,6 @@
       "source": {
         "name": "ICA Gruppen",
         "url": "https://www.icagruppen.se"
-      }
-    },
-    {
-      "id": "8dbda4df84ea",
-      "title": "Avrådan från hostdämpande eller slemlösande läkemedel vid hosta - Region Blekinge",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQU2ZVNDM0VEZwX0FVVlNRSDRJNnMySmh5dnJBV0xqRGlvX1pkc3lVZG95RFFBR01VbXA2eU9MQlYzTE84MzFQMlBqWHQ0NzNLVUVIaUloMkFiX0l5WTUtQ3Nna0N1ajJoR3Awc1B4WjV3MTc0bWVNR3dSa1l2eE1mbHpQQzBIMF9pSmoxZy04NUhZWTBNUU1FQkpqNkpwTHhRSHotUG9FR1NoRFR0NUc4TzZZUDdhRmZ4bktwY3RseU5qYThvd19nUzdoSmdRd0xZekQ2NmtIVk1SNHVaMk9mSGxJNXZSblc1RHFwd1hoSjNydEhnbUhCcFR0a2c0enNYWTRzTUlkenphNV82UHFNeTl4bEJBdl9HN2dzdTFoS0J5c2NobWt4X3FUYU0wUExFMlZhNjJNWk50Q2EteTk2YzI0MW9uRzU5bDFWb1ZNSWFBYmc?oc=5",
-      "published": "2026-10-21T07:00:00+00:00",
-      "source": {
-        "name": "Region Blekinge",
-        "url": "https://regionblekinge.se"
       }
     },
     {
@@ -474,16 +464,6 @@
       }
     },
     {
-      "id": "3d1fdd6f901c",
-      "title": "\"Att få slut på AIDS börjar med tillgång.\" - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2xjMS1lY3F2UkF0azllUTJmc2FyTWZQTko3ZnJnQ1ZqNlFtVm5oWmNqQUpkX05FbXJoVi01WnBfbFdqUzBTejlyNDB5MkhwXzNydXhfOEVpNmhuUDJOZDgwZ204bklDcWFuUnoyQjMySWZz?oc=5",
-      "published": "2026-12-17T05:19:30+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
       "id": "685fae0d99d8",
       "title": "”Hälsolitteracitet handlar lika mycket om vår egen förmåga att göra oss begripliga för patienterna.” - Janusinfo.se",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVXV1VXRUZ1N0cWJIVmdnNHNBb3hpdUQ2dm9YaUkwbkFPS0wtZ1E2YVZjUHh0UFBaWXc3ejlfRkNFTUgtOFJqWHFjc1ZTaXpUZy1tM2pjT2t4S3hZUEthcmlWRzdQS1M2cmFpenZEaFZyRGZ6MTVJeDdVMjVXalNJdUxxam1DR2VYZF9oNVprVVdSZEM5ZjdJYkJWYjZ0M3ZJcXpfU18tdVE3NlR1LXNoazdnVXlvNlBRbUt1TXRIRFpHaG54cG1vSlpwMmpWeWNZaW02eHNiWlU1RFZRV3k1WmtBTjdzWVh3NG5lU1JaSHI2X2c5Wk50M3k0VTlQNjVvR3F0TlNycHhsTmRyQ3J5N0tMNDJ4VWp2?oc=5",
@@ -504,16 +484,6 @@
       }
     },
     {
-      "id": "8a779278e393",
-      "title": "Därför byter Kry affärsmodell – handlar inte om pengar - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWk0aFVqRk5fUjNOY1BKcmUtRWlCX2FndDB5bFdHcjJITk1EMVNkNC0yZWdKeENRaC1DX0ptMW1QZVZTbGlDQlE5b0JoZnVtZHp3MllGMVk2QnBkODY1MUJaUGprd0I5N3o2eWc5RzM5c0Q1MWVPbm45VTRHSnhpdlZyOWlmZmFha1ZPZ0JSMGZQVW5xZUpmX3JObzZPX2stTmQ5dmVPbUFwbFBGeEhCOUxJNEY?oc=5",
-      "published": "2026-12-11T04:06:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
       "id": "abb252db4280",
       "title": "”Sverige behöver ett nationellt centrum för samisk hälsa” - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQazdkdlFmaFVia0hoSnp1Tmt3TFNqMzZiNXYzRkZESWRBLVBselhkeXZkVDAyUmNYZ1NXWXFOQ3VxX2xoNW1pQVR2T3QtY0RpUDFiamxnbFd3dFF1NGxWcHdyRUZndGJKSXQtWHRaaWdJQk5pdVhFUTg3bWRxcDY2UzVYWjV6YzN2YTFFX1RyV1hsd2dCOUI0YW8xazJtbklwUGc?oc=5",
@@ -524,13 +494,13 @@
       }
     },
     {
-      "id": "bdf9c44865aa",
-      "title": "Nyblivna pappor med högre föräldraersättning har bättre psykisk hälsa - Mynewsdesk",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNXzUwcFNLSEF1U2VEWk9ZOVpNWDhGamV0Q3JuclhwZDNic3lFYXVlTG1vblpoNnU1UWR1b1BNS0FzQ241NXRWZHB1eGFJN2RVRE1pNC0yYzB1X0pGMkpBckUxbjhRWndCR0JxVmdIUHAwTzBHOFI2ZU5IN0FJUWxMTjRmVGt3eUVkSWZNUjk4YnZsWlBZcFJ3VWQ3QWM0UVpucFV3SEhCNmRQNHNIQ3RDSUNvLVA0elpBekk5dGhYQW5fOS1UWlNBTVpB?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
+      "id": "8a779278e393",
+      "title": "Därför byter Kry affärsmodell – handlar inte om pengar - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWk0aFVqRk5fUjNOY1BKcmUtRWlCX2FndDB5bFdHcjJITk1EMVNkNC0yZWdKeENRaC1DX0ptMW1QZVZTbGlDQlE5b0JoZnVtZHp3MllGMVk2QnBkODY1MUJaUGprd0I5N3o2eWc5RzM5c0Q1MWVPbm45VTRHSnhpdlZyOWlmZmFha1ZPZ0JSMGZQVW5xZUpmX3JObzZPX2stTmQ5dmVPbUFwbFBGeEhCOUxJNEY?oc=5",
+      "published": "2026-12-11T04:06:00+00:00",
       "source": {
-        "name": "Mynewsdesk",
-        "url": "https://www.mynewsdesk.com"
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -544,13 +514,33 @@
       }
     },
     {
-      "id": "63ed32a4a5cf",
-      "title": "Apotek och vård övar för bättre beredskap - Via TT",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNektkM3dHMDJWcjZpOHZWWExzWExpMVVBdnEtYm0tUGVKRVM5QnJhNkJ2VWhEb1ZjekFjUjJhMjRoR1pmR1Y1VENROG13bmY2c3dIcjZWZHg4bUlablRKbXZhRks3OWdVbXpKM2xpYUhBcEVkdDNiWWkzUDhScHdsQXFWZVNwMnNRcXBJSWx4TVlIYUd4Q3oxYzRDRjY1ejJxT1NLZVFxZ1FLWW1kWlVMVQ?oc=5",
-      "published": "2026-09-24T07:00:00+00:00",
+      "id": "bdf9c44865aa",
+      "title": "Nyblivna pappor med högre föräldraersättning har bättre psykisk hälsa - Mynewsdesk",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNXzUwcFNLSEF1U2VEWk9ZOVpNWDhGamV0Q3JuclhwZDNic3lFYXVlTG1vblpoNnU1UWR1b1BNS0FzQ241NXRWZHB1eGFJN2RVRE1pNC0yYzB1X0pGMkpBckUxbjhRWndCR0JxVmdIUHAwTzBHOFI2ZU5IN0FJUWxMTjRmVGt3eUVkSWZNUjk4YnZsWlBZcFJ3VWQ3QWM0UVpucFV3SEhCNmRQNHNIQ3RDSUNvLVA0elpBekk5dGhYQW5fOS1UWlNBTVpB?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
       "source": {
-        "name": "Via TT",
-        "url": "https://via.tt.se"
+        "name": "Mynewsdesk",
+        "url": "https://www.mynewsdesk.com"
+      }
+    },
+    {
+      "id": "3d1fdd6f901c",
+      "title": "\"Att få slut på AIDS börjar med tillgång.\" - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2xjMS1lY3F2UkF0azllUTJmc2FyTWZQTko3ZnJnQ1ZqNlFtVm5oWmNqQUpkX05FbXJoVi01WnBfbFdqUzBTejlyNDB5MkhwXzNydXhfOEVpNmhuUDJOZDgwZ204bklDcWFuUnoyQjMySWZz?oc=5",
+      "published": "2026-12-17T05:19:30+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
+      "id": "4fe0e8c5a111",
+      "title": "”Hållbar vård skapas i mötet mellan patient och behandlare” - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVpsTmZDRm1xbzNrQVVmNnBxNHNhRGx4RU94cmNrXzMwZEFSdjRLU3NrbDU4Y1VKYVNUQTNuSzc1aWhYd1FkcHR6YldFaGVTRkNObjR0TV9GdTBIWnc2b3pPLWFjNEdLcHJFS1dFQWlfajJqXzJvRmZ5TG0tX0g4VkF4ajQxYUI5a1BqaUR3eUxKQ3dpSHFaRE91enF2dGVJRVR5UQ?oc=5",
+      "published": "2026-09-13T07:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -564,16 +554,6 @@
       }
     },
     {
-      "id": "7aa79877aa6c",
-      "title": "Kan Ozempic förlänga livet? Nu testas teorin - Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVR4QTZ1c3k1dmtqM09PR3dQQVh2bEdCcWdxR3ZLOUh2OWtCRTc4SzdIVnY4Y0RDQnFMTVFkcWFQWHNjLVdSbEMwbUxwZ2R3M2tZMlpBUkZ3cTd4SEUxZWVRYmNrZW1vQ3VrS29LRVAzX1k2LVlwVlY5Y3pCNlF0YzJjV3VISk13SWJ2WjltVmc?oc=5",
-      "published": "2026-12-06T08:00:00+00:00",
-      "source": {
-        "name": "Aftonbladet",
-        "url": "https://www.aftonbladet.se"
-      }
-    },
-    {
       "id": "dd7b78a69ae3",
       "title": "Läkemedel - Ny Rutin för penicillinprovokation hos barn och vuxna i primärvården - Region Blekinge",
       "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNaUtjS1NOSkVzQ2ZxMl9TV3J3VjdPVjFreE9FbFQxRUlRRUhDeUFETkVwYlJkeUg3bXB1OXVlQ01pVUdGY0E4S20taUhQU2tCbUJYMHVZeHcwMzdMNElsOFFGWVYzNXhCcGlrd1ZBT0hEaWdzcTYtTTRLcHUwLWk1UEpUbWprWFJveEV5aGxsME16eFlJVzJPZTV5R0RLb0pPOFFIYnNBMG5rYnFUODJSMUE5S0tHTDVVcjlmUUVnSWpDMzZXMHBPMVZvTnBiaEN1UmkzdXd1TUVRM09TUXZmZVRONUxYaW9aT1VjeXI1TXJLLXVxV0gyT0xCYi03ZklZNkhIRWgyTHVFVF9nRDFyeThTX3FyMWVHekdqc2ZmX095ZzZWWVN1U1M0YjVEa2xTWTFyRDFyRXdBbnBIcWZYMDlyU1R1UUxFUGRxTjR5clIweDhZOTk2enhPNmVsOFluNVRTVlFYajc?oc=5",
@@ -581,6 +561,26 @@
       "source": {
         "name": "Region Blekinge",
         "url": "https://regionblekinge.se"
+      }
+    },
+    {
+      "id": "63ed32a4a5cf",
+      "title": "Apotek och vård övar för bättre beredskap - Via TT",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNektkM3dHMDJWcjZpOHZWWExzWExpMVVBdnEtYm0tUGVKRVM5QnJhNkJ2VWhEb1ZjekFjUjJhMjRoR1pmR1Y1VENROG13bmY2c3dIcjZWZHg4bUlablRKbXZhRks3OWdVbXpKM2xpYUhBcEVkdDNiWWkzUDhScHdsQXFWZVNwMnNRcXBJSWx4TVlIYUd4Q3oxYzRDRjY1ejJxT1NLZVFxZ1FLWW1kWlVMVQ?oc=5",
+      "published": "2026-09-24T07:00:00+00:00",
+      "source": {
+        "name": "Via TT",
+        "url": "https://via.tt.se"
+      }
+    },
+    {
+      "id": "7aa79877aa6c",
+      "title": "Kan Ozempic förlänga livet? Nu testas teorin - Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVR4QTZ1c3k1dmtqM09PR3dQQVh2bEdCcWdxR3ZLOUh2OWtCRTc4SzdIVnY4Y0RDQnFMTVFkcWFQWHNjLVdSbEMwbUxwZ2R3M2tZMlpBUkZ3cTd4SEUxZWVRYmNrZW1vQ3VrS29LRVAzX1k2LVlwVlY5Y3pCNlF0YzJjV3VISk13SWJ2WjltVmc?oc=5",
+      "published": "2026-12-06T08:00:00+00:00",
+      "source": {
+        "name": "Aftonbladet",
+        "url": "https://www.aftonbladet.se"
       }
     },
     {
@@ -644,13 +644,13 @@
       }
     },
     {
-      "id": "44052ea9b0b0",
-      "title": "”Diabetesvårdens framsteg måste komma alla till del” - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVEthQVFkLUdqa3JWTTdvZ1FJT1VqTmlOQlhWLTV3dElhcEZWVkV3NHlXNlBHcmRZc1g0clNVT2tVT3lUM3B3ZXM4eDdfNmpUdFFrVUQwdkxTUVZZV3Z2QlVaUldtSUxUemtWd1R0NjdtNjA5QUE2THhyLU9qUzk3c0dDSzl1WlJFdkRITU0xMFhYVnVtVTZEbWI0SQ?oc=5",
-      "published": "2026-12-10T19:30:00+00:00",
+      "id": "f08ccd5b221a",
+      "title": "\"När nya behandlingar dröjer förlorar Sverige mer än hälsa\" - Lif – de forskande läkemedelsföretagen",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNE9QcXEtQVRvYThFMlR6MDFzTmNFRmxVUW5ac2J6eHdGaGJwSk9ZNm92VU8ybUNvMFI5ZkpIc0JtODNhR1lDNjJTdURsSFdpRkhqYlAtVDFTSFctNHpPUkxMb09YY0FmcWNUQ2ZzNFN5S19YZTR0Uy1ERkkzS1lhMDlfLUs2RVRUZVJ6TkFlNnVLdzJLZ25F?oc=5",
+      "published": "2026-07-08T07:00:00+00:00",
       "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
+        "name": "Lif – de forskande läkemedelsföretagen",
+        "url": "https://www.lif.se"
       }
     },
     {
@@ -664,16 +664,6 @@
       }
     },
     {
-      "id": "f08ccd5b221a",
-      "title": "\"När nya behandlingar dröjer förlorar Sverige mer än hälsa\" - Lif – de forskande läkemedelsföretagen",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNE9QcXEtQVRvYThFMlR6MDFzTmNFRmxVUW5ac2J6eHdGaGJwSk9ZNm92VU8ybUNvMFI5ZkpIc0JtODNhR1lDNjJTdURsSFdpRkhqYlAtVDFTSFctNHpPUkxMb09YY0FmcWNUQ2ZzNFN5S19YZTR0Uy1ERkkzS1lhMDlfLUs2RVRUZVJ6TkFlNnVLdzJLZ25F?oc=5",
-      "published": "2026-07-08T07:00:00+00:00",
-      "source": {
-        "name": "Lif – de forskande läkemedelsföretagen",
-        "url": "https://www.lif.se"
-      }
-    },
-    {
       "id": "47c1af386ee9",
       "title": "Nya regler på apoteket – det här behöver du veta inför 2027 - News55",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0VQN3U5NkhrNWlDVWEzWENUNjdnVG9WQVFtLWFYb1BCRk42WkI0RVhyMjVkMlFhTFYwY2J1TzdGYUEzTENySGowQWpSTmxNRjhLZjJJZDUxMThnVFNBSWNxeml2bjhHMldCMVdxREl3WjdjVE9tbnVtcGUwX3JCb1JtUzd4MTZsa2Z1ZlNDTQ?oc=5",
@@ -681,16 +671,6 @@
       "source": {
         "name": "News55",
         "url": "https://www.news55.se"
-      }
-    },
-    {
-      "id": "a40dee7cf31c",
-      "title": "Rapport: Så kan vårdpersonal orka arbeta längre - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVBCdFVJcUxmNWpicUJ3Y1p4THlxM3lON01HQmdfQXR3YmZScHhTQy03MGU3NGI0TTdVcU5LMEVBc1NCS3JLX3RlRjBEMU02YW93YUl6TEc4TjhsNUZwV1ZUejAyNFFBS0xKdHVsLWxNeldYUFdsWWNXZlpGb1dkSGxHSmVtem83TVA1dF9za1owWENqN3NMeDE0TDBrTGc?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -754,16 +734,6 @@
       }
     },
     {
-      "id": "398e4e07ac90",
-      "title": "Ny lag slår mot äldre – nekas köpa medicin på faktura - Metro Mode",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWN2QUFZcy1ERFFoWktpQVdpb1pFRWRMb0ZBWEpoSzk4NV8tTGhDaTRvcFpuZXJRb2hYTVBIWkhVZDd6RkNoRzJzclhhd09YbEQya1ZrdFRCWHd5QnAxSXpMQU9ZcW55NlRtRW1HMHNXbEQ2VldKRTVucGpaekdlcjRPX2dfZw?oc=5",
-      "published": "2026-12-08T08:00:00+00:00",
-      "source": {
-        "name": "Metro Mode",
-        "url": "https://metromode.se"
-      }
-    },
-    {
       "id": "46ea837f5393",
       "title": "Finlands nya FinTrials-modell försnabbar de kliniska prövningarna med läkemedel och medicintekniska produkter - Valtioneuvosto",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSzcxS0ZmaFJXMXVBa1RRc3NTclZXZ1U0dEVIZGxON09Wb0hPcnJBeEZZYmZyT0x4eEJwaVQtTHJKdnZPVHczRkhKeElST18zalVpal9WNWlSRE90c3F1M2ZXd255RGxvcjRkaHNpOXJhT2RuVFZ6dGNZcVhaRGJoZ21ITVdIQTZmZzUtQzVBT244bVhGeGhWSkVDdlBRS1pmZjBEb3p1VVlTSURoRnFXVy1wTE1pZXpUeVJSRGZGM293UmNCaXpHcl9ITXc0eWFoYzRfQkNKa0JNV2ZNRjhyYm53?oc=5",
@@ -771,6 +741,16 @@
       "source": {
         "name": "Valtioneuvosto",
         "url": "https://valtioneuvosto.fi"
+      }
+    },
+    {
+      "id": "398e4e07ac90",
+      "title": "Ny lag slår mot äldre – nekas köpa medicin på faktura - Metro Mode",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWN2QUFZcy1ERFFoWktpQVdpb1pFRWRMb0ZBWEpoSzk4NV8tTGhDaTRvcFpuZXJRb2hYTVBIWkhVZDd6RkNoRzJzclhhd09YbEQya1ZrdFRCWHd5QnAxSXpMQU9ZcW55NlRtRW1HMHNXbEQ2VldKRTVucGpaekdlcjRPX2dfZw?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
+      "source": {
+        "name": "Metro Mode",
+        "url": "https://metromode.se"
       }
     },
     {
@@ -788,6 +768,16 @@
       "title": "Så mycket tjänar hälso- och sjukvårdsdirektörerna 2026 - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkxvZGozRnNGZDd1cUhZSWJRQTJhcmF4THBvYk11VGFZdTFqN0xLalBtRkRENmt6MlBBZlR6bndyX0RzTlJHWXVpenZIdkFmSTZ2LUxXT2dQRmlTZVhnY09fSWFDc1BEblF0SlI5NGpZZVpIMmZvdWtyZGRjQnFXWjVlSjNkLTNjaVBOY3MzSm9IMkxiRG9lS2F3YWloVGNvN2hSUGVCMHdSRGM?oc=5",
       "published": "2026-09-02T07:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "44052ea9b0b0",
+      "title": "”Diabetesvårdens framsteg måste komma alla till del” - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVEthQVFkLUdqa3JWTTdvZ1FJT1VqTmlOQlhWLTV3dElhcEZWVkV3NHlXNlBHcmRZc1g0clNVT2tVT3lUM3B3ZXM4eDdfNmpUdFFrVUQwdkxTUVZZV3Z2QlVaUldtSUxUemtWd1R0NjdtNjA5QUE2THhyLU9qUzk3c0dDSzl1WlJFdkRITU0xMFhYVnVtVTZEbWI0SQ?oc=5",
+      "published": "2026-12-10T19:30:00+00:00",
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
@@ -914,16 +904,6 @@
       }
     },
     {
-      "id": "397e78d59438",
-      "title": "Ozempic får oss att glömma hur hälsa ser ut - Timbro",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1ckUtckhnN1M4VjU3REl1U2tETm5NZ1lvN09nYXB6UzhoWjRva3BINHhQOVgxUUtBMWZabXNIUjlsNnZWcVdUUFlFbkdaVDhQOElRUENtWURCd1R4aldjWXFsNHZ3TWZYRXVaV0Rna0pGeGlxaEtzWHhR?oc=5",
-      "published": "2026-06-22T07:00:00+00:00",
-      "source": {
-        "name": "Timbro",
-        "url": "https://timbro.se"
-      }
-    },
-    {
       "id": "23c183aabbe5",
       "title": "DEBATT: Högkostnadsskyddet för medicin måste återställas - Sundsvalls Tidning",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1dsT3ZYc3BTdUVvUFJHekRPZkU1ZHpJYTJwYkl2MmdfTDlFUDMyb0NYWEp2a3BhOGgzNGxfRUVaU0ZtQzRPYmZVNm85ZU9ucWt3TzhGTnprbEV0STJnMnJIUUZEbmxZWDJaemlvZ1BSWFdicXhVN2F0Z0pBYXpUVQ?oc=5",
@@ -931,6 +911,16 @@
       "source": {
         "name": "Sundsvalls Tidning",
         "url": "https://www.st.nu"
+      }
+    },
+    {
+      "id": "397e78d59438",
+      "title": "Ozempic får oss att glömma hur hälsa ser ut - Timbro",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1ckUtckhnN1M4VjU3REl1U2tETm5NZ1lvN09nYXB6UzhoWjRva3BINHhQOVgxUUtBMWZabXNIUjlsNnZWcVdUUFlFbkdaVDhQOElRUENtWURCd1R4aldjWXFsNHZ3TWZYRXVaV0Rna0pGeGlxaEtzWHhR?oc=5",
+      "published": "2026-06-22T07:00:00+00:00",
+      "source": {
+        "name": "Timbro",
+        "url": "https://timbro.se"
       }
     },
     {
@@ -1001,6 +991,16 @@
       "source": {
         "name": "Aftonbladet",
         "url": "https://www.aftonbladet.se"
+      }
+    },
+    {
+      "id": "1f464d801ff9",
+      "title": "INSÄNDARE: Högkostnadsskyddet för läkemedel måste återställas - eposten",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTVJvMkRRUjBXWmhZdWtlT01wTnJHX1pPdzdzQ0ZsSVJNMFNWZU5jZmo4d0JRaUdHV25CbjJ3VDMyRmdPT0p2QUJoOWliOUloRTN2OW9mMmtYak5NUnFpWk9rYzNmcEpyMjhjZjFyMzFOaFB0aVM2Zk85SzdMUWZ4Zy1hSFltVFhUVmpmOGdhSndQZC01aGhHY3QwYTZ2THk1dkl5TDZoSHk?oc=5",
+      "published": "2026-09-30T07:00:00+00:00",
+      "source": {
+        "name": "eposten",
+        "url": "https://www.eposten.se"
       }
     }
   ]

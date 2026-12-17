@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rivaroxaban?">
-<strong>Rivaroxaban</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 4 förutsagda indikationer.
+<strong>Rivaroxaban</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 4 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rivaroxaban med 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (19)
+## Relaterade nyheter (20)
+
+### [Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">Gikt</span>
+
+<span class="news-basis">Koppling: “Gikt” → förutsagd indikation ”Gikt (gout)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
+
+---
 
 ### ["Att få slut på AIDS börjar med tillgång."](https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2xjMS1lY3F2UkF0azllUTJmc2FyTWZQTko3ZnJnQ1ZqNlFtVm5oWmNqQUpkX05FbXJoVi01WnBfbFdqUzBTejlyNDB5MkhwXzNydXhfOEVpNmhuUDJOZDgwZ204bklDcWFuUnoyQjMySWZz?oc=5)
 

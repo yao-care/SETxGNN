@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om stroke"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om stroke. 9 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om stroke. 11 artiklar, 1 relaterade läkemedel."
 permalink: /news/stroke/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om stroke?">
-<strong>stroke</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>stroke</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (11)
+
+### [Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
+
+---
+
+### [Efter att ha drabbats av två stroke i början av 30-årsåldern bestämde sig den unge läkaren för att ändra sin livsstil.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUExJMzE5Mi1PdHN6Q0RUZ1dWWGZEYzRUbzJ4M0lpVWVqTENPMGR6dkxXVDkyVlRtSzQyQTdFQ0V4TmJidE5XY3RQV1FVeTY2dUd6Ql80bmhZRXdtaTZGbmZSVWx2V29ldDBoa1RvLU4tcF9SSnhkZjhnZjlwTjM2eFBFVHZ4UWlUU3YxUlNpcjVMY1BpSWxMRDZlVGw?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUExJMzE5Mi1PdHN6Q0RUZ1dWWGZEYzRUbzJ4M0lpVWVqTENPMGR6dkxXVDkyVlRtSzQyQTdFQ0V4TmJidE5XY3RQV1FVeTY2dUd6Ql80bmhZRXdtaTZGbmZSVWx2V29ldDBoa1RvLU4tcF9SSnhkZjhnZjlwTjM2eFBFVHZ4UWlUU3YxUlNpcjVMY1BpSWxMRDZlVGw?oc=5)
+
+---
 
 ### [Kina utfärdar varning för risken för hjärtinfarkter och stroke på grund av kallt väder.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0pCSnphNi1tVzF3TG1oZUVjcWdkR3AxNllQMlJfeHBRRUpsY0tDNmpFQW54a0N3eXQ4Q29sM2lxa0w2SmVYemVrTzRDbWhsNlIyZUdZcjg5MXppNG9waDRPVmJobzZiUWc2Zk9zOGlkbUl4YlVieDZVSy1aTTZ6cFFKaEtwbVE5S25DTFItckdka2hWbmZEWGRsWGtiQnhXdFpYdzRraFZudw?oc=5)
 

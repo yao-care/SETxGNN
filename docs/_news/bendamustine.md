@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Bendamustine?">
-<strong>Bendamustine</strong> har för närvarande <strong>49 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Bendamustine</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Bendamustine med
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (49)
+## Relaterade nyheter (50)
 
 ### [Case45 tar in 7,4 miljoner dollar i såddfinansiering för att expandera nollskottsbaserad AI inom onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBwcExzd0I2YVZ0aUJaT0k4QUJWS25SbnloOUlPTWNTczMzUmpBOXk1MEROcVhFX0I3UnhrSXZnNzQ3aTdvY0JvMG9SaTdoU0hhV0RVeGZURC1NMlMwVEdoaGx3Qjhyc2YtalZtYl85cEZqYmJJbDRLWENYaWI3SjZ5YWs?oc=5)
 
@@ -121,6 +121,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVU
 <span class="news-basis">Koppling: “Mantelcellslymfom” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
 
 Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUdCWElWaThQeS1jSV9vc1NBMDNqMlJfbFVCV1JfVVVhUVBYUVpTdG1LM2wxY2NyVlZXbFczbVI2Ul9TY1IxWEdJdllnY2xoeVJZX25pTm1JMmRuUjFpeXdqWEFHb295eFZnUVR3RWdGWTRKVVR0M0UzNHpEdkt2MEUxUTZoa2dGcFNJX0JmaG5BZDFXbHE5Vl9qcm1KYlJfcnBfYkt3?oc=5)
+
+---
+
+### [Experterna svarade på frågor om cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFFnbmlHLTlER0l5YW9NUjd5UXExRFIzX2Jhamp0RDRtTHFMLThrVnFvc1pVTklTR0g4Xy1Kd0t5RFNESkZTbXI3UGtVMDZHUFc1QlRjby1UNWdvTjJMMUhmYXJKckFuYUVqV01sSE8zNkxkTG1yYksxSGxjSk5YTmtqNFVlTUZBREVqcE5wVzh2NW1i?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFFnbmlHLTlER0l5YW9NUjd5UXExRFIzX2Jhamp0RDRtTHFMLThrVnFvc1pVTklTR0g4Xy1Kd0t5RFNESkZTbXI3UGtVMDZHUFc1QlRjby1UNWdvTjJMMUhmYXJKckFuYUVqV01sSE8zNkxkTG1yYksxSGxjSk5YTmtqNFVlTUZBREVqcE5wVzh2NW1i?oc=5)
 
 ---
 
