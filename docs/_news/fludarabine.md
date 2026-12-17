@@ -44,6 +44,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 
 ## Relaterade nyheter (50)
 
+### [Case45 tar in 7,4 miljoner dollar i såddfinansiering för att expandera nollskottsbaserad AI inom onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBwcExzd0I2YVZ0aUJaT0k4QUJWS25SbnloOUlPTWNTczMzUmpBOXk1MEROcVhFX0I3UnhrSXZnNzQ3aTdvY0JvMG9SaTdoU0hhV0RVeGZURC1NMlMwVEdoaGx3Qjhyc2YtalZtYl85cEZqYmJJbDRLWENYaWI3SjZ5YWs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">onkologi</span>
+
+<span class="news-basis">Koppling: “onkologi” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBwcExzd0I2YVZ0aUJaT0k4QUJWS25SbnloOUlPTWNTczMzUmpBOXk1MEROcVhFX0I3UnhrSXZnNzQ3aTdvY0JvMG9SaTdoU0hhV0RVeGZURC1NMlMwVEdoaGx3Qjhyc2YtalZtYl85cEZqYmJJbDRLWENYaWI3SjZ5YWs?oc=5)
+
+---
+
 ### [Smoking among Swedish children is rising – Swedish Cancer Society calls for action - Via TT](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXYzZ1VDWTIwOTU1ellIMjlxa0UwQmMyaUdWZkRwV3RfWW9kZkZMaHJfWFhnTjd6VE5VeWxlRTlObFZTU0dpU21XdWJHTl9Tc3p4OTdGVkVVVGNHT092ekZ1alk3MWVUc1Vhd250ZEZKUFVTdlJhYmNxdDczRnh6aldCOUR4c3I2WUxPbU05M0g3REgzaXlPYktkS0lJcUZCMndLekFSREtVdkhvY0oyMmx4TEZrUUkzSThmaWw1Yi1Rb1E4TmRURzEzWFdQZ1hPRzZHTndodUd4ME9uVlF2R1RVbWs?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
@@ -121,6 +131,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNTN
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [News55](https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1V6YVlfU3Y1Ym5MR2RsWDZKeEVwQ1MzanFYeFBCWUl0S2ZEOWtLcVd4c09xM1ZYMVFFZGFsclIzajJwb3NMQ3hfQ1IxT2dHY1Y1QXFqOXdFdk1xaENYRFU0TmQ4ZHZ3Y1dKdjk2QnhSTzB1b0h5QUtlRFJIekxKNkVNRWVCaGlFVm95b2tlMG1wSnNPV3FwaXktYVpLNkpkR2sw?oc=5)
+
+---
+
+### [Pfizers Elrexfio visar positiva resultat i fas 3-studie mot multipelt myelom](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjFXUFE3SEVZdUhzTEpucXA3SHFEMUpxZDZPV09uR0tRbkppaDlmRERvYnpjNy10Y1JnM1VFb0VsOUUxSVVyNTlIanM5VVA5T2pRdjJVTGstMUM4cndvNmxEeWJfdWFRWTNMdmZvZW9RdUtQUnczRFdBODhVZmlKVlIxaFFkd0N6ZzF2aVh6MnliRDVyNGpPN3dWLTNIVGI3Mnl1djZlQzlLZS01T0E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">multipelt myelom</span>
+
+<span class="news-basis">Koppling: “multipelt myelom” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Börsvärlden](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjFXUFE3SEVZdUhzTEpucXA3SHFEMUpxZDZPV09uR0tRbkppaDlmRERvYnpjNy10Y1JnM1VFb0VsOUUxSVVyNTlIanM5VVA5T2pRdjJVTGstMUM4cndvNmxEeWJfdWFRWTNMdmZvZW9RdUtQUnczRFdBODhVZmlKVlIxaFFkd0N6ZzF2aVh6MnliRDVyNGpPN3dWLTNIVGI3Mnl1djZlQzlLZS01T0E?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS
 <span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5)
-
----
-
-### [Efter att ha levt med en tumör i nio år på grund av rädsla för operation upptäckte kvinnan oväntat att hon hade ett utomkvedshavandeskap.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFREcksxaGxNWHIzSlVvVFRwbTk1RnhRWXREeFpWd3hQVVRvaXhzcC14OEdUeS1lOTZ4VWkxTmdEQjVEX01tcTFEek04WDY4Q1QzR05KSkZQVGtlUjJ4VXQ5X0F1STl6REFaWWwxTmw4VVlqVWxZWWFRSzg4Rm9yWEtMM0JJQTR6TDlWMGlvMi1wUG5jN1dld2RRLVFfcFF2RzM1YTB2bVA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFREcksxaGxNWHIzSlVvVFRwbTk1RnhRWXREeFpWd3hQVVRvaXhzcC14OEdUeS1lOTZ4VWkxTmdEQjVEX01tcTFEek04WDY4Q1QzR05KSkZQVGtlUjJ4VXQ5X0F1STl6REFaWWwxTmw4VVlqVWxZWWFRSzg4Rm9yWEtMM0JJQTR6TDlWMGlvMi1wUG5jN1dld2RRLVFfcFF2RzM1YTB2bVA?oc=5)
-
----
-
-### [Magknipet var tumör – på 7 kilo](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEOGliX2I2amUtSnJNZE1EekZPbDFZRXVheWl2TXh6RXJkVFhETmNkV3pKWEdqWkt2RUJPOUlqYzYzZUxaX0UybWVVUDktYUpjck9yTzhSRmhqcmxIOGk3QXhhYm92WEItaDFXQUhCZklwblptNjBKRTU1TQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEOGliX2I2amUtSnJNZE1EekZPbDFZRXVheWl2TXh6RXJkVFhETmNkV3pKWEdqWkt2RUJPOUlqYzYzZUxaX0UybWVVUDktYUpjck9yTzhSRmhqcmxIOGk3QXhhYm92WEItaDFXQUhCZklwblptNjBKRTU1TQ?oc=5)
 
 ---
 

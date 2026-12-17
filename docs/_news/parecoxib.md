@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Parecoxib. 3 förutsagda indikationer."
 permalink: /news/parecoxib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Parecoxib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Parecoxib?">
-<strong>Parecoxib</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+<strong>Parecoxib</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 3 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Parecoxib med de
 <p><a href="{{ '/drugs/parecoxib/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (7)
+
+### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L3)</span>
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
+
+---
+
+### [Tandgnissel kopplas till ångest och migrän men kan också vara till nytta](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L3)</span>
+
+Källa: [Yle](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5)
+
+---
+
+### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+---
 
 ### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om beroende (substance abuse/dependence)"
+title: "Nyheter om missbruk (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 38 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om missbruk (substance abuse/dependence). 40 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
 last_modified_at: 2026-12-17
 ---
 
-# Nyheter om beroende (substance abuse/dependence)
+# Nyheter om missbruk (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>38 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
+<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>40 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,29 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (38)
+## Relaterade nyheter (40)
+
+### [Påven: Missbruk kräver utbildning och stöd, inte förtryck - Vatican News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUNjSldxRkpSQ2pfemxhOUlneFA0R0c0NHMzSlZxcDJIajM2S3pRYzNqeTh1SE9NdTlQYVFTaXQ0LWloaVJRb0FSMkF1M08zU2NYS2R5TWZkeDRBa2NVOUROM0xZdnpLRzBoZFpXXzdkTUlkYnI5T2VRb21tWVdnS1ZXdmJRZk1PZkYzc1NCM2NkZzlvZkNKenBGTTBfRTk2b2RnZDZWZHhfYWVYYkE?oc=5)
+
+2026-12-17
+
+Källa: [Vatican News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUNjSldxRkpSQ2pfemxhOUlneFA0R0c0NHMzSlZxcDJIajM2S3pRYzNqeTh1SE9NdTlQYVFTaXQ0LWloaVJRb0FSMkF1M08zU2NYS2R5TWZkeDRBa2NVOUROM0xZdnpLRzBoZFpXXzdkTUlkYnI5T2VRb21tWVdnS1ZXdmJRZk1PZkYzc1NCM2NkZzlvZkNKenBGTTBfRTk2b2RnZDZWZHhfYWVYYkE?oc=5)
+
+---
 
 ### [EU kräver rekordböter av Tiktok för design som kan skapa beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
 
 2026-12-17
 
 Källa: [Börskollen](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
+
+---
+
+### [Skapa försörjningsmöjligheter för människor som återhämtar sig från missbruk för att återintegreras i samhället.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmMtSm55LTNzQnZwZEloN2JXR0Z6aFotOGF1dHlvQzMwMW9za3hheEJTSDJYOEJPbEpqb0NyNERWaDNnY3RqckxLLURjS0xWWW9xblpBbmoyU1YxNjR3U2NYN3hFUFJHbkNJWDJBRTBQZWR1ZXotWFl0a3RjMjRpZ0M5c2NBeGdDWV9ILVpR?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmMtSm55LTNzQnZwZEloN2JXR0Z6aFotOGF1dHlvQzMwMW9za3hheEJTSDJYOEJPbEpqb0NyNERWaDNnY3RqckxLLURjS0xWWW9xblpBbmoyU1YxNjR3U2NYN3hFUFJHbkNJWDJBRTBQZWR1ZXotWFl0a3RjMjRpZ0M5c2NBeGdDWV9ILVpR?oc=5)
 
 ---
 

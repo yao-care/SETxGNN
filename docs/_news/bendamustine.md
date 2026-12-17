@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Bendamustine?">
-<strong>Bendamustine</strong> har för närvarande <strong>48 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Bendamustine</strong> har för närvarande <strong>49 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Bendamustine med
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (48)
+## Relaterade nyheter (49)
+
+### [Case45 tar in 7,4 miljoner dollar i såddfinansiering för att expandera nollskottsbaserad AI inom onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBwcExzd0I2YVZ0aUJaT0k4QUJWS25SbnloOUlPTWNTczMzUmpBOXk1MEROcVhFX0I3UnhrSXZnNzQ3aTdvY0JvMG9SaTdoU0hhV0RVeGZURC1NMlMwVEdoaGx3Qjhyc2YtalZtYl85cEZqYmJJbDRLWENYaWI3SjZ5YWs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">onkologi</span>
+
+<span class="news-basis">Koppling: “onkologi” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBwcExzd0I2YVZ0aUJaT0k4QUJWS25SbnloOUlPTWNTczMzUmpBOXk1MEROcVhFX0I3UnhrSXZnNzQ3aTdvY0JvMG9SaTdoU0hhV0RVeGZURC1NMlMwVEdoaGx3Qjhyc2YtalZtYl85cEZqYmJJbDRLWENYaWI3SjZ5YWs?oc=5)
+
+---
 
 ### [Smoking among Swedish children is rising – Swedish Cancer Society calls for action - Via TT](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXYzZ1VDWTIwOTU1ellIMjlxa0UwQmMyaUdWZkRwV3RfWW9kZkZMaHJfWFhnTjd6VE5VeWxlRTlObFZTU0dpU21XdWJHTl9Tc3p4OTdGVkVVVGNHT092ekZ1alk3MWVUc1Vhd250ZEZKUFVTdlJhYmNxdDczRnh6aldCOUR4c3I2WUxPbU05M0g3REgzaXlPYktkS0lJcUZCMndLekFSREtVdkhvY0oyMmx4TEZrUUkzSThmaWw1Yi1Rb1E4TmRURzEzWFdQZ1hPRzZHTndodUd4ME9uVlF2R1RVbWs?oc=5)
 

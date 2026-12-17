@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Candesartan?">
-<strong>Candesartan</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Candesartan</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (12)
+## Relaterade nyheter (15)
 
 ### [Vilka metoder mot håravfall fungerar? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFdzSWgyRUFZSkdmWEJ4cjNkeVJJZkNuRkg3LWR0eEk0VnNzUjZZMF8yaGpxWThpdTJ3SjZDblN1STB2S3lDSmk0ajZrd1BHLWQ5c3pIYzZsc1V5cUFWMmZrTEFBZ1kta0RKUWJqeklwRklBZFB3UE5JUDlvWTNEYWQwbFhZWEYwYzFUMGtR?oc=5)
 
@@ -50,6 +50,26 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 <span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFdzSWgyRUFZSkdmWEJ4cjNkeVJJZkNuRkg3LWR0eEk0VnNzUjZZMF8yaGpxWThpdTJ3SjZDblN1STB2S3lDSmk0ajZrd1BHLWQ5c3pIYzZsc1V5cUFWMmZrTEFBZ1kta0RKUWJqeklwRklBZFB3UE5JUDlvWTNEYWQwbFhZWEYwYzFUMGtR?oc=5)
+
+---
+
+### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
+
+---
+
+### [Tandgnissel kopplas till ångest och migrän men kan också vara till nytta](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
+
+Källa: [Yle](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5)
 
 ---
 
@@ -70,6 +90,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3
 <span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjF0R1JvdDBwTXFjeUNLUTBWR0xReEJFbHJjU3JjaGd2U0R1WURpU3hhMG4xUmNxWEI1cGxhTDJfbldFNkFWSW0wSDNaX0dyejVpNHplem1ZdU04LWVaTTBCT2pkbWJXeHJnT01tTE9NbnZPOUF2VkpZczI3dzRIQVRNb3JldTdJUXN6VVBfbw?oc=5)
+
+---
+
+### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
 
 ---
 

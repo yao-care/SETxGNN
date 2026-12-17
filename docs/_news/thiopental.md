@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>43 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>48 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (43)
+## Relaterade nyheter (48)
+
+### [Påven: Missbruk kräver utbildning och stöd, inte förtryck - Vatican News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUNjSldxRkpSQ2pfemxhOUlneFA0R0c0NHMzSlZxcDJIajM2S3pRYzNqeTh1SE9NdTlQYVFTaXQ0LWloaVJRb0FSMkF1M08zU2NYS2R5TWZkeDRBa2NVOUROM0xZdnpLRzBoZFpXXzdkTUlkYnI5T2VRb21tWVdnS1ZXdmJRZk1PZkYzc1NCM2NkZzlvZkNKenBGTTBfRTk2b2RnZDZWZHhfYWVYYkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vatican News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUNjSldxRkpSQ2pfemxhOUlneFA0R0c0NHMzSlZxcDJIajM2S3pRYzNqeTh1SE9NdTlQYVFTaXQ0LWloaVJRb0FSMkF1M08zU2NYS2R5TWZkeDRBa2NVOUROM0xZdnpLRzBoZFpXXzdkTUlkYnI5T2VRb21tWVdnS1ZXdmJRZk1PZkYzc1NCM2NkZzlvZkNKenBGTTBfRTk2b2RnZDZWZHhfYWVYYkE?oc=5)
+
+---
 
 ### [EU kräver rekordböter av Tiktok för design som kan skapa beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
 
@@ -49,6 +59,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Börskollen](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
+
+---
+
+### [Skapa försörjningsmöjligheter för människor som återhämtar sig från missbruk för att återintegreras i samhället.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmMtSm55LTNzQnZwZEloN2JXR0Z6aFotOGF1dHlvQzMwMW9za3hheEJTSDJYOEJPbEpqb0NyNERWaDNnY3RqckxLLURjS0xWWW9xblpBbmoyU1YxNjR3U2NYN3hFUFJHbkNJWDJBRTBQZWR1ZXotWFl0a3RjMjRpZ0M5c2NBeGdDWV9ILVpR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmMtSm55LTNzQnZwZEloN2JXR0Z6aFotOGF1dHlvQzMwMW9za3hheEJTSDJYOEJPbEpqb0NyNERWaDNnY3RqckxLLURjS0xWWW9xblpBbmoyU1YxNjR3U2NYN3hFUFJHbkNJWDJBRTBQZWR1ZXotWFl0a3RjMjRpZ0M5c2NBeGdDWV9ILVpR?oc=5)
 
 ---
 
@@ -69,6 +89,26 @@ Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQURpS
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkJCcVktWGMtYlVIT0Q1bmJiYTRKNC1JSG82dGUxamlsQ1h1OTZ3ZmZxOEVfZGxlOVM3T2FoWV9QU3Z4MnkyQXFFY0JiOU44dndkTGYycmgxMzhDbjFjMG1BeV9RX0pCMm8xOFVRZXBqdzNrWWk3Q1dEb1VlbVVvbmpiUE9kb1h5RlFHN2JLem5JQQ?oc=5)
+
+---
+
+### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
+
+---
+
+### [Tandgnissel kopplas till ångest och migrän men kan också vara till nytta](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Yle](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5)
 
 ---
 
@@ -149,6 +189,16 @@ Källa: [Kuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXd
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
+
+---
+
+### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Epinephrine. 3 förutsagda indikationer."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Epinephrine?">
-<strong>Epinephrine</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+<strong>Epinephrine</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 3 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Epinephrine med 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Främja strategier för hantering av kroniskt obstruktiv lungsjukdom (KOL) och utöka tidig behandling för att minska bördan på 2,6 biljoner VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWxyQmhwc1RvaGg5akJ0OXB5bnRZZC05NHhuaXMxQkRRejVGSElubVI4a1M2R0trcGQxQ1pET1hLYWg2MXhLeU1YcDFpdTBHVUtUUEpPbngzVnprTHRSRjAtV1hmSnZ6Rm55QVdnckpHNXp3MkNSS1VmdVRPNEk4VFVVcVd1LTBVNzR0MDhFcnNqQzMxZEdqdDNDVTZ1Wmx4dnA1dk9DZWNpMXhoMDhCRUZPUkxVU0N3dHZQcG1qbW9tbklTM1JKSkVPeWlHU19rWWRHOTRB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obstruktiv lungsjukdom</span>
+
+<span class="news-basis">Koppling: “obstruktiv lungsjukdom” → förutsagd indikation ”obstructive lung disease” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWxyQmhwc1RvaGg5akJ0OXB5bnRZZC05NHhuaXMxQkRRejVGSElubVI4a1M2R0trcGQxQ1pET1hLYWg2MXhLeU1YcDFpdTBHVUtUUEpPbngzVnprTHRSRjAtV1hmSnZ6Rm55QVdnckpHNXp3MkNSS1VmdVRPNEk4VFVVcVd1LTBVNzR0MDhFcnNqQzMxZEdqdDNDVTZ1Wmx4dnA1dk9DZWNpMXhoMDhCRUZPUkxVU0N3dHZQcG1qbW9tbklTM1JKSkVPeWlHU19rWWRHOTRB?oc=5)
+
+---
 
 ### [Kroniskt obstruktiv lungsjukdom (KOL) är en betydande belastning för kroppen, och de flesta patienter diagnostiseras sent.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQLW5wMUtuMW5FdGlXOWhUUXlTOXp1VmEycWZNd3BFUnMtb2hkQXFPdENwRHdOcndvUHlSNnAzWWVpbzhteHczR2hULU1Bd2RHazdWdDVsc2VCQ2JoRDN6MEVxcUFPbnJ0NnJjVkF0VV92RlpLOXhVenNsMTRISG1uaExMb3JzRENQUmYxNVB5NVZ1ZkRUbVNtenNnOEgwcXBQT2xIbmVpQ1FHN0doNEFNYw?oc=5)
 
