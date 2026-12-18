@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om missbruk (substance abuse/dependence)"
+title: "Nyheter om drogmissbruk (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om missbruk (substance abuse/dependence). 40 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om drogmissbruk (substance abuse/dependence). 46 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Nyheter om missbruk (substance abuse/dependence)
+# Nyheter om drogmissbruk (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
-<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>40 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om drogmissbruk (substance abuse/dependence)?">
+<strong>drogmissbruk (substance abuse/dependence)</strong> har för närvarande <strong>46 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”drogmissbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,39 @@ Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (40)
+## Relaterade nyheter (46)
+
+### [Polisen i kommunen Bảo Lâm 4 har utplacerat ett socialt stödteam för rehabilitering efter drogmissbruk och intensifierar insatserna för att ge rådgivning, hantering och stöd till drogmissbrukare i deras familjer och samhällen.](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRjlMT28yVFU4UWxmSGNDUlpnTkUwVExlLXNQVjJETXdqckFwaENSUUZIRTRlMnFFSFc4S0FYZUw5MFgwQ1JCU25HWm9zU1UtRmZvck1WTFVQNmk2ams2cmtJTlZLNlFLaVVKV0FrbUhtWWJhZkZlalp0R2ZXeGhVdDlVekZ4VnFKdEZPOTI3R0ZTc0p5bmJWdVJzQWxQY2ZSbTJwa1ZfcWpuRVVUYjRFM2NoYzhDdGhncThnbW5PNFVlaEY2ZDdLeGI1MWJERW9VcTBPVmtGQ2JiUG16YUlzUTdrWGNUQTNwZzZBOFNjS2VLZ24xMUZnMGN6UkdRTENQWEE2N2hTTnBDT0lsZTF5ZmFISkw2YWtpWFFMNA?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRjlMT28yVFU4UWxmSGNDUlpnTkUwVExlLXNQVjJETXdqckFwaENSUUZIRTRlMnFFSFc4S0FYZUw5MFgwQ1JCU25HWm9zU1UtRmZvck1WTFVQNmk2ams2cmtJTlZLNlFLaVVKV0FrbUhtWWJhZkZlalp0R2ZXeGhVdDlVekZ4VnFKdEZPOTI3R0ZTc0p5bmJWdVJzQWxQY2ZSbTJwa1ZfcWpuRVVUYjRFM2NoYzhDdGhncThnbW5PNFVlaEY2ZDdLeGI1MWJERW9VcTBPVmtGQ2JiUG16YUlzUTdrWGNUQTNwZzZBOFNjS2VLZ24xMUZnMGN6UkdRTENQWEE2N2hTTnBDT0lsZTF5ZmFISkw2YWtpWFFMNA?oc=5)
+
+---
+
+### [Ham Thang Ward-polisen organiserade drogtester och uppmuntrade till undertecknande av åtaganden för att förebygga och bekämpa drogmissbruk vid expressleveransställen i området.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5)
+
+---
+
+### [Nghe An bygger en "sköld" mot drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5)
+
+---
+
+### [Självständighet, beroende på egen styrka.](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVFpveUI2X2VzdHdCaS15M2RKZFlRSFd1NlRUS3hDTzVQZXhvbjREREo1THFqU1BKUktvUEJraGNDdllDcjZNV21qelQxZUxieFBYZkJKSnJyS3pxQnVxaGI5S3dRSFk4?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVFpveUI2X2VzdHdCaS15M2RKZFlRSFd1NlRUS3hDTzVQZXhvbjREREo1THFqU1BKUktvUEJraGNDdllDcjZNV21qelQxZUxieFBYZkJKSnJyS3pxQnVxaGI5S3dRSFk4?oc=5)
+
+---
 
 ### [Påven: Missbruk kräver utbildning och stöd, inte förtryck - Vatican News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUNjSldxRkpSQ2pfemxhOUlneFA0R0c0NHMzSlZxcDJIajM2S3pRYzNqeTh1SE9NdTlQYVFTaXQ0LWloaVJRb0FSMkF1M08zU2NYS2R5TWZkeDRBa2NVOUROM0xZdnpLRzBoZFpXXzdkTUlkYnI5T2VRb21tWVdnS1ZXdmJRZk1PZkYzc1NCM2NkZzlvZkNKenBGTTBfRTk2b2RnZDZWZHhfYWVYYkE?oc=5)
 
@@ -72,6 +104,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkJCcV
 
 ---
 
+### [An Giang bygger en "sköld" mot drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFdmVWt6SnhRLTFkZnRtekVSZXoxbE1JM0lGQS1sZDN3T2RPRk4zbWM0WlhqTmR5Nk16bVBZSFpBMHZhSXY5aEJGYkl4eC1fX1dqdHVtcFpaRmItdWR2UTJqMG1MeEo2VEVtLTFHbnFRUkMzVmgtU2J1MC1oaUVPMnNzVEdhLUVuWWRaeHRFYWY?oc=5)
+
+2026-12-16
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFdmVWt6SnhRLTFkZnRtekVSZXoxbE1JM0lGQS1sZDN3T2RPRk4zbWM0WlhqTmR5Nk16bVBZSFpBMHZhSXY5aEJGYkl4eC1fX1dqdHVtcFpaRmItdWR2UTJqMG1MeEo2VEVtLTFHbnFRUkMzVmgtU2J1MC1oaUVPMnNzVEdhLUVuWWRaeHRFYWY?oc=5)
+
+---
+
 ### [DeepSeek AI tränas för första gången på Huawei Ascend-chip när Kina minskar sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOWZuVlBRR2NsVnRWaEFKOGxZNEZ0dVlUS1RVZFBMeVBUVzZYUDc3bXpVN1dmbkFsbldqM2t2VXZEZW1kX2JkQUEtc1kzQmxDZGE1ZHFmQzZyclBnU1RSdVUwWGttbmw0WElqdnhqa2tVN2Y1bnZnN3FGRGZkTE11dldCejAzQ0pnRklGYzNDbzlYXzl0bUtfS1VTTmhLMUJaUHVWSUxxQU0tWklQdGdWYXJ3TDBZOXlycmpvX2VIY2VxQ0NCQTB1VVR2djRGZmVob2NCeG5yMkV3RG53VjN1YnZqVQ?oc=5)
 
 2026-12-15
@@ -85,6 +125,14 @@ Källa: [notebookcheck.se](https://news.google.com/rss/articles/CBMi4wFBVV95cUxO
 2026-12-15
 
 Källa: [Dagens.se](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHpzVkFBY2NNMkN1azZTTUsxazlHOGttMkdPTHN3RXdkenFuUXpyZ2tJTnVxTjhKOUxZZnloWHN3SHA2dE5UQTZFbG1uN0NpS3ZLTkd3d25IYmJieXZQanR3RW1USmNOMmVlN0pWTHJEUEdRS1hqY3J5dW1IR092czJXdzRlWTROMldzZU05TzlPVU02RUcxQkRlLUpENjNJSWN5TXc4ZTh5MGdKcmdDdVlmYjU?oc=5)
+
+---
+
+### [O Lam kommun förebygger och bekämpar proaktivt drogmissbruk.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEJoaUJWaExhU1JDRHVXYlUwcEdad2RZOTdtNGVlYlk2NjNLY1RvSUYtNU0tY2NQaEZ0djRHb3Jiclkwb2liODdJMVZOYWtUN2paYVNWV1hHVTRPVWdJdUtpU2R6V0cwRklsaEtWcklwMkU4ZWpQSVJfTG83T0pKZGN3?oc=5)
+
+2026-12-15
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEJoaUJWaExhU1JDRHVXYlUwcEdad2RZOTdtNGVlYlk2NjNLY1RvSUYtNU0tY2NQaEZ0djRHb3Jiclkwb2liODdJMVZOYWtUN2paYVNWV1hHVTRPVWdJdUtpU2R6V0cwRklsaEtWcklwMkU4ZWpQSVJfTG83T0pKZGN3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Thiopental?">
-<strong>Thiopental</strong> har för närvarande <strong>48 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Thiopental</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,54 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <li>Tourette syndrome</li>
 <li>Migrän med hjärnstamsaura (migraine with brainstem aura)</li>
 <li>obsolet grenblock (obsolete bundle branch block)</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 missbruk</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 beroende</span></li>
 <li>Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (48)
+## Relaterade nyheter (50)
+
+### [Polisen i kommunen Bảo Lâm 4 har utplacerat ett socialt stödteam för rehabilitering efter drogmissbruk och intensifierar insatserna för att ge rådgivning, hantering och stöd till drogmissbrukare i deras familjer och samhällen.](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRjlMT28yVFU4UWxmSGNDUlpnTkUwVExlLXNQVjJETXdqckFwaENSUUZIRTRlMnFFSFc4S0FYZUw5MFgwQ1JCU25HWm9zU1UtRmZvck1WTFVQNmk2ams2cmtJTlZLNlFLaVVKV0FrbUhtWWJhZkZlalp0R2ZXeGhVdDlVekZ4VnFKdEZPOTI3R0ZTc0p5bmJWdVJzQWxQY2ZSbTJwa1ZfcWpuRVVUYjRFM2NoYzhDdGhncThnbW5PNFVlaEY2ZDdLeGI1MWJERW9VcTBPVmtGQ2JiUG16YUlzUTdrWGNUQTNwZzZBOFNjS2VLZ24xMUZnMGN6UkdRTENQWEE2N2hTTnBDT0lsZTF5ZmFISkw2YWtpWFFMNA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRjlMT28yVFU4UWxmSGNDUlpnTkUwVExlLXNQVjJETXdqckFwaENSUUZIRTRlMnFFSFc4S0FYZUw5MFgwQ1JCU25HWm9zU1UtRmZvck1WTFVQNmk2ams2cmtJTlZLNlFLaVVKV0FrbUhtWWJhZkZlalp0R2ZXeGhVdDlVekZ4VnFKdEZPOTI3R0ZTc0p5bmJWdVJzQWxQY2ZSbTJwa1ZfcWpuRVVUYjRFM2NoYzhDdGhncThnbW5PNFVlaEY2ZDdLeGI1MWJERW9VcTBPVmtGQ2JiUG16YUlzUTdrWGNUQTNwZzZBOFNjS2VLZ24xMUZnMGN6UkdRTENQWEE2N2hTTnBDT0lsZTF5ZmFISkw2YWtpWFFMNA?oc=5)
+
+---
+
+### [Ham Thang Ward-polisen organiserade drogtester och uppmuntrade till undertecknande av åtaganden för att förebygga och bekämpa drogmissbruk vid expressleveransställen i området.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5)
+
+---
+
+### [Nghe An bygger en "sköld" mot drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5)
+
+---
+
+### [Självständighet, beroende på egen styrka.](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVFpveUI2X2VzdHdCaS15M2RKZFlRSFd1NlRUS3hDTzVQZXhvbjREREo1THFqU1BKUktvUEJraGNDdllDcjZNV21qelQxZUxieFBYZkJKSnJyS3pxQnVxaGI5S3dRSFk4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVFpveUI2X2VzdHdCaS15M2RKZFlRSFd1NlRUS3hDTzVQZXhvbjREREo1THFqU1BKUktvUEJraGNDdllDcjZNV21qelQxZUxieFBYZkJKSnJyS3pxQnVxaGI5S3dRSFk4?oc=5)
+
+---
 
 ### [Påven: Missbruk kräver utbildning och stöd, inte förtryck - Vatican News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUNjSldxRkpSQ2pfemxhOUlneFA0R0c0NHMzSlZxcDJIajM2S3pRYzNqeTh1SE9NdTlQYVFTaXQ0LWloaVJRb0FSMkF1M08zU2NYS2R5TWZkeDRBa2NVOUROM0xZdnpLRzBoZFpXXzdkTUlkYnI5T2VRb21tWVdnS1ZXdmJRZk1PZkYzc1NCM2NkZzlvZkNKenBGTTBfRTk2b2RnZDZWZHhfYWVYYkE?oc=5)
 
@@ -92,6 +132,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkJCcV
 
 ---
 
+### [An Giang bygger en "sköld" mot drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFdmVWt6SnhRLTFkZnRtekVSZXoxbE1JM0lGQS1sZDN3T2RPRk4zbWM0WlhqTmR5Nk16bVBZSFpBMHZhSXY5aEJGYkl4eC1fX1dqdHVtcFpaRmItdWR2UTJqMG1MeEo2VEVtLTFHbnFRUkMzVmgtU2J1MC1oaUVPMnNzVEdhLUVuWWRaeHRFYWY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFdmVWt6SnhRLTFkZnRtekVSZXoxbE1JM0lGQS1sZDN3T2RPRk4zbWM0WlhqTmR5Nk16bVBZSFpBMHZhSXY5aEJGYkl4eC1fX1dqdHVtcFpaRmItdWR2UTJqMG1MeEo2VEVtLTFHbnFRUkMzVmgtU2J1MC1oaUVPMnNzVEdhLUVuWWRaeHRFYWY?oc=5)
+
+---
+
 ### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">migrän</span>
@@ -129,6 +179,16 @@ Källa: [notebookcheck.se](https://news.google.com/rss/articles/CBMi4wFBVV95cUxO
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Dagens.se](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHpzVkFBY2NNMkN1azZTTUsxazlHOGttMkdPTHN3RXdkenFuUXpyZ2tJTnVxTjhKOUxZZnloWHN3SHA2dE5UQTZFbG1uN0NpS3ZLTkd3d25IYmJieXZQanR3RW1USmNOMmVlN0pWTHJEUEdRS1hqY3J5dW1IR092czJXdzRlWTROMldzZU05TzlPVU02RUcxQkRlLUpENjNJSWN5TXc4ZTh5MGdKcmdDdVlmYjU?oc=5)
+
+---
+
+### [O Lam kommun förebygger och bekämpar proaktivt drogmissbruk.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEJoaUJWaExhU1JDRHVXYlUwcEdad2RZOTdtNGVlYlk2NjNLY1RvSUYtNU0tY2NQaEZ0djRHb3Jiclkwb2liODdJMVZOYWtUN2paYVNWV1hHVTRPVWdJdUtpU2R6V0cwRklsaEtWcklwMkU4ZWpQSVJfTG83T0pKZGN3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEJoaUJWaExhU1JDRHVXYlUwcEdad2RZOTdtNGVlYlk2NjNLY1RvSUYtNU0tY2NQaEZ0djRHb3Jiclkwb2liODdJMVZOYWtUN2paYVNWV1hHVTRPVWdJdUtpU2R6V0cwRklsaEtWcklwMkU4ZWpQSVJfTG83T0pKZGN3?oc=5)
 
 ---
 
@@ -479,46 +539,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVzVzM2
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Morgon-Tidningen](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnQxcEFCY1J5QWt3aWtjNUwzR3MxM3RMQnQ4WWxvQjZXTno0OVBQMkZqeEVGOXdUQUktRjN5ZV9UeXRTSUpJd3BGU3hvYnNqZTVyXzdRcE1ENEt1ZkNKd2dkUDREVGI2NU9PV1ZoQ1luemNjdk9vVTgtQzlEOUMxWXA2c2ZrZ2lnSEdmVGlVS1dQUQ?oc=5)
-
----
-
-### [Kina inför ett ramverk för AI-utbildning i skolor för att förhindra missbruk av teknik.](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
-
----
-
-### [Drogförsäljning och missbruk gör skolvägen otrygg – Mitt i Stockholm - Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
-
-2026-12-02 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
-
----
-
-### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
-
----
-
-### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
 ---
 

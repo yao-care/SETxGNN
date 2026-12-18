@@ -1563,6 +1563,18 @@
       "count": 3
     }
   ],
+  "/drugs/rifaximin/": [
+    {
+      "url": "/news/rifaximin/",
+      "title": "Nyheter om Rifaximin",
+      "count": 1
+    },
+    {
+      "url": "/news/burning-mouth-syndrome/",
+      "title": "Nyheter om burning mouth syndrome",
+      "count": 1
+    }
+  ],
   "/drugs/rivaroxaban/": [
     {
       "url": "/news/rivaroxaban/",
@@ -1794,12 +1806,12 @@
     {
       "url": "/news/thiopental/",
       "title": "Nyheter om Thiopental",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nyheter om missbruk (substance abuse/dependence)",
-      "count": 40
+      "title": "Nyheter om drogmissbruk (substance abuse/dependence)",
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
