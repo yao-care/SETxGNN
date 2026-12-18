@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rifampicin. 10 förutsagda indikationer."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Rifampicin
@@ -61,6 +61,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2
 <span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzNDM3AtNldHS3VtT09NQ19ORk53MHA0cWFUZkdQVmdjQ19zR1plam8zRWphNUFqSzBycm96VjJ2OVdsdlhGdkF0OHJLOVJZVXJBR3ZxYzg3VEdITUE2VEhwem5hajdUOUREWDJjUGhQT1RxbHliMXVFVlJZWnVJLV80VWtDSVhT?oc=5)
+
+---
+
+### [Finnar i Sverige har svårt att rösta - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">finnar</span>
+
+<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
 
 ---
 
@@ -121,16 +131,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSVd
 <span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNekpiZHRhakxUTE92UWtlTlBTWjNYVWtKaktSamRDLU14UjNwT3ZuekJrRnZfWnBUY2dydzB0eWJJRnlSWnhJRVJGRmMzblBHUjBvQXJJRFc2RV9reEFsbWdEUVlWRzJYaU8ydGZHdWpxRFgzVmFDcG9oLXliRm5weG00T3NkRjhJa0JjYUlJN0NmM0wwMHl3dm1B?oc=5)
-
----
-
-### [Finnar i Sverige har svårt att rösta - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">finnar</span>
-
-<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
 
 ---
 

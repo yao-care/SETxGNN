@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Sevoflurane. 10 förutsagda indikationer."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Sevoflurane?">
-<strong>Sevoflurane</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Sevoflurane</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Sevoflurane med 
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (10)
+
+### [Dr Mikael: Alla dessa symptom kan man få vid fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgi</span>
+
+<span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
+
+---
 
 ### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
 

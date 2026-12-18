@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dronedarone. 9 förutsagda indikationer."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dronedarone?">
-<strong>Dronedarone</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Dronedarone</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dronedarone med 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (12)
+
+### [Efter att ha drabbats av en stroke i kylan stannade mannen hemma i tre dagar och smorde sig in med mentolbalsam.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXY4TFhja3lOX0RzQ2xNTFJjdVNxNFBUOU1oWlFtX3o4TjJkR1RiUUd6OFlOa0s4MjVNXzY3NU5vdGJldWlnT0F4cnEzWkxNZHNiMURnV1VRUld3QzltR0ZUc3NLaGZHcUN1d19Jckx6WnNyQWFYaTgtRHRGWERNQnc5NnBoOW9yRWFocXVycmh2UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXY4TFhja3lOX0RzQ2xNTFJjdVNxNFBUOU1oWlFtX3o4TjJkR1RiUUd6OFlOa0s4MjVNXzY3NU5vdGJldWlnT0F4cnEzWkxNZHNiMURnV1VRUld3QzltR0ZUc3NLaGZHcUN1d19Jckx6WnNyQWFYaTgtRHRGWERNQnc5NnBoOW9yRWFocXVycmh2UQ?oc=5)
+
+---
 
 ### [Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
 

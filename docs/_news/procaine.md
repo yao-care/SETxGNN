@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Procaine. 10 förutsagda indikationer."
 permalink: /news/procaine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Procaine?">
-<strong>Procaine</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Procaine</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Procaine med de 
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Dr Mikael: Alla dessa symptom kan man få vid fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgi</span>
+
+<span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
+
+---
 
 ### [Ett bistick orsakade anafylaktisk chock hos en 91-årig man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMklxWDZrVlhkQjV1bFZJejB3b3k2RG9acEpieXlqSGkzdmZ3akl5T1Q1QkVYSE9CdDQ0c2hPR00ydlBQMmV2SE9RcUl1cnVmNEFBZzRUQmhjOEtKM2ZLcDBpcW5oaFlOVVBTb1NyZUdaSG91LXZZVjV4QnM?oc=5)
 

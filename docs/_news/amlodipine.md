@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Amlodipine. 9 förutsagda indikationer."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Amlodipine
@@ -43,13 +43,23 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Amlodipine med d
 
 ## Relaterade nyheter (13)
 
-### [Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
+### [Hans Wiklund har drabbats av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
+
+---
+
+### [Medina-stjärnan drabbad av hjärnblödning - SVT Nyheter](https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hjärnblödning</span>
 
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5) · [SVT Nyheter](https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5)
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5)
 
 ---
 
@@ -150,16 +160,6 @@ Källa: [Nyheter24](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObC1STEt
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 
 Källa: [Hänt](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0dsRkNwcVV4Z25DR2xOOGxqcThWeTFfWWhncnNYU21mSENoa0M1LUhfakdZMWhoTVBOOVJBUnhpbTI5bDJSblh4T2tNaHdwNjlJMFlUcDhXWUVTTkQ4VElWMnd5amg1NUdkN1FZOEpuamtseGZRU3NINE8zZ2lxZEFkR0dDLTBCSF9JTEoteEhKYXZHeUlkcmk1SWt5dlJWNFdiYQ?oc=5)
-
----
-
-### [Hans Wiklund har drabbats av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hjärnblödning</span>
-
-<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
 
 ---
 

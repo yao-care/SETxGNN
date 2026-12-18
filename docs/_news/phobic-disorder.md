@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om fobi (phobic disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om fobi (phobic disorder). 6 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om fobi (phobic disorder). 7 artiklar, 1 relaterade läkemedel."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om fobi (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om fobi (phobic disorder)?">
-<strong>fobi (phobic disorder)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>fobi (phobic disorder)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”fobi” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (7)
+
+### [Krister Henriksson: ”Jag har social fobi” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFU0TmlueE9mMGdxa3VkeE44a0VJMzFSMmhJWS1uQnE4bFpVQnVtQ1FFU3otemg2MWxyMjY5NXcxWnRLdHcwVmF1dVNhVTFMZFp0X3hBU0NTeUhSNUFKeHJ2Nkd0YzZYaFZqd3VSSzNsandfRUNUS3hEbWdrdFc2WQ?oc=5)
+
+2026-12-17
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFU0TmlueE9mMGdxa3VkeE44a0VJMzFSMmhJWS1uQnE4bFpVQnVtQ1FFU3otemg2MWxyMjY5NXcxWnRLdHcwVmF1dVNhVTFMZFp0X3hBU0NTeUhSNUFKeHJ2Nkd0YzZYaFZqd3VSSzNsandfRUNUS3hEbWdrdFc2WQ?oc=5)
+
+---
 
 ### [Så kan du hjälpa ditt barn med fobi : ”Viktigt att inte förlöjliga” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHZZZzRvU2J4RHNNeE01ZlZwSjJNU3JIZ19nYUNmTXREdWg2NGVYdjYxdG9fTXRVWUxmd1Z6T194ODB0SFpTWDV5ZjNlaURsUUI1cFJhaGhVaU1uOUhhLUU4VWZGc3lqUy1NbGl0Y0otWHF5T21ObEVObTRwQ0d6TkJZa29McGtsSHFkemltQkpUY0Z5Vm5TOUdVakpiZm4xaGoxQ2JoRDd3OVZUMmFLSHRR?oc=5)
 

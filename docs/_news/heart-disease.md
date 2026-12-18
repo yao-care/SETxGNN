@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hjärtsvikt (heart disease)"
+title: "Nyheter om hjärt-kärlsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärtsvikt (heart disease). 15 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 16 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Nyheter om hjärtsvikt (heart disease)
+# Nyheter om hjärt-kärlsjukdom (heart disease)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om hjärtsvikt (heart disease)?">
-<strong>hjärtsvikt (heart disease)</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om hjärt-kärlsjukdom (heart disease)?">
+<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”hjärtsvikt” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”hjärt-kärlsjukdom” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärtsvikt” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (16)
+
+### [Sjukhuschefen identifierade de främsta riskfaktorerna för hjärt-kärlsjukdom och död.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGc4RThRbGJtYzJ5NGpkR3BDM1NNMVA1S25jU05BNm9CSFM4dWY5SVRhQkZWMnN0Z3RycmUzUHJNN1FaVnlLd0dRYzBWbmFwOUpDTVFWZDU4Y1B3RW1GOVRlR3EwR2xhWGlfanpKZUN0XzdyTUtJYU10MW51UnVoZkxqUl9FcFlnT2pqQUhpMFoxQmRiZ0R3dzhsUzY3VVpUdFpJ?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGc4RThRbGJtYzJ5NGpkR3BDM1NNMVA1S25jU05BNm9CSFM4dWY5SVRhQkZWMnN0Z3RycmUzUHJNN1FaVnlLd0dRYzBWbmFwOUpDTVFWZDU4Y1B3RW1GOVRlR3EwR2xhWGlfanpKZUN0XzdyTUtJYU10MW51UnVoZkxqUl9FcFlnT2pqQUhpMFoxQmRiZ0R3dzhsUzY3VVpUdFpJ?oc=5)
+
+---
 
 ### [Medfödda hjärtfel i vänster sida är förknippade med ökad risk för förmaksflimmer och hjärtsvikt](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJN0FGVkN0djhHMUdlMGlrTm0ycm0wQUdnS0FMdVBzVnBuOVI0LVdBVldCdkp3bmJuVEkw?oc=5)
 
