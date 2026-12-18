@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om onkologi (cancer)"
+title: "Nyheter om tumör (cancer)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om onkologi (cancer). 49 artiklar, 15 relaterade läkemedel."
+description: "Hälsonyheter om tumör (cancer). 50 artiklar, 15 relaterade läkemedel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Nyheter om onkologi (cancer)
+# Nyheter om tumör (cancer)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om onkologi (cancer)?">
-<strong>onkologi (cancer)</strong> har för närvarande <strong>49 nyhetsartiklar</strong> och 15 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om tumör (cancer)?">
+<strong>tumör (cancer)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 15 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”onkologi” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”tumör” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”onkologi” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (49)
+## Relaterade nyheter (50)
+
+### [Operation för att ta bort en 11 cm stor tumör som var fast fäst vid bäckenbenet, "hård som betong".](https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1dhcWlVU3pPSnhYWDRKOEhXd3gyTDdZS08tTk8ySHluRW56UTAwU1Y1X19SWHdvTmF3YURIc25tdHFfUTAzU3dvdklzNzNwZ1htZXh0YjdQWFdjZWRYY2N4c2o0Qks4VzJoVk9OajJuWWtxRHl5VVFVN0k2M0NhZm1oM3pTTjl6MXhxak9fSm5VcmQ0OTEwMjY4UQ?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1dhcWlVU3pPSnhYWDRKOEhXd3gyTDdZS08tTk8ySHluRW56UTAwU1Y1X19SWHdvTmF3YURIc25tdHFfUTAzU3dvdklzNzNwZ1htZXh0YjdQWFdjZWRYY2N4c2o0Qks4VzJoVk9OajJuWWtxRHl5VVFVN0k2M0NhZm1oM3pTTjl6MXhxak9fSm5VcmQ0OTEwMjY4UQ?oc=5)
+
+---
 
 ### [Case45 tar in 7,4 miljoner dollar i såddfinansiering för att expandera nollskottsbaserad AI inom onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBwcExzd0I2YVZ0aUJaT0k4QUJWS25SbnloOUlPTWNTczMzUmpBOXk1MEROcVhFX0I3UnhrSXZnNzQ3aTdvY0JvMG9SaTdoU0hhV0RVeGZURC1NMlMwVEdoaGx3Qjhyc2YtalZtYl85cEZqYmJJbDRLWENYaWI3SjZ5YWs?oc=5)
 
@@ -59,6 +67,14 @@ Källa: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBw
 2026-12-17
 
 Källa: [Via TT](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXYzZ1VDWTIwOTU1ellIMjlxa0UwQmMyaUdWZkRwV3RfWW9kZkZMaHJfWFhnTjd6VE5VeWxlRTlObFZTU0dpU21XdWJHTl9Tc3p4OTdGVkVVVGNHT092ekZ1alk3MWVUc1Vhd250ZEZKUFVTdlJhYmNxdDczRnh6aldCOUR4c3I2WUxPbU05M0g3REgzaXlPYktkS0lJcUZCMndLekFSREtVdkhvY0oyMmx4TEZrUUkzSThmaWw1Yi1Rb1E4TmRURzEzWFdQZ1hPRzZHTndodUd4ME9uVlF2R1RVbWs?oc=5)
+
+---
+
+### [En 20-årig man upptäcker en sällsynt elakartad tumör efter dagar av bröstsmärtor.](https://news.google.com/rss/articles/CBMingFBVV95cUxOUk11LW9SV01DOXo1MUNEWHdObTU0QXZZa2FiWHJfSEwwNUowLUEtbGRZN1Q0VGNpZV9aZWE0Q096SF9VZHM3N2hrWkZ6bENfWWJlNVRIUk5wSjFkZHNkN1NpbVlmNzJpWUZtUXNSamR6RmVBVng2ZzJLQjRPXzcxdTA4YnFBRG9TQjNMRFNoUnREUy1CRGVKUDdVMk9YZw?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOUk11LW9SV01DOXo1MUNEWHdObTU0QXZZa2FiWHJfSEwwNUowLUEtbGRZN1Q0VGNpZV9aZWE0Q096SF9VZHM3N2hrWkZ6bENfWWJlNVRIUk5wSjFkZHNkN1NpbVlmNzJpWUZtUXNSamR6RmVBVng2ZzJLQjRPXzcxdTA4YnFBRG9TQjNMRFNoUnREUy1CRGVKUDdVMk9YZw?oc=5)
 
 ---
 
@@ -94,11 +110,27 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmZtLU
 
 ---
 
+### [När bilddiagnostiken inte visar något men tumör-DNA finns kvar](https://news.google.com/rss/articles/CBMieEFVX3lxTE90REhUUG11cDF2Rnk0UFhRTDFLS1pxV2RRTmlHN3l4ajltdm14aFN0UUFDOExMNFBTbFlXVk05V3JTV1BrbW1IazE3VkNybDBTZDVYQ0x3dmpudURVU216M1VyVzlSX0U5T2I4Nkh4dTF3eXJ2TTlTNw?oc=5)
+
+2026-12-16
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE90REhUUG11cDF2Rnk0UFhRTDFLS1pxV2RRTmlHN3l4ajltdm14aFN0UUFDOExMNFBTbFlXVk05V3JTV1BrbW1IazE3VkNybDBTZDVYQ0x3dmpudURVU216M1VyVzlSX0U5T2I4Nkh4dTF3eXJ2TTlTNw?oc=5)
+
+---
+
 ### [En nästan 10 cm stor tumör brast i buken på en 6 månader gammal pojke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
 
 2026-12-16
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
+
+---
+
+### [Läkare opererade bort fel tumör – kvinna tvingades till tre operationer - SVT Nyheter](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFozSDNLSE5BUHpCYWFkTkFVdjF0V3VERnZ3YVBaNUtSN2RQeHA4UjNhX3N2Q3kzRjl6c0dRaWFVUFVuREdWMzVXeXJ1TXQ4OTA4YUVCUHFac1pfTVN1NzNBZVhJNEZycEM0SXN5c0pJeGhick1MOFpFc3BpMDNhSXlwdDM1SlJJLWRXeTlLejF2T3d1Rjl2Si1FT2sxVm5MSmIyQ3FDZmJfLVgzVlNRYQ?oc=5)
+
+2026-12-16
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFozSDNLSE5BUHpCYWFkTkFVdjF0V3VERnZ3YVBaNUtSN2RQeHA4UjNhX3N2Q3kzRjl6c0dRaWFVUFVuREdWMzVXeXJ1TXQ4OTA4YUVCUHFac1pfTVN1NzNBZVhJNEZycEM0SXN5c0pJeGhick1MOFpFc3BpMDNhSXlwdDM1SlJJLWRXeTlLejF2T3d1Rjl2Si1FT2sxVm5MSmIyQ3FDZmJfLVgzVlNRYQ?oc=5)
 
 ---
 
@@ -411,30 +443,6 @@ Källa: [Nerikes Allehanda](https://news.google.com/rss/articles/CBMiigFBVV95cUx
 2026-12-03
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS1QNG85X3NiSkFpM194WFZfcnlQNlFwLTNsZk5tRFJMSVd2d01mQUFsLTRIcmVDRzlMLWdMbUl3cGh6RUNELVU2b3V1MXlwak50d1gyWHBMOXFEeGdLQkxVSWEzRkhhZW9ydjZVelFDVkh1dEpRbk1hcTNvbENvWGtwVy1wS25FTXFVSUcxS0NZSEE?oc=5)
-
----
-
-### [Medan en ung man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5)
-
-2026-12-02
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5)
-
----
-
-### [Efter att ha levt med en tumör i nio år på grund av rädsla för operation upptäckte kvinnan oväntat att hon hade ett utomkvedshavandeskap.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFREcksxaGxNWHIzSlVvVFRwbTk1RnhRWXREeFpWd3hQVVRvaXhzcC14OEdUeS1lOTZ4VWkxTmdEQjVEX01tcTFEek04WDY4Q1QzR05KSkZQVGtlUjJ4VXQ5X0F1STl6REFaWWwxTmw4VVlqVWxZWWFRSzg4Rm9yWEtMM0JJQTR6TDlWMGlvMi1wUG5jN1dld2RRLVFfcFF2RzM1YTB2bVA?oc=5)
-
-2026-12-02
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFREcksxaGxNWHIzSlVvVFRwbTk1RnhRWXREeFpWd3hQVVRvaXhzcC14OEdUeS1lOTZ4VWkxTmdEQjVEX01tcTFEek04WDY4Q1QzR05KSkZQVGtlUjJ4VXQ5X0F1STl6REFaWWwxTmw4VVlqVWxZWWFRSzg4Rm9yWEtMM0JJQTR6TDlWMGlvMi1wUG5jN1dld2RRLVFfcFF2RzM1YTB2bVA?oc=5)
-
----
-
-### [Magknipet var tumör – på 7 kilo](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEOGliX2I2amUtSnJNZE1EekZPbDFZRXVheWl2TXh6RXJkVFhETmNkV3pKWEdqWkt2RUJPOUlqYzYzZUxaX0UybWVVUDktYUpjck9yTzhSRmhqcmxIOGk3QXhhYm92WEItaDFXQUhCZklwblptNjBKRTU1TQ?oc=5)
-
-2026-11-30
-
-Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEOGliX2I2amUtSnJNZE1EekZPbDFZRXVheWl2TXh6RXJkVFhETmNkV3pKWEdqWkt2RUJPOUlqYzYzZUxaX0UybWVVUDktYUpjck9yTzhSRmhqcmxIOGk3QXhhYm92WEItaDFXQUhCZklwblptNjBKRTU1TQ?oc=5)
 
 ---
 

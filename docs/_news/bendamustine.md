@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Bendamustine. 10 förutsagda indikationer."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Bendamustine
@@ -44,6 +44,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Bendamustine med
 
 ## Relaterade nyheter (50)
 
+### [Operation för att ta bort en 11 cm stor tumör som var fast fäst vid bäckenbenet, "hård som betong".](https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1dhcWlVU3pPSnhYWDRKOEhXd3gyTDdZS08tTk8ySHluRW56UTAwU1Y1X19SWHdvTmF3YURIc25tdHFfUTAzU3dvdklzNzNwZ1htZXh0YjdQWFdjZWRYY2N4c2o0Qks4VzJoVk9OajJuWWtxRHl5VVFVN0k2M0NhZm1oM3pTTjl6MXhxak9fSm5VcmQ0OTEwMjY4UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1dhcWlVU3pPSnhYWDRKOEhXd3gyTDdZS08tTk8ySHluRW56UTAwU1Y1X19SWHdvTmF3YURIc25tdHFfUTAzU3dvdklzNzNwZ1htZXh0YjdQWFdjZWRYY2N4c2o0Qks4VzJoVk9OajJuWWtxRHl5VVFVN0k2M0NhZm1oM3pTTjl6MXhxak9fSm5VcmQ0OTEwMjY4UQ?oc=5)
+
+---
+
 ### [Case45 tar in 7,4 miljoner dollar i såddfinansiering för att expandera nollskottsbaserad AI inom onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBwcExzd0I2YVZ0aUJaT0k4QUJWS25SbnloOUlPTWNTczMzUmpBOXk1MEROcVhFX0I3UnhrSXZnNzQ3aTdvY0JvMG9SaTdoU0hhV0RVeGZURC1NMlMwVEdoaGx3Qjhyc2YtalZtYl85cEZqYmJJbDRLWENYaWI3SjZ5YWs?oc=5)
 
 2026-12-17 <span class="news-indication-tag">onkologi</span>
@@ -61,6 +71,16 @@ Källa: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBw
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
 
 Källa: [Via TT](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXYzZ1VDWTIwOTU1ellIMjlxa0UwQmMyaUdWZkRwV3RfWW9kZkZMaHJfWFhnTjd6VE5VeWxlRTlObFZTU0dpU21XdWJHTl9Tc3p4OTdGVkVVVGNHT092ekZ1alk3MWVUc1Vhd250ZEZKUFVTdlJhYmNxdDczRnh6aldCOUR4c3I2WUxPbU05M0g3REgzaXlPYktkS0lJcUZCMndLekFSREtVdkhvY0oyMmx4TEZrUUkzSThmaWw1Yi1Rb1E4TmRURzEzWFdQZ1hPRzZHTndodUd4ME9uVlF2R1RVbWs?oc=5)
+
+---
+
+### [En 20-årig man upptäcker en sällsynt elakartad tumör efter dagar av bröstsmärtor.](https://news.google.com/rss/articles/CBMingFBVV95cUxOUk11LW9SV01DOXo1MUNEWHdObTU0QXZZa2FiWHJfSEwwNUowLUEtbGRZN1Q0VGNpZV9aZWE0Q096SF9VZHM3N2hrWkZ6bENfWWJlNVRIUk5wSjFkZHNkN1NpbVlmNzJpWUZtUXNSamR6RmVBVng2ZzJLQjRPXzcxdTA4YnFBRG9TQjNMRFNoUnREUy1CRGVKUDdVMk9YZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOUk11LW9SV01DOXo1MUNEWHdObTU0QXZZa2FiWHJfSEwwNUowLUEtbGRZN1Q0VGNpZV9aZWE0Q096SF9VZHM3N2hrWkZ6bENfWWJlNVRIUk5wSjFkZHNkN1NpbVlmNzJpWUZtUXNSamR6RmVBVng2ZzJLQjRPXzcxdTA4YnFBRG9TQjNMRFNoUnREUy1CRGVKUDdVMk9YZw?oc=5)
 
 ---
 
@@ -104,6 +124,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmZtLU
 
 ---
 
+### [När bilddiagnostiken inte visar något men tumör-DNA finns kvar](https://news.google.com/rss/articles/CBMieEFVX3lxTE90REhUUG11cDF2Rnk0UFhRTDFLS1pxV2RRTmlHN3l4ajltdm14aFN0UUFDOExMNFBTbFlXVk05V3JTV1BrbW1IazE3VkNybDBTZDVYQ0x3dmpudURVU216M1VyVzlSX0U5T2I4Nkh4dTF3eXJ2TTlTNw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE90REhUUG11cDF2Rnk0UFhRTDFLS1pxV2RRTmlHN3l4ajltdm14aFN0UUFDOExMNFBTbFlXVk05V3JTV1BrbW1IazE3VkNybDBTZDVYQ0x3dmpudURVU216M1VyVzlSX0U5T2I4Nkh4dTF3eXJ2TTlTNw?oc=5)
+
+---
+
 ### [En nästan 10 cm stor tumör brast i buken på en 6 månader gammal pojke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">tumör</span>
@@ -111,6 +141,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmZtLU
 <span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
+
+---
+
+### [Läkare opererade bort fel tumör – kvinna tvingades till tre operationer - SVT Nyheter](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFozSDNLSE5BUHpCYWFkTkFVdjF0V3VERnZ3YVBaNUtSN2RQeHA4UjNhX3N2Q3kzRjl6c0dRaWFVUFVuREdWMzVXeXJ1TXQ4OTA4YUVCUHFac1pfTVN1NzNBZVhJNEZycEM0SXN5c0pJeGhick1MOFpFc3BpMDNhSXlwdDM1SlJJLWRXeTlLejF2T3d1Rjl2Si1FT2sxVm5MSmIyQ3FDZmJfLVgzVlNRYQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFozSDNLSE5BUHpCYWFkTkFVdjF0V3VERnZ3YVBaNUtSN2RQeHA4UjNhX3N2Q3kzRjl6c0dRaWFVUFVuREdWMzVXeXJ1TXQ4OTA4YUVCUHFac1pfTVN1NzNBZVhJNEZycEM0SXN5c0pJeGhick1MOFpFc3BpMDNhSXlwdDM1SlJJLWRXeTlLejF2T3d1Rjl2Si1FT2sxVm5MSmIyQ3FDZmJfLVgzVlNRYQ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFE5T3
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
 
 Källa: [Nerikes Allehanda](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzR6UGNCRlhnd2pjUjM5UDNJRUQ5NktRb0xoazdKaUZVSzloeU1iT3RCYThMTHJSOWk0b2g2bm1vQXFNci1IMmZpV1RoVnVFMlZxQndDTkRybVRxN3JNTWR3Nk10Nk5fU3BzdTFfYVpzN1oxVDNWd3BZT1lCVkZBTjZTemVYdEFueFE?oc=5)
-
----
-
-### [Kvinnan hade tecken på cancer i månader men var omedveten om det.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS1QNG85X3NiSkFpM194WFZfcnlQNlFwLTNsZk5tRFJMSVd2d01mQUFsLTRIcmVDRzlMLWdMbUl3cGh6RUNELVU2b3V1MXlwak50d1gyWHBMOXFEeGdLQkxVSWEzRkhhZW9ydjZVelFDVkh1dEpRbk1hcTNvbENvWGtwVy1wS25FTXFVSUcxS0NZSEE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOemZoRS1QNG85X3NiSkFpM194WFZfcnlQNlFwLTNsZk5tRFJMSVd2d01mQUFsLTRIcmVDRzlMLWdMbUl3cGh6RUNELVU2b3V1MXlwak50d1gyWHBMOXFEeGdLQkxVSWEzRkhhZW9ydjZVelFDVkh1dEpRbk1hcTNvbENvWGtwVy1wS25FTXFVSUcxS0NZSEE?oc=5)
-
----
-
-### [Medan en ung man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2tUMzlCd053dG5HVVNBbkhtYzJfdl9WVTBteTZzUEJ3a1h2NGswYXN0SlptUTN2SWUzbFQ5NFZ0endwZ3FnRHhIcDJsYkdGU3lJQ0I3RDBmUVk3bHo4SThHbDlITi1jLUd5aEV6Tk5oU1JCTmlLdGdONjVmY0ZzcVd0d1pSR2tWRnpYeDd1WnFaeTNZR0VlZFk3NUhBM3QwQUw2RTg0WVJPakhORnc?oc=5)
-
----
-
-### [Efter att ha levt med en tumör i nio år på grund av rädsla för operation upptäckte kvinnan oväntat att hon hade ett utomkvedshavandeskap.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFREcksxaGxNWHIzSlVvVFRwbTk1RnhRWXREeFpWd3hQVVRvaXhzcC14OEdUeS1lOTZ4VWkxTmdEQjVEX01tcTFEek04WDY4Q1QzR05KSkZQVGtlUjJ4VXQ5X0F1STl6REFaWWwxTmw4VVlqVWxZWWFRSzg4Rm9yWEtMM0JJQTR6TDlWMGlvMi1wUG5jN1dld2RRLVFfcFF2RzM1YTB2bVA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFREcksxaGxNWHIzSlVvVFRwbTk1RnhRWXREeFpWd3hQVVRvaXhzcC14OEdUeS1lOTZ4VWkxTmdEQjVEX01tcTFEek04WDY4Q1QzR05KSkZQVGtlUjJ4VXQ5X0F1STl6REFaWWwxTmw4VVlqVWxZWWFRSzg4Rm9yWEtMM0JJQTR6TDlWMGlvMi1wUG5jN1dld2RRLVFfcFF2RzM1YTB2bVA?oc=5)
-
----
-
-### [Magknipet var tumör – på 7 kilo](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEOGliX2I2amUtSnJNZE1EekZPbDFZRXVheWl2TXh6RXJkVFhETmNkV3pKWEdqWkt2RUJPOUlqYzYzZUxaX0UybWVVUDktYUpjck9yTzhSRmhqcmxIOGk3QXhhYm92WEItaDFXQUhCZklwblptNjBKRTU1TQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEOGliX2I2amUtSnJNZE1EekZPbDFZRXVheWl2TXh6RXJkVFhETmNkV3pKWEdqWkt2RUJPOUlqYzYzZUxaX0UybWVVUDktYUpjck9yTzhSRmhqcmxIOGk3QXhhYm92WEItaDFXQUhCZklwblptNjBKRTU1TQ?oc=5)
 
 ---
 

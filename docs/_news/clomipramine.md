@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clomipramine. 8 förutsagda indikationer."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clomipramine?">
-<strong>Clomipramine</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Clomipramine</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clomipramine med
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (29)
+
+### [Modern varning för mental hälsa - Del 2: Ångestsyndrom orsakade av självbrister och självpåverkan av känslor](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSEdKZV9zSEZSallYa0dpc19VTjdzV3FIaHBINHN3ejZDSjJ1NENTOGx5WHBwN0JjNU5tUV9OWWpzNWJBSHdsV01DRnFvbmw2Q3VOMF9yOFZkVWpvTkdDTjd1dUlEejNUQXh0YlhnNFh4VURodWJNNlVJSTlNUXhfN0FleXlJNml4aVRBM2hYdHBxMVRsUnV0b2VaamtNdklmMjRycjgwc2xXTHZFdFhha2FWSEVTTGlvVGhHZFEwMlhvMGxmNlV5NjA4ellRbFF5eUZDOFFGanlXaGFiaWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Ångestsyndrom</span>
+
+<span class="news-basis">Koppling: “Ångestsyndrom” → förutsagd indikation ”Ångestsyndrom (anxiety disorder)” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSEdKZV9zSEZSallYa0dpc19VTjdzV3FIaHBINHN3ejZDSjJ1NENTOGx5WHBwN0JjNU5tUV9OWWpzNWJBSHdsV01DRnFvbmw2Q3VOMF9yOFZkVWpvTkdDTjd1dUlEejNUQXh0YlhnNFh4VURodWJNNlVJSTlNUXhfN0FleXlJNml4aVRBM2hYdHBxMVRsUnV0b2VaamtNdklmMjRycjgwc2xXTHZFdFhha2FWSEVTTGlvVGhHZFEwMlhvMGxmNlV5NjA4ellRbFF5eUZDOFFGanlXaGFiaWc?oc=5)
+
+---
 
 ### [Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5)
 

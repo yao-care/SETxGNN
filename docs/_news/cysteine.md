@@ -1,16 +1,98 @@
 ---
-layout: id_redirect
-permalink: /news/cysteine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Cysteine"
+parent: Hälsonyheter
 nav_exclude: true
+description: "Hälsonyheter om Cysteine. 7 förutsagda indikationer."
+permalink: /news/cysteine/
+last_modified_at: 2026-12-18
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cysteine/">
-<meta http-equiv="refresh" content="0; url=/drugs/cysteine/">
-<script>location="/drugs/cysteine/"</script>
-<a href="/drugs/cysteine/">/drugs/cysteine/</a>
-</html>
+
+# Nyheter om Cysteine
+
+[← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Vilka nyheter finns om Cysteine?">
+<strong>Cysteine</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+</p>
+
+<div class="key-takeaway">
+Den här sidan kombinerar de AI-förutsagda indikationerna för Cysteine med de senaste hälsonyheterna. Indikationer markerade i orange har uppmärksammats i nyheterna nyligen.
+</div>
+
+<div class="drug-info-card">
+<strong>Läkemedelsinformation</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Förutsagda indikationer (7)</strong>:<ul>
+<li>torrt öga-syndrom (dry eye syndrome)</li>
+<li>closed-angle glaucoma</li>
+<li>Nasal sjukdom (nasal cavity disease)</li>
+<li>acute laryngopharyngitis</li>
+<li>Faryngit (pharyngitis)</li>
+<li>arbetsutlöst malign hypertermi (exercise-induced malignant hyperthermia)</li>
+<li>angle-closure glaucoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cysteine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
+</div>
+
+## Relaterade nyheter (1)
+
+### [Anna Sahlin tar vaginalkräm i ansiktet – mot torra ögon - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdjB3MGxTT2JzN3JIQjhHbklybVA1cFdsazVvT1Z6MGwyVVU3dmM4SWlXVjVTN1VWd1hvbFIwRVBPMGpBODZDckFzNlBXekFsc2ZsbkxLSGJMV2ltWVc4QXNrcElxSUUyd2pOT1Jtb0ctQUM1cEw4cWRYMl94SlVLLWo2RlhWVVItejZQRGdHQ1luTlhNenRmTjI4YlNPTHQzNFBHdGFhNzgtYVA1R0FaQVgyRzE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">torra ögon</span>
+
+<span class="news-basis">Koppling: “torra ögon” → förutsagd indikation ”torrt öga-syndrom (dry eye syndrome)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdjB3MGxTT2JzN3JIQjhHbklybVA1cFdsazVvT1Z6MGwyVVU3dmM4SWlXVjVTN1VWd1hvbFIwRVBPMGpBODZDckFzNlBXekFsc2ZsbkxLSGJMV2ltWVc4QXNrcElxSUUyd2pOT1Jtb0ctQUM1cEw4cWRYMl94SlVLLWo2RlhWVVItejZQRGdHQ1luTlhNenRmTjI4YlNPTHQzNFBHdGFhNzgtYVA1R0FaQVgyRzE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfriskrivning</strong>: Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
