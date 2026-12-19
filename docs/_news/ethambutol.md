@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Ethambutol. 5 förutsagda indikationer."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Ethambutol?">
-<strong>Ethambutol</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 5 förutsagda indikationer.
+<strong>Ethambutol</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 5 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ethambutol med d
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (3)
+
+### [Proaktiv vaccination: Skapa en "sköld" mot sjukdomen och minimera de olyckliga konsekvenserna av meningokockinfektion.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV29yc1VsbnY2U3Z1ZERtMGFjTjdhempCS1E2VWNFUmgwd3NfandVVG9hYkh3SGtiak9HTHpoczM0RDd4ZUduaXVqVUJHb1MtTzlWVlZiUzN4dVM0Vk4wd0pNZHhBYmUxdDdLaVNSY1dsdFNsMzZrTlUyZXhrTEwwY0R0TC1GRWxfMTRQUV8yOHNXUFNaM2lSVUVoTlNWbW1mUWNlTGEtZXljRnY3d1pKRHZlMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningokockinfektion</span>
+
+<span class="news-basis">Koppling: “meningokockinfektion” → förutsagd indikation ”meningococcal infection” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV29yc1VsbnY2U3Z1ZERtMGFjTjdhempCS1E2VWNFUmgwd3NfandVVG9hYkh3SGtiak9HTHpoczM0RDd4ZUduaXVqVUJHb1MtTzlWVlZiUzN4dVM0Vk4wd0pNZHhBYmUxdDdLaVNSY1dsdFNsMzZrTlUyZXhrTEwwY0R0TC1GRWxfMTRQUV8yOHNXUFNaM2lSVUVoTlNWbW1mUWNlTGEtZXljRnY3d1pKRHZlMA?oc=5)
+
+---
+
+### [MENINGOKOCKINFEKTION: EXPERTER VARNAR FÖR RISK FÖR SPRIDNING OCH REKOMMENDERAR PROAKTIVA FÖREBYGGANDE ÅTGÄRDER](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFhRVWF2QzZBWklFV0hTWS0ydzgwWS1CN1NnSXF2QWM5Y0g4aUNtV1ViOW1vR3VkN2Q5YV9pMDhnVUkwdlZfY0d6OG9HNUpCVG9sSmZ6Vk1Zamg2UzVyWjhjTnlBUGQ3TGNhUVFoREdYRF9jb3pPZW52RWxwbzNOUHQ0SlZfRTVvOGEtM0dvbGZTYnppOHJ1bmY4a3doRkNrQkozbC1B?oc=5)
+
+2026-12-17 <span class="news-indication-tag">meningokockinfektion</span>
+
+<span class="news-basis">Koppling: “meningokockinfektion” → förutsagd indikation ”meningococcal infection” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFhRVWF2QzZBWklFV0hTWS0ydzgwWS1CN1NnSXF2QWM5Y0g4aUNtV1ViOW1vR3VkN2Q5YV9pMDhnVUkwdlZfY0d6OG9HNUpCVG9sSmZ6Vk1Zamg2UzVyWjhjTnlBUGQ3TGNhUVFoREdYRF9jb3pPZW52RWxwbzNOUHQ0SlZfRTVvOGEtM0dvbGZTYnppOHJ1bmY4a3doRkNrQkozbC1B?oc=5)
+
+---
 
 ### [Christines son dog i ovanliga sjukdomen meningokocker: ”Tragiskt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlZLZjYyWUN3dEwxUVh5SWdfendEWHVvQWZncktXRk9YcWlBV1VFNHNFMjdHRmtFbFFqZXY1SURteVpoTktSWFIxaFQyMXl4b3k3TnhkTXY1VnowRFBJZjlQUFYxckRqZVBPN0VlTGpVRURMRS00cnY0TkwwcmYxeVFCV2lLXzJwNDl6aUZfbEd2SXVaMmJyTy1FS3hJend3S1kzeDF0cU92MzRCSU9idA?oc=5)
 

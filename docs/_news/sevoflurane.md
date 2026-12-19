@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Sevoflurane. 10 förutsagda indikationer."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Sevoflurane?">
-<strong>Sevoflurane</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Sevoflurane</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Sevoflurane med 
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (10)
+## Relaterade nyheter (13)
+
+### [Abort-attack och migrant-migrän](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
+
+---
 
 ### [Dr Mikael: Alla dessa symptom kan man få vid fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
 
@@ -51,6 +61,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Sevoflurane med 
 <span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
+
+---
+
+### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5)
 
 ---
 
@@ -81,6 +101,16 @@ Källa: [Yle](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT
 <span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
+
+---
+
+### [Så kan hjärnforskningen bidra till bättre vård mot migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
 
 ---
 

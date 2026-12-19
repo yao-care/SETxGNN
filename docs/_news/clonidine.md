@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonidine. 10 förutsagda indikationer."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonidine?">
-<strong>Clonidine</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Clonidine</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (18)
+## Relaterade nyheter (21)
+
+### [Abort-attack och migrant-migrän](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
+
+---
 
 ### [Att förstå minskningen av övervikt och obesitas bland barn: En realistisk utvärdering av kontext, mekanismer och insatser - Umeå universitet](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd1VqdGU3X2RrN2RqUVJIa3NEajVaUkpPMjVwM0RMUEpqMkVMUFhHT01nZjJmYUhRSXhzcmxxYjBfbW9sejVHdHVYc2JUcHB5RldScFZXVjNxdXBWeXBJQXd1WlpTdFptdTlaUHVYZkV2aEJLeHA3YXZmLXhnRGowdk9STVUtaVBjUGs0UEZDTXRFdXFXLWpEV0hhTEI3dFh5aTR0T3cxYXJqZ1lDaHBnWC1PRE1oN2h0aUJ5OVBTSXJZa185eVh1bnMtTjB2Ul9hS2otME52bVZKaUhkNTcyZ2RZRmtsUVVaRnFWS3dn?oc=5)
 
@@ -61,6 +71,16 @@ Källa: [Umeå universitet](https://news.google.com/rss/articles/CBMi7gFBVV95cUx
 <span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
 
 Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMizgFBVV95cUxPZThVeEVqR09sdDVjZ1pCMUtBaG5YLW5fR2hiWmtYVVVIZlViRmM5eGMtUnQ2X2JSUEFMUGhTYWNWTWdkdUNhby05M2NGT29KdUwweXJ5MVBxQXR2WUdWZVJyMHJiQUExSjFWeWQ1SXpFWVprN3V1MTFJZG5SdEtHQkFxTExxRFdpdGVtWjBScUpVZ3RSZEl1S1pPOU5yTXlMbW1zc2xWU0dJemc0ZTNFaktrU21LLXA4dmZRZUZlZFh0RGJOQkFHd2N6VWlDQQ?oc=5)
+
+---
+
+### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5)
 
 ---
 
@@ -141,6 +161,16 @@ Källa: [Via TT](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdz
 <span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
 
 Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5)
+
+---
+
+### [Så kan hjärnforskningen bidra till bättre vård mot migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
 
 ---
 

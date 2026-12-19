@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om drogmissbruk (substance abuse/dependence)"
+title: "Nyheter om missbruk (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om drogmissbruk (substance abuse/dependence). 46 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om missbruk (substance abuse/dependence). 49 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# Nyheter om drogmissbruk (substance abuse/dependence)
+# Nyheter om missbruk (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om drogmissbruk (substance abuse/dependence)?">
-<strong>drogmissbruk (substance abuse/dependence)</strong> har för närvarande <strong>46 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
+<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>49 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”drogmissbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”drogmissbruk” och lista
 </ul>
 </div>
 
-## Relaterade nyheter (46)
+## Relaterade nyheter (49)
+
+### [Förmånliga lån för de som återhämtar sig från missbruk: Ett humant stödsystem byggt på strömmar av förtroende och tillit.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGNhWGxEUGZCdUk2TXFMMU9OaFh3cE1VSERvTDljMktvNjAwOWh2dFE3Z2FNYU5vTXNremxOcUwyNkpTVUljUXd2QWdvVnJINW53eTBtNm05bndET0dpUGFvYlpjOUdrQndxX3RQVlNaS3BJbDdneWlGZWV5QkMtekVzTjYzU2NoWWNEZHJFc0ltY2FnU2pPSDhacGtVbjEyUVRQQ3pLNWI0QQ?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGNhWGxEUGZCdUk2TXFMMU9OaFh3cE1VSERvTDljMktvNjAwOWh2dFE3Z2FNYU5vTXNremxOcUwyNkpTVUljUXd2QWdvVnJINW53eTBtNm05bndET0dpUGFvYlpjOUdrQndxX3RQVlNaS3BJbDdneWlGZWV5QkMtekVzTjYzU2NoWWNEZHJFc0ltY2FnU2pPSDhacGtVbjEyUVRQQ3pLNWI0QQ?oc=5)
+
+---
 
 ### [Polisen i kommunen Bảo Lâm 4 har utplacerat ett socialt stödteam för rehabilitering efter drogmissbruk och intensifierar insatserna för att ge rådgivning, hantering och stöd till drogmissbrukare i deras familjer och samhällen.](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRjlMT28yVFU4UWxmSGNDUlpnTkUwVExlLXNQVjJETXdqckFwaENSUUZIRTRlMnFFSFc4S0FYZUw5MFgwQ1JCU25HWm9zU1UtRmZvck1WTFVQNmk2ams2cmtJTlZLNlFLaVVKV0FrbUhtWWJhZkZlalp0R2ZXeGhVdDlVekZ4VnFKdEZPOTI3R0ZTc0p5bmJWdVJzQWxQY2ZSbTJwa1ZfcWpuRVVUYjRFM2NoYzhDdGhncThnbW5PNFVlaEY2ZDdLeGI1MWJERW9VcTBPVmtGQ2JiUG16YUlzUTdrWGNUQTNwZzZBOFNjS2VLZ24xMUZnMGN6UkdRTENQWEE2N2hTTnBDT0lsZTF5ZmFISkw2YWtpWFFMNA?oc=5)
 
@@ -48,6 +56,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeF
 
 ---
 
+### [Förbättra hanteringslösningar för att förhindra missbruk av AI.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdkJFc3hHVUFUWkcyVVVxbE42clpkandwZnRKVHJ4UlZMb0xUM2tNTVFrNkJYOXJqMDRXNk9ERUY5RXRrallsRHVwU1BoYS1LdVRMLUx5ZEhDSVFqZUJNODNreXRzSkFraF9vNmtTZTJpZkxUMFo3VzZvd1BXRGtMd1V2UDJtaDcxbnBOZF83NFJ4QQ?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdkJFc3hHVUFUWkcyVVVxbE42clpkandwZnRKVHJ4UlZMb0xUM2tNTVFrNkJYOXJqMDRXNk9ERUY5RXRrallsRHVwU1BoYS1LdVRMLUx5ZEhDSVFqZUJNODNreXRzSkFraF9vNmtTZTJpZkxUMFo3VzZvd1BXRGtMd1V2UDJtaDcxbnBOZF83NFJ4QQ?oc=5)
+
+---
+
 ### [Nghe An bygger en "sköld" mot drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5)
 
 2026-12-18
@@ -61,6 +77,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWW
 2026-12-17
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVFpveUI2X2VzdHdCaS15M2RKZFlRSFd1NlRUS3hDTzVQZXhvbjREREo1THFqU1BKUktvUEJraGNDdllDcjZNV21qelQxZUxieFBYZkJKSnJyS3pxQnVxaGI5S3dRSFk4?oc=5)
+
+---
+
+### [Förbättra institutioner så att de passar den praktiska verkligheten och förhindra missbruk av politiska beslut.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0loZlFxcUZ5V1QwOWF6NTlJdjl2QXlDTFBYRnZ2VmV0ajhxZmZuNkRaVmlVSE12eFUwdV9DT08ybDh1YXZkandWVTA4WkxWOENVSVowTzlIZDl6TWY3LW5QUEpidFRqcmx4TGh6c2FQM1Ewakh0ZWhyVHMtMzdtaGF3d3BfMkUzUWtvcGZWZ0FQM2UwbVpr?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0loZlFxcUZ5V1QwOWF6NTlJdjl2QXlDTFBYRnZ2VmV0ajhxZmZuNkRaVmlVSE12eFUwdV9DT08ybDh1YXZkandWVTA4WkxWOENVSVowTzlIZDl6TWY3LW5QUEpidFRqcmx4TGh6c2FQM1Ewakh0ZWhyVHMtMzdtaGF3d3BfMkUzUWtvcGZWZ0FQM2UwbVpr?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbl9SSThHSmVLbklrY21QV3cxTkR1YzFxN3M3aWRRWWVHVDE3ZkExd200U2lvc3RJcUtMMHYyZG41Z2tpMWNPNGtPNUhsRGszZWNXOHIxNTdyZ201ejVwVTAwX1lwSXhxTFNtM3lQc1pvM1pYYThIdUltdDFfbzhDUlRXTHZ6WXlGUTR0RjItQXJTNFVVQ09TYw?oc=5)
 
 ---
 
