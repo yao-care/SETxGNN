@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om beroende (substance abuse/dependence)"
+title: "Nyheter om missbruk (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om missbruk (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
 last_modified_at: 2026-12-19
 ---
 
-# Nyheter om beroende (substance abuse/dependence)
+# Nyheter om missbruk (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
+<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,27 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 
 ## Relaterade nyheter (50)
 
+### [Nemo Hedén om åren i missbruk: ”Mitt liv var totalt kaos” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+2026-12-19
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+---
+
 ### [Återuppståndelsen för en man som tillbringade halva sitt liv beroende av heroin.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5)
 
 2026-12-19
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5)
+
+---
+
+### [Julen tuff för barn som lever i hem med missbruk och våld - Sveriges Radio](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGYtb3BFVmswcEdORjl6c2V6Q2pBNENyWlh2alM0Sk5TUmttSlJBNFBJd2FWUEdvLUtQRTRTbjA0OTh3RUxCOGxSNEY3R1FtQkZTWGp0RXBRTkNFY0V2UEQ4ajZ0aXZOcHFFV0xDZm16aUI1WkJBaVF0NlB2YlM0aWVnUDZoZi1YZGdPVEpVVlVQaUxnSUZJZUdR?oc=5)
+
+2026-12-19
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGYtb3BFVmswcEdORjl6c2V6Q2pBNENyWlh2alM0Sk5TUmttSlJBNFBJd2FWUEdvLUtQRTRTbjA0OTh3RUxCOGxSNEY3R1FtQkZTWGp0RXBRTkNFY0V2UEQ4ajZ0aXZOcHFFV0xDZm16aUI1WkJBaVF0NlB2YlM0aWVnUDZoZi1YZGdPVEpVVlVQaUxnSUZJZUdR?oc=5)
 
 ---
 
@@ -100,7 +116,7 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVF
 
 2026-12-17
 
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0loZlFxcUZ5V1QwOWF6NTlJdjl2QXlDTFBYRnZ2VmV0ajhxZmZuNkRaVmlVSE12eFUwdV9DT08ybDh1YXZkandWVTA4WkxWOENVSVowTzlIZDl6TWY3LW5QUEpidFRqcmx4TGh6c2FQM1Ewakh0ZWhyVHMtMzdtaGF3d3BfMkUzUWtvcGZWZ0FQM2UwbVpr?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbl9SSThHSmVLbklrY21QV3cxTkR1YzFxN3M3aWRRWWVHVDE3ZkExd200U2lvc3RJcUtMMHYyZG41Z2tpMWNPNGtPNUhsRGszZWNXOHIxNTdyZ201ejVwVTAwX1lwSXhxTFNtM3lQc1pvM1pYYThIdUltdDFfbzhDUlRXTHZ6WXlGUTR0RjItQXJTNFVVQ09TYw?oc=5)
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0loZlFxcUZ5V1QwOWF6NTlJdjl2QXlDTFBYRnZ2VmV0ajhxZmZuNkRaVmlVSE12eFUwdV9DT08ybDh1YXZkandWVTA4WkxWOENVSVowTzlIZDl6TWY3LW5QUEpidFRqcmx4TGh6c2FQM1Ewakh0ZWhyVHMtMzdtaGF3d3BfMkUzUWtvcGZWZ0FQM2UwbVpr?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Källa: [VLT](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhsZ3VfNVpOS
 2026-12-02
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVzVzM2UyMTY3SUlvQnVHaEEzZE1NMElFX3VaOWItcXEzQ1E1a1JWR0FWbTBPejhHeHI1UnZLUnNpRzFDbWpmYTZMM3ZuUEVrN2VlbkFRZTVEQlR1aDRkeVduUlJzZXZ6bTRz?oc=5)
-
----
-
-### [Uppgifter: C-topp planerade SD-beroende redan i våras](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnQxcEFCY1J5QWt3aWtjNUwzR3MxM3RMQnQ4WWxvQjZXTno0OVBQMkZqeEVGOXdUQUktRjN5ZV9UeXRTSUpJd3BGU3hvYnNqZTVyXzdRcE1ENEt1ZkNKd2dkUDREVGI2NU9PV1ZoQ1luemNjdk9vVTgtQzlEOUMxWXA2c2ZrZ2lnSEdmVGlVS1dQUQ?oc=5)
-
-2026-12-02
-
-Källa: [Morgon-Tidningen](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnQxcEFCY1J5QWt3aWtjNUwzR3MxM3RMQnQ4WWxvQjZXTno0OVBQMkZqeEVGOXdUQUktRjN5ZV9UeXRTSUpJd3BGU3hvYnNqZTVyXzdRcE1ENEt1ZkNKd2dkUDREVGI2NU9PV1ZoQ1luemNjdk9vVTgtQzlEOUMxWXA2c2ZrZ2lnSEdmVGlVS1dQUQ?oc=5)
-
----
-
-### [Kina inför ett ramverk för AI-utbildning i skolor för att förhindra missbruk av teknik.](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
-
-2026-12-02
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
 
 ---
 

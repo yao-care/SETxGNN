@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonidine?">
-<strong>Clonidine</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Clonidine</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (21)
+## Relaterade nyheter (24)
+
+### [Obesitas har ökat med 28 procent i Örebro län](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ29zbE1ibVE3RldpTjVDY2RDd3JfODhtSGxkcURjZ1M1WnBHZ0ExekhkM09kS2VBcS1jYW5XSDF2SWZZUjBzMEIzdHVLREpFSUdzN1o5ZFJDeFIzTGZ5b0lvV1o4X1RnWXQ3bUxONlA0R0ZQaFJfS2pWREJKdWdPbmFR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [Örebronyheter](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ29zbE1ibVE3RldpTjVDY2RDd3JfODhtSGxkcURjZ1M1WnBHZ0ExekhkM09kS2VBcS1jYW5XSDF2SWZZUjBzMEIzdHVLREpFSUdzN1o5ZFJDeFIzTGZ5b0lvV1o4X1RnWXQ3bUxONlA0R0ZQaFJfS2pWREJKdWdPbmFR?oc=5)
+
+---
+
+### [Nytt kunskapsstöd om läkemedel vid obesitas](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZllkODhoTzMtQWtQTV9weGY0cTFrbkcwdnFXY2l6czRVYk83RTlhU3d4SFZFT1lqZTU1QzBULXJJUEFVemxEV21kcUwtQlJSaDd1S2phNjVBa3RQaUdWRlpWeUhBZ0NjQXU1Z3UtRnlvRVVnOGE3R1hDMVN3VWN1VTBmazc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZllkODhoTzMtQWtQTV9weGY0cTFrbkcwdnFXY2l6czRVYk83RTlhU3d4SFZFT1lqZTU1QzBULXJJUEFVemxEV21kcUwtQlJSaDd1S2phNjVBa3RQaUdWRlpWeUhBZ0NjQXU1Z3UtRnlvRVVnOGE3R1hDMVN3VWN1VTBmazc?oc=5)
+
+---
+
+### [INSÄNDARE: Skärp er, Region Skåne – lipödem är inte lathet eller obesitas](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzBBWlo0UFNsYXk2WXJjR1JULTJzdU5BM09CR3lzMzRmSFZ2eXdmenA5Y1ZhQVB6RjIxc2s0QWYwZWpXd0V5TEdXMGlQSkNWWnYzZ0tTZ0hSU1d2M0tTblR5YU5pMUFaTXZLY1B3NENHaHFuc1RTYS1CSzNuZ0trOHlCM01TLXlJUzdURzFqVVJVSFF6LWY0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [Sydsvenskan](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzBBWlo0UFNsYXk2WXJjR1JULTJzdU5BM09CR3lzMzRmSFZ2eXdmenA5Y1ZhQVB6RjIxc2s0QWYwZWpXd0V5TEdXMGlQSkNWWnYzZ0tTZ0hSU1d2M0tTblR5YU5pMUFaTXZLY1B3NENHaHFuc1RTYS1CSzNuZ0trOHlCM01TLXlJUzdURzFqVVJVSFF6LWY0?oc=5)
+
+---
 
 ### [Abort-attack och migrant-migrän](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
 

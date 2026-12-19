@@ -33,7 +33,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <li>Tourette syndrome</li>
 <li>Migrän med hjärnstamsaura (migraine with brainstem aura)</li>
 <li>obsolet grenblock (obsolete bundle branch block)</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 beroende</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 missbruk</span></li>
 <li>Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
@@ -42,6 +42,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 
 ## Relaterade nyheter (50)
 
+### [Nemo Hedén om åren i missbruk: ”Mitt liv var totalt kaos” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+---
+
 ### [Återuppståndelsen för en man som tillbringade halva sitt liv beroende av heroin.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5)
 
 2026-12-19 <span class="news-indication-tag">beroende</span>
@@ -49,6 +59,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5)
+
+---
+
+### [Julen tuff för barn som lever i hem med missbruk och våld - Sveriges Radio](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGYtb3BFVmswcEdORjl6c2V6Q2pBNENyWlh2alM0Sk5TUmttSlJBNFBJd2FWUEdvLUtQRTRTbjA0OTh3RUxCOGxSNEY3R1FtQkZTWGp0RXBRTkNFY0V2UEQ4ajZ0aXZOcHFFV0xDZm16aUI1WkJBaVF0NlB2YlM0aWVnUDZoZi1YZGdPVEpVVlVQaUxnSUZJZUdR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGYtb3BFVmswcEdORjl6c2V6Q2pBNENyWlh2alM0Sk5TUmttSlJBNFBJd2FWUEdvLUtQRTRTbjA0OTh3RUxCOGxSNEY3R1FtQkZTWGp0RXBRTkNFY0V2UEQ4ajZ0aXZOcHFFV0xDZm16aUI1WkJBaVF0NlB2YlM0aWVnUDZoZi1YZGdPVEpVVlVQaUxnSUZJZUdR?oc=5)
 
 ---
 
@@ -128,7 +148,7 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVF
 
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0loZlFxcUZ5V1QwOWF6NTlJdjl2QXlDTFBYRnZ2VmV0ajhxZmZuNkRaVmlVSE12eFUwdV9DT08ybDh1YXZkandWVTA4WkxWOENVSVowTzlIZDl6TWY3LW5QUEpidFRqcmx4TGh6c2FQM1Ewakh0ZWhyVHMtMzdtaGF3d3BfMkUzUWtvcGZWZ0FQM2UwbVpr?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbl9SSThHSmVLbklrY21QV3cxTkR1YzFxN3M3aWRRWWVHVDE3ZkExd200U2lvc3RJcUtMMHYyZG41Z2tpMWNPNGtPNUhsRGszZWNXOHIxNTdyZ201ejVwVTAwX1lwSXhxTFNtM3lQc1pvM1pYYThIdUltdDFfbzhDUlRXTHZ6WXlGUTR0RjItQXJTNFVVQ09TYw?oc=5)
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0loZlFxcUZ5V1QwOWF6NTlJdjl2QXlDTFBYRnZ2VmV0ajhxZmZuNkRaVmlVSE12eFUwdV9DT08ybDh1YXZkandWVTA4WkxWOENVSVowTzlIZDl6TWY3LW5QUEpidFRqcmx4TGh6c2FQM1Ewakh0ZWhyVHMtMzdtaGF3d3BfMkUzUWtvcGZWZ0FQM2UwbVpr?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNz
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
-
----
-
-### [Stort tryck på stöd till unga med missbruk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNzMjJudjA5cC11dEhqclhsSkdqVFZvdWJma2trOUtmaUZIS0N2MXJyNmpLX1QtRG04dVJhX0NsZ3hzT2VuV0dxWlpZejJnVk9JajB3eDNHM29WNFpvOWl0aVlDWW4zZFg2eG0zZndKR0g0V2pRTjdUNURDZnBaRXdGMXRSaXYzR3c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Arbetarbladet](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNzMjJudjA5cC11dEhqclhsSkdqVFZvdWJma2trOUtmaUZIS0N2MXJyNmpLX1QtRG04dVJhX0NsZ3hzT2VuV0dxWlpZejJnVk9JajB3eDNHM29WNFpvOWl0aVlDWW4zZFg2eG0zZndKR0g0V2pRTjdUNURDZnBaRXdGMXRSaXYzR3c?oc=5)
-
----
-
-### [Kristerssons regering blir mer beroende av utskotten - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
-
-2026-12-03 <span class="news-indication-tag">beroende</span>
-
-<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
 
 ---
 

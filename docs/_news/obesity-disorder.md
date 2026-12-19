@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om obesitas (obesity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om obesitas (obesity disorder). 10 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om obesitas (obesity disorder). 13 artiklar, 1 relaterade läkemedel."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om obesitas (obesity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om obesitas (obesity disorder)?">
-<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Den här sidan samlar de senaste hälsonyheterna om ”obesitas” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (10)
+## Relaterade nyheter (13)
+
+### [Obesitas har ökat med 28 procent i Örebro län](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ29zbE1ibVE3RldpTjVDY2RDd3JfODhtSGxkcURjZ1M1WnBHZ0ExekhkM09kS2VBcS1jYW5XSDF2SWZZUjBzMEIzdHVLREpFSUdzN1o5ZFJDeFIzTGZ5b0lvV1o4X1RnWXQ3bUxONlA0R0ZQaFJfS2pWREJKdWdPbmFR?oc=5)
+
+2026-12-19
+
+Källa: [Örebronyheter](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ29zbE1ibVE3RldpTjVDY2RDd3JfODhtSGxkcURjZ1M1WnBHZ0ExekhkM09kS2VBcS1jYW5XSDF2SWZZUjBzMEIzdHVLREpFSUdzN1o5ZFJDeFIzTGZ5b0lvV1o4X1RnWXQ3bUxONlA0R0ZQaFJfS2pWREJKdWdPbmFR?oc=5)
+
+---
+
+### [Nytt kunskapsstöd om läkemedel vid obesitas](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZllkODhoTzMtQWtQTV9weGY0cTFrbkcwdnFXY2l6czRVYk83RTlhU3d4SFZFT1lqZTU1QzBULXJJUEFVemxEV21kcUwtQlJSaDd1S2phNjVBa3RQaUdWRlpWeUhBZ0NjQXU1Z3UtRnlvRVVnOGE3R1hDMVN3VWN1VTBmazc?oc=5)
+
+2026-12-18
+
+Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZllkODhoTzMtQWtQTV9weGY0cTFrbkcwdnFXY2l6czRVYk83RTlhU3d4SFZFT1lqZTU1QzBULXJJUEFVemxEV21kcUwtQlJSaDd1S2phNjVBa3RQaUdWRlpWeUhBZ0NjQXU1Z3UtRnlvRVVnOGE3R1hDMVN3VWN1VTBmazc?oc=5)
+
+---
+
+### [INSÄNDARE: Skärp er, Region Skåne – lipödem är inte lathet eller obesitas](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzBBWlo0UFNsYXk2WXJjR1JULTJzdU5BM09CR3lzMzRmSFZ2eXdmenA5Y1ZhQVB6RjIxc2s0QWYwZWpXd0V5TEdXMGlQSkNWWnYzZ0tTZ0hSU1d2M0tTblR5YU5pMUFaTXZLY1B3NENHaHFuc1RTYS1CSzNuZ0trOHlCM01TLXlJUzdURzFqVVJVSFF6LWY0?oc=5)
+
+2026-12-18
+
+Källa: [Sydsvenskan](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzBBWlo0UFNsYXk2WXJjR1JULTJzdU5BM09CR3lzMzRmSFZ2eXdmenA5Y1ZhQVB6RjIxc2s0QWYwZWpXd0V5TEdXMGlQSkNWWnYzZ0tTZ0hSU1d2M0tTblR5YU5pMUFaTXZLY1B3NENHaHFuc1RTYS1CSzNuZ0trOHlCM01TLXlJUzdURzFqVVJVSFF6LWY0?oc=5)
+
+---
 
 ### [Att förstå minskningen av övervikt och obesitas bland barn: En realistisk utvärdering av kontext, mekanismer och insatser - Umeå universitet](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd1VqdGU3X2RrN2RqUVJIa3NEajVaUkpPMjVwM0RMUEpqMkVMUFhHT01nZjJmYUhRSXhzcmxxYjBfbW9sejVHdHVYc2JUcHB5RldScFZXVjNxdXBWeXBJQXd1WlpTdFptdTlaUHVYZkV2aEJLeHA3YXZmLXhnRGowdk9STVUtaVBjUGs0UEZDTXRFdXFXLWpEV0hhTEI3dFh5aTR0T3cxYXJqZ1lDaHBnWC1PRE1oN2h0aUJ5OVBTSXJZa185eVh1bnMtTjB2Ul9hS2otME52bVZKaUhkNTcyZ2RZRmtsUVVaRnFWS3dn?oc=5)
 

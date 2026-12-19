@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om narkolepsi (narcolepsy). 3 artiklar, 1 relaterade läkemedel."
 permalink: /news/narcolepsy/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om narkolepsi (narcolepsy)
@@ -34,7 +34,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”narkolepsi” och listar 
 
 ### [Paula fick narkolepsi och sov i skolan: ”Jag skämdes – som om jag var lat” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlNuVC0xeXhTbnV4d3hlWm5wempIQUg3UVc0X253Y1I4Mkl0d2E1YzhudGJMOVl3WkloNGhHQlhSTndOTmxGQVdfRlR1OVNXSFJDNGxFbDdrWlVNZUZHbUptcUJTeGlNWWpXak5pOU4zVmlwYi1FY3k2b3VUMVNIQUZLNXNweXFneVJtRnhWVEJReUIwV241YkQ0eXJHamsxaktId1hDVUxWakNLUG9JWGtBSHFfVDVXZEE?oc=5)
 
-2026-12-15
+2026-12-16
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlNuVC0xeXhTbnV4d3hlWm5wempIQUg3UVc0X253Y1I4Mkl0d2E1YzhudGJMOVl3WkloNGhHQlhSTndOTmxGQVdfRlR1OVNXSFJDNGxFbDdrWlVNZUZHbUptcUJTeGlNWWpXak5pOU4zVmlwYi1FY3k2b3VUMVNIQUZLNXNweXFneVJtRnhWVEJReUIwV241YkQ0eXJHamsxaktId1hDVUxWakNLUG9JWGtBSHFfVDVXZEE?oc=5)
 
