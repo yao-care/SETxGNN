@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clozapine. 9 förutsagda indikationer."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clozapine?">
-<strong>Clozapine</strong> har för närvarande <strong>31 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Clozapine</strong> har för närvarande <strong>32 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clozapine med de
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (31)
+## Relaterade nyheter (32)
+
+### [S6, A10: Veckans tema: Bipolär sjukdom - Yle Arenan](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YMW9TT3JtX3RxZHJlYS0xTkhVUGR1V1lPcll2bE1NUV81MVBBYXNpWjIzNng1Q2l5ZS1MY2h0ZjZzS1JTVzZn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolär sjukdom</span>
+
+<span class="news-basis">Koppling: “bipolär sjukdom” → förutsagd indikation ”bipolar disorder” (L5)</span>
+
+Källa: [Yle Arenan](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YMW9TT3JtX3RxZHJlYS0xTkhVUGR1V1lPcll2bE1NUV81MVBBYXNpWjIzNng1Q2l5ZS1MY2h0ZjZzS1JTVzZn?oc=5)
+
+---
 
 ### [Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5)
 

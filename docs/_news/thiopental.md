@@ -33,7 +33,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <li>Tourette syndrome</li>
 <li>Migrän med hjärnstamsaura (migraine with brainstem aura)</li>
 <li>obsolet grenblock (obsolete bundle branch block)</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 missbruk</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 beroende</span></li>
 <li>Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
@@ -41,6 +41,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Återuppståndelsen för en man som tillbringade halva sitt liv beroende av heroin.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5)
+
+2026-12-19 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5)
+
+---
 
 ### [Förmånliga lån för de som återhämtar sig från missbruk: Ett humant stödsystem byggt på strömmar av förtroende och tillit.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGNhWGxEUGZCdUk2TXFMMU9OaFh3cE1VSERvTDljMktvNjAwOWh2dFE3Z2FNYU5vTXNremxOcUwyNkpTVUljUXd2QWdvVnJINW53eTBtNm05bndET0dpUGFvYlpjOUdrQndxX3RQVlNaS3BJbDdneWlGZWV5QkMtekVzTjYzU2NoWWNEZHJFc0ltY2FnU2pPSDhacGtVbjEyUVRQQ3pLNWI0QQ?oc=5)
 
@@ -529,16 +539,6 @@ Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSl
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxPMTlrZU1Ia3RtemlsOU9VdHRjYWNnc09tU2FxR0s3UHRxYlYxMk5UR3EyTmJVQUctLWJsUlpWQ3Qydm1BNjhacFlNeW1oSGNVYWJuRzdsVkhkYWFUQzBqc1A4Z0l0N1JrLXlXOHFLV3pkRDlndEl3S09JRDNkZFVNYjQ4RlhoSnRVUGVYakUzNk50QUN1QUY1NENDYU5fUQ?oc=5)
-
----
-
-### [Eddie om sitt missbruk – så tog han sig ur det: ”Då bestämde jag mig för att sluta ljuga” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFRRU0hQWDlkTFYyd3Z5VGxFcmp2RFR5NWI2TXlGbk5RRlN5QzRZcUhBMU03NVFYRnRHZm03b21hSXI1TE5BQ0NSN25qaVVLMkVTTzVfSkZJOXFkTmZTN2ZRd09VZnRIRlNGcWthUHlJZU03QUtKMzZFbHJUZVFNUVRRSkwwci0yWnU1R0NvMFo0MkVJWG5FNURNSGlUdEtoNkJmeDFnVEZ1TGhIcUxCcld6b29FME9vcGlhaFJJYVVuVW9YUWdhUzVmTXV4Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFRRU0hQWDlkTFYyd3Z5VGxFcmp2RFR5NWI2TXlGbk5RRlN5QzRZcUhBMU03NVFYRnRHZm03b21hSXI1TE5BQ0NSN25qaVVLMkVTTzVfSkZJOXFkTmZTN2ZRd09VZnRIRlNGcWthUHlJZU03QUtKMzZFbHJUZVFNUVRRSkwwci0yWnU1R0NvMFo0MkVJWG5FNURNSGlUdEtoNkJmeDFnVEZ1TGhIcUxCcld6b29FME9vcGlhaFJJYVVuVW9YUWdhUzVmTXV4Zw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fludarabine. 10 förutsagda indikationer."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Fludarabine
@@ -44,6 +44,46 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 
 ## Relaterade nyheter (50)
 
+### [Vanor som ökar risken för kolorektal cancer hos unga människor.](https://news.google.com/rss/articles/CBMingFBVV95cUxQYTY0UkJtZUljbHdtX2Qza1NuczVxbzdKSVQxQ1VmZ1ktcU04clc5NUtEX3lnSG5kYUJ3WU5LZFFLSTZPdmVfV0VfdVJVM2U5ZU4yb0Z1Rk9OR0FkeVR3MzlvTUdrdUhxdVM3WjFwNF9oVEQtN1RSVnRWRDRyczRZOHo2NENSVl9jdnNPMFEzdEpyakdObm1xanBUX2I1UQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQYTY0UkJtZUljbHdtX2Qza1NuczVxbzdKSVQxQ1VmZ1ktcU04clc5NUtEX3lnSG5kYUJ3WU5LZFFLSTZPdmVfV0VfdVJVM2U5ZU4yb0Z1Rk9OR0FkeVR3MzlvTUdrdUhxdVM3WjFwNF9oVEQtN1RSVnRWRDRyczRZOHo2NENSVl9jdnNPMFEzdEpyakdObm1xanBUX2I1UQ?oc=5)
+
+---
+
+### [Obotlig cancer fick Karin att uppfylla en önskan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHhXZWsyMjM5YjNCVjVPV3A2Q2NNVEtMQlA3NjBxVTZFWFJ2T0N0MzhjVE0yZkhidEV5T0g0bVJPOFhRVVRURzVQcGZYdWRCXy03RnNiek9JUVduZkkwQVRSRGJLbkcxTXBST0FFSlJSazB1NzJ0anczN0VQcVN4Qm5iZDlvQkpVSC1v?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [KT-Kuriren](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHhXZWsyMjM5YjNCVjVPV3A2Q2NNVEtMQlA3NjBxVTZFWFJ2T0N0MzhjVE0yZkhidEV5T0g0bVJPOFhRVVRURzVQcGZYdWRCXy03RnNiek9JUVduZkkwQVRSRGJLbkcxTXBST0FFSlJSazB1NzJ0anczN0VQcVN4Qm5iZDlvQkpVSC1v?oc=5)
+
+---
+
+### [”Ingen mer cancer” – därför är Lindsey Vonn så öppen om sin hälsa - Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBVU0lMVDI2c3NldWpFTkNSamJCR1hRWmdfX3RqTkF2Vk9sSUR2MnpMd3Y3TGphVEUyQV93a3h0Y1dLVDlvN3dSMFBQOEF0cFRDTXdzYmEzWGpRNHlMNUR6cHRxNldPYm85UkpJblQ0eUU4cGRDVG5VVUNLM3pBczRwYU9Lc1BES1VsS0lwVQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBVU0lMVDI2c3NldWpFTkNSamJCR1hRWmdfX3RqTkF2Vk9sSUR2MnpMd3Y3TGphVEUyQV93a3h0Y1dLVDlvN3dSMFBQOEF0cFRDTXdzYmEzWGpRNHlMNUR6cHRxNldPYm85UkpJblQ0eUU4cGRDVG5VVUNLM3pBczRwYU9Lc1BES1VsS0lwVQ?oc=5)
+
+---
+
+### [Hörbyprofilens cup har samlat ihop 300 000 till barn med cancer - Skånska Dagbladet](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZU9YS2lrTnhyYVNUYUhFNkNiaXdvemotMWxONjN0QlRtSjJCaFkxaUY2T0lQTVFGeENjRnYyRFI2emJUQ09jTmZtYTFlT0Zqa2loSU42aTlfU0ctaVhwQi1xVDB5YkNGY3FSalU3RWFtdElIUjlRWmZ6ZWZfTDlCeXNabnQ2Skt4MDg4Z09xNzdLRGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Skånska Dagbladet](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZU9YS2lrTnhyYVNUYUhFNkNiaXdvemotMWxONjN0QlRtSjJCaFkxaUY2T0lQTVFGeENjRnYyRFI2emJUQ09jTmZtYTFlT0Zqa2loSU42aTlfU0ctaVhwQi1xVDB5YkNGY3FSalU3RWFtdElIUjlRWmZ6ZWZfTDlCeXNabnQ2Skt4MDg4Z09xNzdLRGc?oc=5)
+
+---
+
 ### [En 52-årig kvinna har cancer i stadium 4; läkare varnar för hennes "missriktade sparvanor".](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbExPYVdCYk9LaTI1MnJZaDdSdzhnZ0xGLXBQd3RjR1NuUlZnRmZ6TG9zRVB0d0pHRUJZSlJDS1lNMTIzR3M1R1BOaE4xeWxsamlHYkJJQmE4UGdaQkxUaVBjRFNwbzhsQmMxXzgxQzJQc3duN3ZLeUw1d2FPd0NySFNGeDNJT1RMYWo0QzFmY2s4ZFM2ME92N3VGcE5WcnZqSk5KUFFORWpYVERwcWc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -51,16 +91,6 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbExPYVdCYk9LaTI1MnJZaDdSdzhnZ0xGLXBQd3RjR1NuUlZnRmZ6TG9zRVB0d0pHRUJZSlJDS1lNMTIzR3M1R1BOaE4xeWxsamlHYkJJQmE4UGdaQkxUaVBjRFNwbzhsQmMxXzgxQzJQc3duN3ZLeUw1d2FPd0NySFNGeDNJT1RMYWo0QzFmY2s4ZFM2ME92N3VGcE5WcnZqSk5KUFFORWpYVERwcWc?oc=5)
-
----
-
-### [Annie Lööf opererad för cancer](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRld5VXUwdW5lTjRIYU8yeTRMc3BtQ1VhSUdtN2hxbVliTkFnQnhTUDN0UHpPMlBRU3A1R3lub3lNZjhSdHFyZ3JWMFJLcnprTWxCaGFVZVRibkpYNzJtWjFtTUR3M2NteGotZ29IRDR6MUJOeTRiWFJkV0Qyak0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRld5VXUwdW5lTjRIYU8yeTRMc3BtQ1VhSUdtN2hxbVliTkFnQnhTUDN0UHpPMlBRU3A1R3lub3lNZjhSdHFyZ3JWMFJLcnprTWxCaGFVZVRibkpYNzJtWjFtTUR3M2NteGotZ29IRDR6MUJOeTRiWFJkV0Qyak0?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYn
 <span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUVlGck5EWUtHeGVsWlRWOGRJeTRjQnFIb09GekRPeXE3aFViRzJmMVoxQi1OX0ZQbDdLNGtXZXB0X012ZFBWaHZ1UFBFbV9qcUlxT3B2bExDSjJES191eFYzSlZxMUhyd3BzZ0R6NFc5MGQybEE?oc=5)
-
----
-
-### [Kim har en tumör i ansiktet som växer okontrollerat: "Bättre att folk frågar" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5)
-
----
-
-### [Cancer eller skav? Sjukhusets tandläkare Jenny Öhman söker svar i vävnadsprover](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2MxWWVBZzZwWmFGZGtkcWlsUXNGN1pCRVVwSnk1VHV1RHlzY2F0X3pYR29kSklBVmlpRlFFYWdwRDlyYUhwU0JaemR1NE90bmhPSE90bm1vdEpVMVlQTWNYZjBFWmhUMEVYTUI0YWEzMUoxOXZSQkVlcHNIZW1wYnBKdVhLNF9Takw3aUtpTzVDTWpXOHdjUEtBcmpFZDI3ZEE2b2IyR0Q?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Sahlgrenskaliv](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2MxWWVBZzZwWmFGZGtkcWlsUXNGN1pCRVVwSnk1VHV1RHlzY2F0X3pYR29kSklBVmlpRlFFYWdwRDlyYUhwU0JaemR1NE90bmhPSE90bm1vdEpVMVlQTWNYZjBFWmhUMEVYTUI0YWEzMUoxOXZSQkVlcHNIZW1wYnBKdVhLNF9Takw3aUtpTzVDTWpXOHdjUEtBcmpFZDI3ZEE2b2IyR0Q?oc=5)
-
----
-
-### [En 34-årig man fick diagnosen kolorektal cancer eftersom han ignorerade varningssignaler.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cVJMX3dHbkF3NEVPSFZfYWlBNlpfaUFJTWNCUDNFXzdyQXFpMXVpZlp5ZlplY2taN3JBRVpMbWV0VXBuZVhQeTBNc3NFZXBTZmZYLXExMnlieGV5UGpQNlFqRW5rNVBfX1hwV3hjOFprdEE2bE1OMnZYZkhaaDZMSlhkZ01BYjIxMDBFaFZTQQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cVJMX3dHbkF3NEVPSFZfYWlBNlpfaUFJTWNCUDNFXzdyQXFpMXVpZlp5ZlplY2taN3JBRVpMbWV0VXBuZVhQeTBNc3NFZXBTZmZYLXExMnlieGV5UGpQNlFqRW5rNVBfX1hwV3hjOFprdEE2bE1OMnZYZkhaaDZMSlhkZ01BYjIxMDBFaFZTQQ?oc=5)
 
 ---
 

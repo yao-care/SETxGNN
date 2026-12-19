@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Doxorubicin. 8 förutsagda indikationer."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Doxorubicin
@@ -42,6 +42,46 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Doxorubicin med 
 
 ## Relaterade nyheter (50)
 
+### [Vanor som ökar risken för kolorektal cancer hos unga människor.](https://news.google.com/rss/articles/CBMingFBVV95cUxQYTY0UkJtZUljbHdtX2Qza1NuczVxbzdKSVQxQ1VmZ1ktcU04clc5NUtEX3lnSG5kYUJ3WU5LZFFLSTZPdmVfV0VfdVJVM2U5ZU4yb0Z1Rk9OR0FkeVR3MzlvTUdrdUhxdVM3WjFwNF9oVEQtN1RSVnRWRDRyczRZOHo2NENSVl9jdnNPMFEzdEpyakdObm1xanBUX2I1UQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQYTY0UkJtZUljbHdtX2Qza1NuczVxbzdKSVQxQ1VmZ1ktcU04clc5NUtEX3lnSG5kYUJ3WU5LZFFLSTZPdmVfV0VfdVJVM2U5ZU4yb0Z1Rk9OR0FkeVR3MzlvTUdrdUhxdVM3WjFwNF9oVEQtN1RSVnRWRDRyczRZOHo2NENSVl9jdnNPMFEzdEpyakdObm1xanBUX2I1UQ?oc=5)
+
+---
+
+### [Obotlig cancer fick Karin att uppfylla en önskan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHhXZWsyMjM5YjNCVjVPV3A2Q2NNVEtMQlA3NjBxVTZFWFJ2T0N0MzhjVE0yZkhidEV5T0g0bVJPOFhRVVRURzVQcGZYdWRCXy03RnNiek9JUVduZkkwQVRSRGJLbkcxTXBST0FFSlJSazB1NzJ0anczN0VQcVN4Qm5iZDlvQkpVSC1v?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [KT-Kuriren](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHhXZWsyMjM5YjNCVjVPV3A2Q2NNVEtMQlA3NjBxVTZFWFJ2T0N0MzhjVE0yZkhidEV5T0g0bVJPOFhRVVRURzVQcGZYdWRCXy03RnNiek9JUVduZkkwQVRSRGJLbkcxTXBST0FFSlJSazB1NzJ0anczN0VQcVN4Qm5iZDlvQkpVSC1v?oc=5)
+
+---
+
+### [”Ingen mer cancer” – därför är Lindsey Vonn så öppen om sin hälsa - Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBVU0lMVDI2c3NldWpFTkNSamJCR1hRWmdfX3RqTkF2Vk9sSUR2MnpMd3Y3TGphVEUyQV93a3h0Y1dLVDlvN3dSMFBQOEF0cFRDTXdzYmEzWGpRNHlMNUR6cHRxNldPYm85UkpJblQ0eUU4cGRDVG5VVUNLM3pBczRwYU9Lc1BES1VsS0lwVQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBVU0lMVDI2c3NldWpFTkNSamJCR1hRWmdfX3RqTkF2Vk9sSUR2MnpMd3Y3TGphVEUyQV93a3h0Y1dLVDlvN3dSMFBQOEF0cFRDTXdzYmEzWGpRNHlMNUR6cHRxNldPYm85UkpJblQ0eUU4cGRDVG5VVUNLM3pBczRwYU9Lc1BES1VsS0lwVQ?oc=5)
+
+---
+
+### [Hörbyprofilens cup har samlat ihop 300 000 till barn med cancer - Skånska Dagbladet](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZU9YS2lrTnhyYVNUYUhFNkNiaXdvemotMWxONjN0QlRtSjJCaFkxaUY2T0lQTVFGeENjRnYyRFI2emJUQ09jTmZtYTFlT0Zqa2loSU42aTlfU0ctaVhwQi1xVDB5YkNGY3FSalU3RWFtdElIUjlRWmZ6ZWZfTDlCeXNabnQ2Skt4MDg4Z09xNzdLRGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Skånska Dagbladet](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZU9YS2lrTnhyYVNUYUhFNkNiaXdvemotMWxONjN0QlRtSjJCaFkxaUY2T0lQTVFGeENjRnYyRFI2emJUQ09jTmZtYTFlT0Zqa2loSU42aTlfU0ctaVhwQi1xVDB5YkNGY3FSalU3RWFtdElIUjlRWmZ6ZWZfTDlCeXNabnQ2Skt4MDg4Z09xNzdLRGc?oc=5)
+
+---
+
 ### [En 52-årig kvinna har cancer i stadium 4; läkare varnar för hennes "missriktade sparvanor".](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbExPYVdCYk9LaTI1MnJZaDdSdzhnZ0xGLXBQd3RjR1NuUlZnRmZ6TG9zRVB0d0pHRUJZSlJDS1lNMTIzR3M1R1BOaE4xeWxsamlHYkJJQmE4UGdaQkxUaVBjRFNwbzhsQmMxXzgxQzJQc3duN3ZLeUw1d2FPd0NySFNGeDNJT1RMYWo0QzFmY2s4ZFM2ME92N3VGcE5WcnZqSk5KUFFORWpYVERwcWc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -49,16 +89,6 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Doxorubicin med 
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbExPYVdCYk9LaTI1MnJZaDdSdzhnZ0xGLXBQd3RjR1NuUlZnRmZ6TG9zRVB0d0pHRUJZSlJDS1lNMTIzR3M1R1BOaE4xeWxsamlHYkJJQmE4UGdaQkxUaVBjRFNwbzhsQmMxXzgxQzJQc3duN3ZLeUw1d2FPd0NySFNGeDNJT1RMYWo0QzFmY2s4ZFM2ME92N3VGcE5WcnZqSk5KUFFORWpYVERwcWc?oc=5)
-
----
-
-### [Annie Lööf opererad för cancer](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRld5VXUwdW5lTjRIYU8yeTRMc3BtQ1VhSUdtN2hxbVliTkFnQnhTUDN0UHpPMlBRU3A1R3lub3lNZjhSdHFyZ3JWMFJLcnprTWxCaGFVZVRibkpYNzJtWjFtTUR3M2NteGotZ29IRDR6MUJOeTRiWFJkV0Qyak0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRld5VXUwdW5lTjRIYU8yeTRMc3BtQ1VhSUdtN2hxbVliTkFnQnhTUDN0UHpPMlBRU3A1R3lub3lNZjhSdHFyZ3JWMFJLcnprTWxCaGFVZVRibkpYNzJtWjFtTUR3M2NteGotZ29IRDR6MUJOeTRiWFJkV0Qyak0?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cV
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMjRYM2lFRmg2SHFmRENnMkdjTUtGclRSUHViZFRjOUF3enk1aXpnQ2lhTXFIa3NVMVMxZUJSZkhZeC1RWDNWU0dZZDN3Tm5ySUpIY1VubHo2dV9Ob19vb1BSSzZYU3IzalpsaWdrdEVXeVkyc2ROc1ZueVZvMmxSY1JNdkgxRjZEbXNpZnJSVUdub2lOMzl2TGtyTy1td2M?oc=5)
-
----
-
-### [DN Debatt. ”Ge oss män samma chans till att överleva cancer som kvinnor” - Dagens Nyheter](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZi1HQ0ZsMUttZDdBSU1YeEgwd0VCYzA2Zi0zWEktRGd4UlU3N1dXZnZRb29TbGpUdWdRa29ERHpoR0RTRW5MMXpSNkhXMXVkdldEaXhORS1wRkcyV1FjYVVNenViRHUwdGoyVmphQ1hpd1pSOHdHN1E4alhsa19LSnNZdUpCLTg0Nm5hRmdTNy1pd2s?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZi1HQ0ZsMUttZDdBSU1YeEgwd0VCYzA2Zi0zWEktRGd4UlU3N1dXZnZRb29TbGpUdWdRa29ERHpoR0RTRW5MMXpSNkhXMXVkdldEaXhORS1wRkcyV1FjYVVNenViRHUwdGoyVmphQ1hpd1pSOHdHN1E4alhsa19LSnNZdUpCLTg0Nm5hRmdTNy1pd2s?oc=5)
-
----
-
-### [Sport: Albert Svanberg obotligt sjuk i cancer - SVT Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTE9KWkpxakk4RklLaXFzVFVOQUYwaUxPd2h5YWROOV9vR196SHFVd0JrdFd6R216TjBBc0dIT1h0VHBRMUQtRGlQQWdwWWtnSjJrWXppanZpTWUyU2tFSEFVSUNyRWxId3AxOUs0bzl1V3ctQUI4SXhMWXdvNA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTE9KWkpxakk4RklLaXFzVFVOQUYwaUxPd2h5YWROOV9vR196SHFVd0JrdFd6R216TjBBc0dIT1h0VHBRMUQtRGlQQWdwWWtnSjJrWXppanZpTWUyU2tFSEFVSUNyRWxId3AxOUs0bzl1V3ctQUI4SXhMWXdvNA?oc=5)
-
----
-
-### [Medan en 21-årig man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVo0WjB0QnZHcWFnMXBsVmpURDBuZ0lnbi11QUNIREZDZGM3Vi10MFpqN012X21LMjQzNnRhSkhIY1JUZlVyM0Y0SzJmUnRzVFZxWmlaYmFoLUQxNzVtMEZSSThJUXZZVzBGcHhjRGFlZWpURHdrNXpfR1NyQ3JtSy1WMjZKeXpvX0x3dW0tSG4tbjZYMWR4VkJjUnFQaldyQ0JuTnNLQjg4bjA5anBtY0JfOTVYczQ1?oc=5)
-
-2026-12-04 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVo0WjB0QnZHcWFnMXBsVmpURDBuZ0lnbi11QUNIREZDZGM3Vi10MFpqN012X21LMjQzNnRhSkhIY1JUZlVyM0Y0SzJmUnRzVFZxWmlaYmFoLUQxNzVtMEZSSThJUXZZVzBGcHhjRGFlZWpURHdrNXpfR1NyQ3JtSy1WMjZKeXpvX0x3dW0tSG4tbjZYMWR4VkJjUnFQaldyQ0JuTnNLQjg4bjA5anBtY0JfOTVYczQ1?oc=5)
 
 ---
 
