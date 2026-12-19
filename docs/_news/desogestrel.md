@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Desogestrel. 10 förutsagda indikationer."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Desogestrel?">
-<strong>Desogestrel</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Desogestrel</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Desogestrel med 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Är svenskar mer fake än finnar?](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wN05YMk9FNHZSOE41STcwUjYtWFZxRlAxZUpiUktJMmpHVlBLQ1RJaWczaUpoRVZ4UnN3UmROU2FsbkM5cnFVSmY4SnZzQTJjb1BiV3ZxaE9lb3dhckJpTzhocTB4cXJCZVM4TUhWVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">finnar</span>
+
+<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [Yle](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wN05YMk9FNHZSOE41STcwUjYtWFZxRlAxZUpiUktJMmpHVlBLQ1RJaWczaUpoRVZ4UnN3UmROU2FsbkM5cnFVSmY4SnZzQTJjb1BiV3ZxaE9lb3dhckJpTzhocTB4cXJCZVM4TUhWVQ?oc=5)
+
+---
 
 ### [Finnar i Sverige har svårt att rösta - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
 

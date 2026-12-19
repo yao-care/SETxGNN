@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om fibromyalgi (fibromyalgia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om fibromyalgi (fibromyalgia). 2 artiklar, 5 relaterade läkemedel."
+description: "Hälsonyheter om fibromyalgi (fibromyalgia). 3 artiklar, 5 relaterade läkemedel."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om fibromyalgi (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om fibromyalgi (fibromyalgia)?">
-<strong>fibromyalgi (fibromyalgia)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 5 relaterade läkemedel.
+<strong>fibromyalgi (fibromyalgia)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 5 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”fibromyalgi” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Professorn: Så fungerar sjukdomen fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
+
+2026-12-17
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
+
+---
 
 ### [Dr Mikael: Alla dessa symptom kan man få vid fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
 

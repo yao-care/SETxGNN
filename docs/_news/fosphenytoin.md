@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fosphenytoin. 7 förutsagda indikationer."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Fosphenytoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Fosphenytoin?">
-<strong>Fosphenytoin</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Fosphenytoin</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fosphenytoin med
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Professorn: Så fungerar sjukdomen fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgi</span>
+
+<span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
+
+---
 
 ### [Dr Mikael: Alla dessa symptom kan man få vid fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
 

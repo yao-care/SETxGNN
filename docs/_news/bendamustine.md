@@ -44,6 +44,26 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Bendamustine med
 
 ## Relaterade nyheter (50)
 
+### [Då kan vaccin mot cancer komma: ”Hoppas på en produkt om fem år” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlpuYkVGY0hFbG5nNjJQTE5lVkZtMW1zdHI1VUwxNFdfTFY1eWRIWjBoOTU0dGxQSzVyV3lZMGdDMDJ5V1ZNN1l2NlY2TnNpRVZ4VE1sazFJTG9CQ2IwYjJramhqc3NNRDNFR2d4X1VxYi1lVXlFM3B2S2xQYlR6U3I5OFh3TVY5Njc0QW8xcTRiOWNUeldJMDlRX0JqT0V1Z3otanBMMlNOTjZkUGg4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlpuYkVGY0hFbG5nNjJQTE5lVkZtMW1zdHI1VUwxNFdfTFY1eWRIWjBoOTU0dGxQSzVyV3lZMGdDMDJ5V1ZNN1l2NlY2TnNpRVZ4VE1sazFJTG9CQ2IwYjJramhqc3NNRDNFR2d4X1VxYi1lVXlFM3B2S2xQYlR6U3I5OFh3TVY5Njc0QW8xcTRiOWNUeldJMDlRX0JqT0V1Z3otanBMMlNOTjZkUGg4?oc=5)
+
+---
+
+### [Tyska Focus: Läckor bekräftar Putins cancer – Senaste nytt om kriget i Ukraina - SVT Nyheter](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQjZFUEllTmk1ZVMxSjBBRS1fZVI4cTlYZUFkbnVfWTlXbXJvWWZkSGhUNlVBZzIwRU1VWjRzbWtPdVhuS1NDWDFrYVlpSExZU0ZLeTl6THk5OGsxdVJxQy1VYlVQb3BiMGRiNkxkYkxfRWJfeUZieDdqZkVaNnZaUlpXb2VWSmZFbWN5cUozanFLZDBwMDBnMEUtZWh2cDhvby1tcmY1ZWFkRDEtc010TWt3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQjZFUEllTmk1ZVMxSjBBRS1fZVI4cTlYZUFkbnVfWTlXbXJvWWZkSGhUNlVBZzIwRU1VWjRzbWtPdVhuS1NDWDFrYVlpSExZU0ZLeTl6THk5OGsxdVJxQy1VYlVQb3BiMGRiNkxkYkxfRWJfeUZieDdqZkVaNnZaUlpXb2VWSmZFbWN5cUozanFLZDBwMDBnMEUtZWh2cDhvby1tcmY1ZWFkRDEtc010TWt3?oc=5)
+
+---
+
 ### [Vanor som ökar risken för kolorektal cancer hos unga människor.](https://news.google.com/rss/articles/CBMingFBVV95cUxQYTY0UkJtZUljbHdtX2Qza1NuczVxbzdKSVQxQ1VmZ1ktcU04clc5NUtEX3lnSG5kYUJ3WU5LZFFLSTZPdmVfV0VfdVJVM2U5ZU4yb0Z1Rk9OR0FkeVR3MzlvTUdrdUhxdVM3WjFwNF9oVEQtN1RSVnRWRDRyczRZOHo2NENSVl9jdnNPMFEzdEpyakdObm1xanBUX2I1UQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span>
@@ -81,6 +101,26 @@ Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/ar
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
 
 Källa: [Skånska Dagbladet](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZU9YS2lrTnhyYVNUYUhFNkNiaXdvemotMWxONjN0QlRtSjJCaFkxaUY2T0lQTVFGeENjRnYyRFI2emJUQ09jTmZtYTFlT0Zqa2loSU42aTlfU0ctaVhwQi1xVDB5YkNGY3FSalU3RWFtdElIUjlRWmZ6ZWZfTDlCeXNabnQ2Skt4MDg4Z09xNzdLRGc?oc=5)
+
+---
+
+### [Bröstimplantat kan leda till cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZS1ZXy1YOF9JZFhxeE9YVUVzM1FNUHJ3cVBWX1FGV3V2NFNlR05EUUVrbFpmRmphTTA4Z05fc2hKQTF1WTlqSC1ZYzZiSktFeUNSRDdKYXdhckJ6b3VJbWNWSmdwM2x2eFNwSWlEOHhBQUNST3FpOUhTRy03ejk5bjJZdDFhN0R6Q2MwMw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZS1ZXy1YOF9JZFhxeE9YVUVzM1FNUHJ3cVBWX1FGV3V2NFNlR05EUUVrbFpmRmphTTA4Z05fc2hKQTF1WTlqSC1ZYzZiSktFeUNSRDdKYXdhckJ6b3VJbWNWSmdwM2x2eFNwSWlEOHhBQUNST3FpOUhTRy03ejk5bjJZdDFhN0R6Q2MwMw?oc=5)
+
+---
+
+### [Kayo om återfallet i cancer: ”Jag blev skitförbannad och tyckte det var orättvist” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWNvLX
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
 
 Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
-
----
-
-### [En märklig tumör plågade den unga flickan i många år.](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUVlGck5EWUtHeGVsWlRWOGRJeTRjQnFIb09GekRPeXE3aFViRzJmMVoxQi1OX0ZQbDdLNGtXZXB0X012ZFBWaHZ1UFBFbV9qcUlxT3B2bExDSjJES191eFYzSlZxMUhyd3BzZ0R6NFc5MGQybEE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUVlGck5EWUtHeGVsWlRWOGRJeTRjQnFIb09GekRPeXE3aFViRzJmMVoxQi1OX0ZQbDdLNGtXZXB0X012ZFBWaHZ1UFBFbV9qcUlxT3B2bExDSjJES191eFYzSlZxMUhyd3BzZ0R6NFc5MGQybEE?oc=5)
-
----
-
-### [Kim har en tumör i ansiktet som växer okontrollerat: "Bättre att folk frågar" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEJCSmZ2NWlqdjUzeWFZUE4tclhqaFl2Qmx4VFN2dmhOaTVlSmNldUlrYlBPZm5mR09oRjFLbXNwdV9GbVJFVzVkRGJxNkl1elo4ZnQzcmQ5cDhIamVxWWUxU0ZsRU10N1VtTFJHTTBIMGtVeTVGdjFuQVIwMmtsX0d1aGl3Z0FXM0V4Q2xLOW56NDR1ZnotZUk3ODBSVHFnaEF2VXczVzdsVGN0UEkxZw?oc=5)
-
----
-
-### [Cancer eller skav? Sjukhusets tandläkare Jenny Öhman söker svar i vävnadsprover](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2MxWWVBZzZwWmFGZGtkcWlsUXNGN1pCRVVwSnk1VHV1RHlzY2F0X3pYR29kSklBVmlpRlFFYWdwRDlyYUhwU0JaemR1NE90bmhPSE90bm1vdEpVMVlQTWNYZjBFWmhUMEVYTUI0YWEzMUoxOXZSQkVlcHNIZW1wYnBKdVhLNF9Takw3aUtpTzVDTWpXOHdjUEtBcmpFZDI3ZEE2b2IyR0Q?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Sahlgrenskaliv](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2MxWWVBZzZwWmFGZGtkcWlsUXNGN1pCRVVwSnk1VHV1RHlzY2F0X3pYR29kSklBVmlpRlFFYWdwRDlyYUhwU0JaemR1NE90bmhPSE90bm1vdEpVMVlQTWNYZjBFWmhUMEVYTUI0YWEzMUoxOXZSQkVlcHNIZW1wYnBKdVhLNF9Takw3aUtpTzVDTWpXOHdjUEtBcmpFZDI3ZEE2b2IyR0Q?oc=5)
-
----
-
-### [En 34-årig man fick diagnosen kolorektal cancer eftersom han ignorerade varningssignaler.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cVJMX3dHbkF3NEVPSFZfYWlBNlpfaUFJTWNCUDNFXzdyQXFpMXVpZlp5ZlplY2taN3JBRVpMbWV0VXBuZVhQeTBNc3NFZXBTZmZYLXExMnlieGV5UGpQNlFqRW5rNVBfX1hwV3hjOFprdEE2bE1OMnZYZkhaaDZMSlhkZ01BYjIxMDBFaFZTQQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOEd2cVJMX3dHbkF3NEVPSFZfYWlBNlpfaUFJTWNCUDNFXzdyQXFpMXVpZlp5ZlplY2taN3JBRVpMbWV0VXBuZVhQeTBNc3NFZXBTZmZYLXExMnlieGV5UGpQNlFqRW5rNVBfX1hwV3hjOFprdEE2bE1OMnZYZkhaaDZMSlhkZ01BYjIxMDBFaFZTQQ?oc=5)
 
 ---
 

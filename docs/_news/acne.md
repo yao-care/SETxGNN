@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om finnar (acne)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om finnar (acne). 3 artiklar, 10 relaterade läkemedel."
+description: "Hälsonyheter om finnar (acne). 4 artiklar, 10 relaterade läkemedel."
 permalink: /news/acne/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om finnar (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om finnar (acne)?">
-<strong>finnar (acne)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+<strong>finnar (acne)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”finnar” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Är svenskar mer fake än finnar?](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wN05YMk9FNHZSOE41STcwUjYtWFZxRlAxZUpiUktJMmpHVlBLQ1RJaWczaUpoRVZ4UnN3UmROU2FsbkM5cnFVSmY4SnZzQTJjb1BiV3ZxaE9lb3dhckJpTzhocTB4cXJCZVM4TUhWVQ?oc=5)
+
+2026-12-17
+
+Källa: [Yle](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wN05YMk9FNHZSOE41STcwUjYtWFZxRlAxZUpiUktJMmpHVlBLQ1RJaWczaUpoRVZ4UnN3UmROU2FsbkM5cnFVSmY4SnZzQTJjb1BiV3ZxaE9lb3dhckJpTzhocTB4cXJCZVM4TUhWVQ?oc=5)
+
+---
 
 ### [Finnar i Sverige har svårt att rösta - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
 

@@ -56,6 +56,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRj
 
 ---
 
+### [Lärare och elever på gränsinternatskolan i Nghe An-provinsen kommer med kreativa lösningar för att förebygga och bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBckZQSWE4T0VCSDg2MWlOcy1qMm5kWGNrM1BlVjFnMlFTenhWQ29RNmlBc2NQdEI2bUhKa2RJQlR2Wi13bmc2TlVWZWVsSWRmOWJtZlVKcXlLdHI0RUh5cDZ1Y3dQMXY3Q2kwSlk3eVZFM0F6cHI0Z0xxQjBqeU1iMWtiRms3YTdPMlFrXzBGTmFJQm9KbGV2c3dCb0NSNXJlR1hCcXg?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBckZQSWE4T0VCSDg2MWlOcy1qMm5kWGNrM1BlVjFnMlFTenhWQ29RNmlBc2NQdEI2bUhKa2RJQlR2Wi13bmc2TlVWZWVsSWRmOWJtZlVKcXlLdHI0RUh5cDZ1Y3dQMXY3Q2kwSlk3eVZFM0F6cHI0Z0xxQjBqeU1iMWtiRms3YTdPMlFrXzBGTmFJQm9KbGV2c3dCb0NSNXJlR1hCcXg?oc=5)
+
+---
+
 ### [Ham Thang Ward-polisen organiserade drogtester och uppmuntrade till undertecknande av åtaganden för att förebygga och bekämpa drogmissbruk vid expressleveransställen i området.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5)
 
 2026-12-18
@@ -421,14 +429,6 @@ Källa: [Morgon-Tidningen](https://news.google.com/rss/articles/CBMikgFBVV95cUxP
 2026-12-02
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
-
----
-
-### [Drogförsäljning och missbruk gör skolvägen otrygg – Mitt i Stockholm - Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
-
-2026-12-02
-
-Källa: [Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
 
 ---
 

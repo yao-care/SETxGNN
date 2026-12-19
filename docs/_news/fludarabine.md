@@ -44,6 +44,26 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 
 ## Relaterade nyheter (50)
 
+### [Då kan vaccin mot cancer komma: ”Hoppas på en produkt om fem år” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlpuYkVGY0hFbG5nNjJQTE5lVkZtMW1zdHI1VUwxNFdfTFY1eWRIWjBoOTU0dGxQSzVyV3lZMGdDMDJ5V1ZNN1l2NlY2TnNpRVZ4VE1sazFJTG9CQ2IwYjJramhqc3NNRDNFR2d4X1VxYi1lVXlFM3B2S2xQYlR6U3I5OFh3TVY5Njc0QW8xcTRiOWNUeldJMDlRX0JqT0V1Z3otanBMMlNOTjZkUGg4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlpuYkVGY0hFbG5nNjJQTE5lVkZtMW1zdHI1VUwxNFdfTFY1eWRIWjBoOTU0dGxQSzVyV3lZMGdDMDJ5V1ZNN1l2NlY2TnNpRVZ4VE1sazFJTG9CQ2IwYjJramhqc3NNRDNFR2d4X1VxYi1lVXlFM3B2S2xQYlR6U3I5OFh3TVY5Njc0QW8xcTRiOWNUeldJMDlRX0JqT0V1Z3otanBMMlNOTjZkUGg4?oc=5)
+
+---
+
+### [Tyska Focus: Läckor bekräftar Putins cancer – Senaste nytt om kriget i Ukraina - SVT Nyheter](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQjZFUEllTmk1ZVMxSjBBRS1fZVI4cTlYZUFkbnVfWTlXbXJvWWZkSGhUNlVBZzIwRU1VWjRzbWtPdVhuS1NDWDFrYVlpSExZU0ZLeTl6THk5OGsxdVJxQy1VYlVQb3BiMGRiNkxkYkxfRWJfeUZieDdqZkVaNnZaUlpXb2VWSmZFbWN5cUozanFLZDBwMDBnMEUtZWh2cDhvby1tcmY1ZWFkRDEtc010TWt3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQjZFUEllTmk1ZVMxSjBBRS1fZVI4cTlYZUFkbnVfWTlXbXJvWWZkSGhUNlVBZzIwRU1VWjRzbWtPdVhuS1NDWDFrYVlpSExZU0ZLeTl6THk5OGsxdVJxQy1VYlVQb3BiMGRiNkxkYkxfRWJfeUZieDdqZkVaNnZaUlpXb2VWSmZFbWN5cUozanFLZDBwMDBnMEUtZWh2cDhvby1tcmY1ZWFkRDEtc010TWt3?oc=5)
+
+---
+
 ### [Vanor som ökar risken för kolorektal cancer hos unga människor.](https://news.google.com/rss/articles/CBMingFBVV95cUxQYTY0UkJtZUljbHdtX2Qza1NuczVxbzdKSVQxQ1VmZ1ktcU04clc5NUtEX3lnSG5kYUJ3WU5LZFFLSTZPdmVfV0VfdVJVM2U5ZU4yb0Z1Rk9OR0FkeVR3MzlvTUdrdUhxdVM3WjFwNF9oVEQtN1RSVnRWRDRyczRZOHo2NENSVl9jdnNPMFEzdEpyakdObm1xanBUX2I1UQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span>
@@ -81,6 +101,26 @@ Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/ar
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Skånska Dagbladet](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZU9YS2lrTnhyYVNUYUhFNkNiaXdvemotMWxONjN0QlRtSjJCaFkxaUY2T0lQTVFGeENjRnYyRFI2emJUQ09jTmZtYTFlT0Zqa2loSU42aTlfU0ctaVhwQi1xVDB5YkNGY3FSalU3RWFtdElIUjlRWmZ6ZWZfTDlCeXNabnQ2Skt4MDg4Z09xNzdLRGc?oc=5)
+
+---
+
+### [Bröstimplantat kan leda till cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZS1ZXy1YOF9JZFhxeE9YVUVzM1FNUHJ3cVBWX1FGV3V2NFNlR05EUUVrbFpmRmphTTA4Z05fc2hKQTF1WTlqSC1ZYzZiSktFeUNSRDdKYXdhckJ6b3VJbWNWSmdwM2x2eFNwSWlEOHhBQUNST3FpOUhTRy03ejk5bjJZdDFhN0R6Q2MwMw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZS1ZXy1YOF9JZFhxeE9YVUVzM1FNUHJ3cVBWX1FGV3V2NFNlR05EUUVrbFpmRmphTTA4Z05fc2hKQTF1WTlqSC1ZYzZiSktFeUNSRDdKYXdhckJ6b3VJbWNWSmdwM2x2eFNwSWlEOHhBQUNST3FpOUhTRy03ejk5bjJZdDFhN0R6Q2MwMw?oc=5)
+
+---
+
+### [Kayo om återfallet i cancer: ”Jag blev skitförbannad och tyckte det var orättvist” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2Y3d1
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnZRb1AweFVXdVZGaThRbkZKTzFEUUc2YnNIUFByYjlhNzN5cDA1dzJnSmpzNDBRZ3RNei0xcjBtU1Zkb2YzeTRqbWpDSUNIOGRNbFdOUjJIalZmM3N3WGlHc0NRWnAwMVR5cm5QNVdVT083Qkk1cm9hazBWT3FTaDE4OFNHQXlQc1B3NVNCd2VfMkVSdTdwalAyeHE?oc=5)
-
----
-
-### [Här tas ett vaccin mot cancer fram – ”Kan komma ut på marknaden snart” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXFXOW1selBXZkJ0VWdtalA0TkFoY0ZoWnFsLW1KNmxmZE16bWJJZ0E5d00xWXJ3WTBlVG8yM0xwRng4cUVlbzRnc3AybkNtRDVFMFdoYjU0YURoVV8zZjN3Y1hLZnZhbWRTTGY0VmtRVzhqU0VYV0NldGVJbkN1Y09JRXdodDNkNDdUOF96WUlJNktUYVRydGFOVWNDcy1qTVZnalBxYXJhM0tDcGJ3WG5fWTc4Zw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXFXOW1selBXZkJ0VWdtalA0TkFoY0ZoWnFsLW1KNmxmZE16bWJJZ0E5d00xWXJ3WTBlVG8yM0xwRng4cUVlbzRnc3AybkNtRDVFMFdoYjU0YURoVV8zZjN3Y1hLZnZhbWRTTGY0VmtRVzhqU0VYV0NldGVJbkN1Y09JRXdodDNkNDdUOF96WUlJNktUYVRydGFOVWNDcy1qTVZnalBxYXJhM0tDcGJ3WG5fWTc4Zw?oc=5)
-
----
-
-### [Hur mycket kostar dessa maskiner som används för att diagnostisera och behandla cancer?](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWNvLXNJOU5MVWhSbzlfZGx4bk1lTTFsWlRQS3J5V0t2eWNZdmNqd1FHN2l4T2lYYklqekJCaEZkT0xvd3NGUENHUUpFdHh1Qmxwa3Z2ZkkwVm5XUnNacWE4Ql9jQ1FyRmcxRjNwcERuYmVGMzNoQ0tNT2w4Y0E1NmVtcHlMZVNEbTFvRlVBQ1c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWNvLXNJOU5MVWhSbzlfZGx4bk1lTTFsWlRQS3J5V0t2eWNZdmNqd1FHN2l4T2lYYklqekJCaEZkT0xvd3NGUENHUUpFdHh1Qmxwa3Z2ZkkwVm5XUnNacWE4Ql9jQ1FyRmcxRjNwcERuYmVGMzNoQ0tNT2w4Y0E1NmVtcHlMZVNEbTFvRlVBQ1c?oc=5)
-
----
-
-### [Genombrott mot cancer närmar sig TLV – oro för högt pris - Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
-
----
-
-### [En märklig tumör plågade den unga flickan i många år.](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUVlGck5EWUtHeGVsWlRWOGRJeTRjQnFIb09GekRPeXE3aFViRzJmMVoxQi1OX0ZQbDdLNGtXZXB0X012ZFBWaHZ1UFBFbV9qcUlxT3B2bExDSjJES191eFYzSlZxMUhyd3BzZ0R6NFc5MGQybEE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUVlGck5EWUtHeGVsWlRWOGRJeTRjQnFIb09GekRPeXE3aFViRzJmMVoxQi1OX0ZQbDdLNGtXZXB0X012ZFBWaHZ1UFBFbV9qcUlxT3B2bExDSjJES191eFYzSlZxMUhyd3BzZ0R6NFc5MGQybEE?oc=5)
 
 ---
 

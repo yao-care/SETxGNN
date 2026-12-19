@@ -72,6 +72,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRj
 
 ---
 
+### [Lärare och elever på gränsinternatskolan i Nghe An-provinsen kommer med kreativa lösningar för att förebygga och bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBckZQSWE4T0VCSDg2MWlOcy1qMm5kWGNrM1BlVjFnMlFTenhWQ29RNmlBc2NQdEI2bUhKa2RJQlR2Wi13bmc2TlVWZWVsSWRmOWJtZlVKcXlLdHI0RUh5cDZ1Y3dQMXY3Q2kwSlk3eVZFM0F6cHI0Z0xxQjBqeU1iMWtiRms3YTdPMlFrXzBGTmFJQm9KbGV2c3dCb0NSNXJlR1hCcXg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBckZQSWE4T0VCSDg2MWlOcy1qMm5kWGNrM1BlVjFnMlFTenhWQ29RNmlBc2NQdEI2bUhKa2RJQlR2Wi13bmc2TlVWZWVsSWRmOWJtZlVKcXlLdHI0RUh5cDZ1Y3dQMXY3Q2kwSlk3eVZFM0F6cHI0Z0xxQjBqeU1iMWtiRms3YTdPMlFrXzBGTmFJQm9KbGV2c3dCb0NSNXJlR1hCcXg?oc=5)
+
+---
+
 ### [Ham Thang Ward-polisen organiserade drogtester och uppmuntrade till undertecknande av åtaganden för att förebygga och bekämpa drogmissbruk vid expressleveransställen i området.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">drogmissbruk</span>
@@ -529,16 +539,6 @@ Källa: [Arbetarbladet](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHN
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
-
----
-
-### [”Vi behöver bli mindre ekonomiskt beroende av USA” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxPMTlrZU1Ia3RtemlsOU9VdHRjYWNnc09tU2FxR0s3UHRxYlYxMk5UR3EyTmJVQUctLWJsUlpWQ3Qydm1BNjhacFlNeW1oSGNVYWJuRzdsVkhkYWFUQzBqc1A4Z0l0N1JrLXlXOHFLV3pkRDlndEl3S09JRDNkZFVNYjQ4RlhoSnRVUGVYakUzNk50QUN1QUY1NENDYU5fUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">beroende</span>
-
-<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxPMTlrZU1Ia3RtemlsOU9VdHRjYWNnc09tU2FxR0s3UHRxYlYxMk5UR3EyTmJVQUctLWJsUlpWQ3Qydm1BNjhacFlNeW1oSGNVYWJuRzdsVkhkYWFUQzBqc1A4Z0l0N1JrLXlXOHFLV3pkRDlndEl3S09JRDNkZFVNYjQ4RlhoSnRVUGVYakUzNk50QUN1QUY1NENDYU5fUQ?oc=5)
 
 ---
 
