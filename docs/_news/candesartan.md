@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Candesartan?">
-<strong>Candesartan</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Candesartan</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (18)
+## Relaterade nyheter (19)
 
 ### [Abort-attack och migrant-migrän](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
 
@@ -50,6 +50,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
 
 Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
+
+---
+
+### [Håravfall vid 24 års ålder](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95aGZJSjdOcG9zQnZRR05KODluUFlhbWhnSkNvZEhPUDdRU0RfTkpkVExyd29pU3BoY25wZDE2Z0x1SmpCTDZUQ19EUGdlUTRsQnFvb0pR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95aGZJSjdOcG9zQnZRR05KODluUFlhbWhnSkNvZEhPUDdRU0RfTkpkVExyd29pU3BoY25wZDE2Z0x1SmpCTDZUQ19EUGdlUTRsQnFvb0pR?oc=5)
 
 ---
 

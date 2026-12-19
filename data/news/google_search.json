@@ -1,460 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T08:27:52.216806+00:00",
-  "count": 46,
+  "fetched_at": "2026-12-19T14:33:50.121326+00:00",
+  "count": 38,
   "queries": [
-    "angiolipom",
-    "angioödem",
-    "ankyloserande spondylit",
-    "ansiktsneuralgi",
-    "ansträngningsutlöst anafylaxi",
-    "antisyntetassyndrom",
-    "aortamissbildning",
-    "arbetsutlöst malign hypertermi",
-    "arytmogen högerkammarkardiomyopati",
-    "astrocytom",
-    "atopisk dermatit",
-    "atrofisk vaginit",
-    "badöra",
-    "bakteriell artrit",
-    "barbituratmissbruk",
-    "barnreumatism",
-    "benmärgscancer",
-    "benutväxt",
-    "beroende",
-    "beroende personlighetsstörning",
-    "bihåleinflammation",
-    "bilateral njuragenesi",
-    "bilateral parasagittal parieto-occipital polymikrogyri",
-    "bindhinneinflammation",
-    "binjureadenom",
-    "binjurebarksadenom",
-    "biotinidasbrist",
-    "biotinmetabol sjukdom",
-    "bipolaritet",
-    "bipolär sjukdom",
-    "bipolär störning",
-    "blodgruppsimmunisering",
-    "blåsextrofi",
-    "blåskatarr",
-    "blödande esofagusvaricer",
-    "blödarsjuka",
-    "borrelia",
-    "borrelios",
-    "brakydaktyli-syndaktylisyndrom",
-    "brakyolmi-amelogenesis imperfekta-syndrom",
-    "bronkit",
-    "bröstabscess",
-    "bröstböld",
-    "bukhinneinflammation",
-    "bukhålegraviditet",
-    "burning mouth",
-    "bältros i ögat",
-    "cancer",
-    "candidainfektion",
-    "candidemi",
-    "cauda equina",
-    "central core myopati",
-    "central core-sjukdom",
-    "centronukleär myopati",
-    "cerebellär ataxi",
-    "cerebrovaskulär sjukdom",
-    "cervikal diskdegeneration",
-    "chagaskardiomyopati",
-    "colon irritabile",
-    "cor pulmonale"
+    "septisk artrit",
+    "septisk ledinfektion",
+    "septumdefekt",
+    "sick sinus syndrome",
+    "sickelcellsbetatalassemi",
+    "sinoatriellt block",
+    "sinuit",
+    "sinus cavernosus-trombos",
+    "sjuk sinusknuta",
+    "skallighet",
+    "skleroserande kolangit",
+    "skovvis förlöpande MS",
+    "skovvis förlöpande multipel skleros",
+    "slaganfall",
+    "smittsam ögoninflammation",
+    "smoldering myelom",
+    "smärtsam neuropati",
+    "spastisk tetrapares",
+    "spastisk tetraplegi",
+    "specifik utvecklingsstörning",
+    "spetälska",
+    "spinal stenos",
+    "spinocerebellär ataxi",
+    "spontan kranskärlsdissektion",
+    "stafylokockinfektion",
+    "stelmanssyndrom",
+    "stiff person syndrome",
+    "stora levermasken",
+    "stroke",
+    "struphuvudinflammation",
+    "struplocksinflammation",
+    "stämbandspolyp",
+    "substansbrukssyndrom",
+    "svampinfektion candida",
+    "svampinfektion i matstrupen",
+    "sveda i munnen",
+    "svår havandeskapsförgiftning",
+    "svår preeklampsi",
+    "syrebrist i hjärtmuskeln",
+    "sömnbesvär",
+    "tandköttsinflammation",
+    "tandköttsretraktion",
+    "tarmstopp",
+    "tarmvred",
+    "telogent effluvium",
+    "tendinit",
+    "tidigt klimakterium",
+    "torgskräck",
+    "torra ögon",
+    "torrögdhet",
+    "trakealstenos",
+    "transversell myelit",
+    "trigeminusneuralgi",
+    "trikotillomani",
+    "trombocytopen purpura",
+    "trombofili",
+    "tropisk malaria",
+    "tumör",
+    "tvångssyndrom",
+    "tyfoidfeber"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "793747df728a",
-      "title": "Hudvård inför risker för luftföroreningar - Vietnam.vn",
-      "published": "2026-12-18T10:40:24+00:00",
-      "summary": "Hudvård inför risker för luftföroreningar&nbsp;&nbsp;Vietnam.vn",
+      "id": "1a63f0e9715b",
+      "title": "Håravfall vid 24 års ålder - Vietnam.vn",
+      "published": "2026-12-17T08:26:47+00:00",
+      "summary": "Håravfall vid 24 års ålder&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGbXR3NGx6SDZDb1daM2NBSGJmN3lDVmVMZ1pFMFNOdV9vdHJieG5jSkZqNHZqLWZHTWVvckZmbGhUMldwVi14eFNMcEh0ZXJpTWl0NzlYR182TVVINlNUcjVMbC1xejIxTy1jMURBV21Db1FKVWJiQg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95aGZJSjdOcG9zQnZRR05KODluUFlhbWhnSkNvZEhPUDdRU0RfTkpkVExyd29pU3BoY25wZDE2Z0x1SmpCTDZUQ19EUGdlUTRsQnFvb0pR?oc=5"
         }
       ],
-      "query": "atopisk dermatit"
+      "query": "skallighet"
     },
     {
-      "id": "ed249eeb027c",
-      "title": "Med julen som närmar sig är Ho Chi Minh-staden och södra Vietnam fortfarande kvavade: Hur kan vi skydda vår hälsa? - Vietnam.vn",
-      "published": "2026-12-16T02:57:34+00:00",
-      "summary": "Med julen som närmar sig är Ho Chi Minh-staden och södra Vietnam fortfarande kvavade: Hur kan vi skydda vår hälsa?&nbsp;&nbsp;Vietnam.vn",
+      "id": "bdd4afea4e83",
+      "title": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor. - Vietnam.vn",
+      "published": "2026-12-15T22:28:33+00:00",
+      "summary": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTm16OEhyUzlRcmdtcHVfME5zaFBuckxJM1JmYW9Rc01rd2hjdGRKYWNyQVVkZUpUVWdBU2NvZloyc2RBX0VVRnRSRm1QbFdXQmZTOVFrbHlMQWlJRzFpREJqck9tTkw1Zy1FclpVYTNFRkZfd0dDckhsZC1zNnRBZzB3aVNVcFlueU9HRjBRenZpbzE2NXNETW9jNkpQNVUxSEFNeQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5"
         }
       ],
-      "query": "atopisk dermatit"
+      "query": "skallighet"
     },
     {
-      "id": "5fd8deb64378",
-      "title": "Många barn föds med medfödd syfilis eftersom deras mödrar inte screenades eller behandlades prenatalt. - Vietnam.vn",
-      "published": "2026-12-15T04:28:42+00:00",
-      "summary": "Många barn föds med medfödd syfilis eftersom deras mödrar inte screenades eller behandlades prenatalt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e390aca9d771",
+      "title": "Många får diagnosen leversjukdom i ett sent skede - Medicinsk Access",
+      "published": "2026-12-16T13:36:48+00:00",
+      "summary": "Många får diagnosen leversjukdom i ett sent skede&nbsp;&nbsp;Medicinsk Access",
+      "sources": [
+        {
+          "name": "Medicinsk Access",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFN5TVU3cDlJOFN2dzNQZ3M2VDZKZXJXZDEzZDFlRWREN3pVMEV3LVZITVc2Tl8wM2wtZ0VCeWhfUmdnR09vQmRRQmNzeFhnblZsSURfc1M2THVrWG80Sl9WZVRkM0dvVHNlWkFtUGhVNTBDS1o5QndidnlJd3FTbGdrVzFvNk9xQm5HWVhDMnlmZw?oc=5"
+        }
+      ],
+      "query": "skleroserande kolangit"
+    },
+    {
+      "id": "8449bdebafd8",
+      "title": "En patient förlamad i båda benen efter en ryggmärgsskada återhämtade sig tack vare snabb akut operation. - Vietnam.vn",
+      "published": "2026-12-17T04:29:58+00:00",
+      "summary": "En patient förlamad i båda benen efter en ryggmärgsskada återhämtade sig tack vare snabb akut operation.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEt0SmU1RU9YS0o5cXVLUWF4THJBWnp4S29lY3FLR3ZPNDVtZ0QwdTBGQ2hqTk0yUEc0NFVyVUlKR3p5TGo3SFZQSGhNWXRfQWJDWDVwNm9yX1NGY1pEemRKN3ZCTE16cHFOZ1NaWG1xM2ZDSXVRZ2tYME5PNlVRNGVaemh4LXg3Z1dic2RTZElQdDE1YzRLb2s5Nnc0bllOMjhjS2dR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOalZidllnRG1MTFJWaDNjM2hxQUxHbGFVdnFSbUNzQ21WV2NGUGxFdFhzaXFsV3FIQ3hUUkl1S2s0YThfenpTY2F3c1NXNHdpQlJtMGJBeE5IQm96N3M0dHFfM3EwckwzeDZWNzhVRU4xOEJpSFN2c1BBT25ORUMxMEtBenNZZC03NWFSVk1seXJmOTJqR3BLZlJOS0JIQU9MSFRjeF9aaXBkc3pPWTZIRGY4RQ?oc=5"
         }
       ],
-      "query": "atopisk dermatit"
-    },
-    {
-      "id": "4884f3faa803",
-      "title": "Nyfött barn har syfilis, mamman är bara 15 år gammal. - Vietnam.vn",
-      "published": "2026-12-15T04:28:42+00:00",
-      "summary": "Nyfött barn har syfilis, mamman är bara 15 år gammal.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jN2JLbmR2NS16c3lJR3hQdTU3Z2I2RTZpVTNKRlc1aEtBM3RkR0QxMngzQ2Z3Q25OMGgySnBfRHE3UG9mZksxbzRxMnI2b2NXV3BpbzU0RUZTMi1SMTdCYUlDb2c5Z1o2SHRPbVQ5VmxYQ3RaZGtUcWx0bWY?oc=5"
-        }
-      ],
-      "query": "atopisk dermatit"
-    },
-    {
-      "id": "47d8ada04147",
-      "title": "Väderförändringar, ökad förorening: Se upp för flera sjukdomar. - Vietnam.vn",
-      "published": "2026-12-14T23:48:10+00:00",
-      "summary": "Väderförändringar, ökad förorening: Se upp för flera sjukdomar.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzNhaXVBZnRwdTVrcjV6MUZsMzhqZmpncnQ1Nmd4TUo2SUdPRGlianUzSVRydFlXSzdNZnpZT2c1Vm51Z0Rxc25GLWk5cFRDQnV2RmtaTjZhSWVtVV9YNU1ZNlVZYi1maTY1cVV0aVBOYTlYRS0zTG9wTlZXRE5Yek50T3F1UWRjVldyR0NKakFKZw?oc=5"
-        }
-      ],
-      "query": "atopisk dermatit"
-    },
-    {
-      "id": "4023f3b085e2",
-      "title": "Hai Phong barnsjukhus öppnar en specialistklinik för dermatologi. - Vietnam.vn",
-      "published": "2026-12-14T12:13:47+00:00",
-      "summary": "Hai Phong barnsjukhus öppnar en specialistklinik för dermatologi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHI5MUxmQllRY2J5SFNiMHhMcDRSNjl3X2RSUUpWaFRQWHVVYVlCSjBXQzB1cDZNVEpnejVidzQ1NFVxNnotT0ZuaUxLZ18zS3NoMFRKeVlOWEpjcHlnbG1yeWdiRVVoMzFiUERBeDJnM3hwT3ZxY1JGcE9aLVFZNE5RQVRkajRNNkxR?oc=5"
-        }
-      ],
-      "query": "atopisk dermatit"
-    },
-    {
-      "id": "c17c88415878",
-      "title": "Återuppståndelsen för en man som tillbringade halva sitt liv beroende av heroin. - Vietnam.vn",
-      "published": "2026-12-19T07:48:07+00:00",
-      "summary": "Återuppståndelsen för en man som tillbringade halva sitt liv beroende av heroin.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "0839b3b25eb7",
-      "title": "Populära bilfunktionen kan ge böter – reglerna många missar - Nyheter24",
-      "published": "2026-12-19T06:08:00+00:00",
-      "summary": "Populära bilfunktionen kan ge böter – reglerna många missar&nbsp;&nbsp;Nyheter24",
-      "sources": [
-        {
-          "name": "Nyheter24",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNE5DT2gwLWdxanVVTE9BbVdTWDJBWlJwOWVVcFc0LWMwU3ktLU00UDZTYUFkNDZWb2ZOTDVfcXhBU2V0MWpHelNGSGxfbVNobzY3bUQ3MU5OelJQck9xT1lWazg3eG1XZlB4V1ZZcWdKMm9VWHY0R1BkVWtfV3RMZzI3cUlCSXo5UkdfclVxVHBvdWE5RE5rQm9xcGZfODgzZkE?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "b2cd39daa548",
-      "title": "Startpaketen för sopsortering försenat - Nerikes Allehanda",
-      "published": "2026-12-19T05:16:00+00:00",
-      "summary": "Startpaketen för sopsortering försenat&nbsp;&nbsp;Nerikes Allehanda",
-      "sources": [
-        {
-          "name": "Nerikes Allehanda",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0ZDctWEQ0WFZKQ2w3NU1GQ280b1QtOFZZbjRvWklydVlLUEE3Tjd1UDFMeXR3eWh4ajVuaUVKZFUyUUp0N0VKSFZhWmVaU0JvLXFicjRMZ0xSZ2JXaF9nazdaWWNSWnhUMWNrcXln?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "f7ad21951d41",
-      "title": "Från politik för att attrahera och behålla läkare - Vietnam.vn",
-      "published": "2026-12-19T05:03:23+00:00",
-      "summary": "Från politik för att attrahera och behålla läkare&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTVWTHhfVUNqZzdxOEpLUko4YW5KVXdtMmdlNnhQQmxjNDBkbllxMmF1WmhaWjNPYWJtLTBYSUhFSVRVRTZFQVcwNi1xNGktYUNJQUxuUDZsQm1FVno4LV9xa0hnNkc3d3FIMWpaY2VlN19JQjVWR3RwcU8zazZra05yZGI?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "c8d19d6f23c3",
-      "title": "Toyota Fortuner december 2026: Pris för användning på väg från 1,163 miljarder VND, 6 diesel- och bensinversioner. - Vietnam.vn",
-      "published": "2026-12-19T04:24:14+00:00",
-      "summary": "Toyota Fortuner december 2026: Pris för användning på väg från 1,163 miljarder VND, 6 diesel- och bensinversioner.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJBV09wTS14OTR1WW5ramxzMEZVV3hOc3BINUszcmZkWU1pSG0wemRQank3eHJ3WTR3TUdZbDIxd2RxdUo1ZXJKcWx3WlBiTWI3UjlJYmZndDQyS3BEUjkzZmZFWUhqcmptM2k3NlQ2NWRUdVo0N25xNlo4ZHFkN2c2V3h1RUFPT0pNZFNtaTgwQ2tFTXRPN3V2YmYtZ3ZuWnNWazNXMlN6U0VROF9YR3RB?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "9c8fe3c07d76",
-      "title": "Priser tidigt på morgonen: Ägg och halmsvampar är överkomliga, och Tet-blommorna börjar komma in i säsong. - Vietnam.vn",
-      "published": "2026-12-19T03:55:37+00:00",
-      "summary": "Priser tidigt på morgonen: Ägg och halmsvampar är överkomliga, och Tet-blommorna börjar komma in i säsong.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZmlYY3ZWMkI1ZURLbUR3UENCUWU2bWRCa1B3Q2w2bDh3a0VzUXlfVzNZbUY5cHVBZXhlRkY0Q0N4ZjlMVlRaOVVNRm9tVlNjT0ZiWVhIYVpUeTJBS0h6R2JjSkFwQnd2Vmc4eUFvWEE5RGZzVmZDRklnYVNiM0oxRXAybGpVdTljY1pGVFY4MUhBR2c?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "97612ca3b817",
-      "title": "DEBATT: Region Norrbotten, gör en lönesatsning på kvinnodominerade yrken! - NSD",
-      "published": "2026-12-18T23:01:00+00:00",
-      "summary": "DEBATT: Region Norrbotten, gör en lönesatsning på kvinnodominerade yrken!&nbsp;&nbsp;NSD",
-      "sources": [
-        {
-          "name": "NSD",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVhhYmRLVW81SlVXMmxHU3hCaWNsV0RjY203ZDNpS182cjh2azJ5YkRvQmczX0dtaklkOWJTVFZVVG5HNHN4ejQ1cFBrOG1DUW1zUEZJektEZ0hITzFyRnFWZ0I2Qy1IZjlBV010bjlQWF9lS2dBd3BxSTh1cFNIUng0TFNHWHd6WDVuRUlWRDBndm01WGd3ZjdReHRLcjVlQTVycDJRblNoQQ?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "83fc5fc86029",
-      "title": "Svenska EU-politiker kräver besked om förbud mot rysk olja - Europaportalen",
-      "published": "2026-12-18T11:49:28+00:00",
-      "summary": "Svenska EU-politiker kräver besked om förbud mot rysk olja&nbsp;&nbsp;Europaportalen",
-      "sources": [
-        {
-          "name": "Europaportalen",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1BHbFZvVVBjTDRfSkg5d1VKaXd4cUhsUnJhZVRFWjFDUFRIZHVWX21UajQ0OXVhcGVYWUFqQ1ktNEIwS3JtSmZwc2RWajBIQVNVdC1VTGNhbmEtak5DZnB2QmtidGdxTF82cU54Z0RuZ01jdmFEYXlIenRHb2g5ajB6WHIxSmIyVkd6aG94UFpOd1o1MHlBallEcFA?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "ecfd60afe127",
-      "title": "Miljardinvesteringar i bioteknik skapar kinesiska konkurrenter - Svenska Epoch Times",
-      "published": "2026-12-18T09:11:05+00:00",
-      "summary": "Miljardinvesteringar i bioteknik skapar kinesiska konkurrenter&nbsp;&nbsp;Svenska Epoch Times",
-      "sources": [
-        {
-          "name": "Svenska Epoch Times",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3lnQ1NHdDAzaW9WbWRnVS1yWTdKNVcybW9DLWtTaWl3QzNhd2l6UkFORWdQUDBTTWJpalFiZzhCVWlGN2t0R0l4MVltLURTZGlINm9hbXplRGVoWTNLYWY2V2hPanVZbnJQeHIxVWRHSGVxb1hNTlVNMktnQ1RkY2daX2ViMUszZGt6SVQyM3d0QXd4X1YyOE5GNmd6T0MwVUE?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "8594659ec484",
-      "title": "Stödet minskar till marginaliserad grupp - Svenska Afghanistankommittén",
-      "published": "2026-12-18T08:59:19+00:00",
-      "summary": "Stödet minskar till marginaliserad grupp&nbsp;&nbsp;Svenska Afghanistankommittén",
-      "sources": [
-        {
-          "name": "Svenska Afghanistankommittén",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fTUlleEZyWWx4eDQ3cGxObW43czlFN1VkM1lIUXBxRU5pQlhKVzhqUnVxY0gwYjV3RlY0bEhhc3h2bmc1aGlzejlmV0Y0X2UyX1p3TmtpUzh0emJfUVFwTHN5dDIxa3BwZnYtY2xpUV9rSDg?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "e9146f9f6f86",
-      "title": "En 29-årig kvinna höll nästan på att bli blind på grund av en vanlig vana. - Vietnam.vn",
-      "published": "2026-12-16T03:47:47+00:00",
-      "summary": "En 29-årig kvinna höll nästan på att bli blind på grund av en vanlig vana.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3JIMU5mZm9XdTRleVVUVGYweUFFNnlmOGF0WlZSOGpOajQ0dGJmLTVwdWZIRXVjZ3hST2YtSlEyenMzWk44TUtxLUZnV296M2R3dGI0X0tKUUNJNk9wSHMxSkhCX0t5YlNibmRPWFRlZU9wTUJHLU5qR2o4ejZ5UjliOTRUUnYy?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "f7ce6e217ec1",
-      "title": "S6, A10: Veckans tema: Bipolär sjukdom - Yle Arenan",
-      "published": "2026-12-18T22:38:48+00:00",
-      "summary": "S6, A10: Veckans tema: Bipolär sjukdom&nbsp;&nbsp;Yle Arenan",
-      "sources": [
-        {
-          "name": "Yle Arenan",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YMW9TT3JtX3RxZHJlYS0xTkhVUGR1V1lPcll2bE1NUV81MVBBYXNpWjIzNng1Q2l5ZS1MY2h0ZjZzS1JTVzZn?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "065721153c25",
-      "title": "DIREKT: Här är i alla fall Sverige bäst i EM - Sydsvenskan",
-      "published": "2026-12-17T04:14:06+00:00",
-      "summary": "DIREKT: Här är i alla fall Sverige bäst i EM&nbsp;&nbsp;Sydsvenskan",
-      "sources": [
-        {
-          "name": "Sydsvenskan",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDM1TTRZdnFjaHRkaWNscWxKRGY2SEdSV2dUSlhLMlpQSC1VX0J5c2pfMV8ySm9LSl9WZmMwZHAtZTZqczlpRjJtVV9DUU9wcXh2MHRzVFRoZjdad3I2N3VMUU1ELTZ0LTFmMmNFUm5PbDlJRVhxZWs0V2wyWXlIeEhjN2RwSEdtUW5uQUFjckM0LTBNQmpFSUNGbUJiU2tTbmgxeU1veDdaMW1XdkxJZlljTjBlQkFtaGtjZXdzVHFSUmZHaEhlY0tRVQ?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "a275530d1d2d",
-      "title": "Mamma nära att dö i ICE-förvar efter att ha svalt mystiskt piller - Dagens.se",
-      "published": "2026-12-15T13:45:00+00:00",
-      "summary": "Mamma nära att dö i ICE-förvar efter att ha svalt mystiskt piller&nbsp;&nbsp;Dagens.se",
-      "sources": [
-        {
-          "name": "Dagens.se",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlZJQjM2NTVVRzhVMUVzX1JmTTlEa0xaQnBleE1FTk5MZ3FMTjk2OEZHQ2V3LWwxTVNiWFBjd1RhY1ZFa3F5cU5KeTlLWGFxMlZ4Nm9HMUhOVkpJeWVSQlI3ck9oTnZCM3drYkNSSjZXTC1PeU9pZkxJY0VTRl9QN1dlQWg4b2ZwU25hN1lMbElWMmtaUEwyblB1RQ?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "564a936e419d",
-      "title": "Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna",
-      "published": "2026-12-14T19:16:18+00:00",
-      "summary": "Så klarar du relationen när ena partner har ADHD och bipolär sjukdom&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "31fddebf3242",
-      "title": "Novo Nordisk visar nya data för medicin mot blödarsjuka - Affärsvärlden",
-      "published": "2026-12-15T06:22:55+00:00",
-      "summary": "Novo Nordisk visar nya data för medicin mot blödarsjuka&nbsp;&nbsp;Affärsvärlden",
-      "sources": [
-        {
-          "name": "Affärsvärlden",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYk1KSENIY0VEYmFOZlotTzR1VGJ2YnZUNmZ2RmhsRW5PQ2NfaFRVUlVIODR4RWhEU3F6WVlESDh3cjZObkZLbjAzZUNyVlM4R0RvRUNCYXRyZWV4SG1UcWROVFJ2WXR5NWtyZ0tlbkNMTm5adjZrSVE3Tk1BTW1OalVVb245U3ZheldMRnlkWHdxYXFTOV9Z?oc=5"
-        }
-      ],
-      "query": "blödarsjuka"
-    },
-    {
-      "id": "eaf5f4c99582",
-      "title": "De nya fästingsmittorna - Aftonbladet",
-      "published": "2026-12-17T04:59:13+00:00",
-      "summary": "De nya fästingsmittorna&nbsp;&nbsp;Aftonbladet",
-      "sources": [
-        {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wckNHakJtMlBNWnlBRlpzbW80SHdxemwxMTRsbTJTT21Pek5OaFlQTHd3Sm5CbXlnWjVtRHlIdzdoek8xdURUaG94ZXVpWVJOdnVNbUszXzg5UnpTRnktYkFrMlVmQQ?oc=5"
-        }
-      ],
-      "query": "borrelia"
-    },
-    {
-      "id": "d8837b82c1ab",
-      "title": "Testar första vaccin mot borrelia: ”Spännande” - TV4 Nyheterna",
-      "published": "2026-12-15T06:27:34+00:00",
-      "summary": "Testar första vaccin mot borrelia: ”Spännande”&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0tfVHRLVE1RWjZ5djZNMldsd1kzWTZCbmZQQ3NBelA2V0g3MTN6NkEwYzRoQmJQZ2dEbU4zRUF2NURDT0E0WFl0b00yMllSR3hDMkc0WFkzWERyRTZKMEllM0pnZjlwUEMtMTl6QlROeGxZZHNBV3FROFdGQnk1NVhtMnFNaXpSV1ZFSEotTll4cEJZOExqMkRDWQ?oc=5"
-        }
-      ],
-      "query": "borrelia"
-    },
-    {
-      "id": "fde09b66ab6b",
-      "title": "Rävar minskar risken för borrelia - TV4 Nyheterna",
-      "published": "2026-12-12T17:28:03+00:00",
-      "summary": "Rävar minskar risken för borrelia&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzZYRGJrOW9FNzBIUEtLZHE0eTE0cUwwaU1qR2h4ckJDcllXbE9FWlZueE5oUDJnQ0NiTlA0OGh0VlgwWHBuQzZWWEFkV3QwbldiZE1tZlZqSDQxemJnOGJ2SVQ1MWc5SnlCbExhcVU5T0M2eThYdWdZbWZWWWlzSGRaOFNWQ3FOTnc?oc=5"
-        }
-      ],
-      "query": "borrelia"
-    },
-    {
-      "id": "aa3bb3141c0c",
-      "title": "När Tet (vietnamesiskt nyår) närmar sig rekommenderar läkare att man lägger till dessa välbekanta livsmedel i sin kost. - Vietnam.vn",
-      "published": "2026-12-17T11:04:13+00:00",
-      "summary": "När Tet (vietnamesiskt nyår) närmar sig rekommenderar läkare att man lägger till dessa välbekanta livsmedel i sin kost.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWm5qQkdobGdvRGFnX19JLUVFXzdNbVBOSXcxSXF2cmRhMHl0dzIyRVdiTWVORUk3dnBoQkZHeUNjR0RCUGZDZUFFNlFrN2ZJM1RzZVhidHVkeXUtdkRVLV95LVAwdmx5ampZOFJTcTQ4bTQwZk45S0NDVHhfc3BtVzhCbGtKS3p2bFoyQkdSTQ?oc=5"
-        }
-      ],
-      "query": "bronkit"
-    },
-    {
-      "id": "960e9505fbf0",
-      "title": "Anette drabbades av burning mouth syndrome: ”Min enda önskan var att få slut på eländet” - hemtrevligt",
-      "published": "2026-12-18T08:09:00+00:00",
-      "summary": "Anette drabbades av burning mouth syndrome: ”Min enda önskan var att få slut på eländet”&nbsp;&nbsp;hemtrevligt",
-      "sources": [
-        {
-          "name": "hemtrevligt",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pVjltNUduUS13MHdUR3J3d25DN25wa0s0QXBvWWY0QlRrVjdHbE90b24yQ2laNTBmN0gtWUZFX1N4VzhVOUNIeUZQMldwZWVpa3JlU0tEQVJKQmRBTmRLY2I3bTd4Z1lZUFAzQzlIbXZ4a1Vtc3hPc2RR?oc=5"
-        }
-      ],
-      "query": "burning mouth"
-    },
-    {
-      "id": "05adecc001f0",
-      "title": "Gunnel, 13, är julvärd för Min Stora Dag: ”Sjuka barn behöver ljuspunkter för att orka” - hemtrevligt",
-      "published": "2026-12-18T08:09:00+00:00",
-      "summary": "Gunnel, 13, är julvärd för Min Stora Dag: ”Sjuka barn behöver ljuspunkter för att orka”&nbsp;&nbsp;hemtrevligt",
-      "sources": [
-        {
-          "name": "hemtrevligt",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXNOd2NIY1prTFJHMnhISnc2dkNhWmhqRmdIT3VtVDdJWjEyMWRJSzgtMDVqS3Z4aGNZQzljaGV0RC1TZ0h6dUFIYjNQR2gwNmNUMkdpVFlDTTZ4VmhzbnRWUVFFOF8zNWtFSG15WHNTN3h6a21YaDlpLU1BdnMyeEhnYlE?oc=5"
-        }
-      ],
-      "query": "burning mouth"
-    },
-    {
-      "id": "e706ab9e5dd6",
-      "title": "Bäst i test: Alkoholfri julöl – vi utser en favorit till julbordet - hemtrevligt",
-      "published": "2026-12-18T07:00:00+00:00",
-      "summary": "Bäst i test: Alkoholfri julöl – vi utser en favorit till julbordet&nbsp;&nbsp;hemtrevligt",
-      "sources": [
-        {
-          "name": "hemtrevligt",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VZmdjRUFibHJkQmlqbGRVb0JidC1tcjlwZVpyX0Q2X3hNdGZzSVdiQ3VUOE1sZ0RZWHRmVnBRYkN5T2wyN3ZVZnpYN0dxTDZMdE9xNC1rOHRaZGRPaHdmZ05od1QzcjNQRHE2SFo3SG83WWRSeXJMMjBhZTJWalE?oc=5"
-        }
-      ],
-      "query": "burning mouth"
-    },
-    {
-      "id": "0c04f7defd3e",
-      "title": "Daniel Norberg om kändisskapet: ”Det är roligt att ha kul, men att ge andra glädje är ännu roligare” - hemtrevligt",
-      "published": "2026-12-17T08:14:00+00:00",
-      "summary": "Daniel Norberg om kändisskapet: ”Det är roligt att ha kul, men att ge andra glädje är ännu roligare”&nbsp;&nbsp;hemtrevligt",
-      "sources": [
-        {
-          "name": "hemtrevligt",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JaDlJNnhTaU5PTllJeno1Szh0dDJlb01WQjYxU0lTakVPU0Q3NUFqb2pKM2s3bHpSY0RaUUw0eGJJY3pGeEs2a0pPV2pFcXNya0tUUjk1OExVbExkOWh4RkZnZWo0dy1PS3dtQTd4ZlZ6dw?oc=5"
-        }
-      ],
-      "query": "burning mouth"
+      "query": "spinal stenos"
     },
     {
       "id": "954bcf807acb",
@@ -467,202 +129,436 @@
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00SDVoX3NUaFRobDNVYmNvcmpmRVZSNWhLamwyMUk3V3FCNTV3RmhBNFRuQ1BHUTREZWFFN1dWTmhpQldmWG52UERRaUVlRXN0WjI1Mk1WWmJTdnBYMkwwbFJXbWdhNkdsY2FydUxuT1cxQ2NaN2tJV0hR?oc=5"
         }
       ],
-      "query": "burning mouth"
+      "query": "spinal stenos"
     },
     {
-      "id": "42f0e4b1bcf6",
-      "title": "Gunnar och Elisabet bröt förlovningen – återförenades efter 65 år - hemtrevligt",
-      "published": "2026-12-16T09:01:00+00:00",
-      "summary": "Gunnar och Elisabet bröt förlovningen – återförenades efter 65 år&nbsp;&nbsp;hemtrevligt",
-      "sources": [
-        {
-          "name": "hemtrevligt",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GRWh1dE94VWt4TU1iTmptNUtzS1ZKVzB1TjF6NEJyWV9FS0FGQ1phVk1HSm9SRkJDckxyV0l1a1BGNzBhTmxwSlJvRFp5TGwtWWpRczZpVmZETHpjUkdXT1Bmd2lmT1o0VTFKOW56Q1ppSzYtbEktOFM0SQ?oc=5"
-        }
-      ],
-      "query": "burning mouth"
-    },
-    {
-      "id": "e676c929466c",
-      "title": "Därför får vissa bara barn av samma kön - hemtrevligt",
-      "published": "2026-12-15T09:45:52+00:00",
-      "summary": "Därför får vissa bara barn av samma kön&nbsp;&nbsp;hemtrevligt",
-      "sources": [
-        {
-          "name": "hemtrevligt",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVVQ2SU96UUg1dklwVEdwWUhUcmc0aWRzR3ZyWG9ZMjlFWC1jOUs5M2dnRnFYb05QZlYtZ0hTR2ZvRzZMcWV5U0t1Q1dsb0FHRTZBWkRhS3VEejduckhEQ2xoak9IanBycUt6Z3QzLXR2QkFvMldGVVVTOUtMUFdWUEF4QjluQUdabnExS0Z1bmVkdms?oc=5"
-        }
-      ],
-      "query": "burning mouth"
-    },
-    {
-      "id": "e78fbee5e82b",
-      "title": "Säsongens snyggaste julgransmattor – våra 7 favoriter - hemtrevligt",
-      "published": "2026-12-15T08:56:12+00:00",
-      "summary": "Säsongens snyggaste julgransmattor – våra 7 favoriter&nbsp;&nbsp;hemtrevligt",
-      "sources": [
-        {
-          "name": "hemtrevligt",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGtpZWhqRzlrX3pjOXpaVGhZbnlOeFFTTkUwOU5qVk5FbkNjVWFMa0NkdVM4M0Nja3ZJWHJmWUJ0SzhnaDl6ZmVNV2N4a2RoX08takpTVmRfcm5Rb1Z5UjRJZ056VmMyemg1OHBYX2RWNm9VdVFCZTBIWllwcDFJeXJueVBzY2ptaDdqSktjb3NxOHFpVDd6WExaZWlHbW5UWFc3S0lB?oc=5"
-        }
-      ],
-      "query": "burning mouth"
-    },
-    {
-      "id": "d8764b67c2e5",
-      "title": "Speltest 2026: 8 nya sällskapsspel som roar oss i jul - hemtrevligt",
-      "published": "2026-12-14T07:00:00+00:00",
-      "summary": "Speltest 2026: 8 nya sällskapsspel som roar oss i jul&nbsp;&nbsp;hemtrevligt",
-      "sources": [
-        {
-          "name": "hemtrevligt",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90OEV6RU9zRC1maGk1ZTZLc2pRSmJKMHNWRnV5dm1nSHlFaHZ1TXYzcWpHUWFyd3k1eUZhQTd6WHQxTUl0eEtMTGlyQnBlREs5Z3NvNXNWSjJSSDl1bTBYSGhuY2Z0VFNnQUNYcER6M0ZPNG0yTnlVMg?oc=5"
-        }
-      ],
-      "query": "burning mouth"
-    },
-    {
-      "id": "64318fb04b63",
-      "title": "Vanor som ökar risken för kolorektal cancer hos unga människor. - Vietnam.vn",
-      "published": "2026-12-19T06:48:24+00:00",
-      "summary": "Vanor som ökar risken för kolorektal cancer hos unga människor.&nbsp;&nbsp;Vietnam.vn",
+      "id": "45efa891a430",
+      "title": "Högteknologiska tillämpningar inom ryggkirurgi: Optimal behandling, rimlig kostnad. - Vietnam.vn",
+      "published": "2026-12-16T02:03:23+00:00",
+      "summary": "Högteknologiska tillämpningar inom ryggkirurgi: Optimal behandling, rimlig kostnad.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTY0UkJtZUljbHdtX2Qza1NuczVxbzdKSVQxQ1VmZ1ktcU04clc5NUtEX3lnSG5kYUJ3WU5LZFFLSTZPdmVfV0VfdVJVM2U5ZU4yb0Z1Rk9OR0FkeVR3MzlvTUdrdUhxdVM3WjFwNF9oVEQtN1RSVnRWRDRyczRZOHo2NENSVl9jdnNPMFEzdEpyakdObm1xanBUX2I1UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQay02UUZLbjl2emFHQUZldHVVbWtKRmFLN1l3RW1zWUo5LXZKMHlsNnB4THRiQUZpa0swTXNzaEN1ZXFxdFI4VlpoQ0V3WVlUa3luQWFsSmMwNl9RM05ibWtRSGFMR3IwS1FwNkU1bXVmTVNxdEpLc0Fqb2QtbFNFQ2xnb1J6UHBTVnU2akFpWE90eEdaTzdfcmJ1clhMRXVJ?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "spinal stenos"
     },
     {
-      "id": "5bf6fcd7cc08",
-      "title": "Obotlig cancer fick Karin att uppfylla en önskan - KT-Kuriren",
-      "published": "2026-12-19T05:00:00+00:00",
-      "summary": "Obotlig cancer fick Karin att uppfylla en önskan&nbsp;&nbsp;KT-Kuriren",
+      "id": "be6418eeea44",
+      "title": "Mattias om vägen tillbaka efter stroken - Mariestads-Tidningen",
+      "published": "2026-12-18T18:00:00+00:00",
+      "summary": "Mattias om vägen tillbaka efter stroken&nbsp;&nbsp;Mariestads-Tidningen",
       "sources": [
         {
-          "name": "KT-Kuriren",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHhXZWsyMjM5YjNCVjVPV3A2Q2NNVEtMQlA3NjBxVTZFWFJ2T0N0MzhjVE0yZkhidEV5T0g0bVJPOFhRVVRURzVQcGZYdWRCXy03RnNiek9JUVduZkkwQVRSRGJLbkcxTXBST0FFSlJSazB1NzJ0anczN0VQcVN4Qm5iZDlvQkpVSC1v?oc=5"
+          "name": "Mariestads-Tidningen",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU5hVG9Ib09KTzVlUi1UQlVlYW1iTXRiVzBBOWk4VzYtc3dSLU5jNFNZMnY5ZHVSZENYOW5RZjg5WVJMTTM1Rm0wMDVSeTJFY1NFRzlPTGtiN1BncktCb2d2WDdOYndBY3dYZjZHa3gwTTRCbnFuUFUtelpHTHZfVTZFeWxzeWhCcEZfQ09n?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "stroke"
     },
     {
-      "id": "e2ec6e96b41e",
-      "title": "”Ingen mer cancer” – därför är Lindsey Vonn så öppen om sin hälsa - Omni – Alla nyheter. Alla perspektiv.",
-      "published": "2026-12-19T04:39:33+00:00",
-      "summary": "”Ingen mer cancer” – därför är Lindsey Vonn så öppen om sin hälsa&nbsp;&nbsp;Omni – Alla nyheter. Alla perspektiv.",
+      "id": "680f38ab8a3f",
+      "title": "Nya rekommendationer för behandling av högt blodtryck och rehabilitering efter stroke. - Vietnam.vn",
+      "published": "2026-12-18T14:08:54+00:00",
+      "summary": "Nya rekommendationer för behandling av högt blodtryck och rehabilitering efter stroke.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Omni – Alla nyheter. Alla perspektiv.",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBVU0lMVDI2c3NldWpFTkNSamJCR1hRWmdfX3RqTkF2Vk9sSUR2MnpMd3Y3TGphVEUyQV93a3h0Y1dLVDlvN3dSMFBQOEF0cFRDTXdzYmEzWGpRNHlMNUR6cHRxNldPYm85UkpJblQ0eUU4cGRDVG5VVUNLM3pBczRwYU9Lc1BES1VsS0lwVQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHRvYTRNNU13b0xYRWVpUDdNUUVCMlJsU0xHc3FHQXhuUWtLTEs1RTA3R1Zxd0pJcEFKZ3IyTkdNYzYzTGlMRGc2aG5meWFEOUl6LVdJblJzRHhvYTdvUzgwNnBNQk1hblp0bUZLUFlTcXhlVVByellGcFg5d1Y2OWhVcEIyRVgweTN0M1RPMVB5Nzl5eGRzQ0hQcnIxY0wyaWc?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "stroke"
     },
     {
-      "id": "9f52e04dd249",
-      "title": "Hörbyprofilens cup har samlat ihop 300 000 till barn med cancer - Skånska Dagbladet",
-      "published": "2026-12-19T04:00:00+00:00",
-      "summary": "Hörbyprofilens cup har samlat ihop 300 000 till barn med cancer&nbsp;&nbsp;Skånska Dagbladet",
+      "id": "8596dd5f8aed",
+      "title": "Trafikpolisen i Khanh Hoa-provinsen banade väg för att föra en patient till sjukhus för akutvård. - Vietnam.vn",
+      "published": "2026-12-18T05:53:46+00:00",
+      "summary": "Trafikpolisen i Khanh Hoa-provinsen banade väg för att föra en patient till sjukhus för akutvård.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Skånska Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZU9YS2lrTnhyYVNUYUhFNkNiaXdvemotMWxONjN0QlRtSjJCaFkxaUY2T0lQTVFGeENjRnYyRFI2emJUQ09jTmZtYTFlT0Zqa2loSU42aTlfU0ctaVhwQi1xVDB5YkNGY3FSalU3RWFtdElIUjlRWmZ6ZWZfTDlCeXNabnQ2Skt4MDg4Z09xNzdLRGc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFJROTBDckFGQmpLQ0QyNDNySXZaV1lITHlqenM2ejVET1hYb1BneklDdFg1aHhnM2lQYVgtTXZLMUdySnNYeFJMbzE2aXhDQ2pPTGY5bTNVWGx4ZlFkQ0VRMGJveXpYT280Q1VTLWM3OGFITkdWRFRlNXh6N0xxZURaNWVXWEhhMlBhUWstOVJMNGhw?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "stroke"
     },
     {
-      "id": "264ded7c5a26",
-      "title": "Genombrott mot dödliga cancern – men kostar 410 000 kronor i månaden - News55",
-      "published": "2026-12-18T17:43:14+00:00",
-      "summary": "Genombrott mot dödliga cancern – men kostar 410 000 kronor i månaden&nbsp;&nbsp;News55",
+      "id": "273009217652",
+      "title": "Efter att ha drabbats av en stroke i kylan stannade mannen hemma i tre dagar och smorde sig in med mentolbalsam. - Vietnam.vn",
+      "published": "2026-12-18T04:49:17+00:00",
+      "summary": "Efter att ha drabbats av en stroke i kylan stannade mannen hemma i tre dagar och smorde sig in med mentolbalsam.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDNFUW5GQVVtRkVDOTMwSktqUG80N0tPUEV4NkpPRkpZZjZXalNneVNYX0lqdzJoUlRFM3cyNE1qLVpOOTd1Z2RqMFd1OURFbDIwR0pYN1NRY0tscTRZTTZLcmhMN3M1TXpXZUxId1RlZHRzalJ0RXFYbUZ5NnFDN3dWQTZ0UlVoZm41OGN6RjluOTlQQ0JnS2Vfcw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXY4TFhja3lOX0RzQ2xNTFJjdVNxNFBUOU1oWlFtX3o4TjJkR1RiUUd6OFlOa0s4MjVNXzY3NU5vdGJldWlnT0F4cnEzWkxNZHNiMURnV1VRUld3QzltR0ZUc3NLaGZHcUN1d19Jckx6WnNyQWFYaTgtRHRGWERNQnc5NnBoOW9yRWFocXVycmh2UQ?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "stroke"
     },
     {
-      "id": "4acc42110e80",
-      "title": "Annie Lööf opererad för bröstcancer - Expressen",
-      "published": "2026-12-18T16:31:02+00:00",
-      "summary": "Annie Lööf opererad för bröstcancer&nbsp;&nbsp;Expressen",
-      "sources": [
-        {
-          "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTBvczJWbnVlT2VIdzR0bDZOaDYzd1Q5VWpPM1RRdEQ5VWFvYVhfNXFyaHdtd0pzMlJlSjdoMlZKVmhydjFqREt2dmFrSUx1RWJPMkluVUVPLVRlRG12dXgxLVZSOTM0eklvX0JYUUxKMmxmd1hGc3ZzRmlTQnJUSjhQcw?oc=5"
-        }
-      ],
-      "query": "cancer"
-    },
-    {
-      "id": "971c015f3cec",
-      "title": "Annie Lööf cancerfri efter bröstcancer - TV4 Nyheterna",
-      "published": "2026-12-18T16:13:01+00:00",
-      "summary": "Annie Lööf cancerfri efter bröstcancer&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "bfefc6fc7951",
+      "title": "Hanna fick en stroke efter hon varit hos naprapat: ”Fick flera proppar i hjärnan” - TV4 Nyheterna",
+      "published": "2026-12-18T03:41:55+00:00",
+      "summary": "Hanna fick en stroke efter hon varit hos naprapat: ”Fick flera proppar i hjärnan”&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2xUTjc2OWJNVTVCY25KcUVyOS1TZm42TjJJYXlSUWNMR0ZsZkNwTW9DWklLdUNLaF9rR0h6ZmF3NXlMSFc5N0x2TWFqNUxxeVRRZm1tdGNVcTNEVXV2WEVhT2JLYXpxVjBZS3ZWZDRlUlBPelU2UFJFbkxhdld2RW9paGdDMmNmdEVmRUI1WDNpQUE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDFObGtjd2hVdjFIMDlpVG8tRlQzemxQN01YUzZ0OEw4Njg4RnItd01ZQ1FxOE1GYmdJYzJqUE9GYnVTbnBRcU9UaVRqdVpMaTBZY0hCTHUwYVRXWGYyWDk3NXRvTTQycXlxd1l6aEQxLVdEMG9uamVPYXNzd0M2X05VRmg0a3pkR3FuNHBRTERTUWo5U0t2ZmphU1pqaEk0SWoybjU5MENiUnU2Qmdpb0w2OGk3UQ?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "stroke"
     },
     {
-      "id": "ee10f3462251",
-      "title": "En 52-årig kvinna har cancer i stadium 4; läkare varnar för hennes \"missriktade sparvanor\". - Vietnam.vn",
-      "published": "2026-12-18T16:01:34+00:00",
-      "summary": "En 52-årig kvinna har cancer i stadium 4; läkare varnar för hennes \"missriktade sparvanor\".&nbsp;&nbsp;Vietnam.vn",
+      "id": "3b4d7de09d5e",
+      "title": "Ansiktsförvrängningen kvarstår i 3 dagar, men folk fortsätter att applicera medicinskt balsam: Läkare varnar för missade möjligheter till intervention. - Vietnam.vn",
+      "published": "2026-12-18T01:28:06+00:00",
+      "summary": "Ansiktsförvrängningen kvarstår i 3 dagar, men folk fortsätter att applicera medicinskt balsam: Läkare varnar för missade möjligheter till intervention.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbExPYVdCYk9LaTI1MnJZaDdSdzhnZ0xGLXBQd3RjR1NuUlZnRmZ6TG9zRVB0d0pHRUJZSlJDS1lNMTIzR3M1R1BOaE4xeWxsamlHYkJJQmE4UGdaQkxUaVBjRFNwbzhsQmMxXzgxQzJQc3duN3ZLeUw1d2FPd0NySFNGeDNJT1RMYWo0QzFmY2s4ZFM2ME92N3VGcE5WcnZqSk5KUFFORWpYVERwcWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUtMZEJtU3JRSlk5TENaclptOWRIVFhzNkVKZGFpbW5ITnUwdGw0ZUl6a1p4aW1EZVFTRzNSdGI3Qkh0WnNnZ1dmY1Jpc1hKNDMtY1A0aUpfelMxdmt1dkFSR0xTd29jclZ1cnNkX0dZYXYyRVo5V1VwZzJ2RzhQeFVEdWttNGlfcllEajBlQXlWRDNlVTJR?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "stroke"
     },
     {
-      "id": "16baeadc7527",
-      "title": "Annie Lööf opererad för cancer - Aftonbladet",
-      "published": "2026-12-18T15:43:37+00:00",
-      "summary": "Annie Lööf opererad för cancer&nbsp;&nbsp;Aftonbladet",
+      "id": "c25ab490b554",
+      "title": "Djupa temperaturfall ökar risken för ansiktsförlamning och stroke. - Vietnam.vn",
+      "published": "2026-12-18T00:18:53+00:00",
+      "summary": "Djupa temperaturfall ökar risken för ansiktsförlamning och stroke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYnp3Y2tEQTIyUlJGQldsYUVmaVRCZV9hN3g2RFBiQWR0b3E1ZW9qWEp5aWpJSjE3cWhha3FwOE94aUQ1WDlpZzFMdTljTFJrWnYxMThqMlh5X0hCUnY5WXRZNDZQUWJiZU9PdzZ5UjZNRnIyR1M3eXVlTFI0M3hGZXNPOA?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "bb7f9eee180c",
+      "title": "Effektiviteten av motorisk rehabilitering genom fysioterapi på vårdstationen. - Vietnam.vn",
+      "published": "2026-12-18T00:17:02+00:00",
+      "summary": "Effektiviteten av motorisk rehabilitering genom fysioterapi på vårdstationen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZnA0SmQwTDJYSTdrUEN0dVJXblVTblRhWlB4Qml1bEJUX2pOWm1yQmJ4M1RtV0xBY1lxcWlqazY0MHVZaXc0OHNzWk10NkJ6RHpaYk5fMVlaWkFQYW9WR3ZuanNacDlaa0pXMnNERmJjVUZvMThVY1FrWnpTNk1fVEV4RTBabnNsRTY2YUh4cWNnYzFvRGNYQW4wQnhhU0JrWDVz?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "3b4787a3c9c6",
+      "title": "Trafikpolisen i Khanh Hoa eskorterar ett fordon som transporterade en strokeoffer till sjukhus för akutvård. - Vietnam.vn",
+      "published": "2026-12-17T14:57:20+00:00",
+      "summary": "Trafikpolisen i Khanh Hoa eskorterar ett fordon som transporterade en strokeoffer till sjukhus för akutvård.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0lndHdpV2lHNU9hZ250RXlibTFNWm94QzRQdGVwNGdFMld1aUFueDBsUUlpeWk2cjEtNmVRYTh4akcwTTFZMjBTTDAzdU5McU5sV3JYc0pPTnZWaGdBOFAtVW1fTVhKdUptbnNINU4ybUd3NTA1VHhUSTJ6dkN1a3prSmpfNWRpNVFCN01sZTJEdXFkVXFMWFpleWxDR21jc3c?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "a9c8dac5ab87",
+      "title": "Kombinerar traditionell och modern medicin vid behandling av gikt och stroke. - Vietnam.vn",
+      "published": "2026-12-17T10:09:41+00:00",
+      "summary": "Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "0d9480d597ac",
+      "title": "Projekt 1816: Överbrygga klyftan inom reproduktiv hälsovård - Vietnam.vn",
+      "published": "2026-12-16T14:40:44+00:00",
+      "summary": "Projekt 1816: Överbrygga klyftan inom reproduktiv hälsovård&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamJ1LTBRVG91aEg1N0hmMVpJSllwS21vTVREZU9kTG00dk84NWlxREZZdThqVzBVV2FsdU0xejRUY2tBdjdWVmRfbkUweEYwVS1yaFNvWXdsMmp1ZDJVSUxXTklFSWhrbkdWWXZaLS1WSTlEVU9KRzN4T0hoUzBmdU5iV3RYajZjNkc0LXAyekJBMHhL?oc=5"
+        }
+      ],
+      "query": "svår preeklampsi"
+    },
+    {
+      "id": "333fb44e6a5f",
+      "title": "En 42-årig kvinna förlorade 3 liter blod under förlossningen; läkare räddade både mor och barn. - Vietnam.vn",
+      "published": "2026-12-19T01:27:38+00:00",
+      "summary": "En 42-årig kvinna förlorade 3 liter blod under förlossningen; läkare räddade både mor och barn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnQ5MVRRUDhRX0g2LXMyUFQxOXB6SkMtSVUteVllLVRHNkJ1Slc1NVBrMG5VaFlEalA4WFRjaWJJTkxGY2wzLTNqT0NyakpPdTcyMHVKSHRESUxraDk1dXNqMmt2ZHUweVRyV0stUVhIR3BMdmtPa0t1ZEhlY3JDMkxodERWQktYSGloZm9DOC1CUmg3?oc=5"
+        }
+      ],
+      "query": "tarmvred"
+    },
+    {
+      "id": "7b92082fafdf",
+      "title": "Den 42-åriga kvinnan förlorade 3 liter blod under ett nästan 6 timmar långt kejsarsnitt. - Vietnam.vn",
+      "published": "2026-12-18T11:21:31+00:00",
+      "summary": "Den 42-åriga kvinnan förlorade 3 liter blod under ett nästan 6 timmar långt kejsarsnitt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVVrNkhnN0dNNURBa3ZPMHV2dDJZSWNCRTF0aGJGbUU1Z2xTSHF5SjRXUkNhUWV4enRKNkFzclZ4Z1c2NHluUndiYmhtZ21XZk5vTnY1MkttaW8yUkN1ME1zeGppekFHTmxPR3NtaUtfcFd6UmdCdWpld0Jaa3pHWDNIQmotTzdIME5Hb1d5bDV4SkE0S2dndkhn?oc=5"
+        }
+      ],
+      "query": "tarmvred"
+    },
+    {
+      "id": "7d138a8a0823",
+      "title": "Anna Book: Jag kände mig rädd och ensam - Aftonbladet",
+      "published": "2026-12-13T09:40:37+00:00",
+      "summary": "Anna Book: Jag kände mig rädd och ensam&nbsp;&nbsp;Aftonbladet",
       "sources": [
         {
           "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TRld5VXUwdW5lTjRIYU8yeTRMc3BtQ1VhSUdtN2hxbVliTkFnQnhTUDN0UHpPMlBRU3A1R3lub3lNZjhSdHFyZ3JWMFJLcnprTWxCaGFVZVRibkpYNzJtWjFtTUR3M2NteGotZ29IRDR6MUJOeTRiWFJkV0Qyak0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbkFGX0pBTkNER1dHRHFvSHRmWUJvNTNfTDlrVy1GcnlBWXJ2LXl5b21vSlJ4SGFYV0RiTGRKVzlBM2ttWDF4QVR4Skt2SU16RlRFbGdnMldUNTdJOExsV0tyT1JBd3ZCNno0c0V4bUJnam02VDltem85elJQUUR4VDhGNEFaWi1rc1lJbGRZYw?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "tarmvred"
     },
     {
-      "id": "fe35eaa5c816",
-      "title": "FDA har godkänt multiblodprov för cancer - Läkartidningen",
-      "published": "2026-12-18T14:26:13+00:00",
-      "summary": "FDA har godkänt multiblodprov för cancer&nbsp;&nbsp;Läkartidningen",
+      "id": "32724aa57bea",
+      "title": "Tobaksrök påverkar ögonen. - Vietnam.vn",
+      "published": "2026-12-18T00:46:00+00:00",
+      "summary": "Tobaksrök påverkar ögonen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Läkartidningen",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXdJT21LbGhFd0hYdHdqTHVmU0FnUHNjVTdfaTVQTUxzZndqZzN0RkVmY21EWUZodXppeGxzMW1PWmFIOEN0cGlMLWhmZEwzd1FjUkRSaXlwT2lmYi1hQ1JoRTV2SmN4d0ZBRTBEZ1VxMTU2Rlh6QXBvR0gzNjZwZg?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94SGVQOEtjQzF6a1hxUGZpdTV3VzlvZ2xWRVo3M1FnelYwdU9zMDVsWUNoQnd1a3NPTzBnWGRMa09WVWNmWVEwV0sxNWJqb09JMjJNUkx1ZTVYQTJRelBXTHZrcHhFdXJuR2c?oc=5"
         }
       ],
-      "query": "cancer"
+      "query": "torra ögon"
     },
     {
-      "id": "708911ad9927",
-      "title": "Dålig balans var ärftlig sjukdom - Forskning & Framsteg",
-      "published": "2026-12-14T17:15:42+00:00",
-      "summary": "Dålig balans var ärftlig sjukdom&nbsp;&nbsp;Forskning & Framsteg",
+      "id": "51bed37e98aa",
+      "title": "Skummande urin Orsaker: När ihållande bubblor behöver testas - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Skummande urin Orsaker: När ihållande bubblor behöver testas&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Forskning & Framsteg",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1ekVRaTJXUHBIRUdsdDA3eGhBckFRUUtCd1laQ1ZPSS1LeHhaYUJWT2VIQVNlR0gtV0dybEZGVHlyWVBRNWpwbFB6NkRyMGtMcGR1UlRuNDI5R1Z6T0FVTV91d3RrcVE?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmhiNjROLWxDaV94bkZtdkZSRFJqZE1IMF9WNG44SjBQV1A4ZmJ1MlR2VDdHb1N3bnlqb05ZOGtrVzdTLWktUFh0M2ZtbXVrQml4WlA0bUp3MkdHVDQzZFRtVjVNNlFlcDFuQ05SZlBGcnRkTXdEUGlLbkduVnNZcVBOS1VpWWFVYXYzYWhR?oc=5"
         }
       ],
-      "query": "cerebellär ataxi"
+      "query": "torra ögon"
+    },
+    {
+      "id": "a015b5cb54ec",
+      "title": "Asymmetri i munnen efter uppvaknande: Läkare varnar för att detta tillstånd är vanligt under den kalla årstiden. - Vietnam.vn",
+      "published": "2026-12-15T09:06:03+00:00",
+      "summary": "Asymmetri i munnen efter uppvaknande: Läkare varnar för att detta tillstånd är vanligt under den kalla årstiden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcU50dzUyb3U0MzZ6c1ZJZGc5d3JvSGVfLUFERVFtU3BNbFg4a0tWU3dZSi10WEoydVdtTVhlemlfR3FjV3hheDlHcGdwRFJiU0FaemR1NW4wSW9aaHRiYnRWQ2FlSU1WR1NzWVp6Z3ZmUkUyUWdTN2RDOURBeXR2bDE2MnRFSkhURDQxZDJsQngycm5SZzhzSmdRbk9Rdw?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "af88ce96658e",
+      "title": "SSA-antikropp positiv: Resultat, risker och nästa steg - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "SSA-antikropp positiv: Resultat, risker och nästa steg&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnRWU1hYMGJlYVpCa05vUmtfRDZNZ3RYUWE1U1laSkFwbk5QWVJQQ29Wbk9QbWRWS2hScFpXWVBYYVBnZ2xfYmNZXzE0cU94bG00am53YXVDdEsxNnRjNVZ4NjYyQm9TQ2ZOSEN0Y09VOUpORlg5RHVvbkg4cTVidEc4bzU?oc=5"
+        }
+      ],
+      "query": "torra ögon"
+    },
+    {
+      "id": "8f0ed486a0a3",
+      "title": "Maritta har levt med skräcksjukdomen i 30 år - Göteborgs-Posten",
+      "published": "2026-12-18T08:00:12+00:00",
+      "summary": "Maritta har levt med skräcksjukdomen i 30 år&nbsp;&nbsp;Göteborgs-Posten",
+      "sources": [
+        {
+          "name": "Göteborgs-Posten",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVm93dXpnUzVVQzNXVkZlc283TzNFN2YwLUlUdDBIcW4zaXJQS0VObEVUWi1sVU1DRDE3dE4weEtFUXgzeFVqcU92cHNPaWl5ci1odzJUcnJ2Q0dKVENSaTNyS0lubHNQWjczVENwa0RWNGI0Zk1yNGVreXBkX1ZZOUU0eGxPOU9pMlhvTXNRS05BU3h0d0FfTnpKaDI1anVSNlhOSURfMTF1SmhmNXc?oc=5"
+        }
+      ],
+      "query": "trigeminusneuralgi"
+    },
+    {
+      "id": "59febb55820c",
+      "title": "Schistocyter i blodprovsresultat: brådskande vägledning - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Schistocyter i blodprovsresultat: brådskande vägledning&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tM0IwM2F3WGgwVHJwOGRFNkhxRFN3aVVvenJ0bVpNZFJOdHBaRHA1LU5iLUFfRHVDMnZpT3BZNHcwVDZ0QTd5SGVVeG1NMS05b2ZhUFd3VlVueEJ5TXVlRmlQYkRLa0pQcTQwMEM4RHZaOVJpZ0ZPc1R2TE8?oc=5"
+        }
+      ],
+      "query": "trombocytopen purpura"
+    },
+    {
+      "id": "ca4299dde7cc",
+      "title": "Mänsklighetens årtusenden långa kamp mot cancer. - Vietnam.vn",
+      "published": "2026-12-18T11:55:02+00:00",
+      "summary": "Mänsklighetens årtusenden långa kamp mot cancer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVFKN09vcEp3LWdMWWxRYnIzS0l3N2hsTmFzXzhVTTZpQXRkMkJ6cG9qVWZPbjl3TTltV3JSR19yV1B0OFVmZnhzam9lcE50QVE2QUZ1QWwxQl93Ujhxbmx4b1NzZW84Y0NweDhqX3dfOFpNYlRMcFlFYjBLRkQyVzVWVzlicGhjS3czRmNMM2I?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "b1df21e16fbd",
+      "title": "Operation för att ta bort en 11 cm stor tumör som var fast fäst vid bäckenbenet, \"hård som betong\". - Vietnam.vn",
+      "published": "2026-12-18T04:50:58+00:00",
+      "summary": "Operation för att ta bort en 11 cm stor tumör som var fast fäst vid bäckenbenet, \"hård som betong\".&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1dhcWlVU3pPSnhYWDRKOEhXd3gyTDdZS08tTk8ySHluRW56UTAwU1Y1X19SWHdvTmF3YURIc25tdHFfUTAzU3dvdklzNzNwZ1htZXh0YjdQWFdjZWRYY2N4c2o0Qks4VzJoVk9OajJuWWtxRHl5VVFVN0k2M0NhZm1oM3pTTjl6MXhxak9fSm5VcmQ0OTEwMjY4UQ?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "baf610e9de8b",
+      "title": "Mikrokirurgi för att rekonstruera tungan på en 36-årig cancerpatient. - Vietnam.vn",
+      "published": "2026-12-17T09:26:15+00:00",
+      "summary": "Mikrokirurgi för att rekonstruera tungan på en 36-årig cancerpatient.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2QxVkl2X0F4SUxWY2tEWGN4V3RQY0ZsUkZjWno0dmtwM1Z3dGRoS2N5ajlxVEtZRERuNzZqemFHbVFQVFZuUkdhS01YcEFPa1A3cDhxSXhEMmgyRG5jMFFqeDVyM212dUZmQi1EMjA1ZjRmbkVFaU5RVHV5T3RrNG83OTEzUQ?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "0ba8eb85bac0",
+      "title": "Viktiga ord om patienter kan försvinna i Cosmic - Västerbottens-Kuriren",
+      "published": "2026-12-17T09:05:27+00:00",
+      "summary": "Viktiga ord om patienter kan försvinna i Cosmic&nbsp;&nbsp;Västerbottens-Kuriren",
+      "sources": [
+        {
+          "name": "Västerbottens-Kuriren",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEVKa0NWT3pZQzE0RFVrbHpuS1o3ZHVoekRTZUhWbGctU0hLZ3Y3M3Z5N0JIRW5DWnJ5RWtiVHJoNUszT00wMmhZcWdMSXBDdjVTd2NHLXl5akRFVGRTMXcxeFBLZFNnY3dUdTBuRVNHZGg1MXRyN2dCN3lEcHRaQ0thWXhqclk5bmc?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "a710b5cbd29d",
+      "title": "En 20-årig man upptäcker en sällsynt elakartad tumör efter dagar av bröstsmärtor. - Vietnam.vn",
+      "published": "2026-12-17T08:06:38+00:00",
+      "summary": "En 20-årig man upptäcker en sällsynt elakartad tumör efter dagar av bröstsmärtor.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUk11LW9SV01DOXo1MUNEWHdObTU0QXZZa2FiWHJfSEwwNUowLUEtbGRZN1Q0VGNpZV9aZWE0Q096SF9VZHM3N2hrWkZ6bENfWWJlNVRIUk5wSjFkZHNkN1NpbVlmNzJpWUZtUXNSamR6RmVBVng2ZzJLQjRPXzcxdTA4YnFBRG9TQjNMRFNoUnREUy1CRGVKUDdVMk9YZw?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "d340b93822e0",
+      "title": "Buksmärtor efter menstruation: Se upp för cystor på äggstockarna som kan misstas för blindtarmsinflammation. - Vietnam.vn",
+      "published": "2026-12-16T17:10:55+00:00",
+      "summary": "Buksmärtor efter menstruation: Se upp för cystor på äggstockarna som kan misstas för blindtarmsinflammation.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGk1R0dfVU1vN0tDeDl5TnZXMmxXMk91b0NreFYwOVFuc3AyWDNQNmN5MzlCNnMwbGdfbHZOaEV6NWN2SEd2ZEpCS2R5OWhoOTZPdkxyQWZsZFA5b3BXZlRSVUZpbDJqWmpTSkxZSTdQaXZCazhNYWlIMXE2RGFCRWFIcExiNWVxSGlfSDFjVHpWWFdkMzlvRUhybDdlQQ?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "86d946e885bb",
+      "title": "Vinmec använder 3D-positionering och \"radar\" för att hjälpa hjärntumörpatienter att återfå sin röst. - Vietnam.vn",
+      "published": "2026-12-16T15:00:41+00:00",
+      "summary": "Vinmec använder 3D-positionering och \"radar\" för att hjälpa hjärntumörpatienter att återfå sin röst.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdEhzZHVJRjJESnkySllNS1JHZ3dGYW9jNF90UVh3Qi1fQ3FKNXJ4MzhtT0JLVmNVYTdubTQ4aUk5UGliWjFUZU85d0dOOW5uVVotLTR3bk1peHc3N3AtZE5LbmxqbmNGT203QTVBNWoxNHRIOHEyZEdWRWZIV1RGb1ZRZWRfZ1RBdkJYZjZZZUNaa1F4VDJUbUpZUl9ldw?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "d1e193e38374",
+      "title": "När bilddiagnostiken inte visar något men tumör-DNA finns kvar - Securities.io",
+      "published": "2026-12-16T12:36:45+00:00",
+      "summary": "När bilddiagnostiken inte visar något men tumör-DNA finns kvar&nbsp;&nbsp;Securities.io",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90REhUUG11cDF2Rnk0UFhRTDFLS1pxV2RRTmlHN3l4ajltdm14aFN0UUFDOExMNFBTbFlXVk05V3JTV1BrbW1IazE3VkNybDBTZDVYQ0x3dmpudURVU216M1VyVzlSX0U5T2I4Nkh4dTF3eXJ2TTlTNw?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "925afbbcf18a",
+      "title": "En nästan 10 cm stor tumör brast i buken på en 6 månader gammal pojke. - Vietnam.vn",
+      "published": "2026-12-16T11:37:02+00:00",
+      "summary": "En nästan 10 cm stor tumör brast i buken på en 6 månader gammal pojke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "6063bdb00438",
+      "title": "Läkare opererade bort fel tumör – kvinna tvingades till tre operationer - SVT Nyheter",
+      "published": "2026-12-16T09:23:28+00:00",
+      "summary": "Läkare opererade bort fel tumör – kvinna tvingades till tre operationer&nbsp;&nbsp;SVT Nyheter",
+      "sources": [
+        {
+          "name": "SVT Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFozSDNLSE5BUHpCYWFkTkFVdjF0V3VERnZ3YVBaNUtSN2RQeHA4UjNhX3N2Q3kzRjl6c0dRaWFVUFVuREdWMzVXeXJ1TXQ4OTA4YUVCUHFac1pfTVN1NzNBZVhJNEZycEM0SXN5c0pJeGhick1MOFpFc3BpMDNhSXlwdDM1SlJJLWRXeTlLejF2T3d1Rjl2Si1FT2sxVm5MSmIyQ3FDZmJfLVgzVlNRYQ?oc=5"
+        }
+      ],
+      "query": "tumör"
+    },
+    {
+      "id": "09088d8c4c0a",
+      "title": "\"Avskaffa 18-årsgränsen – psykiatrin måste följa patienten genom livet\" - Psykologtidningen",
+      "published": "2026-12-18T09:58:43+00:00",
+      "summary": "\"Avskaffa 18-årsgränsen – psykiatrin måste följa patienten genom livet\"&nbsp;&nbsp;Psykologtidningen",
+      "sources": [
+        {
+          "name": "Psykologtidningen",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDJramlTTXdaMVVtYUxINDl0eXZXNVlTc2hZYVA4amNlS19YV0JxcmlXYlVWS3dYZUxwQjF2bEowSnRjMlliSUN3NGZfbnNVUmhsLWVhWFBDZEM5RHNKVk1GRmVpcWRjZkJHY19aWFVVVGRuUnN0bUVBT0lZekdKSnRQUlpZYzdPMnUtTjJ1bFNfNXVUbWVqYjNqWTlra1c2OTJBX3BxOW1wTWpP?oc=5"
+        }
+      ],
+      "query": "tvångssyndrom"
+    },
+    {
+      "id": "98740c940a47",
+      "title": "Kitok om att leva med tvångssyndrom: ”En mardröm” - TV4 Nyheterna",
+      "published": "2026-12-17T03:25:06+00:00",
+      "summary": "Kitok om att leva med tvångssyndrom: ”En mardröm”&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnUtNlpvVUdyR2Y2N2tVd3VHazBOeWpWT01NVTB6bV9LYl84dU12c0V5RFBlSGpxU2I2TTJsSGhXNHhXWjdPY2RVX0ZTOEx6b0pNNTRUYUxrUW1KQjFxTjE3REJDeEFWLW1JRFlfTkk4Z0pZSmxzckZWa3kwOFhxdkt6QUtYNU43ck5mNmVDVnJ0bkVCeUpqZ1I2RQ?oc=5"
+        }
+      ],
+      "query": "tvångssyndrom"
     }
   ]
 }

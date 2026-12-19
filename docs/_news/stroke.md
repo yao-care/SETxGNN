@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om stroke"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om stroke. 12 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om stroke. 15 artiklar, 1 relaterade läkemedel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om stroke
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om stroke?">
-<strong>stroke</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>stroke</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (12)
+## Relaterade nyheter (15)
+
+### [Nya rekommendationer för behandling av högt blodtryck och rehabilitering efter stroke.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHRvYTRNNU13b0xYRWVpUDdNUUVCMlJsU0xHc3FHQXhuUWtLTEs1RTA3R1Zxd0pJcEFKZ3IyTkdNYzYzTGlMRGc2aG5meWFEOUl6LVdJblJzRHhvYTdvUzgwNnBNQk1hblp0bUZLUFlTcXhlVVByellGcFg5d1Y2OWhVcEIyRVgweTN0M1RPMVB5Nzl5eGRzQ0hQcnIxY0wyaWc?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHRvYTRNNU13b0xYRWVpUDdNUUVCMlJsU0xHc3FHQXhuUWtLTEs1RTA3R1Zxd0pJcEFKZ3IyTkdNYzYzTGlMRGc2aG5meWFEOUl6LVdJblJzRHhvYTdvUzgwNnBNQk1hblp0bUZLUFlTcXhlVVByellGcFg5d1Y2OWhVcEIyRVgweTN0M1RPMVB5Nzl5eGRzQ0hQcnIxY0wyaWc?oc=5)
+
+---
 
 ### [Efter att ha drabbats av en stroke i kylan stannade mannen hemma i tre dagar och smorde sig in med mentolbalsam.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXY4TFhja3lOX0RzQ2xNTFJjdVNxNFBUOU1oWlFtX3o4TjJkR1RiUUd6OFlOa0s4MjVNXzY3NU5vdGJldWlnT0F4cnEzWkxNZHNiMURnV1VRUld3QzltR0ZUc3NLaGZHcUN1d19Jckx6WnNyQWFYaTgtRHRGWERNQnc5NnBoOW9yRWFocXVycmh2UQ?oc=5)
 
 2026-12-18
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXY4TFhja3lOX0RzQ2xNTFJjdVNxNFBUOU1oWlFtX3o4TjJkR1RiUUd6OFlOa0s4MjVNXzY3NU5vdGJldWlnT0F4cnEzWkxNZHNiMURnV1VRUld3QzltR0ZUc3NLaGZHcUN1d19Jckx6WnNyQWFYaTgtRHRGWERNQnc5NnBoOW9yRWFocXVycmh2UQ?oc=5)
+
+---
+
+### [Hanna fick en stroke efter hon varit hos naprapat: ”Fick flera proppar i hjärnan” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDFObGtjd2hVdjFIMDlpVG8tRlQzemxQN01YUzZ0OEw4Njg4RnItd01ZQ1FxOE1GYmdJYzJqUE9GYnVTbnBRcU9UaVRqdVpMaTBZY0hCTHUwYVRXWGYyWDk3NXRvTTQycXlxd1l6aEQxLVdEMG9uamVPYXNzd0M2X05VRmg0a3pkR3FuNHBRTERTUWo5U0t2ZmphU1pqaEk0SWoybjU5MENiUnU2Qmdpb0w2OGk3UQ?oc=5)
+
+2026-12-18
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDFObGtjd2hVdjFIMDlpVG8tRlQzemxQN01YUzZ0OEw4Njg4RnItd01ZQ1FxOE1GYmdJYzJqUE9GYnVTbnBRcU9UaVRqdVpMaTBZY0hCTHUwYVRXWGYyWDk3NXRvTTQycXlxd1l6aEQxLVdEMG9uamVPYXNzd0M2X05VRmg0a3pkR3FuNHBRTERTUWo5U0t2ZmphU1pqaEk0SWoybjU5MENiUnU2Qmdpb0w2OGk3UQ?oc=5)
+
+---
+
+### [Djupa temperaturfall ökar risken för ansiktsförlamning och stroke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYnp3Y2tEQTIyUlJGQldsYUVmaVRCZV9hN3g2RFBiQWR0b3E1ZW9qWEp5aWpJSjE3cWhha3FwOE94aUQ1WDlpZzFMdTljTFJrWnYxMThqMlh5X0hCUnY5WXRZNDZQUWJiZU9PdzZ5UjZNRnIyR1M3eXVlTFI0M3hGZXNPOA?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQYnp3Y2tEQTIyUlJGQldsYUVmaVRCZV9hN3g2RFBiQWR0b3E1ZW9qWEp5aWpJSjE3cWhha3FwOE94aUQ1WDlpZzFMdTljTFJrWnYxMThqMlh5X0hCUnY5WXRZNDZQUWJiZU9PdzZ5UjZNRnIyR1M3eXVlTFI0M3hGZXNPOA?oc=5)
 
 ---
 
