@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Thiopental
@@ -192,6 +192,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmMtSm
 
 ---
 
+### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+---
+
 ### [Miljonstöd till Luleås fjärrvärme – beroende av SSAB:s omställning - SVT Nyheter](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQURpSUpNZHlyUEtXd1RiTkZBdzE3dzU2MzBiOU8tZnJfZzJKSWJPbkltYWpNNXB1a3pNRUVmdUpNV0dWcGlZUkZTZjI5S3BzVGNhYmJaY0xoVERUN3JQMHc1djJVTG10R2hUZGFza2I2MVp3d2FXS2JsNlgxNkRyc0paSFVTejVuTWE4OFB6ZHM5eWtfdF9jX0I0TUFtT3gxN3RzYjM5akYwY3gz?oc=5)
 
 2026-12-16 <span class="news-indication-tag">beroende</span>
@@ -349,16 +359,6 @@ Källa: [Kuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXd
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
-
----
-
-### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
 
 ---
 
