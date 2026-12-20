@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om finnar (acne). 4 artiklar, 10 relaterade läkemedel."
 permalink: /news/acne/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om finnar (acne)
@@ -59,7 +59,7 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWg
 
 ### [Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
 
-2026-12-12
+2026-12-15
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
 

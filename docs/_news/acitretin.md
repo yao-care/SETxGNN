@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Acitretin. 4 förutsagda indikationer."
 permalink: /news/acitretin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Acitretin
@@ -60,7 +60,7 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWg
 
 ### [Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">Akne</span>
+2026-12-15 <span class="news-indication-tag">Akne</span>
 
 <span class="news-basis">Koppling: “Akne” → förutsagd indikation ”akne (acne (disease))” (L3)</span>
 

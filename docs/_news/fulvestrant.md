@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fulvestrant. 10 förutsagda indikationer."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Fulvestrant
@@ -94,6 +94,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWE
 
 ---
 
+### [Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Koppling: “Akne” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
+
+---
+
 ### [Många människor förbiser lätt de tidiga symptomen på HIV-infektion.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5)
 
 2026-12-15 <span class="news-indication-tag">hiv-infektion</span>
@@ -111,16 +121,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU
 <span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L4)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGhqN1FWTDU3WXhMdXdJc212bmxKbHdoTU5IN0c5TzNHdmdfZFM4WUQ2dEQ3YTA3Zmx4S3BNRV9vUEhYaGxmdDRkS1VZWTU4TEtIZTY4amFXa000b2FzbThWWFJyRFZUNGNJblVieW1GOVM1SGJrUUgybjcyQ2NWR3FWdi1icldrdHZOY1hHMmdqd0c5b1Rkazc0Q25kZEFnMDFzdnNnMVJZazZlcUNmMzNSd3ZzbGRLUndmVG5GdWM?oc=5)
-
----
-
-### [Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Akne</span>
-
-<span class="news-basis">Koppling: “Akne” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
 
 ---
 

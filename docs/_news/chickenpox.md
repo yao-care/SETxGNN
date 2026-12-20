@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 17 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 18 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om vattkoppor (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (18)
 
 ### [Från 2027 ingår vaccin mot vattkoppor i det nationella vaccinationsprogrammet för barn - Region Blekinge](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNmI0dHRrM3oyT0tvN0Q3VDFYYTNEaWtyYVh0WXItbUpVY1V0aE5iR0czUUVNUFAxMjYweGVGLWRfdGd1czkxcVBGSjZOU0pDT0l5Q2FWODd2UHdvVTRaNjc2YmZleFc1eG14eGhIOUpCSjNQWTVXNWh6dzhZNTdwbTNab3IwNkdKZ0JfUXhRUVlwenZCNUxWU3FXNGYzc0VBVlZDdUJBWE5vb2NoVDRhSFlsaEUtSnRVTFRmU0RUQ2FIVG5JNTRPUVFJNmRBQzlJWVlmc0ZUYjZKRHM2U1J1TFgzOGFTVlpvM1RabkNXOVNnZV9saFExMC1waGhBM0c1azl0ZVk5QVgxZFU?oc=5)
 
@@ -45,6 +45,14 @@ Källa: [Region Blekinge](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQN
 2026-12-15
 
 Källa: [Region Dalarna](https://news.google.com/rss/articles/CBMivwFBVV95cUxONlEzN0xoS0JSSXRxX0RzOFpkS0pqX1BPWjIwdmpKY2V5LXctM3BIRUpTNnBNOG5XSFllZlhQMDJpWmQ5VmJjVFJ6UG5zYWdsc3E5bkN1TGF5VVI5SWdQSGQxZVk0ZldvWWZBUHpNYTRyeWs2bDQ0Z1RSVTRlT240cjRnTmJVMThDMXdJZlYwUmRCc29QRzJYcGt2RHI4Z2s5R2s4Q1RHZ0oxallQa0huN19xdDNIa21wanVjdWl4OA?oc=5) · [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYW5ybk5UeHI1cjl2NVJLYllzRlFobWozZnNpWkxMbG1EcG02M2ptQ0tCa05KRUQwdm1tWVdEWE5iUWM3Q2owRkFXcVRfWmo5YW9hYTV5M1BJanVJV3FLX2hFMDd3MGR3M3diQ2JaNzc5TUZxSHpOR1NtQWdYTk5tMkxud2xWNkFNcUZLY1UzV21VQWkxc3ZQTTZoOGRoWlA2bHBVNnJzWGpaNkE?oc=5)
+
+---
+
+### [Vaccination mot vattkoppor införs för barn från årsskiftet](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTNUYzRPS2J4T3owM3RJOW1wcWg3cXFPczBOUzYySXBUR3J1Q25jMHFYTXB6VmxuLXBEbGNOdWw5ekNobDFBdXgtSHJ5Rk9uSS1ranNZQm91QjhJbElWVVBGb2dNTEt0NEpya3M3STdMbU1wQTdxREV5T0FkTXRudUhfRnRfeWJFU0tYRkFfbmJGTjQwY2otVUdrYXZET3ZnZEtxMnp5YnUxUEg5SjVJN0tKMUtDc1UzRVc4bW5YRGNrOGpzUmNF?oc=5)
+
+2026-12-14
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTNUYzRPS2J4T3owM3RJOW1wcWg3cXFPczBOUzYySXBUR3J1Q25jMHFYTXB6VmxuLXBEbGNOdWw5ekNobDFBdXgtSHJ5Rk9uSS1ranNZQm91QjhJbElWVVBGb2dNTEt0NEpya3M3STdMbU1wQTdxREV5T0FkTXRudUhfRnRfeWJFU0tYRkFfbmJGTjQwY2otVUdrYXZET3ZnZEtxMnp5YnUxUEg5SjVJN0tKMUtDc1UzRVc4bW5YRGNrOGpzUmNF?oc=5)
 
 ---
 

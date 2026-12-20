@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om stroke"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om stroke. 15 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om stroke. 16 artiklar, 1 relaterade läkemedel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om stroke
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om stroke?">
-<strong>stroke</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>stroke</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (16)
+
+### [Thanh Hoa provinsiella allmänna sjukhus får diamantpriset från World Stroke Organization.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTJVZlYtcUlWZk41amw0RzRxLTFFbEdPVTFWY2F2MVNTZUR0cTJNRDhJZ2h5XzFFOWtwWXBBbjVQT2YtSDk3OWFid2lUSndBNWFjaDQ0czN1Y3Qya0draG9jVl9YampTOVNGbVFlV3JJR3lUbWRjUmFXWFMwR1JVRHh6LXBjbzhGdURrcG85SllBY1dISHp3RW94SjNBVjBXRm5hc2RyX0pGclI5dXZj?oc=5)
+
+2026-12-19
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTJVZlYtcUlWZk41amw0RzRxLTFFbEdPVTFWY2F2MVNTZUR0cTJNRDhJZ2h5XzFFOWtwWXBBbjVQT2YtSDk3OWFid2lUSndBNWFjaDQ0czN1Y3Qya0draG9jVl9YampTOVNGbVFlV3JJR3lUbWRjUmFXWFMwR1JVRHh6LXBjbzhGdURrcG85SllBY1dISHp3RW94SjNBVjBXRm5hc2RyX0pGclI5dXZj?oc=5)
+
+---
 
 ### [Nya rekommendationer för behandling av högt blodtryck och rehabilitering efter stroke.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHRvYTRNNU13b0xYRWVpUDdNUUVCMlJsU0xHc3FHQXhuUWtLTEs1RTA3R1Zxd0pJcEFKZ3IyTkdNYzYzTGlMRGc2aG5meWFEOUl6LVdJblJzRHhvYTdvUzgwNnBNQk1hblp0bUZLUFlTcXhlVVByellGcFg5d1Y2OWhVcEIyRVgweTN0M1RPMVB5Nzl5eGRzQ0hQcnIxY0wyaWc?oc=5)
 
