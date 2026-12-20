@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om fobi (phobic disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om fobi (phobic disorder). 9 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om fobi (phobic disorder). 11 artiklar, 1 relaterade läkemedel."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om fobi (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om fobi (phobic disorder)?">
-<strong>fobi (phobic disorder)</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>fobi (phobic disorder)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”fobi” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (11)
+
+### [Mammagrupp på Stadsmissionen hjälpte Mia med sin fobi - Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5)
+
+2026-12-20
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5)
+
+---
+
+### [Varför har Emma fobi för ost? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFZHUUJDUmh0a1FfNmtnd0pVMWhtSzAwXzVSTjRnYmVUX1dtRy15ckhtRlQzTHlnZVgyWEpDR0IzaEItYU1URmZKNjBkNGdQeVJKa3RaRzFPbm1OUWRPWmZRWHRUb1V3SWI3ZjNkckE3NENGMVE0bS1LZmFIMDY5SUkwbw?oc=5)
+
+2026-12-19
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFZHUUJDUmh0a1FfNmtnd0pVMWhtSzAwXzVSTjRnYmVUX1dtRy15ckhtRlQzTHlnZVgyWEpDR0IzaEItYU1URmZKNjBkNGdQeVJKa3RaRzFPbm1OUWRPWmZRWHRUb1V3SWI3ZjNkckE3NENGMVE0bS1LZmFIMDY5SUkwbw?oc=5)
+
+---
 
 ### [RECENSION: Nour El Refai gör social fobi till stor komik](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdTlIQmFidlYzMWkyMDNXUXF6UV9odFRGa1drZDBXb2xlMVNhbEJyWGVIajJ6MmhzeDJkMzFKNDdLVTItT1JlSGg4NVV0NTQwN056b2RjcUJsYnpoUVM5Vk1ENkl6UEtFV0J3X1JNdnhlTUJGVUhhMDg2bFlHX3VXVTF3?oc=5)
 

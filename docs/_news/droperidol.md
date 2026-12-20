@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Droperidol?">
-<strong>Droperidol</strong> har för närvarande <strong>38 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Droperidol</strong> har för närvarande <strong>39 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (38)
+## Relaterade nyheter (39)
 
 ### [”Är det adhd – eller bara brist på feminism i samhället?” - Dagens Nyheter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYURjbVQzUVNpcndRMFExQkRmQjFXelVRN2YtbHZ2ZVFVN0Vyd3Y1Zm9SLUF6elpQTER4dExCOW5OMVExNEltNC0xLTdvUUE2ZnR2bHU3YXpwbkJUNlMwbExyT0RVNXZmb0FYQ0FZM3MzRk50eWN6cUJZWDl5QzhyOXl0MFo?oc=5)
 
@@ -51,6 +51,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYURjbVQzUVNpcndRMFExQkRmQjFXelVRN2YtbHZ2ZVFVN0Vyd3Y1Zm9SLUF6elpQTER4dExCOW5OMVExNEltNC0xLTdvUUE2ZnR2bHU3YXpwbkJUNlMwbExyT0RVNXZmb0FYQ0FZM3MzRk50eWN6cUJZWDl5QzhyOXl0MFo?oc=5)
+
+---
+
+### ["Vi kan åka till månen, men inte stoppa en förkylning – förödmjukande för mänskligheten" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5)
+
+2026-12-19 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5)
 
 ---
 

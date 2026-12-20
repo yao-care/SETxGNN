@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fluoxetine. 8 förutsagda indikationer."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Fluoxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Fluoxetine?">
-<strong>Fluoxetine</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Fluoxetine</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fluoxetine med d
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (11)
+
+### [Mammagrupp på Stadsmissionen hjälpte Mia med sin fobi - Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5)
+
+2026-12-20 <span class="news-indication-tag">fobi</span>
+
+<span class="news-basis">Koppling: “fobi” → förutsagd indikation ”phobic disorder” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5)
+
+---
+
+### [Varför har Emma fobi för ost? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFZHUUJDUmh0a1FfNmtnd0pVMWhtSzAwXzVSTjRnYmVUX1dtRy15ckhtRlQzTHlnZVgyWEpDR0IzaEItYU1URmZKNjBkNGdQeVJKa3RaRzFPbm1OUWRPWmZRWHRUb1V3SWI3ZjNkckE3NENGMVE0bS1LZmFIMDY5SUkwbw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">fobi</span>
+
+<span class="news-basis">Koppling: “fobi” → förutsagd indikation ”phobic disorder” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFZHUUJDUmh0a1FfNmtnd0pVMWhtSzAwXzVSTjRnYmVUX1dtRy15ckhtRlQzTHlnZVgyWEpDR0IzaEItYU1URmZKNjBkNGdQeVJKa3RaRzFPbm1OUWRPWmZRWHRUb1V3SWI3ZjNkckE3NENGMVE0bS1LZmFIMDY5SUkwbw?oc=5)
+
+---
 
 ### [RECENSION: Nour El Refai gör social fobi till stor komik](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdTlIQmFidlYzMWkyMDNXUXF6UV9odFRGa1drZDBXb2xlMVNhbEJyWGVIajJ6MmhzeDJkMzFKNDdLVTItT1JlSGg4NVV0NTQwN056b2RjcUJsYnpoUVM5Vk1ENkl6UEtFV0J3X1JNdnhlTUJGVUhhMDg2bFlHX3VXVTF3?oc=5)
 
