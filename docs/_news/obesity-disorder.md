@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om obesitas (obesity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om obesitas (obesity disorder). 2 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om obesitas (obesity disorder). 13 artiklar, 1 relaterade läkemedel."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om obesitas (obesity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om obesitas (obesity disorder)?">
-<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,95 @@ Den här sidan samlar de senaste hälsonyheterna om ”obesitas” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (13)
+
+### [Obesitas har ökat med 28 procent i Örebro län](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ29zbE1ibVE3RldpTjVDY2RDd3JfODhtSGxkcURjZ1M1WnBHZ0ExekhkM09kS2VBcS1jYW5XSDF2SWZZUjBzMEIzdHVLREpFSUdzN1o5ZFJDeFIzTGZ5b0lvV1o4X1RnWXQ3bUxONlA0R0ZQaFJfS2pWREJKdWdPbmFR?oc=5)
+
+2026-12-19
+
+Källa: [Örebronyheter](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ29zbE1ibVE3RldpTjVDY2RDd3JfODhtSGxkcURjZ1M1WnBHZ0ExekhkM09kS2VBcS1jYW5XSDF2SWZZUjBzMEIzdHVLREpFSUdzN1o5ZFJDeFIzTGZ5b0lvV1o4X1RnWXQ3bUxONlA0R0ZQaFJfS2pWREJKdWdPbmFR?oc=5)
+
+---
+
+### [Nytt kunskapsstöd om läkemedel vid obesitas](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZllkODhoTzMtQWtQTV9weGY0cTFrbkcwdnFXY2l6czRVYk83RTlhU3d4SFZFT1lqZTU1QzBULXJJUEFVemxEV21kcUwtQlJSaDd1S2phNjVBa3RQaUdWRlpWeUhBZ0NjQXU1Z3UtRnlvRVVnOGE3R1hDMVN3VWN1VTBmazc?oc=5)
+
+2026-12-18
+
+Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZllkODhoTzMtQWtQTV9weGY0cTFrbkcwdnFXY2l6czRVYk83RTlhU3d4SFZFT1lqZTU1QzBULXJJUEFVemxEV21kcUwtQlJSaDd1S2phNjVBa3RQaUdWRlpWeUhBZ0NjQXU1Z3UtRnlvRVVnOGE3R1hDMVN3VWN1VTBmazc?oc=5)
+
+---
+
+### [INSÄNDARE: Skärp er, Region Skåne – lipödem är inte lathet eller obesitas](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzBBWlo0UFNsYXk2WXJjR1JULTJzdU5BM09CR3lzMzRmSFZ2eXdmenA5Y1ZhQVB6RjIxc2s0QWYwZWpXd0V5TEdXMGlQSkNWWnYzZ0tTZ0hSU1d2M0tTblR5YU5pMUFaTXZLY1B3NENHaHFuc1RTYS1CSzNuZ0trOHlCM01TLXlJUzdURzFqVVJVSFF6LWY0?oc=5)
+
+2026-12-18
+
+Källa: [Sydsvenskan](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzBBWlo0UFNsYXk2WXJjR1JULTJzdU5BM09CR3lzMzRmSFZ2eXdmenA5Y1ZhQVB6RjIxc2s0QWYwZWpXd0V5TEdXMGlQSkNWWnYzZ0tTZ0hSU1d2M0tTblR5YU5pMUFaTXZLY1B3NENHaHFuc1RTYS1CSzNuZ0trOHlCM01TLXlJUzdURzFqVVJVSFF6LWY0?oc=5)
+
+---
+
+### [Att förstå minskningen av övervikt och obesitas bland barn: En realistisk utvärdering av kontext, mekanismer och insatser - Umeå universitet](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd1VqdGU3X2RrN2RqUVJIa3NEajVaUkpPMjVwM0RMUEpqMkVMUFhHT01nZjJmYUhRSXhzcmxxYjBfbW9sejVHdHVYc2JUcHB5RldScFZXVjNxdXBWeXBJQXd1WlpTdFptdTlaUHVYZkV2aEJLeHA3YXZmLXhnRGowdk9STVUtaVBjUGs0UEZDTXRFdXFXLWpEV0hhTEI3dFh5aTR0T3cxYXJqZ1lDaHBnWC1PRE1oN2h0aUJ5OVBTSXJZa185eVh1bnMtTjB2Ul9hS2otME52bVZKaUhkNTcyZ2RZRmtsUVVaRnFWS3dn?oc=5)
+
+2026-12-17
+
+Källa: [Umeå universitet](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd1VqdGU3X2RrN2RqUVJIa3NEajVaUkpPMjVwM0RMUEpqMkVMUFhHT01nZjJmYUhRSXhzcmxxYjBfbW9sejVHdHVYc2JUcHB5RldScFZXVjNxdXBWeXBJQXd1WlpTdFptdTlaUHVYZkV2aEJLeHA3YXZmLXhnRGowdk9STVUtaVBjUGs0UEZDTXRFdXFXLWpEV0hhTEI3dFh5aTR0T3cxYXJqZ1lDaHBnWC1PRE1oN2h0aUJ5OVBTSXJZa185eVh1bnMtTjB2Ul9hS2otME52bVZKaUhkNTcyZ2RZRmtsUVVaRnFWS3dn?oc=5)
+
+---
+
+### [Obesitas missas i vården – dubbelt så hög risk för hjärtsvikt](https://news.google.com/rss/articles/CBMizgFBVV95cUxPZThVeEVqR09sdDVjZ1pCMUtBaG5YLW5fR2hiWmtYVVVIZlViRmM5eGMtUnQ2X2JSUEFMUGhTYWNWTWdkdUNhby05M2NGT29KdUwweXJ5MVBxQXR2WUdWZVJyMHJiQUExSjFWeWQ1SXpFWVprN3V1MTFJZG5SdEtHQkFxTExxRFdpdGVtWjBScUpVZ3RSZEl1S1pPOU5yTXlMbW1zc2xWU0dJemc0ZTNFaktrU21LLXA4dmZRZUZlZFh0RGJOQkFHd2N6VWlDQQ?oc=5)
+
+2026-12-17
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMizgFBVV95cUxPZThVeEVqR09sdDVjZ1pCMUtBaG5YLW5fR2hiWmtYVVVIZlViRmM5eGMtUnQ2X2JSUEFMUGhTYWNWTWdkdUNhby05M2NGT29KdUwweXJ5MVBxQXR2WUdWZVJyMHJiQUExSjFWeWQ1SXpFWVprN3V1MTFJZG5SdEtHQkFxTExxRFdpdGVtWjBScUpVZ3RSZEl1S1pPOU5yTXlMbW1zc2xWU0dJemc0ZTNFaktrU21LLXA4dmZRZUZlZFh0RGJOQkFHd2N6VWlDQQ?oc=5)
+
+---
+
+### [Nytt kunskapsstöd för obesitas – läkemedelsverket vill bredda förståelsen - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiS0FVX3lxTE02SkpXeXRLb1RRZnFWQ1NGakczdlZDRFg5eDI2d0dzOUgyVDNYWWVqejdYWXBTUmF4LWEtWl9HSkc2V3ExYmZUYXpUNA?oc=5)
+
+2026-12-16
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiS0FVX3lxTE02SkpXeXRLb1RRZnFWQ1NGakczdlZDRFg5eDI2d0dzOUgyVDNYWWVqejdYWXBTUmF4LWEtWl9HSkc2V3ExYmZUYXpUNA?oc=5)
+
+---
+
+### [Fler kan få behandling mot obesitas 1 min 28 sek - TV4 Play](https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0FCY0QzNUdkcVc0a0NUZ1lfSjdWM0dyOHh2cDdCVFEyUVFVZ2FCSDh2bHJfekJqV2ZCTlJyYlBkWVdkY2RGSjkyaUQ4enJ2a1pxQXRhd2E1Z2pfaGEwRkpPZ2c1RjZ2dEhyRFRzTlMwYTBxaE1SYjAxQ3hOZ0MtU2VmQkRpc2hvT0owcWZQVng5cmR1TUE?oc=5)
+
+2026-12-15
+
+Källa: [TV4 Play](https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0FCY0QzNUdkcVc0a0NUZ1lfSjdWM0dyOHh2cDdCVFEyUVFVZ2FCSDh2bHJfekJqV2ZCTlJyYlBkWVdkY2RGSjkyaUQ4enJ2a1pxQXRhd2E1Z2pfaGEwRkpPZ2c1RjZ2dEhyRFRzTlMwYTBxaE1SYjAxQ3hOZ0MtU2VmQkRpc2hvT0owcWZQVng5cmR1TUE?oc=5)
+
+---
+
+### [Obesitas har ökat med 50 procent sedan början av 2000-talet](https://news.google.com/rss/articles/CBMirAJBVV95cUxPYnVzcUstdEQ3NmJwTVp0OU9Tdzg3N0hMS1dMWGJBS1doNlhwWG1iaXVBOUtFYVpoZW1JUk9TRTBUSWJPMXE3UjJBZXV6d2phU2Q5cEM3aE04dEpFUXZRcXFjTUxmb2xkWG11RVk0Y2hJakstNUktTVRuVklfeDg5VjR6am5PdTMxLUlOTjV5X19ZREdmZ1VvVmItM3lhZ3FFOXUzV1V5am1nLTZONHRHWF9pN3hQUURNT3oxM3NDbFE5dUE4UTlHcWZPXzRoc0lqOGZ3Tkt0S1dDUDlwUHU0OTliQmx5RG9hSUkzRlByQWQyb1hockkwcnJ4VmVlZDA5OWlCdkR2ejcxV0tyanlRNjN1SGVfbjhxc2tQbVh2SENuci1ob09ia25ONEI?oc=5)
+
+2026-12-15
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMirAJBVV95cUxPYnVzcUstdEQ3NmJwTVp0OU9Tdzg3N0hMS1dMWGJBS1doNlhwWG1iaXVBOUtFYVpoZW1JUk9TRTBUSWJPMXE3UjJBZXV6d2phU2Q5cEM3aE04dEpFUXZRcXFjTUxmb2xkWG11RVk0Y2hJakstNUktTVRuVklfeDg5VjR6am5PdTMxLUlOTjV5X19ZREdmZ1VvVmItM3lhZ3FFOXUzV1V5am1nLTZONHRHWF9pN3hQUURNT3oxM3NDbFE5dUE4UTlHcWZPXzRoc0lqOGZ3Tkt0S1dDUDlwUHU0OTliQmx5RG9hSUkzRlByQWQyb1hockkwcnJ4VmVlZDA5OWlCdkR2ejcxV0tyanlRNjN1SGVfbjhxc2tQbVh2SENuci1ob09ia25ONEI?oc=5)
+
+---
+
+### [Obesitas har ökat med 50 procent sedan början av 2000-talet](https://news.google.com/rss/articles/CBMiygFBVV95cUxORHdtUnktWjlGczI1d193SkNWUllHaEthM2JXcXROYmIwZnRiM2hmR0JFaTlrR1NKV1JuZDBNSmNoaXVLREpFemJIQ2Zqby1valVKS1ZNZXFxRGJGbTd5VlJHc3JwRTRxTEhmaC1jeVNjand2YmFEYWxweXpCaG1NLVRmVHRXN2hvOEpjNjl6SlhIN0Q2XzBXRkRReVJYR3RlZUlXQUh1Y1B4Y2ctekx6Z3FmbTNPQUcwdjZ6dU1PY20xVWtWRXJIMEt3?oc=5)
+
+2026-12-15
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMiygFBVV95cUxORHdtUnktWjlGczI1d193SkNWUllHaEthM2JXcXROYmIwZnRiM2hmR0JFaTlrR1NKV1JuZDBNSmNoaXVLREpFemJIQ2Zqby1valVKS1ZNZXFxRGJGbTd5VlJHc3JwRTRxTEhmaC1jeVNjand2YmFEYWxweXpCaG1NLVRmVHRXN2hvOEpjNjl6SlhIN0Q2XzBXRkRReVJYR3RlZUlXQUh1Y1B4Y2ctekx6Z3FmbTNPQUcwdjZ6dU1PY20xVWtWRXJIMEt3?oc=5)
+
+---
+
+### [Nytt kunskapsstöd för läkemedelsbehandling av obesitas | Läkemedelsverket - Via TT](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5)
+
+2026-12-15
+
+Källa: [Via TT](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3hQTVotdzBVbUFQQk5VRXktSmMtandPWmRDRHIwVHhTMzF2ZXVYTjdBQ1NhWUpWdTlOOENzejFvTGVjVDBfMW9CeVc4ejRwOGJjZWpxSmEtRHpsMnFYM1YxaHNZQlVXd3E3Tl9wQW80OXQ2d2xyZUV3ek81ZTNWN3VvTW5MSmVaN2hKZXB3VGxEQ1BrS3dvVlVnaHhQSXZZVm5oTjhYLVR5LTd0MUFJenVEWXBCTUFpRWtrVEdCMWxDQQ?oc=5)
+
+---
+
+### [Obesitas får nytt kunskapsstöd om läkemedelsbehandling - Dagens Medicin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5)
+
+2026-12-14
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5)
+
+---
 
 ### [Företag söker förmån ”igen” för liraglutid vid obesitas - Dagens Medicin](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWticFBQaUg2RnlzbHZqOVhPMGVoZzJLR0xhZkVXbWIxZ05hZ0djV2pNQ1dIcXJpYkdaX001V3N4WFJIYzQ1RG5teXhtUlpSc0pPREZ2RU5TT3czNC1oSldEdjBPLVpmQW9WY2FndGF2ZGR6OHFzaF9XQm82ZGc5a0p5VWJBQmtiUjJmQmVPYUp6eVJFektlaHRlRUIwQ19OWVRiZjJZRFcwUQ?oc=5)
 

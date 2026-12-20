@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Tenoxicam. 8 förutsagda indikationer."
 permalink: /news/tenoxicam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Tenoxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Tenoxicam?">
-<strong>Tenoxicam</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Tenoxicam</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Tenoxicam med de
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (9)
+
+### [Håravfall vid 24 års ålder](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95aGZJSjdOcG9zQnZRR05KODluUFlhbWhnSkNvZEhPUDdRU0RfTkpkVExyd29pU3BoY25wZDE2Z0x1SmpCTDZUQ19EUGdlUTRsQnFvb0pR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95aGZJSjdOcG9zQnZRR05KODluUFlhbWhnSkNvZEhPUDdRU0RfTkpkVExyd29pU3BoY25wZDE2Z0x1SmpCTDZUQ19EUGdlUTRsQnFvb0pR?oc=5)
+
+---
+
+### [Vilka metoder mot håravfall fungerar? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFdzSWgyRUFZSkdmWEJ4cjNkeVJJZkNuRkg3LWR0eEk0VnNzUjZZMF8yaGpxWThpdTJ3SjZDblN1STB2S3lDSmk0ajZrd1BHLWQ5c3pIYzZsc1V5cUFWMmZrTEFBZ1kta0RKUWJqeklwRklBZFB3UE5JUDlvWTNEYWQwbFhZWEYwYzFUMGtR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFdzSWgyRUFZSkdmWEJ4cjNkeVJJZkNuRkg3LWR0eEk0VnNzUjZZMF8yaGpxWThpdTJ3SjZDblN1STB2S3lDSmk0ajZrd1BHLWQ5c3pIYzZsc1V5cUFWMmZrTEFBZ1kta0RKUWJqeklwRklBZFB3UE5JUDlvWTNEYWQwbFhZWEYwYzFUMGtR?oc=5)
+
+---
+
+### [Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5)
+
+2026-12-15 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5)
+
+---
+
+### [Så kan du förhindra manligt håravfall - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjF0R1JvdDBwTXFjeUNLUTBWR0xReEJFbHJjU3JjaGd2U0R1WURpU3hhMG4xUmNxWEI1cGxhTDJfbldFNkFWSW0wSDNaX0dyejVpNHplem1ZdU04LWVaTTBCT2pkbWJXeHJnT01tTE9NbnZPOUF2VkpZczI3dzRIQVRNb3JldTdJUXN6VVBfbw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjF0R1JvdDBwTXFjeUNLUTBWR0xReEJFbHJjU3JjaGd2U0R1WURpU3hhMG4xUmNxWEI1cGxhTDJfbldFNkFWSW0wSDNaX0dyejVpNHplem1ZdU04LWVaTTBCT2pkbWJXeHJnT01tTE9NbnZPOUF2VkpZczI3dzRIQVRNb3JldTdJUXN6VVBfbw?oc=5)
+
+---
+
+### [Hoppet: Hårig kalv kan bota skallighet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWNHVV9mMjMtRHVfMm5XQ0UtUXNSVjN1YlhOS2ZGd21zZ3ZfMVozdXRGYUVidkI3RW1UU1N4ckZvQlRsTWNyQnk5OHBxb1FIMTY1TFQ1clVLQmZ3ZURzUUVlRUhHQTJ0dFJXZlZIN0t2V0s5MG5kVk9BLTdwYVp4ZUNuS0hNVHZaWTJHbDYyTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">skallighet</span>
+
+<span class="news-basis">Koppling: “skallighet” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWNHVV9mMjMtRHVfMm5XQ0UtUXNSVjN1YlhOS2ZGd21zZ3ZfMVozdXRGYUVidkI3RW1UU1N4ckZvQlRsTWNyQnk5OHBxb1FIMTY1TFQ1clVLQmZ3ZURzUUVlRUhHQTJ0dFJXZlZIN0t2V0s5MG5kVk9BLTdwYVp4ZUNuS0hNVHZaWTJHbDYyTQ?oc=5)
+
+---
 
 ### [Edsbroman drog kvinna i håret – fick håravfall - Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RNjhtZ3UzV1p2RnJMMXdqNVJIeXlPZ2VBTy0yZjRnZUlySEhFblFlbDNLZW1sem5vSDF3UGhkM2RkUGtrSjNwWTFNNkVGMVh0MXQyemdGelNBZ2FlLWNHWGRKVHhjTkgwMUVjenNTUll4LWdNTXVPTFN1MEE?oc=5)
 

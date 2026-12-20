@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 179
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "ethosuximide"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
-description: "Ethosuximide: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 8 (giltiga: 8)"
+description: "Ethosuximide: predikterad ny indikation Nephrogenic syndrome of inappropriate antidiuresis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 9 (giltiga: 9)"
 ---
 
 # Ethosuximide
@@ -52,8 +52,8 @@ Etosuximid används ursprungligen för att behandla absensepilepsi. Det finns do
 | Förutsagd ny indikation | Nephrogenic syndrome of inappropriate antidiuresis |
 | TxGNN-förutsägelsepoäng | 0.9991 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 8 av 8) |
-| Antal godkännanden | 8 (giltiga: 8) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 9 av 9) |
+| Antal godkännanden | 9 (giltiga: 9) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -82,7 +82,7 @@ Godkända indikationstexter saknas i datan. Fem av godkännandena visas nedan.
 | 6837 | Suxinutin | Oral lösning | Essential Pharma (M) Ltd | Godkänd |
 | 64700 | Ethosuximide Strides | Kapsel, mjuk | Strides Nordic ApS | Godkänd |
 
-Tabellen visar 5 av 8 godkännanden i uppgifterna.
+Tabellen visar 5 av 9 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
 

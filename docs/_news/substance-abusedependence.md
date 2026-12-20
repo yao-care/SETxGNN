@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om beroende (substance abuse/dependence)"
+title: "Nyheter om missbruk (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 29 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om missbruk (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
-# Nyheter om beroende (substance abuse/dependence)
+# Nyheter om missbruk (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
+<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,199 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (29)
+## Relaterade nyheter (50)
+
+### [Nemo Hedén om åren i missbruk: ”Mitt liv var totalt kaos” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+2026-12-19
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+---
+
+### [Återuppståndelsen för en man som tillbringade halva sitt liv beroende av heroin.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5)
+
+2026-12-19
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWhqcjZnZjRNZTdXbWo2X3pGVnl2NnVEVVJ4bkt1aUFTTnB6LWZmT1c3TGVZbHR6LVNVRXdpMzhpMm1XZW44amFFOWsxdEhuWHd2NGFHY05zeEozQ1lsVHNrVjhWRGhiVkRDMVFmYk50MExydU93NFZYZmtlcU4yZkxWQW92Z0lLcFRYNTJsaWRJY1U?oc=5)
+
+---
+
+### [Julen tuff för barn som lever i hem med missbruk och våld - Sveriges Radio](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGYtb3BFVmswcEdORjl6c2V6Q2pBNENyWlh2alM0Sk5TUmttSlJBNFBJd2FWUEdvLUtQRTRTbjA0OTh3RUxCOGxSNEY3R1FtQkZTWGp0RXBRTkNFY0V2UEQ4ajZ0aXZOcHFFV0xDZm16aUI1WkJBaVF0NlB2YlM0aWVnUDZoZi1YZGdPVEpVVlVQaUxnSUZJZUdR?oc=5)
+
+2026-12-19
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGYtb3BFVmswcEdORjl6c2V6Q2pBNENyWlh2alM0Sk5TUmttSlJBNFBJd2FWUEdvLUtQRTRTbjA0OTh3RUxCOGxSNEY3R1FtQkZTWGp0RXBRTkNFY0V2UEQ4ajZ0aXZOcHFFV0xDZm16aUI1WkJBaVF0NlB2YlM0aWVnUDZoZi1YZGdPVEpVVlVQaUxnSUZJZUdR?oc=5)
+
+---
+
+### [Förmånliga lån för de som återhämtar sig från missbruk: Ett humant stödsystem byggt på strömmar av förtroende och tillit.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGNhWGxEUGZCdUk2TXFMMU9OaFh3cE1VSERvTDljMktvNjAwOWh2dFE3Z2FNYU5vTXNremxOcUwyNkpTVUljUXd2QWdvVnJINW53eTBtNm05bndET0dpUGFvYlpjOUdrQndxX3RQVlNaS3BJbDdneWlGZWV5QkMtekVzTjYzU2NoWWNEZHJFc0ltY2FnU2pPSDhacGtVbjEyUVRQQ3pLNWI0QQ?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGNhWGxEUGZCdUk2TXFMMU9OaFh3cE1VSERvTDljMktvNjAwOWh2dFE3Z2FNYU5vTXNremxOcUwyNkpTVUljUXd2QWdvVnJINW53eTBtNm05bndET0dpUGFvYlpjOUdrQndxX3RQVlNaS3BJbDdneWlGZWV5QkMtekVzTjYzU2NoWWNEZHJFc0ltY2FnU2pPSDhacGtVbjEyUVRQQ3pLNWI0QQ?oc=5)
+
+---
+
+### [Polisen i kommunen Bảo Lâm 4 har utplacerat ett socialt stödteam för rehabilitering efter drogmissbruk och intensifierar insatserna för att ge rådgivning, hantering och stöd till drogmissbrukare i deras familjer och samhällen.](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRjlMT28yVFU4UWxmSGNDUlpnTkUwVExlLXNQVjJETXdqckFwaENSUUZIRTRlMnFFSFc4S0FYZUw5MFgwQ1JCU25HWm9zU1UtRmZvck1WTFVQNmk2ams2cmtJTlZLNlFLaVVKV0FrbUhtWWJhZkZlalp0R2ZXeGhVdDlVekZ4VnFKdEZPOTI3R0ZTc0p5bmJWdVJzQWxQY2ZSbTJwa1ZfcWpuRVVUYjRFM2NoYzhDdGhncThnbW5PNFVlaEY2ZDdLeGI1MWJERW9VcTBPVmtGQ2JiUG16YUlzUTdrWGNUQTNwZzZBOFNjS2VLZ24xMUZnMGN6UkdRTENQWEE2N2hTTnBDT0lsZTF5ZmFISkw2YWtpWFFMNA?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwJBVV95cUxPb0RnRjlMT28yVFU4UWxmSGNDUlpnTkUwVExlLXNQVjJETXdqckFwaENSUUZIRTRlMnFFSFc4S0FYZUw5MFgwQ1JCU25HWm9zU1UtRmZvck1WTFVQNmk2ams2cmtJTlZLNlFLaVVKV0FrbUhtWWJhZkZlalp0R2ZXeGhVdDlVekZ4VnFKdEZPOTI3R0ZTc0p5bmJWdVJzQWxQY2ZSbTJwa1ZfcWpuRVVUYjRFM2NoYzhDdGhncThnbW5PNFVlaEY2ZDdLeGI1MWJERW9VcTBPVmtGQ2JiUG16YUlzUTdrWGNUQTNwZzZBOFNjS2VLZ24xMUZnMGN6UkdRTENQWEE2N2hTTnBDT0lsZTF5ZmFISkw2YWtpWFFMNA?oc=5)
+
+---
+
+### [Lärare och elever på gränsinternatskolan i Nghe An-provinsen kommer med kreativa lösningar för att förebygga och bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBckZQSWE4T0VCSDg2MWlOcy1qMm5kWGNrM1BlVjFnMlFTenhWQ29RNmlBc2NQdEI2bUhKa2RJQlR2Wi13bmc2TlVWZWVsSWRmOWJtZlVKcXlLdHI0RUh5cDZ1Y3dQMXY3Q2kwSlk3eVZFM0F6cHI0Z0xxQjBqeU1iMWtiRms3YTdPMlFrXzBGTmFJQm9KbGV2c3dCb0NSNXJlR1hCcXg?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlJBckZQSWE4T0VCSDg2MWlOcy1qMm5kWGNrM1BlVjFnMlFTenhWQ29RNmlBc2NQdEI2bUhKa2RJQlR2Wi13bmc2TlVWZWVsSWRmOWJtZlVKcXlLdHI0RUh5cDZ1Y3dQMXY3Q2kwSlk3eVZFM0F6cHI0Z0xxQjBqeU1iMWtiRms3YTdPMlFrXzBGTmFJQm9KbGV2c3dCb0NSNXJlR1hCcXg?oc=5)
+
+---
+
+### [Ham Thang Ward-polisen organiserade drogtester och uppmuntrade till undertecknande av åtaganden för att förebygga och bekämpa drogmissbruk vid expressleveransställen i området.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5)
+
+---
+
+### [Förbättra hanteringslösningar för att förhindra missbruk av AI.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdkJFc3hHVUFUWkcyVVVxbE42clpkandwZnRKVHJ4UlZMb0xUM2tNTVFrNkJYOXJqMDRXNk9ERUY5RXRrallsRHVwU1BoYS1LdVRMLUx5ZEhDSVFqZUJNODNreXRzSkFraF9vNmtTZTJpZkxUMFo3VzZvd1BXRGtMd1V2UDJtaDcxbnBOZF83NFJ4QQ?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdkJFc3hHVUFUWkcyVVVxbE42clpkandwZnRKVHJ4UlZMb0xUM2tNTVFrNkJYOXJqMDRXNk9ERUY5RXRrallsRHVwU1BoYS1LdVRMLUx5ZEhDSVFqZUJNODNreXRzSkFraF9vNmtTZTJpZkxUMFo3VzZvd1BXRGtMd1V2UDJtaDcxbnBOZF83NFJ4QQ?oc=5)
+
+---
+
+### [Nghe An bygger en "sköld" mot drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5)
+
+---
+
+### [Självständighet, beroende på egen styrka.](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVFpveUI2X2VzdHdCaS15M2RKZFlRSFd1NlRUS3hDTzVQZXhvbjREREo1THFqU1BKUktvUEJraGNDdllDcjZNV21qelQxZUxieFBYZkJKSnJyS3pxQnVxaGI5S3dRSFk4?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE1ITnBXVFpveUI2X2VzdHdCaS15M2RKZFlRSFd1NlRUS3hDTzVQZXhvbjREREo1THFqU1BKUktvUEJraGNDdllDcjZNV21qelQxZUxieFBYZkJKSnJyS3pxQnVxaGI5S3dRSFk4?oc=5)
+
+---
+
+### [Förbättra institutioner så att de passar den praktiska verkligheten och förhindra missbruk av politiska beslut.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0loZlFxcUZ5V1QwOWF6NTlJdjl2QXlDTFBYRnZ2VmV0ajhxZmZuNkRaVmlVSE12eFUwdV9DT08ybDh1YXZkandWVTA4WkxWOENVSVowTzlIZDl6TWY3LW5QUEpidFRqcmx4TGh6c2FQM1Ewakh0ZWhyVHMtMzdtaGF3d3BfMkUzUWtvcGZWZ0FQM2UwbVpr?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0loZlFxcUZ5V1QwOWF6NTlJdjl2QXlDTFBYRnZ2VmV0ajhxZmZuNkRaVmlVSE12eFUwdV9DT08ybDh1YXZkandWVTA4WkxWOENVSVowTzlIZDl6TWY3LW5QUEpidFRqcmx4TGh6c2FQM1Ewakh0ZWhyVHMtMzdtaGF3d3BfMkUzUWtvcGZWZ0FQM2UwbVpr?oc=5)
+
+---
+
+### [Påven: Missbruk kräver utbildning och stöd, inte förtryck - Vatican News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUNjSldxRkpSQ2pfemxhOUlneFA0R0c0NHMzSlZxcDJIajM2S3pRYzNqeTh1SE9NdTlQYVFTaXQ0LWloaVJRb0FSMkF1M08zU2NYS2R5TWZkeDRBa2NVOUROM0xZdnpLRzBoZFpXXzdkTUlkYnI5T2VRb21tWVdnS1ZXdmJRZk1PZkYzc1NCM2NkZzlvZkNKenBGTTBfRTk2b2RnZDZWZHhfYWVYYkE?oc=5)
+
+2026-12-17
+
+Källa: [Vatican News](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUNjSldxRkpSQ2pfemxhOUlneFA0R0c0NHMzSlZxcDJIajM2S3pRYzNqeTh1SE9NdTlQYVFTaXQ0LWloaVJRb0FSMkF1M08zU2NYS2R5TWZkeDRBa2NVOUROM0xZdnpLRzBoZFpXXzdkTUlkYnI5T2VRb21tWVdnS1ZXdmJRZk1PZkYzc1NCM2NkZzlvZkNKenBGTTBfRTk2b2RnZDZWZHhfYWVYYkE?oc=5)
+
+---
+
+### [EU kräver rekordböter av Tiktok för design som kan skapa beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
+
+2026-12-17
+
+Källa: [Börskollen](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dERzVueS1RajB3eU9IQjNQd2FmcU5HR00xbklmOHZ1Vnc5Nl8wbWY1VTZDSDNSNzBYeFRaRHg0Q2NBOUNUWVJicmlMTzhkSV9WbmdVbUhDM0cxYjNGZEVZdjdOY2NRQWdweGN0R0JFbzNqMnUzcjRRaFZackhoWHlVdGd5ZkpmYUNDMDFkdFhmdVZvbE1RN0NvWGFzNUtuUlJhdlBn?oc=5)
+
+---
+
+### [Skapa försörjningsmöjligheter för människor som återhämtar sig från missbruk för att återintegreras i samhället.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmMtSm55LTNzQnZwZEloN2JXR0Z6aFotOGF1dHlvQzMwMW9za3hheEJTSDJYOEJPbEpqb0NyNERWaDNnY3RqckxLLURjS0xWWW9xblpBbmoyU1YxNjR3U2NYN3hFUFJHbkNJWDJBRTBQZWR1ZXotWFl0a3RjMjRpZ0M5c2NBeGdDWV9ILVpR?oc=5)
+
+2026-12-17
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmMtSm55LTNzQnZwZEloN2JXR0Z6aFotOGF1dHlvQzMwMW9za3hheEJTSDJYOEJPbEpqb0NyNERWaDNnY3RqckxLLURjS0xWWW9xblpBbmoyU1YxNjR3U2NYN3hFUFJHbkNJWDJBRTBQZWR1ZXotWFl0a3RjMjRpZ0M5c2NBeGdDWV9ILVpR?oc=5)
+
+---
+
+### [Miljonstöd till Luleås fjärrvärme – beroende av SSAB:s omställning - SVT Nyheter](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQURpSUpNZHlyUEtXd1RiTkZBdzE3dzU2MzBiOU8tZnJfZzJKSWJPbkltYWpNNXB1a3pNRUVmdUpNV0dWcGlZUkZTZjI5S3BzVGNhYmJaY0xoVERUN3JQMHc1djJVTG10R2hUZGFza2I2MVp3d2FXS2JsNlgxNkRyc0paSFVTejVuTWE4OFB6ZHM5eWtfdF9jX0I0TUFtT3gxN3RzYjM5akYwY3gz?oc=5)
+
+2026-12-16
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQURpSUpNZHlyUEtXd1RiTkZBdzE3dzU2MzBiOU8tZnJfZzJKSWJPbkltYWpNNXB1a3pNRUVmdUpNV0dWcGlZUkZTZjI5S3BzVGNhYmJaY0xoVERUN3JQMHc1djJVTG10R2hUZGFza2I2MVp3d2FXS2JsNlgxNkRyc0paSFVTejVuTWE4OFB6ZHM5eWtfdF9jX0I0TUFtT3gxN3RzYjM5akYwY3gz?oc=5)
+
+---
+
+### [Universitetsantagning 2026: Mindre beroende av akademiska betyg, strängare antagningskrav.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkJCcVktWGMtYlVIT0Q1bmJiYTRKNC1JSG82dGUxamlsQ1h1OTZ3ZmZxOEVfZGxlOVM3T2FoWV9QU3Z4MnkyQXFFY0JiOU44dndkTGYycmgxMzhDbjFjMG1BeV9RX0pCMm8xOFVRZXBqdzNrWWk3Q1dEb1VlbVVvbmpiUE9kb1h5RlFHN2JLem5JQQ?oc=5)
+
+2026-12-16
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkJCcVktWGMtYlVIT0Q1bmJiYTRKNC1JSG82dGUxamlsQ1h1OTZ3ZmZxOEVfZGxlOVM3T2FoWV9QU3Z4MnkyQXFFY0JiOU44dndkTGYycmgxMzhDbjFjMG1BeV9RX0pCMm8xOFVRZXBqdzNrWWk3Q1dEb1VlbVVvbmpiUE9kb1h5RlFHN2JLem5JQQ?oc=5)
+
+---
+
+### [An Giang bygger en "sköld" mot drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFdmVWt6SnhRLTFkZnRtekVSZXoxbE1JM0lGQS1sZDN3T2RPRk4zbWM0WlhqTmR5Nk16bVBZSFpBMHZhSXY5aEJGYkl4eC1fX1dqdHVtcFpaRmItdWR2UTJqMG1MeEo2VEVtLTFHbnFRUkMzVmgtU2J1MC1oaUVPMnNzVEdhLUVuWWRaeHRFYWY?oc=5)
+
+2026-12-16
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFdmVWt6SnhRLTFkZnRtekVSZXoxbE1JM0lGQS1sZDN3T2RPRk4zbWM0WlhqTmR5Nk16bVBZSFpBMHZhSXY5aEJGYkl4eC1fX1dqdHVtcFpaRmItdWR2UTJqMG1MeEo2VEVtLTFHbnFRUkMzVmgtU2J1MC1oaUVPMnNzVEdhLUVuWWRaeHRFYWY?oc=5)
+
+---
+
+### [DeepSeek AI tränas för första gången på Huawei Ascend-chip när Kina minskar sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOWZuVlBRR2NsVnRWaEFKOGxZNEZ0dVlUS1RVZFBMeVBUVzZYUDc3bXpVN1dmbkFsbldqM2t2VXZEZW1kX2JkQUEtc1kzQmxDZGE1ZHFmQzZyclBnU1RSdVUwWGttbmw0WElqdnhqa2tVN2Y1bnZnN3FGRGZkTE11dldCejAzQ0pnRklGYzNDbzlYXzl0bUtfS1VTTmhLMUJaUHVWSUxxQU0tWklQdGdWYXJ3TDBZOXlycmpvX2VIY2VxQ0NCQTB1VVR2djRGZmVob2NCeG5yMkV3RG53VjN1YnZqVQ?oc=5)
+
+2026-12-15
+
+Källa: [notebookcheck.se](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOWZuVlBRR2NsVnRWaEFKOGxZNEZ0dVlUS1RVZFBMeVBUVzZYUDc3bXpVN1dmbkFsbldqM2t2VXZEZW1kX2JkQUEtc1kzQmxDZGE1ZHFmQzZyclBnU1RSdVUwWGttbmw0WElqdnhqa2tVN2Y1bnZnN3FGRGZkTE11dldCejAzQ0pnRklGYzNDbzlYXzl0bUtfS1VTTmhLMUJaUHVWSUxxQU0tWklQdGdWYXJ3TDBZOXlycmpvX2VIY2VxQ0NCQTB1VVR2djRGZmVob2NCeG5yMkV3RG53VjN1YnZqVQ?oc=5)
+
+---
+
+### [Forskare fördröjde AI-hackningsrobotar genom att göra dem beroende av Tetris och Pong](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHpzVkFBY2NNMkN1azZTTUsxazlHOGttMkdPTHN3RXdkenFuUXpyZ2tJTnVxTjhKOUxZZnloWHN3SHA2dE5UQTZFbG1uN0NpS3ZLTkd3d25IYmJieXZQanR3RW1USmNOMmVlN0pWTHJEUEdRS1hqY3J5dW1IR092czJXdzRlWTROMldzZU05TzlPVU02RUcxQkRlLUpENjNJSWN5TXc4ZTh5MGdKcmdDdVlmYjU?oc=5)
+
+2026-12-15
+
+Källa: [Dagens.se](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHpzVkFBY2NNMkN1azZTTUsxazlHOGttMkdPTHN3RXdkenFuUXpyZ2tJTnVxTjhKOUxZZnloWHN3SHA2dE5UQTZFbG1uN0NpS3ZLTkd3d25IYmJieXZQanR3RW1USmNOMmVlN0pWTHJEUEdRS1hqY3J5dW1IR092czJXdzRlWTROMldzZU05TzlPVU02RUcxQkRlLUpENjNJSWN5TXc4ZTh5MGdKcmdDdVlmYjU?oc=5)
+
+---
+
+### [O Lam kommun förebygger och bekämpar proaktivt drogmissbruk.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEJoaUJWaExhU1JDRHVXYlUwcEdad2RZOTdtNGVlYlk2NjNLY1RvSUYtNU0tY2NQaEZ0djRHb3Jiclkwb2liODdJMVZOYWtUN2paYVNWV1hHVTRPVWdJdUtpU2R6V0cwRklsaEtWcklwMkU4ZWpQSVJfTG83T0pKZGN3?oc=5)
+
+2026-12-15
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEJoaUJWaExhU1JDRHVXYlUwcEdad2RZOTdtNGVlYlk2NjNLY1RvSUYtNU0tY2NQaEZ0djRHb3Jiclkwb2liODdJMVZOYWtUN2paYVNWV1hHVTRPVWdJdUtpU2R6V0cwRklsaEtWcklwMkU4ZWpQSVJfTG83T0pKZGN3?oc=5)
+
+---
+
+### [LEDARE: Olofström har inte råd att vara beroende av Volvo - Blekinge Läns Tidning](https://news.google.com/rss/articles/CBMiggFBVV95cUxQem95YnpUMEN1ZGZLT1d0UXNvNElzUnV4NFpyWGtha04wMUIxYUVodkVvc1NtaW01TXhNdWdKdkF2emhDR21hODdxdl9oVVJrUGJHNHZHTEhGbGFzbm0zNjJiVEFKSE44WnI3UU15b3RtQUJoSGd5NUpqbTRENklLT1Fn?oc=5)
+
+2026-12-15
+
+Källa: [Blekinge Läns Tidning](https://news.google.com/rss/articles/CBMiggFBVV95cUxQem95YnpUMEN1ZGZLT1d0UXNvNElzUnV4NFpyWGtha04wMUIxYUVodkVvc1NtaW01TXhNdWdKdkF2emhDR21hODdxdl9oVVJrUGJHNHZHTEhGbGFzbm0zNjJiVEFKSE44WnI3UU15b3RtQUJoSGd5NUpqbTRENklLT1Fn?oc=5)
+
+---
+
+### [En ungdom från Giang går samman för att bekämpa drogmissbruk i skolorna.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkkzdDkwMERrTzkzNDZiRTVLYm9yTDVTNERBdjRJTHl4aVNuU1Z0dFlVM0tZb1dRb2ZMc3pVa1FYdDFRSEZobEk5QWJyYWdDbHExZXJWMWdna3FnUnlSV3NoMHF3MFc1a2poZ2h1VHUxZlRZbzNjNldzVzdYZTJRUUlIOXFmdFJx?oc=5)
+
+2026-12-14
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkkzdDkwMERrTzkzNDZiRTVLYm9yTDVTNERBdjRJTHl4aVNuU1Z0dFlVM0tZb1dRb2ZMc3pVa1FYdDFRSEZobEk5QWJyYWdDbHExZXJWMWdna3FnUnlSV3NoMHF3MFc1a2poZ2h1VHUxZlRZbzNjNldzVzdYZTJRUUlIOXFmdFJx?oc=5)
+
+---
+
+### [Klustret av gymnasieskolor i Chau Doc-distriktet vann första pris i tävlingen för att bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUtoRmFCYlVfQmpaeDh4ODViaHJQOWpXSDI2RGV0aVRPTlNzSUMyVVVwcmI4blBiZnJBdVBEOFNzU2NaNTZLdG82Q2dQeVVFd0xFdnNmemNtQzJjdjZZWWc2aTI1RUhrRHpVUml0dDlpQnRuLXlUVEV3Z0l3T2tYRTFESjloNERDbkh3dmtqeTI5Z1lpcnpjTDJ4Zw?oc=5)
+
+2026-12-13
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUtoRmFCYlVfQmpaeDh4ODViaHJQOWpXSDI2RGV0aVRPTlNzSUMyVVVwcmI4blBiZnJBdVBEOFNzU2NaNTZLdG82Q2dQeVVFd0xFdnNmemNtQzJjdjZZWWc2aTI1RUhrRHpVUml0dDlpQnRuLXlUVEV3Z0l3T2tYRTFESjloNERDbkh3dmtqeTI5Z1lpcnpjTDJ4Zw?oc=5)
+
+---
+
+### [An Giang: Att bygga ett starkt "folkligt stöd" för att bekämpa och avvärja drogmissbruk.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZllSdU1Eb1pFYUFmV2hBcS1BbjJoampwTnAxeDRIRTdPSExFNDNBY2hVdkstQkpxV1ZJSGdTTy1FemQxb1RLVWFjNS1lSjd6TWFhZ0lZMndJeXFoT3JoZG5xcDRLYVFIM2hXTDNYOWZaaHlvN1JmdnM2NjNVellOY2wxVC1KX3dWOTJfbGdxTVRQV2prWlFEYy1ZM01ScUtvZ3RKYkNB?oc=5)
+
+2026-12-13
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZllSdU1Eb1pFYUFmV2hBcS1BbjJoampwTnAxeDRIRTdPSExFNDNBY2hVdkstQkpxV1ZJSGdTTy1FemQxb1RLVWFjNS1lSjd6TWFhZ0lZMndJeXFoT3JoZG5xcDRLYVFIM2hXTDNYOWZaaHlvN1JmdnM2NjNVellOY2wxVC1KX3dWOTJfbGdxTVRQV2prWlFEYy1ZM01ScUtvZ3RKYkNB?oc=5)
+
+---
 
 ### [INSÄNDARE: De i Stockholm förstår inte hur beroende vi är av motorvärmare](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
 
@@ -237,30 +429,6 @@ Källa: [VLT](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhsZ3VfNVpOS
 2026-12-02
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVzVzM2UyMTY3SUlvQnVHaEEzZE1NMElFX3VaOWItcXEzQ1E1a1JWR0FWbTBPejhHeHI1UnZLUnNpRzFDbWpmYTZMM3ZuUEVrN2VlbkFRZTVEQlR1aDRkeVduUlJzZXZ6bTRz?oc=5)
-
----
-
-### [Uppgifter: C-topp planerade SD-beroende redan i våras](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnQxcEFCY1J5QWt3aWtjNUwzR3MxM3RMQnQ4WWxvQjZXTno0OVBQMkZqeEVGOXdUQUktRjN5ZV9UeXRTSUpJd3BGU3hvYnNqZTVyXzdRcE1ENEt1ZkNKd2dkUDREVGI2NU9PV1ZoQ1luemNjdk9vVTgtQzlEOUMxWXA2c2ZrZ2lnSEdmVGlVS1dQUQ?oc=5)
-
-2026-12-02
-
-Källa: [Morgon-Tidningen](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnQxcEFCY1J5QWt3aWtjNUwzR3MxM3RMQnQ4WWxvQjZXTno0OVBQMkZqeEVGOXdUQUktRjN5ZV9UeXRTSUpJd3BGU3hvYnNqZTVyXzdRcE1ENEt1ZkNKd2dkUDREVGI2NU9PV1ZoQ1luemNjdk9vVTgtQzlEOUMxWXA2c2ZrZ2lnSEdmVGlVS1dQUQ?oc=5)
-
----
-
-### [Kina inför ett ramverk för AI-utbildning i skolor för att förhindra missbruk av teknik.](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
-
-2026-12-02
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUtXRjdYa3RmMEZxQTRScnUyd2N2VUxnZHBrRWdnN3dWclMyazlHOU9JelNVaXFFSXlXczlxM21KRkxpaHdSYUE1YVNFSTRoeGJfOHpULXVubkNqd1psZG5zX3VlN21oSzV5Rmt6clVSdFRhN0ZCV2dPSGNtOXktSV9xbXNnc2RxZ3pJd1dPSDdNQ2lVdmVrRnI4M01tZw?oc=5)
-
----
-
-### [Drogförsäljning och missbruk gör skolvägen otrygg – Mitt i Stockholm - Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
-
-2026-12-02
-
-Källa: [Mitt i Stockholm](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmRLQ3gwcHNGMDBLXy1Nei15LV9HV0JsOHotNnJjN1N5VmhDUzBVc0tHX3o3VkRXd2RPQnBJaXN4Skl0WTJqTXJzNlJFN2lqRm9QTEY1ZWI0WnA4YndJb0ZsdWNEaDBmbEtNUlFLODloLWYtaTFxYnJ2S2VLMHpfQU4yelhJZmJlbEZnY1pfNXdacVNzdlBLZjBDR1Q4SW8?oc=5)
 
 ---
 

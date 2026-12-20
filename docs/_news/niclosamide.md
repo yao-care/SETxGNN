@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (10)
+## Relaterade nyheter (17)
+
+### [Sjukhuschefen identifierade de främsta riskfaktorerna för hjärt-kärlsjukdom och död.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGc4RThRbGJtYzJ5NGpkR3BDM1NNMVA1S25jU05BNm9CSFM4dWY5SVRhQkZWMnN0Z3RycmUzUHJNN1FaVnlLd0dRYzBWbmFwOUpDTVFWZDU4Y1B3RW1GOVRlR3EwR2xhWGlfanpKZUN0XzdyTUtJYU10MW51UnVoZkxqUl9FcFlnT2pqQUhpMFoxQmRiZ0R3dzhsUzY3VVpUdFpJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hjärt-kärlsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärt-kärlsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGc4RThRbGJtYzJ5NGpkR3BDM1NNMVA1S25jU05BNm9CSFM4dWY5SVRhQkZWMnN0Z3RycmUzUHJNN1FaVnlLd0dRYzBWbmFwOUpDTVFWZDU4Y1B3RW1GOVRlR3EwR2xhWGlfanpKZUN0XzdyTUtJYU10MW51UnVoZkxqUl9FcFlnT2pqQUhpMFoxQmRiZ0R3dzhsUzY3VVpUdFpJ?oc=5)
+
+---
+
+### [Medfödda hjärtfel i vänster sida är förknippade med ökad risk för förmaksflimmer och hjärtsvikt](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJN0FGVkN0djhHMUdlMGlrTm0ycm0wQUdnS0FMdVBzVnBuOVI0LVdBVldCdkp3bmJuVEkw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJN0FGVkN0djhHMUdlMGlrTm0ycm0wQUdnS0FMdVBzVnBuOVI0LVdBVldCdkp3bmJuVEkw?oc=5)
+
+---
+
+### [Obesitas missas i vården – dubbelt så hög risk för hjärtsvikt](https://news.google.com/rss/articles/CBMizgFBVV95cUxPZThVeEVqR09sdDVjZ1pCMUtBaG5YLW5fR2hiWmtYVVVIZlViRmM5eGMtUnQ2X2JSUEFMUGhTYWNWTWdkdUNhby05M2NGT29KdUwweXJ5MVBxQXR2WUdWZVJyMHJiQUExSjFWeWQ1SXpFWVprN3V1MTFJZG5SdEtHQkFxTExxRFdpdGVtWjBScUpVZ3RSZEl1S1pPOU5yTXlMbW1zc2xWU0dJemc0ZTNFaktrU21LLXA4dmZRZUZlZFh0RGJOQkFHd2N6VWlDQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hjärtsvikt</span> <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMizgFBVV95cUxPZThVeEVqR09sdDVjZ1pCMUtBaG5YLW5fR2hiWmtYVVVIZlViRmM5eGMtUnQ2X2JSUEFMUGhTYWNWTWdkdUNhby05M2NGT29KdUwweXJ5MVBxQXR2WUdWZVJyMHJiQUExSjFWeWQ1SXpFWVprN3V1MTFJZG5SdEtHQkFxTExxRFdpdGVtWjBScUpVZ3RSZEl1S1pPOU5yTXlMbW1zc2xWU0dJemc0ZTNFaktrU21LLXA4dmZRZUZlZFh0RGJOQkFHd2N6VWlDQQ?oc=5)
+
+---
+
+### [8 kloka kliniska val vid hjärtsvikt](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNkkzaGU4bWZ4SnNON0NHNzktd3pKYjJGME1WQTJNQTloX1JQcUgxaWhLazhZakh2aGJFRlZIeWxQTE1QVnFhOGotX3EyaXViZEJtMTBvT083el80R2RCWlkza2oyQjJnWG93WEtVNjVWaGJ0R0YxZ09RSkxMU2J5Ymt3TQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNkkzaGU4bWZ4SnNON0NHNzktd3pKYjJGME1WQTJNQTloX1JQcUgxaWhLazhZakh2aGJFRlZIeWxQTE1QVnFhOGotX3EyaXViZEJtMTBvT083el80R2RCWlkza2oyQjJnWG93WEtVNjVWaGJ0R0YxZ09RSkxMU2J5Ymt3TQ?oc=5)
+
+---
+
+### [Transkateter hjärtklaffsbyte räddar 73-årig man med allvarlig hjärtsjukdom.](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21vU3hxR04zcDl2bEVRUkNMaEJwOHZNczVIdUpfbzVhLUxrMnNNZUhQYkIzSEpqQ1pmcHUxcTFCZ1J6Z2ktRUVFaWdCS3VTaGc5d0xqalVPbWhlYi1QOFd0NktNY3ZwaDJFQTdEbUhWdURlMlBzVVBZYlRPS0xwSWdhMHg2QXM5ZVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärtsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT21vU3hxR04zcDl2bEVRUkNMaEJwOHZNczVIdUpfbzVhLUxrMnNNZUhQYkIzSEpqQ1pmcHUxcTFCZ1J6Z2ktRUVFaWdCS3VTaGc5d0xqalVPbWhlYi1QOFd0NktNY3ZwaDJFQTdEbUhWdURlMlBzVVBZYlRPS0xwSWdhMHg2QXM5ZVE?oc=5)
+
+---
+
+### [Efter bara två dagar med feber och hosta utvecklade kvinnan svår hjärtsvikt, med dålig prognos.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZESlVPM2RPWUJzQ2hXYzdYWlVhYXNLVGJ4QlNUazBfQVMtYjA2S3dlNlpOeTRILWE2eUVhWjYyR1hVMW14Q3V2WVctYlBjS2hsM3hYYmM1eFpHTVFqcFB5amQ4Y3NYNTR1Qmx6dDdxR2lFdFlUWjdTdWtNNlVWV0NKczJkOHFGQUl6WG1oeldxMFVKZUxz?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZESlVPM2RPWUJzQ2hXYzdYWlVhYXNLVGJ4QlNUazBfQVMtYjA2S3dlNlpOeTRILWE2eUVhWjYyR1hVMW14Q3V2WVctYlBjS2hsM3hYYmM1eFpHTVFqcFB5amQ4Y3NYNTR1Qmx6dDdxR2lFdFlUWjdTdWtNNlVWV0NKczJkOHFGQUl6WG1oeldxMFVKZUxz?oc=5)
+
+---
+
+### [Doktor Mikaels hjärtskola: Därför drabbas du av hjärtsvikt - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazNucXJITTR3dkZYU2RvX0lQRTYzZEExTnVWSHJrYkJZWElLa25QeURFZXhPVEFab2FrY2ZhNl9BalJ5Q1NzdV9DTWVNT0t4SHkyV2ppRFJaSEU1RDEybmVWYWtWdmdVWXZSSmh6QjUwbU41U0h4cVl0aUlUb2d1RnM4LWl4eThBUThWbU15SUlrRm1VaktwLWNqb0VqWTJFaGI3dVRwYlI0QQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazNucXJITTR3dkZYU2RvX0lQRTYzZEExTnVWSHJrYkJZWElLa25QeURFZXhPVEFab2FrY2ZhNl9BalJ5Q1NzdV9DTWVNT0t4SHkyV2ppRFJaSEU1RDEybmVWYWtWdmdVWXZSSmh6QjUwbU41U0h4cVl0aUlUb2d1RnM4LWl4eThBUThWbU15SUlrRm1VaktwLWNqb0VqWTJFaGI3dVRwYlI0QQ?oc=5)
+
+---
 
 ### [Ingen ska behöva lida av hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdWRBNXR6VzRJU3M4Y3FGcDJGTHZMTnFZUVJOWVRIMmxtUGFsdUUxOWxJTkNmc1FvYXRYMm9ITjIzaXRkeHg4c0FJcE1pcF9XUHJOeTZyRmRGT3VIZFhWemIwWVJlNzVjMHhMZDg2Y0dmZlVIMkZYbmFn?oc=5)
 

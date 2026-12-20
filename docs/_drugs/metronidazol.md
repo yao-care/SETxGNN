@@ -8,8 +8,8 @@ indication_count: 10
 drugbank_id: DB00916
 monitor_inn: "Metronidazole"
 predicted_indications: ["pneumocystosis", "punctate epithelial keratoconjunctivitis", "ulcerative proctosigmoiditis", "nocardiosis", "postmenopausal atrophic vaginitis", "Cryptococcal meningitis", "papillary conjunctivitis", "myiasis", "cap polyposis", "ulceration of vulva"]
-last_modified_at: 2026-11-25
-description: "Metronidazol: predikterad ny indikation Pneumocystos (pneumocystosis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 15)"
+last_modified_at: 2026-12-15
+description: "Metronidazol: predikterad ny indikation Pneumocystos (pneumocystosis) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 14)"
 ---
 
 # Metronidazol
@@ -53,8 +53,8 @@ Metronidazol är ett antimikrobiellt läkemedel som används mot anaeroba bakter
 | Förutsagd ny indikation | Pneumocystos (pneumocystosis) |
 | TxGNN-förutsägelsepoäng | 0.9999 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 15 av 15) |
-| Antal godkännanden | 15 (giltiga: 15) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 14 av 15) |
+| Antal godkännanden | 15 (giltiga: 14) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -99,7 +99,7 @@ Inga relaterade kliniska prövningar registrerade för närvarande.
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
 | 63714 | Metronidazole Braun | Infusionsvätska, lösning | Ebb Medical AB | Godkänd |
-| 8689 | Metronidazol Actavis | Filmdragerad tablett | Actavis Group PTC ehf. | Godkänd |
+| 8689 | Metronidazol Actavis | Filmdragerad tablett | Actavis Group PTC ehf. | Avregistrerad |
 | 16267 | Zidoval | Vaginalgel | Exeltis Healthcare, S.L. | Godkänd |
 | 9539 | Flagyl | Tablett | Fidia Farmaceutici S.p.A. | Godkänd |
 | 13982 | Rozex | Gel | Galderma Nordic AB | Godkänd |

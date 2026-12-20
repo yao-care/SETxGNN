@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Ramipril. 9 förutsagda indikationer."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Ramipril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Ramipril?">
-<strong>Ramipril</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Ramipril</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,145 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ramipril med de 
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (15)
+
+### [Patient hade hjärnblödning – fick behandling för besvär med bihålorna](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzVqYWpTN1dsZ2N4aXRKZDNBRFcxUXA3UDl0d21LWUtOSDk2bzlVZjMtdml4S00tMFA4OXJzR3dHR1pLM0xHYm9ITnJSYmYxUThxVnRrMUpscjh2S2dMNGUzZWFtQ3J4T0YxS0V1MXh5SGo3aEZ6Y1NvSlQzaFl2YlhYWVEyQ2E1OVg1YWgteVFGUHhwV0lfcQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Smålandsposten](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzVqYWpTN1dsZ2N4aXRKZDNBRFcxUXA3UDl0d21LWUtOSDk2bzlVZjMtdml4S00tMFA4OXJzR3dHR1pLM0xHYm9ITnJSYmYxUThxVnRrMUpscjh2S2dMNGUzZWFtQ3J4T0YxS0V1MXh5SGo3aEZ6Y1NvSlQzaFl2YlhYWVEyQ2E1OVg1YWgteVFGUHhwV0lfcQ?oc=5)
+
+---
+
+### [Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
+
+---
 
 ### [Hans Wiklund har drabbats av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
 
-2026-12-12 <span class="news-indication-tag">hjärnblödning</span>
+2026-12-17 <span class="news-indication-tag">hjärnblödning</span>
 
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
+
+---
+
+### [Medina-stjärnan drabbad av hjärnblödning - SVT Nyheter](https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnVyWkZrb1cySExWNE1wLU1kMEhpc2RRcVcxOW9ONnFkZnBYcmV4bU54LUtTUmVKamJ2ekk0cVNPUmpQWjV1V1Zjb0tfUHRIMDR2Sk1yaWI2Qmp3d29paENwUjVfWmtKU2toSXZ2TzFidmlE?oc=5)
+
+---
+
+### [Medinastjärnan drabbad av hjärnblödning • Berättar själv](https://news.google.com/rss/articles/CBMiggFBVV95cUxPazFUZUY4aUMxejBUTHVHVTRaUjUweEhwSkY5SXN5dXJNMDhHem9vTjJieDlqbVBfUXV5QlptSUJEOVNmSHYzX2FYQjExZWVhVHkycFBVRFBRUFdGdFlJQ3FHWS1lOWhCZUdVc2gtT0ZYS1JXOXpLVlZObUJpWlh3OW1R?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Expressen](https://news.google.com/rss/articles/CBMiggFBVV95cUxPazFUZUY4aUMxejBUTHVHVTRaUjUweEhwSkY5SXN5dXJNMDhHem9vTjJieDlqbVBfUXV5QlptSUJEOVNmSHYzX2FYQjExZWVhVHkycFBVRFBRUFdGdFlJQ3FHWS1lOWhCZUdVc2gtT0ZYS1JXOXpLVlZObUJpWlh3OW1R?oc=5) · [Göteborgs-Posten](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEptR0k0LWlud0JNaHZPOTJhbFdHUlc1SWpBdm5hYnlwU0VKZjZJWEFnX3AtN0tMU0l5blBkYVpXUEY3clBjMkduUzZvM283MWpaSWhuckFPYXpfQW93ZTdYM3E0U2VPNU5TY2pOVGYzNzFndGpJZnhmeFc3dlRZWUZpNHJTYW9pSDhONGFPMFFKZmVYWjlJRmNuS0tJelJpcUF6Yw?oc=5)
+
+---
+
+### [Stjärnan drabbad av hjärnblödning - Svenska Dagbladet](https://news.google.com/rss/articles/CBMid0FVX3lxTFBpb0NNSkZsUnlub24yZ2pxWHBQdVQwcVk5YzJQcDBRb1c3MHUtTjZVQlI0WGRVUWFTbE5YRVdIczVMTWVDY2JlMFRlVnhaRFpfbWRvV045QS1ET0pyZDM0Y2NLOGoyX09SdXV1WG1IdTFNcHNMazVJ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMid0FVX3lxTFBpb0NNSkZsUnlub24yZ2pxWHBQdVQwcVk5YzJQcDBRb1c3MHUtTjZVQlI0WGRVUWFTbE5YRVdIczVMTWVDY2JlMFRlVnhaRFpfbWRvV045QS1ET0pyZDM0Y2NLOGoyX09SdXV1WG1IdTFNcHNMazVJ?oc=5)
+
+---
+
+### [Ali ”Alibrorsh” Jammali i Medina drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFpmNTByeFU1YmdBVkRQTVhtX0JzeXFUNlNZclhZeWFSek01eVVmblJwOERGb3VHU0c5N0ppWmFRU2FiWWpqOUc2VlVoNUlQS3c0OVRudG1GX25aeVExZ1ZubHJJSEhLaDJVbzNMMXEteEItMGRVNWxhQV9DMVl3MWRJUmlrVnQzeV9sYUF5eHRtU3JfRFQtTA?oc=5)
+
+---
+
+### [Ali Jammali i Medina drabbad av allvarlig hjärnblödning](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXZsczhPVU5jUldNa0l0eERtTzhObEFFYXdzcU9JOWFoa2JfdHBoeElvYUhSZFUwelluUDhxYzRLWWk4cVV1NXVUclhRQUM1emhIMDl2WUlYRzF0bk9kb3F3M0xfMkZjNHBaemZYajRvSHhlYUFsR3l3LTdaRm85b0hDMkI3ZmZxaDVIYzN4SWxwbVB5UFE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [https://morgonbladet.se/](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXZsczhPVU5jUldNa0l0eERtTzhObEFFYXdzcU9JOWFoa2JfdHBoeElvYUhSZFUwelluUDhxYzRLWWk4cVV1NXVUclhRQUM1emhIMDl2WUlYRzF0bk9kb3F3M0xfMkZjNHBaemZYajRvSHhlYUFsR3l3LTdaRm85b0hDMkI3ZmZxaDVIYzN4SWxwbVB5UFE?oc=5)
+
+---
+
+### [Mellostjärnan drabbad av hjärnblödning: ”Kan inte le” - Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSDJJSkNxVjVHbGp5X055Nl91bUxZcVVXX0tCeGFCN2dMT0F5akFnT2RlRVJjQlBkdFdDSlBlc2R0aENQQVdfckRrVHBWNlpSMHBYOHlJcTZOS19ZWGVxOG92UUZKXzNSaW5lSG9zcGZqU0NYNEx3NnBwM2hDUzZPQw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSDJJSkNxVjVHbGp5X055Nl91bUxZcVVXX0tCeGFCN2dMT0F5akFnT2RlRVJjQlBkdFdDSlBlc2R0aENQQVdfckRrVHBWNlpSMHBYOHlJcTZOS19ZWGVxOG92UUZKXzNSaW5lSG9zcGZqU0NYNEx3NnBwM2hDUzZPQw?oc=5)
+
+---
+
+### [Mellostjärnan drabbad av hjärnblödning: ”Kan inte le” - Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDFxYlpQYm9GdHBhS1VqMzEzSDdKTFRFZFJQazlFZ0gyOGo3Q3FOdU5XWDZjVU1wcEd0UVFHOXdhbTZfR3ZZWHJGTnBlcTdFLXE2enJabWZJM3NIVi1fTThvN0JyT2Z3REFMcUdGbGMxcFF0eE1QRnhHUVdtSU9CMHNNTDFETlVVaXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDFxYlpQYm9GdHBhS1VqMzEzSDdKTFRFZFJQazlFZ0gyOGo3Q3FOdU5XWDZjVU1wcEd0UVFHOXdhbTZfR3ZZWHJGTnBlcTdFLXE2enJabWZJM3NIVi1fTThvN0JyT2Z3REFMcUdGbGMxcFF0eE1QRnhHUVdtSU9CMHNNTDFETlVVaXc?oc=5)
+
+---
+
+### [Ali Jammali i Medina drabbad av hjärnblödning - Sveriges Radio](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHdBUTYzTEI1UURUR3lSQ2xpZjZBYzhhUDR1eE1WNno3WkFPM0l6VUZzZndsRmRYY3RONlZkeWdyb3lFVnRTRWdQeGR4aGJ0UGt2dTlJMURCaXExZlBSaVROaTlZT20zUWRhQmRmYTh0Q24yZkZTeXJjYXUydTNyZkFOOGo3Y3lpcmc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHdBUTYzTEI1UURUR3lSQ2xpZjZBYzhhUDR1eE1WNno3WkFPM0l6VUZzZndsRmRYY3RONlZkeWdyb3lFVnRTRWdQeGR4aGJ0UGt2dTlJMURCaXExZlBSaVROaTlZT20zUWRhQmRmYTh0Q24yZkZTeXJjYXUydTNyZkFOOGo3Y3lpcmc?oc=5)
+
+---
+
+### [Medina-stjärnan drabbad av hjärnblödning: "Varit brutalt" - Svensk Damtidning](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkpRLWtwZzE4QmFCY3otVmpaNzd5UXFzZFowVlNtSjFSNE1CblhMbHQtSElRa21YeFozdFVONUxCSG00QmFYRGQ5ZG5SVDU0WFpYMHF5N0F1ODJCQXFGSXVkVlQ5aHpjcGcxMk5MOFNpVGxwRk1ieEJsLUUxcmxWRUtubjM0dFJzOWpnMFpqTG5tc1UxdktzYg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Svensk Damtidning](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkpRLWtwZzE4QmFCY3otVmpaNzd5UXFzZFowVlNtSjFSNE1CblhMbHQtSElRa21YeFozdFVONUxCSG00QmFYRGQ5ZG5SVDU0WFpYMHF5N0F1ODJCQXFGSXVkVlQ5aHpjcGcxMk5MOFNpVGxwRk1ieEJsLUUxcmxWRUtubjM0dFJzOWpnMFpqTG5tc1UxdktzYg?oc=5)
+
+---
+
+### [Svenska rapparen drabbad av en allvarlig hjärnblödning](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObC1STEt1RGtramRKTklySjVCbXVoSERpRG1mUjNNbVBRY2RZNk5qTzVtVFp4Szh6SHc1WWJMeGxZSzhCcUs5VFpYbGJCQnpJMnlpYm50c0tSczVFSFdvTHJjcEZtbFMySXJoVlY0RHkzS0xfQ3Z2cFVBMGdoUXpaVTRxSU9mOHRfbFFkd3BNdVZ5MENCVW9wNjhHQ3VQdmlpWjhjQ1lLblhmaTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Nyheter24](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObC1STEt1RGtramRKTklySjVCbXVoSERpRG1mUjNNbVBRY2RZNk5qTzVtVFp4Szh6SHc1WWJMeGxZSzhCcUs5VFpYbGJCQnpJMnlpYm50c0tSczVFSFdvTHJjcEZtbFMySXJoVlY0RHkzS0xfQ3Z2cFVBMGdoUXpaVTRxSU9mOHRfbFFkd3BNdVZ5MENCVW9wNjhHQ3VQdmlpWjhjQ1lLblhmaTA?oc=5)
+
+---
+
+### [Medina-Ali drabbad av allvarlig hjärnblödning: “Fånge i sin egen kropp”](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0dsRkNwcVV4Z25DR2xOOGxqcThWeTFfWWhncnNYU21mSENoa0M1LUhfakdZMWhoTVBOOVJBUnhpbTI5bDJSblh4T2tNaHdwNjlJMFlUcDhXWUVTTkQ4VElWMnd5amg1NUdkN1FZOEpuamtseGZRU3NINE8zZ2lxZEFkR0dDLTBCSF9JTEoteEhKYXZHeUlkcmk1SWt5dlJWNFdiYQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Hänt](https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0dsRkNwcVV4Z25DR2xOOGxqcThWeTFfWWhncnNYU21mSENoa0M1LUhfakdZMWhoTVBOOVJBUnhpbTI5bDJSblh4T2tNaHdwNjlJMFlUcDhXWUVTTkQ4VElWMnd5amg1NUdkN1FZOEpuamtseGZRU3NINE8zZ2lxZEFkR0dDLTBCSF9JTEoteEhKYXZHeUlkcmk1SWt5dlJWNFdiYQ?oc=5)
 
 ---
 

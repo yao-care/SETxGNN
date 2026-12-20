@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Entecavir. 9 förutsagda indikationer."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Entecavir?">
-<strong>Entecavir</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Entecavir</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Entecavir med de
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (19)
+
+### ["Att få slut på AIDS börjar med tillgång."](https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2xjMS1lY3F2UkF0azllUTJmc2FyTWZQTko3ZnJnQ1ZqNlFtVm5oWmNqQUpkX05FbXJoVi01WnBfbFdqUzBTejlyNDB5MkhwXzNydXhfOEVpNmhuUDJOZDgwZ204bklDcWFuUnoyQjMySWZz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2xjMS1lY3F2UkF0azllUTJmc2FyTWZQTko3ZnJnQ1ZqNlFtVm5oWmNqQUpkX05FbXJoVi01WnBfbFdqUzBTejlyNDB5MkhwXzNydXhfOEVpNmhuUDJOZDgwZ204bklDcWFuUnoyQjMySWZz?oc=5)
+
+---
+
+### [Innovativa insatser för att förebygga HIV-infektion i samhället.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzNDM3AtNldHS3VtT09NQ19ORk53MHA0cWFUZkdQVmdjQ19zR1plam8zRWphNUFqSzBycm96VjJ2OVdsdlhGdkF0OHJLOVJZVXJBR3ZxYzg3VEdITUE2VEhwem5hajdUOUREWDJjUGhQT1RxbHliMXVFVlJZWnVJLV80VWtDSVhT?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hiv-infektion</span>
+
+<span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzNDM3AtNldHS3VtT09NQ19ORk53MHA0cWFUZkdQVmdjQ19zR1plam8zRWphNUFqSzBycm96VjJ2OVdsdlhGdkF0OHJLOVJZVXJBR3ZxYzg3VEdITUE2VEhwem5hajdUOUREWDJjUGhQT1RxbHliMXVFVlJZWnVJLV80VWtDSVhT?oc=5)
+
+---
+
+### [Stärka insatserna för att förebygga HIV-infektion.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hiv-infektion</span>
+
+<span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zeE5jWEJTYU44VFplNUd6MWhuN3ZWME96elFpaEhEQ25jUC1Ba3pwX2hrUDN6bGk2Y0RtaXNwdllPMDF2RjRhaFo1LUZRYWV3RXR1RmFJZ1VQcDRFT2RCUHZWa0M4a291X05vQThWbVNZd1Y3NEhQRWJubDRwZw?oc=5)
+
+---
+
+### [Många människor förbiser lätt de tidiga symptomen på HIV-infektion.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hiv-infektion</span>
+
+<span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDNoYU0xM1A2UHBjQVhlYVlCZUdUT29OZW45SXV5VjBNYWE1d1VldjNmYkxuWXBHQVlWRHNRMHBxVVV5RHVUR2tuZ1M2RHZzYTZMc2x1UFYyZFR4Sm9jWUNWLXFZdG9Xc0tWUG9oUDdJZGtLS2pvaWdqY1F4RVVFLWZUM1dqUDVhOWpV?oc=5)
+
+---
+
+### [Från resultat till handling: Globala fondens projekt fortsätter att främja målet att utrota aids senast 2030.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGhqN1FWTDU3WXhMdXdJc212bmxKbHdoTU5IN0c5TzNHdmdfZFM4WUQ2dEQ3YTA3Zmx4S3BNRV9vUEhYaGxmdDRkS1VZWTU4TEtIZTY4amFXa000b2FzbThWWFJyRFZUNGNJblVieW1GOVM1SGJrUUgybjcyQ2NWR3FWdi1icldrdHZOY1hHMmdqd0c5b1Rkazc0Q25kZEFnMDFzdnNnMVJZazZlcUNmMzNSd3ZzbGRLUndmVG5GdWM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGhqN1FWTDU3WXhMdXdJc212bmxKbHdoTU5IN0c5TzNHdmdfZFM4WUQ2dEQ3YTA3Zmx4S3BNRV9vUEhYaGxmdDRkS1VZWTU4TEtIZTY4amFXa000b2FzbThWWFJyRFZUNGNJblVieW1GOVM1SGJrUUgybjcyQ2NWR3FWdi1icldrdHZOY1hHMmdqd0c5b1Rkazc0Q25kZEFnMDFzdnNnMVJZazZlcUNmMzNSd3ZzbGRLUndmVG5GdWM?oc=5)
+
+---
+
+### [De förlorade sin man och pappa i Aids: "Vi är så utifrån styrda, istället för att lyssna inå... - TV4 Nyheterna](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSVdwQjNRZmt1TnFSSVF5bnFmQ2U2QjFCSnRocE5qSTdNeFRsZlhhcXE5WEhBNWR6ek9qVUVFSTJTU1Z1UU9JdnNIMUVUTEd4WlRHdDBZSWlYdjZ3QVFYMHROY3ptOHhOT29FcU1NLVhiLVhjdlhfU1RrTUIyeW1Pb2xXVXpMcFRObXJUaXhVTzZubzNHN2pETzZoUy1iYl8tVzZGRWZyODRDZnRUU2MzenBEc1FDUzNKTy1NUXNqNVNBUzQ0VU1qZWxjTldUeFlTQm5iUzFHTTVlWmhJTmVIcENXYlNQV1NadUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSVdwQjNRZmt1TnFSSVF5bnFmQ2U2QjFCSnRocE5qSTdNeFRsZlhhcXE5WEhBNWR6ek9qVUVFSTJTU1Z1UU9JdnNIMUVUTEd4WlRHdDBZSWlYdjZ3QVFYMHROY3ptOHhOT29FcU1NLVhiLVhjdlhfU1RrTUIyeW1Pb2xXVXpMcFRObXJUaXhVTzZubzNHN2pETzZoUy1iYl8tVzZGRWZyODRDZnRUU2MzenBEc1FDUzNKTy1NUXNqNVNBUzQ0VU1qZWxjTldUeFlTQm5iUzFHTTVlWmhJTmVIcENXYlNQV1NadUE?oc=5)
+
+---
+
+### [Låt oss arbeta tillsammans för att få ett slut på AIDS-epidemin senast 2030.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNekpiZHRhakxUTE92UWtlTlBTWjNYVWtKaktSamRDLU14UjNwT3ZuekJrRnZfWnBUY2dydzB0eWJJRnlSWnhJRVJGRmMzblBHUjBvQXJJRFc2RV9reEFsbWdEUVlWRzJYaU8ydGZHdWpxRFgzVmFDcG9oLXliRm5weG00T3NkRjhJa0JjYUlJN0NmM0wwMHl3dm1B?oc=5)
+
+2026-12-10 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNekpiZHRhakxUTE92UWtlTlBTWjNYVWtKaktSamRDLU14UjNwT3ZuekJrRnZfWnBUY2dydzB0eWJJRnlSWnhJRVJGRmMzblBHUjBvQXJJRFc2RV9reEFsbWdEUVlWRzJYaU8ydGZHdWpxRFgzVmFDcG9oLXliRm5weG00T3NkRjhJa0JjYUlJN0NmM0wwMHl3dm1B?oc=5)
+
+---
 
 ### [Blodtjänst började testa blodgivare för hepatit E](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk9GemtkNVRGU3AyYmFIY2pCZ0pabEdpalVPaTJ3YzF1QWpWUTgxV0s0clNtcG5Ob2N4ZFNvOUkwdWZNYTg0WTB5QXhwSU1FUjVMQkZBR1ZxMFprcXdXd2dCNlg4SGticF8tc0FfZUVqWFh5clRUV1BQNk9hcVNraGY0S0k0WDVNdk9xNDB2MGJhbXhVNkdn?oc=5)
 
@@ -50,6 +120,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Entecavir med de
 <span class="news-basis">Koppling: “hepatit E” → förutsagd indikation ”hepatitis E virus infection” (L5)</span>
 
 Källa: [Veripalvelu](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk9GemtkNVRGU3AyYmFIY2pCZ0pabEdpalVPaTJ3YzF1QWpWUTgxV0s0clNtcG5Ob2N4ZFNvOUkwdWZNYTg0WTB5QXhwSU1FUjVMQkZBR1ZxMFprcXdXd2dCNlg4SGticF8tc0FfZUVqWFh5clRUV1BQNk9hcVNraGY0S0k0WDVNdk9xNDB2MGJhbXhVNkdn?oc=5)
+
+---
+
+### [Eliminera stigmatisering för att utöka möjligheterna att få ett slut på hiv/aids.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmgzRHB1dFRVeEo1RWI1TWpvX19aX0RiQTRjV3dINm9RUVZZVFhzVU8xLXNRYWttdUJsdHIwTjFoZHk1czFpcU9yLTl4czVoX0d4eHpuOXZzZHo2b3VpZkYtdjRST3drQTNUdGFsMnRzRk1SWUNlbkZ2ZFlPNlZoVzFkaFU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmgzRHB1dFRVeEo1RWI1TWpvX19aX0RiQTRjV3dINm9RUVZZVFhzVU8xLXNRYWttdUJsdHIwTjFoZHk1czFpcU9yLTl4czVoX0d4eHpuOXZzZHo2b3VpZkYtdjRST3drQTNUdGFsMnRzRk1SWUNlbkZ2ZFlPNlZoVzFkaFU?oc=5)
 
 ---
 

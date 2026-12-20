@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lactulose. 8 förutsagda indikationer."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lactulose?">
-<strong>Lactulose</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Lactulose</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,15 +40,25 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lactulose med de
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
 
 ### [Doktor Mikael om njursten: "Sitter en sten i vägen blir det kramp" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">njursten</span>
+
+<span class="news-basis">Koppling: “njursten” → förutsagd indikation ”nephrolithiasis” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5)
+
+---
+
+### [Funkar citronsaft mot njursten? Doktor Mikael svarar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHFDVWFzcS0xOWNLRUdaU3lrVElXNC1oUnRUU1M5eHNNeHNBVGNiZ0h1dl9xQlltTlJlMTljYkpzNWdGZVpYbXJpcVJmYi1xNVVnWXhfc3laVjY0YWhMTEZyMzJBb2VzSUlzbHcyTnd2WkVrbXhnb19oOEZZSGRJTE5uTmd0TVFOekN6T29NcjR5SUNSeXhnejQ1RkxFbzJrQ2c?oc=5)
 
 2026-12-10 <span class="news-indication-tag">njursten</span>
 
 <span class="news-basis">Koppling: “njursten” → förutsagd indikation ”nephrolithiasis” (L5)</span>
 
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5)
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHFDVWFzcS0xOWNLRUdaU3lrVElXNC1oUnRUU1M5eHNNeHNBVGNiZ0h1dl9xQlltTlJlMTljYkpzNWdGZVpYbXJpcVJmYi1xNVVnWXhfc3laVjY0YWhMTEZyMzJBb2VzSUlzbHcyTnd2WkVrbXhnb19oOEZZSGRJTE5uTmd0TVFOekN6T29NcjR5SUNSeXhnejQ1RkxFbzJrQ2c?oc=5)
 
 ---
 

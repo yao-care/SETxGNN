@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Urofollitropin. 9 förutsagda indikationer."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Urofollitropin?">
-<strong>Urofollitropin</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Urofollitropin</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Urofollitropin m
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (14)
+
+### [Abort-attack och migrant-migrän](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
+
+---
+
+### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5)
+
+---
+
+### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkR1RnRvVFQ3bGk1Nmp3M0VicmxTZ0VnVG9KVXNaUkxBZ3BOdndlOF9Gc2xlRUxVQzFjNEhFRTEtRTJwcEY4dU1CN0w4QXBfN3FQT1NRUWpob1lSVXh0aEtWVzI2UVM1WWg5MGkxbGRqRW1Wb3pRMWZKd1JGZzBXa3pra3ZyM0NJWEVxT2NOTHp6akszUjNfeThkcVlDUXU2Ry1aNVdZV3JHb3ljTlE?oc=5)
+
+---
+
+### [Tandgnissel kopplas till ångest och migrän men kan också vara till nytta](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [Yle](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5)
+
+---
+
+### [Så kan hjärnforskningen bidra till bättre vård mot migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
+
+---
+
+### [Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5)
+
+---
+
+### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+---
 
 ### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Acitretin. 4 förutsagda indikationer."
 permalink: /news/acitretin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Acitretin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Acitretin?">
-<strong>Acitretin</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 4 förutsagda indikationer.
+<strong>Acitretin</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 4 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -36,25 +36,35 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Acitretin med de
 <p><a href="{{ '/drugs/acitretin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
 
-### [Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
+### [Är svenskar mer fake än finnar?](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wN05YMk9FNHZSOE41STcwUjYtWFZxRlAxZUpiUktJMmpHVlBLQ1RJaWczaUpoRVZ4UnN3UmROU2FsbkM5cnFVSmY4SnZzQTJjb1BiV3ZxaE9lb3dhckJpTzhocTB4cXJCZVM4TUhWVQ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">Akne</span>
+2026-12-17 <span class="news-indication-tag">finnar</span>
 
-<span class="news-basis">Koppling: “Akne” → förutsagd indikation ”akne (acne (disease))” (L3)</span>
+<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L3)</span>
 
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
+Källa: [Yle](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wN05YMk9FNHZSOE41STcwUjYtWFZxRlAxZUpiUktJMmpHVlBLQ1RJaWczaUpoRVZ4UnN3UmROU2FsbkM5cnFVSmY4SnZzQTJjb1BiV3ZxaE9lb3dhckJpTzhocTB4cXJCZVM4TUhWVQ?oc=5)
 
 ---
 
 ### [Finnar i Sverige har svårt att rösta - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
 
-2026-12-10 <span class="news-indication-tag">finnar</span>
+2026-12-16 <span class="news-indication-tag">finnar</span>
 
 <span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L3)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5)
+
+---
+
+### [Egenbehandling eller medicin? – så behandlar du din akne - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Koppling: “Akne” → förutsagd indikation ”akne (acne (disease))” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVpFc3Y1RjJTUHM4a1hYbk03bVVsX0JxbzhWelJDbm8zcVZ0ZXRlMDFJQXdBMVM4RV9lekFJaTlZaDBUOU5wWU1BZXA0RDhrZ3lHcW9Zbl9BNm5yREQ5OEFHRzQ0NktKTm1PWVU3RjAtZWVPNTJYRGRuOFdIcVozdHcwcTNBZEZrLUwxTW9aenlDazNxYkswSTBnTWJDcHRqVXA3OQ?oc=5)
 
 ---
 

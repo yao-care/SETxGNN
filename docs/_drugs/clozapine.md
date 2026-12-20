@@ -5,10 +5,10 @@ parent: Hög evidens (L1-L2)
 nav_order: 113
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-15
 monitor_inn: "clozapine"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "schizophreniform disorder", "bipolar disorder", "major affective disorder", "attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "Malan overgrowth syndrome"]
-description: "Clozapine: predikterad ny indikation Manisk bipolär sjukdom (manic bipolar affective disorder) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 15 (giltiga: 13)"
+description: "Clozapine: predikterad ny indikation Manisk bipolär sjukdom (manic bipolar affective disorder) (evidensnivå L2). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 15)"
 ---
 
 # Clozapine
@@ -52,8 +52,8 @@ Klozapin är ett atypiskt antipsykotikum som finns på den svenska marknaden i t
 | Förutsagd ny indikation | Manisk bipolär sjukdom (manic bipolar affective disorder) |
 | TxGNN-förutsägelsepoäng | 0.9995 |
 | Evidensnivå | L2 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 13 av 15) |
-| Antal godkännanden | 15 (giltiga: 13) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 15 av 17) |
+| Antal godkännanden | 17 (giltiga: 15) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -111,7 +111,7 @@ Klozapin är registrerat som enkomponentsläkemedel i tablettform. Underlaget sa
 | 51787 | Clozapine Accord | Tablett | Accord Healthcare B.V. | Godkänd |
 | 63706 | Clozapine STADA | Tablett | STADA Arzneimittel AG | Godkänd |
 
-Tabellen visar 5 av 15 godkännanden i uppgifterna.
+Tabellen visar 5 av 17 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
 

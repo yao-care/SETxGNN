@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Procaine. 10 förutsagda indikationer."
 permalink: /news/procaine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Procaine?">
-<strong>Procaine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Procaine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Procaine med de 
 <li>methemoglobinemia</li>
 <li>methemoglobinemia, alpha type</li>
 <li>Tourette syndrome</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafylaktisk chock</span></li>
 <li>methemoglobin reductase deficiency</li>
 <li>hypertyreos (hyperthyroidism)</li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgi</span></li>
@@ -42,7 +42,47 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Procaine med de 
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (6)
+
+### [Professorn: Så fungerar sjukdomen fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgi</span>
+
+<span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
+
+---
+
+### [Dr Mikael: Alla dessa symptom kan man få vid fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgi</span>
+
+<span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
+
+---
+
+### [Ett bistick orsakade anafylaktisk chock hos en 91-årig man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMklxWDZrVlhkQjV1bFZJejB3b3k2RG9acEpieXlqSGkzdmZ3akl5T1Q1QkVYSE9CdDQ0c2hPR00ydlBQMmV2SE9RcUl1cnVmNEFBZzRUQmhjOEtKM2ZLcDBpcW5oaFlOVVBTb1NyZUdaSG91LXZZVjV4QnM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anafylaktisk chock</span>
+
+<span class="news-basis">Koppling: “anafylaktisk chock” → förutsagd indikation ”anaphylaxis” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMklxWDZrVlhkQjV1bFZJejB3b3k2RG9acEpieXlqSGkzdmZ3akl5T1Q1QkVYSE9CdDQ0c2hPR00ydlBQMmV2SE9RcUl1cnVmNEFBZzRUQmhjOEtKM2ZLcDBpcW5oaFlOVVBTb1NyZUdaSG91LXZZVjV4QnM?oc=5)
+
+---
+
+### [Äldre man drabbas av svår anafylaktisk chock efter att ha blivit stucken av ett bi.](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2MnJIYkVySU5xandqTk5paC1tLWwwLVNldVpJcTZMaHNJd2puT2lEQ21nSG5mNFF3ZmZHV2Z3RU9wSTNnUXRjQzJIUGxyLTlaVHZybWdJdG1lSVYtT3VpQlVFLWU4WTVLb1NEQXc0NXNwQnlzaTBR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anafylaktisk chock</span>
+
+<span class="news-basis">Koppling: “anafylaktisk chock” → förutsagd indikation ”anaphylaxis” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2MnJIYkVySU5xandqTk5paC1tLWwwLVNldVpJcTZMaHNJd2puT2lEQ21nSG5mNFF3ZmZHV2Z3RU9wSTNnUXRjQzJIUGxyLTlaVHZybWdJdG1lSVYtT3VpQlVFLWU4WTVLb1NEQXc0NXNwQnlzaTBR?oc=5)
+
+---
 
 ### [Professor Eva Kosek om fibromyalgi: ”Vi har sett tecken på inflammation i hjärnan” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
 

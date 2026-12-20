@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,41 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (21)
+## Relaterade nyheter (24)
+
+### [Från 2027 ingår vaccin mot vattkoppor i det nationella vaccinationsprogrammet för barn - Region Blekinge](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNmI0dHRrM3oyT0tvN0Q3VDFYYTNEaWtyYVh0WXItbUpVY1V0aE5iR0czUUVNUFAxMjYweGVGLWRfdGd1czkxcVBGSjZOU0pDT0l5Q2FWODd2UHdvVTRaNjc2YmZleFc1eG14eGhIOUpCSjNQWTVXNWh6dzhZNTdwbTNab3IwNkdKZ0JfUXhRUVlwenZCNUxWU3FXNGYzc0VBVlZDdUJBWE5vb2NoVDRhSFlsaEUtSnRVTFRmU0RUQ2FIVG5JNTRPUVFJNmRBQzlJWVlmc0ZUYjZKRHM2U1J1TFgzOGFTVlpvM1RabkNXOVNnZV9saFExMC1waGhBM0c1azl0ZVk5QVgxZFU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Region Blekinge](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNmI0dHRrM3oyT0tvN0Q3VDFYYTNEaWtyYVh0WXItbUpVY1V0aE5iR0czUUVNUFAxMjYweGVGLWRfdGd1czkxcVBGSjZOU0pDT0l5Q2FWODd2UHdvVTRaNjc2YmZleFc1eG14eGhIOUpCSjNQWTVXNWh6dzhZNTdwbTNab3IwNkdKZ0JfUXhRUVlwenZCNUxWU3FXNGYzc0VBVlZDdUJBWE5vb2NoVDRhSFlsaEUtSnRVTFRmU0RUQ2FIVG5JNTRPUVFJNmRBQzlJWVlmc0ZUYjZKRHM2U1J1TFgzOGFTVlpvM1RabkNXOVNnZV9saFExMC1waGhBM0c1azl0ZVk5QVgxZFU?oc=5)
+
+---
+
+### [Vaccin mot vattkoppor införs i barnvaccinationsprogrammet - Region Dalarna](https://news.google.com/rss/articles/CBMivwFBVV95cUxONlEzN0xoS0JSSXRxX0RzOFpkS0pqX1BPWjIwdmpKY2V5LXctM3BIRUpTNnBNOG5XSFllZlhQMDJpWmQ5VmJjVFJ6UG5zYWdsc3E5bkN1TGF5VVI5SWdQSGQxZVk0ZldvWWZBUHpNYTRyeWs2bDQ0Z1RSVTRlT240cjRnTmJVMThDMXdJZlYwUmRCc29QRzJYcGt2RHI4Z2s5R2s4Q1RHZ0oxallQa0huN19xdDNIa21wanVjdWl4OA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Region Dalarna](https://news.google.com/rss/articles/CBMivwFBVV95cUxONlEzN0xoS0JSSXRxX0RzOFpkS0pqX1BPWjIwdmpKY2V5LXctM3BIRUpTNnBNOG5XSFllZlhQMDJpWmQ5VmJjVFJ6UG5zYWdsc3E5bkN1TGF5VVI5SWdQSGQxZVk0ZldvWWZBUHpNYTRyeWs2bDQ0Z1RSVTRlT240cjRnTmJVMThDMXdJZlYwUmRCc29QRzJYcGt2RHI4Z2s5R2s4Q1RHZ0oxallQa0huN19xdDNIa21wanVjdWl4OA?oc=5) · [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYW5ybk5UeHI1cjl2NVJLYllzRlFobWozZnNpWkxMbG1EcG02M2ptQ0tCa05KRUQwdm1tWVdEWE5iUWM3Q2owRkFXcVRfWmo5YW9hYTV5M1BJanVJV3FLX2hFMDd3MGR3M3diQ2JaNzc5TUZxSHpOR1NtQWdYTk5tMkxud2xWNkFNcUZLY1UzV21VQWkxc3ZQTTZoOGRoWlA2bHBVNnJzWGpaNkE?oc=5)
+
+---
+
+### [Vaccination mot vattkoppor införs för barn från årsskiftet](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTNUYzRPS2J4T3owM3RJOW1wcWg3cXFPczBOUzYySXBUR3J1Q25jMHFYTXB6VmxuLXBEbGNOdWw5ekNobDFBdXgtSHJ5Rk9uSS1ranNZQm91QjhJbElWVVBGb2dNTEt0NEpya3M3STdMbU1wQTdxREV5T0FkTXRudUhfRnRfeWJFU0tYRkFfbmJGTjQwY2otVUdrYXZET3ZnZEtxMnp5YnUxUEg5SjVJN0tKMUtDc1UzRVc4bW5YRGNrOGpzUmNF?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTTNUYzRPS2J4T3owM3RJOW1wcWg3cXFPczBOUzYySXBUR3J1Q25jMHFYTXB6VmxuLXBEbGNOdWw5ekNobDFBdXgtSHJ5Rk9uSS1ranNZQm91QjhJbElWVVBGb2dNTEt0NEpya3M3STdMbU1wQTdxREV5T0FkTXRudUhfRnRfeWJFU0tYRkFfbmJGTjQwY2otVUdrYXZET3ZnZEtxMnp5YnUxUEg5SjVJN0tKMUtDc1UzRVc4bW5YRGNrOGpzUmNF?oc=5)
+
+---
 
 ### [Nu erbjuds barn i Västerbotten vaccin mot vattkoppor - SVT Nyheter](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0xGMHVHbjgtT3Z6OHJxTnJfWjllNmwyUUwybU9VTVJGdjdZZ1Q1ODZRTWcydVBDQ2Q3MFlLOVAzTS0wdUx3bzZ2RmVoWFRIZ1JOZWZsSGhzSExzTFNKNnVGVXhwUXBRc05jOEZ4VEZncXY1SUpjS0IzTWV3YWFrZ255LUtyTVpJTHh5emVWWmxjVEJhNHUtYVJsT1lHcFFHamY1Y283Zw?oc=5)
 
-2026-12-11 <span class="news-indication-tag">vattkoppor</span>
+2026-12-12 <span class="news-indication-tag">vattkoppor</span>
 
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 

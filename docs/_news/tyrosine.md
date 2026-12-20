@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Tyrosine. 10 förutsagda indikationer."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om Tyrosine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Tyrosine?">
-<strong>Tyrosine</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Tyrosine</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Tyrosine med de 
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5)
+
+---
 
 ### [Juryn blir berörd när kören The rocking pots intar scenen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVFBaDQ1MklpMzZzZV9jd1FRYnlzZUJhNlZPT0VEOExzdGdQUlpIVlZiRVZyZVRwQlBnay1KV0t5b2VhY2wzTUtIeGc1M05ZT3lpRV9FME04SkRnam5rcFktNmJrZW9JQUpfcENoRVpzenFWSEY5WTVUaHl5eFZlVzZjdjFZck1nemZMX3lwV1c1WVBmSWFpOXFmYjZfaU9MLV96TUdDXzBCdw?oc=5)
 

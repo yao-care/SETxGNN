@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Droperidol. 10 förutsagda indikationer."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Droperidol?">
-<strong>Droperidol</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Droperidol</strong> har för närvarande <strong>39 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,127 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (29)
+## Relaterade nyheter (39)
+
+### [”Är det adhd – eller bara brist på feminism i samhället?” - Dagens Nyheter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYURjbVQzUVNpcndRMFExQkRmQjFXelVRN2YtbHZ2ZVFVN0Vyd3Y1Zm9SLUF6elpQTER4dExCOW5OMVExNEltNC0xLTdvUUE2ZnR2bHU3YXpwbkJUNlMwbExyT0RVNXZmb0FYQ0FZM3MzRk50eWN6cUJZWDl5QzhyOXl0MFo?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYURjbVQzUVNpcndRMFExQkRmQjFXelVRN2YtbHZ2ZVFVN0Vyd3Y1Zm9SLUF6elpQTER4dExCOW5OMVExNEltNC0xLTdvUUE2ZnR2bHU3YXpwbkJUNlMwbExyT0RVNXZmb0FYQ0FZM3MzRk50eWN6cUJZWDl5QzhyOXl0MFo?oc=5)
+
+---
+
+### ["Vi kan åka till månen, men inte stoppa en förkylning – förödmjukande för mänskligheten" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5)
+
+2026-12-19 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5)
+
+---
+
+### [Adhd-kritiken slår tillbaka mot psykoanalysen](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHRRVVlHc2hBZ3Q4Q2J0alRuT0FINlNxRDNUUzJ2bHpnT1NoSXMxaWYybjNUeTJhM0c5NDZReVh0RDhScVo2dVFSeDl2NDJIaFVLVk4tZTlVLUtFT01iTFFjbHh6bGFmaHFUT3dRRjk3OUxWVnZXalRRVXNFQVFtSXFUZkZmeWNSa2pMMnZWWXdBOEQ1Rk90a1pwWEJyenJzVWJr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Kvartal](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHRRVVlHc2hBZ3Q4Q2J0alRuT0FINlNxRDNUUzJ2bHpnT1NoSXMxaWYybjNUeTJhM0c5NDZReVh0RDhScVo2dVFSeDl2NDJIaFVLVk4tZTlVLUtFT01iTFFjbHh6bGFmaHFUT3dRRjk3OUxWVnZXalRRVXNFQVFtSXFUZkZmeWNSa2pMMnZWWXdBOEQ1Rk90a1pwWEJyenJzVWJr?oc=5)
+
+---
+
+### [Influencern fick ADHD mitt i livet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzEyanh1Zm1KeWN0UnpSbnBQemZYVEFZakQ4TDJxSW4wb191eUpzXzVzOThBMUFfX3I0bmN6V1F2TU1tR1B5ZExXZEFtX1VGVGZQQ3VnLWQ4YU1mUHRpemlnQ0JrU3AwSGxmNUVwZWxkMGs4MnlpdnFlcVdXX3lzRWNKOXoybkhDaGJF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzEyanh1Zm1KeWN0UnpSbnBQemZYVEFZakQ4TDJxSW4wb191eUpzXzVzOThBMUFfX3I0bmN6V1F2TU1tR1B5ZExXZEFtX1VGVGZQQ3VnLWQ4YU1mUHRpemlnQ0JrU3AwSGxmNUVwZWxkMGs4MnlpdnFlcVdXX3lzRWNKOXoybkhDaGJF?oc=5)
+
+---
+
+### [Experten sågar populära husmorsknepet mot förkylning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
+
+---
+
+### [Etikpodden: ADHD-diagnos på gott och ont - Region Skåne](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVpyNDBaYXFXUDl4UHNEZDIxVmJwRThnZEJidU5aTW9iaWRKT3dtcmVvRHRURk51NE9EV2NfMjAxZlFfLV9meVZIM3JvZzFRTDFvWk9nUHpuakRoLUZQNE1vdHR6aUstRm9XWUJLcmZRMVBxaTR4S0V4TUg3ODZRX0E4M0FaMHBTUndZT1FKdHp3MUdJMjQwdzJvUnNuUHV6TWJLTGtpb1J6RWpE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Region Skåne](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVpyNDBaYXFXUDl4UHNEZDIxVmJwRThnZEJidU5aTW9iaWRKT3dtcmVvRHRURk51NE9EV2NfMjAxZlFfLV9meVZIM3JvZzFRTDFvWk9nUHpuakRoLUZQNE1vdHR6aUstRm9XWUJLcmZRMVBxaTR4S0V4TUg3ODZRX0E4M0FaMHBTUndZT1FKdHp3MUdJMjQwdzJvUnNuUHV6TWJLTGtpb1J6RWpE?oc=5)
+
+---
+
+### [ADHD-krig och kokain i handskfacket: Frasse Levinssons årskrönika 2026](https://news.google.com/rss/articles/CBMidEFVX3lxTE03a25PTXBUTUxvYl9KcU9LYTdReVV0YW1qTWNlamZRcmlmTVBmbUxZVDhNalhMODBBbWxyenlFYTdOYTlqaFo3VXA1WFlqUG1KaWoydVc3aWxtRlQzOE5JcVZ5cU9sZ2dhN1F5amUyUl9OLUNz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [ETC.se](https://news.google.com/rss/articles/CBMidEFVX3lxTE03a25PTXBUTUxvYl9KcU9LYTdReVV0YW1qTWNlamZRcmlmTVBmbUxZVDhNalhMODBBbWxyenlFYTdOYTlqaFo3VXA1WFlqUG1KaWoydVc3aWxtRlQzOE5JcVZ5cU9sZ2dhN1F5amUyUl9OLUNz?oc=5)
+
+---
+
+### [Cecilia gör författardebut med julig barnbok – låter tomten ha autism och nissen ADHD](https://news.google.com/rss/articles/CBMizgFBVV95cUxQX180MDVYSEQyQXVjV2VIMEZWRzdEM0lPZGtKU1E5d1FSVHpiWUI1Q1dTUWFQLUF4eTExTXhpOUFRZUJEaEh1OGdwZEFMcFQwY2luRjk4Y0VaNzVzM0NqRDJLQ0Z2UDFtYUNtdUFLb003WXI4NTRtZmxHbWoySlY2SF8ydGs3VVI4V1RSYURiYXhJWnd5QjVLdEVMZHRPWHJwZ0FMZlZLRHV6S3Z4UENDQ1lTcmJ3bzdKb05rOWY2bXJiSDUwMXh5ZTdGVUNUZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Lokalpressen](https://news.google.com/rss/articles/CBMizgFBVV95cUxQX180MDVYSEQyQXVjV2VIMEZWRzdEM0lPZGtKU1E5d1FSVHpiWUI1Q1dTUWFQLUF4eTExTXhpOUFRZUJEaEh1OGdwZEFMcFQwY2luRjk4Y0VaNzVzM0NqRDJLQ0Z2UDFtYUNtdUFLb003WXI4NTRtZmxHbWoySlY2SF8ydGs3VVI4V1RSYURiYXhJWnd5QjVLdEVMZHRPWHJwZ0FMZlZLRHV6S3Z4UENDQ1lTcmJ3bzdKb05rOWY2bXJiSDUwMXh5ZTdGVUNUZw?oc=5)
+
+---
+
+### [Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
+
+---
+
+### [Maträtten som hjälper mot förkylning – forskare bekräftar - Marcus Oscarsson](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW8tSTZXcTM0cExoRlo3czRTVERZekVvek9wMi1vMjB1RjcyMzVTdERTNTJzd1F4aUlhQnd0MU5LbjZ6VGU2dllGYkE4RGlPNGVla2tjc2RLTjhvdzhKbHdua05ORkprejl3aHhSTklGc0t6U3dxNUZ6NEF3QUQ4Nkw4TlBFbWVFQ0hz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [Marcus Oscarsson](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW8tSTZXcTM0cExoRlo3czRTVERZekVvek9wMi1vMjB1RjcyMzVTdERTNTJzd1F4aUlhQnd0MU5LbjZ6VGU2dllGYkE4RGlPNGVla2tjc2RLTjhvdzhKbHdua05ORkprejl3aHhSTklGc0t6U3dxNUZ6NEF3QUQ4Nkw4TlBFbWVFQ0hz?oc=5)
+
+---
+
+### [Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5)
+
+---
+
+### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolär sjukdom</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+---
 
 ### [Läraren: Så kan AI bli en superkraft för dig med ADHD - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXJ3TVE2Y3BjYkVORmZiYTM5QjVWdk1QZlQ4elNtbGJzbjZkZHBlZnlqRzkzOGd2MmYzSTlNNHg3enVCWmZIOUthZkwtZ29lZ1ozZ0pDUjd2YmxFX2Q0Z2dmZHo3WWtVNERtcVNfalBGZExiMWJ2cDFPcUg5TnN3NzFfd1JIY1pFRVpYUl9FTGwzQ3M?oc=5)
 
@@ -54,16 +174,6 @@ Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTX
 
 ---
 
-### [Experten sågar populära husmorsknepet mot förkylning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">förkylning</span>
-
-<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
-
----
-
 ### [Blondinbella om adhd-diagnosen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
 
 2026-12-12 <span class="news-indication-tag">ADHD</span>
@@ -71,16 +181,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3E
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDV4eFI0YW5GY280WlZKN2Rfc2ZrbTJVY1pkN0R5M3B2SEZjcDhVNkppYVhYMVcxMnBHNC1oVUZiampXWEU0QkFxdlp0SHlmbXJMajlmSXM3X2daOHUyNTEwbWljRmFlQlUyUXNONGZMeW5nQk1jaUxaWTVvV0ltVGZJRWJad09FR2c?oc=5)
-
----
-
-### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">bipolär sjukdom</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Endast modellprediktion (L5)
 nav_order: 253
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "LATANOPROST"
 predicted_indications: ["visceral calciphylaxis", "hypotrichosis simplex of the scalp", "venous thoracic outlet syndrome", "arterial thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "congenital hypotrichosis milia", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis"]
 description: "Latanoprost: predikterad ny indikation Visceral calciphylaxis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): minst 20"
@@ -52,7 +52,7 @@ Latanoprost är en prostaglandin F2-alfa-analog som ursprungligen används för 
 | Förutsagd ny indikation | Visceral calciphylaxis |
 | TxGNN-förutsägelsepoäng | 0.9983 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 20) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: minst 19) |
 | Antal godkännanden | minst 20 |
 | Rekommenderat beslut | Avvakta |
 
@@ -97,7 +97,7 @@ Nedan visas fem av dem. Indikationstext saknas i registret för dessa produkter.
 | 51352 | Monoprost | Ögondroppar, lösning | Laboratoires THEA | Godkänd |
 | 46521 | Monoprost | Ögondroppar, lösning i endosbehållare | Laboratoires THEA | Godkänd |
 | 12716 | Xalatan | Ögondroppar, lösning | Viatris Healthcare Limited | Godkänd |
-| 41820 | Latanoprost Sandoz | Ögondroppar, lösning | Sandoz A/S | Godkänd |
+| 41820 | Latanoprost Sandoz | Ögondroppar, lösning | Sandoz A/S | Avregistrerad |
 | 42659 | Latanoprost Actavis | Ögondroppar, lösning | Actavis Group PTC ehf. | Godkänd |
 
 Tabellen visar 5 av minst 20 godkännanden; uppgifterna innehåller bara en del av godkännandena, så listan kan vara ofullständig.

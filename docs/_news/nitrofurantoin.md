@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Nitrofurantoin. 10 förutsagda indikationer."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Nitrofurantoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Nitrofurantoin</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Nitrofurantoin m
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">Gikt</span>
+
+<span class="news-basis">Koppling: “Gikt” → förutsagd indikation ”Gikt (gout)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
+
+---
 
 ### [Patienter med gikt utvecklar leddeformiteter och binjureinsufficiens på grund av självmedicinering.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzA0MTNiN3dDWVVWNDNPYjNwMF9rWG95SFZTbnc3SHp0MUlFQ0FvWUtXVXhJb2dLTGxJVHVzY3MzSElxSFRuSmRrZGtvZFAtUmc3NkQ4ek9DWmQ0WTRUQkVpdFBjRWVGc2M4X29taWk3ajNBUU00RXo4bTdzeFB5LUdDbUYyTlNyazZtd0lWbTF2TnNqR1R6cnRkTQ?oc=5)
 

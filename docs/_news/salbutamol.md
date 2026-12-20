@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Salbutamol. 8 förutsagda indikationer."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Salbutamol?">
-<strong>Salbutamol</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Salbutamol</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Salbutamol med d
 <li>nasal sjukdom (nasal cavity disease)</li>
 <li>Faryngit (pharyngitis)</li>
 <li>acute laryngopharyngitis</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafylaktisk chock</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 förkylning</span></li>
 <li>atopic conjunctivitis</li>
 <li>Anorektal striktur (anorectal stricture)</li>
@@ -40,15 +40,55 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Salbutamol med d
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (5)
+
+### ["Vi kan åka till månen, men inte stoppa en förkylning – förödmjukande för mänskligheten" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5)
+
+2026-12-19 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5)
+
+---
 
 ### [Experten sågar populära husmorsknepet mot förkylning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">förkylning</span>
+2026-12-18 <span class="news-indication-tag">förkylning</span>
 
 <span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
+
+---
+
+### [Maträtten som hjälper mot förkylning – forskare bekräftar - Marcus Oscarsson](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW8tSTZXcTM0cExoRlo3czRTVERZekVvek9wMi1vMjB1RjcyMzVTdERTNTJzd1F4aUlhQnd0MU5LbjZ6VGU2dllGYkE4RGlPNGVla2tjc2RLTjhvdzhKbHdua05ORkprejl3aHhSTklGc0t6U3dxNUZ6NEF3QUQ4Nkw4TlBFbWVFQ0hz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [Marcus Oscarsson](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW8tSTZXcTM0cExoRlo3czRTVERZekVvek9wMi1vMjB1RjcyMzVTdERTNTJzd1F4aUlhQnd0MU5LbjZ6VGU2dllGYkE4RGlPNGVla2tjc2RLTjhvdzhKbHdua05ORkprejl3aHhSTklGc0t6U3dxNUZ6NEF3QUQ4Nkw4TlBFbWVFQ0hz?oc=5)
+
+---
+
+### [Ett bistick orsakade anafylaktisk chock hos en 91-årig man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMklxWDZrVlhkQjV1bFZJejB3b3k2RG9acEpieXlqSGkzdmZ3akl5T1Q1QkVYSE9CdDQ0c2hPR00ydlBQMmV2SE9RcUl1cnVmNEFBZzRUQmhjOEtKM2ZLcDBpcW5oaFlOVVBTb1NyZUdaSG91LXZZVjV4QnM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anafylaktisk chock</span>
+
+<span class="news-basis">Koppling: “anafylaktisk chock” → förutsagd indikation ”anaphylaxis” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMklxWDZrVlhkQjV1bFZJejB3b3k2RG9acEpieXlqSGkzdmZ3akl5T1Q1QkVYSE9CdDQ0c2hPR00ydlBQMmV2SE9RcUl1cnVmNEFBZzRUQmhjOEtKM2ZLcDBpcW5oaFlOVVBTb1NyZUdaSG91LXZZVjV4QnM?oc=5)
+
+---
+
+### [Äldre man drabbas av svår anafylaktisk chock efter att ha blivit stucken av ett bi.](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2MnJIYkVySU5xandqTk5paC1tLWwwLVNldVpJcTZMaHNJd2puT2lEQ21nSG5mNFF3ZmZHV2Z3RU9wSTNnUXRjQzJIUGxyLTlaVHZybWdJdG1lSVYtT3VpQlVFLWU4WTVLb1NEQXc0NXNwQnlzaTBR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anafylaktisk chock</span>
+
+<span class="news-basis">Koppling: “anafylaktisk chock” → förutsagd indikation ”anaphylaxis” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2MnJIYkVySU5xandqTk5paC1tLWwwLVNldVpJcTZMaHNJd2puT2lEQ21nSG5mNFF3ZmZHV2Z3RU9wSTNnUXRjQzJIUGxyLTlaVHZybWdJdG1lSVYtT3VpQlVFLWU4WTVLb1NEQXc0NXNwQnlzaTBR?oc=5)
 
 ---
 

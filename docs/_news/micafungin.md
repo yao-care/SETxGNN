@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Micafungin. 1 förutsagda indikationer."
 permalink: /news/micafungin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om Micafungin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Micafungin?">
-<strong>Micafungin</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 1 förutsagda indikationer.
+<strong>Micafungin</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Micafungin med d
 <p><a href="{{ '/drugs/micafungin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (4)
+
+### [Varannan kvinna får urinvägsinfektion minst en gång - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUZjc3hnNzlnNWUzSEF0NEVxWklYRm5ORTNMb0hwZlVmZ2I5TFN6VUY1aWxpQVJtZVYya1drMzlWMmtCVHNfZU1YdTVLQVZ1X25BWGdvZ1dabFBDb29tZl9uNW9Qbk53a0J5MGQtMU1YX0RYbG9aakVzR2JSems5U2MwajlUR3dvdkNfVDN6RDdKOG4wTnEtT1RtbV9LbFdpM2c?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Urinvägsinfektion</span>
+
+<span class="news-basis">Koppling: “Urinvägsinfektion” → förutsagd indikation ”Urinvägsinfektion (urinary tract infection (disease))” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUZjc3hnNzlnNWUzSEF0NEVxWklYRm5ORTNMb0hwZlVmZ2I5TFN6VUY1aWxpQVJtZVYya1drMzlWMmtCVHNfZU1YdTVLQVZ1X25BWGdvZ1dabFBDb29tZl9uNW9Qbk53a0J5MGQtMU1YX0RYbG9aakVzR2JSems5U2MwajlUR3dvdkNfVDN6RDdKOG4wTnEtT1RtbV9LbFdpM2c?oc=5)
+
+---
+
+### [Finns två sorters urinvägsinfektion: ”Kan i värsta fall drabbas av blodförgiftning” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlIzSGNQZzhZLW0wM0cxbWszdnZ1dGVZMkVaMzFQVjN2dXdwWWFZZEdoOXFiczFTR09vUkphUmoySUlBRUpBNG9tY0JIbHZ3S29lUmM0bFZtYlh0SUdzOU9ZcHNyR2xYaFFleldVMF94SUppRGswWFZId2VPMU5QMUhrdUxzODk0UUdubzZSSHUyU25hTW5Nd0l3cl9tNHJFRktFdGpHdnRGZmVycjVQaUtfd05fXzFpVmlCU1VZdFgwQ1c1SEVxRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Urinvägsinfektion</span>
+
+<span class="news-basis">Koppling: “Urinvägsinfektion” → förutsagd indikation ”Urinvägsinfektion (urinary tract infection (disease))” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlIzSGNQZzhZLW0wM0cxbWszdnZ1dGVZMkVaMzFQVjN2dXdwWWFZZEdoOXFiczFTR09vUkphUmoySUlBRUpBNG9tY0JIbHZ3S29lUmM0bFZtYlh0SUdzOU9ZcHNyR2xYaFFleldVMF94SUppRGswWFZId2VPMU5QMUhrdUxzODk0UUdubzZSSHUyU25hTW5Nd0l3cl9tNHJFRktFdGpHdnRGZmVycjVQaUtfd05fXzFpVmlCU1VZdFgwQ1c1SEVxRQ?oc=5)
+
+---
 
 ### [Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5)
 

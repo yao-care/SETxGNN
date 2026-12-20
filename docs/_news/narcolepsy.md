@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om narkolepsi (narcolepsy)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om narkolepsi (narcolepsy). 2 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om narkolepsi (narcolepsy). 3 artiklar, 1 relaterade läkemedel."
 permalink: /news/narcolepsy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om narkolepsi (narcolepsy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om narkolepsi (narcolepsy)?">
-<strong>narkolepsi (narcolepsy)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>narkolepsi (narcolepsy)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”narkolepsi” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Paula fick narkolepsi och sov i skolan: ”Jag skämdes – som om jag var lat” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlNuVC0xeXhTbnV4d3hlWm5wempIQUg3UVc0X253Y1I4Mkl0d2E1YzhudGJMOVl3WkloNGhHQlhSTndOTmxGQVdfRlR1OVNXSFJDNGxFbDdrWlVNZUZHbUptcUJTeGlNWWpXak5pOU4zVmlwYi1FY3k2b3VUMVNIQUZLNXNweXFneVJtRnhWVEJReUIwV241YkQ0eXJHamsxaktId1hDVUxWakNLUG9JWGtBSHFfVDVXZEE?oc=5)
+
+2026-12-16
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlNuVC0xeXhTbnV4d3hlWm5wempIQUg3UVc0X253Y1I4Mkl0d2E1YzhudGJMOVl3WkloNGhHQlhSTndOTmxGQVdfRlR1OVNXSFJDNGxFbDdrWlVNZUZHbUptcUJTeGlNWWpXak5pOU4zVmlwYi1FY3k2b3VUMVNIQUZLNXNweXFneVJtRnhWVEJReUIwV241YkQ0eXJHamsxaktId1hDVUxWakNLUG9JWGtBSHFfVDVXZEE?oc=5)
+
+---
 
 ### [Fick narkolepsi efter vaccinet: ”Frustrerad att man inte hjälpt oss efteråt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivwFBVV95cUxONElRWGFFVXdIT2h5UC13d1dFZEJydW5uLUdHcnpnTnJXN2d3dmNlVVdNYVJMZG80S0VVei1GaHZBdTIyYjZCam1qYkVvTVM5QXdnU3o1TzR1cFZEZkFsZWNMaExpYzhNQVE0dS1NUG1ENHYzenZtUjg1MWZQZmEwWnZYcFpmNy1QQlBGcWwzR2o0d0YwS2ZjUDE3VU0weFRQRHV3V0NIbE9IY1ZvYTc5bUZMVGNuRnVFYlpQVnNybw?oc=5)
 

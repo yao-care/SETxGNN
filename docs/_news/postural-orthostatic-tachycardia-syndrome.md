@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om POTS (postural orthostatic tachycardia syndrome)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om POTS (postural orthostatic tachycardia syndrome). 3 artiklar, 2 relaterade läkemedel."
+description: "Hälsonyheter om POTS (postural orthostatic tachycardia syndrome). 4 artiklar, 2 relaterade läkemedel."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 2 relaterade läkemedel.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 2 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”POTS” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5)
+
+2026-12-12
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5)
+
+---
 
 ### [Juryn blir berörd när kören The rocking pots intar scenen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVFBaDQ1MklpMzZzZV9jd1FRYnlzZUJhNlZPT0VEOExzdGdQUlpIVlZiRVZyZVRwQlBnay1KV0t5b2VhY2wzTUtIeGc1M05ZT3lpRV9FME04SkRnam5rcFktNmJrZW9JQUpfcENoRVpzenFWSEY5WTVUaHl5eFZlVzZjdjFZck1nemZMX3lwV1c1WVBmSWFpOXFmYjZfaU9MLV96TUdDXzBCdw?oc=5)
 

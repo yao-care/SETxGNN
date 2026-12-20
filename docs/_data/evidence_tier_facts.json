@@ -17,7 +17,7 @@
     "l": "L1",
     "i": "Mantelcellslymfom",
     "lt": 4,
-    "lv": 4,
+    "lv": 3,
     "r": 1,
     "rs": "Meningen ”data om verkningsmekanismen saknas” ersatt med utdrag ur amerikansk produktinformation",
     "x": 0
@@ -115,8 +115,8 @@
     "u": "/drugs/clozapine/",
     "l": "L2",
     "i": "Manisk bipolär sjukdom",
-    "lt": 15,
-    "lv": 13,
+    "lt": 17,
+    "lv": 15,
     "r": 1,
     "rs": "„fast status/antal“ → hänvisning till snabböversikten och tabellen",
     "x": 0
@@ -611,7 +611,7 @@
     "l": "L4",
     "i": "HIV infectious disease",
     "lt": 0,
-    "lv": 20,
+    "lv": 17,
     "r": 2,
     "rs": "Borttaget: ”och alla svenska godkännanden är indragna”",
     "x": 0
@@ -1221,17 +1221,6 @@
     "x": 0
    },
    {
-    "t": "Latanoprost",
-    "u": "/drugs/latanoprost/",
-    "l": "L5",
-    "i": "visceral calciphylaxis",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
-    "x": 0
-   },
-   {
     "t": "Levetiracetam",
     "u": "/drugs/levetiracetam/",
     "l": "L5",
@@ -1430,17 +1419,6 @@
     "x": 0
    },
    {
-    "t": "Salbutamol",
-    "u": "/drugs/salbutamol/",
-    "l": "L5",
-    "i": "Papillär konjunktivit",
-    "lt": 0,
-    "lv": 20,
-    "r": 5,
-    "rs": "Rättat: förslagets premiss om indragna godkännanden",
-    "x": 0
-   },
-   {
     "t": "Simvastatin",
     "u": "/drugs/simvastatin/",
     "l": "L5",
@@ -1515,17 +1493,6 @@
     "lv": 20,
     "r": 2,
     "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
-    "x": 0
-   },
-   {
-    "t": "Valsartan",
-    "u": "/drugs/valsartan/",
-    "l": "L5",
-    "i": "Malign hypertensiv njursjukdom",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -1650,14 +1617,14 @@
     "x": 0
    },
    {
-    "t": "Ipratropium",
-    "u": "/drugs/ipratropium/",
+    "t": "Latanoprost",
+    "u": "/drugs/latanoprost/",
     "l": "L5",
-    "i": "nasal cavity disease",
+    "i": "visceral calciphylaxis",
     "lt": 0,
     "lv": 19,
-    "r": 4,
-    "rs": "„- Utreda om någon produkt kan marknadsföras.“ → „- Utreda vilka produkter som marknadsförs; aktuella antal…",
+    "r": 2,
+    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
     "x": 0
    },
    {
@@ -1669,6 +1636,17 @@
     "lv": 19,
     "r": 1,
     "rs": "Borttaget: ”Samtliga svenska godkännanden för naproxen är dessutom avregistrerade”",
+    "x": 0
+   },
+   {
+    "t": "Salbutamol",
+    "u": "/drugs/salbutamol/",
+    "l": "L5",
+    "i": "Papillär konjunktivit",
+    "lt": 0,
+    "lv": 19,
+    "r": 5,
+    "rs": "Rättat: förslagets premiss om indragna godkännanden",
     "x": 0
    },
    {
@@ -1691,17 +1669,6 @@
     "lv": 19,
     "r": 2,
     "rs": "Borttaget: ”Samtliga 20 godkännanden är avregistrerade och inga har någon registrerad indikationstext”",
-    "x": 0
-   },
-   {
-    "t": "Zolmitriptan",
-    "u": "/drugs/zolmitriptan/",
-    "l": "L5",
-    "i": "atrophoderma vermiculata",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Borttaget: ”och alla svenska godkännanden är indragna”",
     "x": 0
    },
    {
@@ -1815,6 +1782,17 @@
     "x": 0
    },
    {
+    "t": "Ipratropium",
+    "u": "/drugs/ipratropium/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 0,
+    "lv": 18,
+    "r": 4,
+    "rs": "„- Utreda om någon produkt kan marknadsföras.“ → „- Utreda vilka produkter som marknadsförs; aktuella antal…",
+    "x": 0
+   },
+   {
     "t": "Isoleucine",
     "u": "/drugs/isoleucine/",
     "l": "L5",
@@ -1896,6 +1874,17 @@
     "u": "/drugs/threonine/",
     "l": "L5",
     "i": "Gastropares",
+    "lt": 0,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Valsartan",
+    "u": "/drugs/valsartan/",
+    "l": "L5",
+    "i": "Malign hypertensiv njursjukdom",
     "lt": 0,
     "lv": 18,
     "r": 0,
@@ -2013,6 +2002,17 @@
     "x": 0
    },
    {
+    "t": "Zolmitriptan",
+    "u": "/drugs/zolmitriptan/",
+    "l": "L5",
+    "i": "atrophoderma vermiculata",
+    "lt": 0,
+    "lv": 17,
+    "r": 2,
+    "rs": "Borttaget: ”och alla svenska godkännanden är indragna”",
+    "x": 0
+   },
+   {
     "t": "Allopurinol",
     "u": "/drugs/allopurinol/",
     "l": "L5",
@@ -2112,17 +2112,6 @@
     "x": 0
    },
    {
-    "t": "Metronidazol",
-    "u": "/drugs/metronidazol/",
-    "l": "L5",
-    "i": "Pneumocystos",
-    "lt": 15,
-    "lv": 15,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Midodrine",
     "u": "/drugs/midodrine/",
     "l": "L5",
@@ -2175,6 +2164,17 @@
     "lv": 14,
     "r": 1,
     "rs": "„marknadsfört, samtliga 14 giltiga“ → enkomponents + hänvisning",
+    "x": 0
+   },
+   {
+    "t": "Metronidazol",
+    "u": "/drugs/metronidazol/",
+    "l": "L5",
+    "i": "Pneumocystos",
+    "lt": 15,
+    "lv": 14,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -2351,17 +2351,6 @@
     "lv": 12,
     "r": 1,
     "rs": "Rättat: beredningsform",
-    "x": 0
-   },
-   {
-    "t": "Darunavir",
-    "u": "/drugs/darunavir/",
-    "l": "L5",
-    "i": "Simianskt immunbristvirus-infektion",
-    "lt": 12,
-    "lv": 12,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -2607,6 +2596,17 @@
     "x": 0
    },
    {
+    "t": "Darunavir",
+    "u": "/drugs/darunavir/",
+    "l": "L5",
+    "i": "Simianskt immunbristvirus-infektion",
+    "lt": 12,
+    "lv": 10,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Dexmedetomidine",
     "u": "/drugs/dexmedetomidine/",
     "l": "L5",
@@ -2750,6 +2750,17 @@
     "x": 0
    },
    {
+    "t": "Ethosuximide",
+    "u": "/drugs/ethosuximide/",
+    "l": "L5",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "lt": 9,
+    "lv": 9,
+    "r": 1,
+    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
+    "x": 0
+   },
+   {
     "t": "Flurbiprofen",
     "u": "/drugs/flurbiprofen/",
     "l": "L5",
@@ -2857,17 +2868,6 @@
     "lv": 8,
     "r": 3,
     "rs": "Borttaget: ”eftersom alla godkännanden för närvarande är indragna”",
-    "x": 0
-   },
-   {
-    "t": "Ethosuximide",
-    "u": "/drugs/ethosuximide/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 8,
-    "lv": 8,
-    "r": 1,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
     "x": 0
    },
    {
@@ -3465,17 +3465,6 @@
     "x": 0
    },
    {
-    "t": "Urofollitropin",
-    "u": "/drugs/urofollitropin/",
-    "l": "L5",
-    "i": "Migränsjukdom",
-    "lt": 6,
-    "lv": 5,
-    "r": 3,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
-    "x": 0
-   },
-   {
     "t": "Ambroxol",
     "u": "/drugs/ambroxol/",
     "l": "L5",
@@ -3770,6 +3759,17 @@
     "lv": 4,
     "r": 2,
     "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
+    "x": 0
+   },
+   {
+    "t": "Urofollitropin",
+    "u": "/drugs/urofollitropin/",
+    "l": "L5",
+    "i": "Migränsjukdom",
+    "lt": 6,
+    "lv": 4,
+    "r": 3,
+    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
     "x": 0
    },
    {
