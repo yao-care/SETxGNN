@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om finnar (acne)"
+title: "Nyheter om Akne (acne)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om finnar (acne). 4 artiklar, 10 relaterade läkemedel."
+description: "Hälsonyheter om Akne (acne). 5 artiklar, 10 relaterade läkemedel."
 permalink: /news/acne/
 last_modified_at: 2026-12-20
 ---
 
-# Nyheter om finnar (acne)
+# Nyheter om Akne (acne)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om finnar (acne)?">
-<strong>finnar (acne)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om Akne (acne)?">
+<strong>Akne (acne)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 10 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”finnar” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”Akne” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”finnar” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Vem drabbas av akne? Hudläkaren reder ut - TV4 Nyheterna](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnpCUTZUYjN0Y3NwNmtlNUNaLUtVbXZVQ1ZLRURNb2hJY01rRmNRZVBUb1ZwRUhTRzJGSUVyUkpyRkp2NjZlcnVSTGd3cWZFZzZHNTE5eXpFZm5WZERZYzlPc1hoRUlucjN3UXAtX3lrbUs3b1J4UEZuWU1UaEhqTXkyeXlXbERIV0hERjdHZ29oUQ?oc=5)
+
+2026-12-19
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnpCUTZUYjN0Y3NwNmtlNUNaLUtVbXZVQ1ZLRURNb2hJY01rRmNRZVBUb1ZwRUhTRzJGSUVyUkpyRkp2NjZlcnVSTGd3cWZFZzZHNTE5eXpFZm5WZERZYzlPc1hoRUlucjN3UXAtX3lrbUs3b1J4UEZuWU1UaEhqTXkyeXlXbERIV0hERjdHZ29oUQ?oc=5)
+
+---
 
 ### [Är svenskar mer fake än finnar?](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wN05YMk9FNHZSOE41STcwUjYtWFZxRlAxZUpiUktJMmpHVlBLQ1RJaWczaUpoRVZ4UnN3UmROU2FsbkM5cnFVSmY4SnZzQTJjb1BiV3ZxaE9lb3dhckJpTzhocTB4cXJCZVM4TUhWVQ?oc=5)
 

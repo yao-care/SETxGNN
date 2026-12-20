@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 35 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 37 artiklar, 11 relaterade läkemedel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>35 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>37 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”ADHD” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (35)
+## Relaterade nyheter (37)
+
+### [Viktor Frisk öppnar upp om adhd-diagnosen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlZjZ1g5Q1RIdVlpNHQ5aTVMZXk3dmd4MmRKSklNbDdzYzNEWVRva0dZdVZkMHR1aUF4QlpGYWlFWk9RS0loV1lHam8tdExMYVdwUWI5RFhnZDdaSDgzR3Y2aGtzRXFHRUwweWcxUWVwRTc5VWlhS3ZHbGN4SEZ6OGdiUmZTTEFudHZSVm5OVWFZbHhnVHF1ZQ?oc=5)
+
+2026-12-20
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlZjZ1g5Q1RIdVlpNHQ5aTVMZXk3dmd4MmRKSklNbDdzYzNEWVRva0dZdVZkMHR1aUF4QlpGYWlFWk9RS0loV1lHam8tdExMYVdwUWI5RFhnZDdaSDgzR3Y2aGtzRXFHRUwweWcxUWVwRTc5VWlhS3ZHbGN4SEZ6OGdiUmZTTEFudHZSVm5OVWFZbHhnVHF1ZQ?oc=5)
+
+---
 
 ### [”Är det adhd – eller bara brist på feminism i samhället?” - Dagens Nyheter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYURjbVQzUVNpcndRMFExQkRmQjFXelVRN2YtbHZ2ZVFVN0Vyd3Y1Zm9SLUF6elpQTER4dExCOW5OMVExNEltNC0xLTdvUUE2ZnR2bHU3YXpwbkJUNlMwbExyT0RVNXZmb0FYQ0FZM3MzRk50eWN6cUJZWDl5QzhyOXl0MFo?oc=5)
 
@@ -63,6 +71,14 @@ Källa: [Kvartal](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHRRVVlHc
 2026-12-19
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzEyanh1Zm1KeWN0UnpSbnBQemZYVEFZakQ4TDJxSW4wb191eUpzXzVzOThBMUFfX3I0bmN6V1F2TU1tR1B5ZExXZEFtX1VGVGZQQ3VnLWQ4YU1mUHRpemlnQ0JrU3AwSGxmNUVwZWxkMGs4MnlpdnFlcVdXX3lzRWNKOXoybkhDaGJF?oc=5)
+
+---
+
+### [Uppdrag granskning: Du har adhd](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OUjhGMHF6Qm55REsyWVRnLUQzN2sxQWkyenllbV80c3ZiTlhhY19RVHcydkR0b1RZRGk1cEFXTWFsekV6R3AzcFZCUFJXbDhjMnZmTm4wZkVGT1MyM2hzYnloVk1TTFU?oc=5)
+
+2026-12-19
+
+Källa: [TV.nu](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OUjhGMHF6Qm55REsyWVRnLUQzN2sxQWkyenllbV80c3ZiTlhhY19RVHcydkR0b1RZRGk1cEFXTWFsekV6R3AzcFZCUFJXbDhjMnZmTm4wZkVGT1MyM2hzYnloVk1TTFU?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clozapine?">
-<strong>Clozapine</strong> har för närvarande <strong>39 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Clozapine</strong> har för närvarande <strong>41 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clozapine med de
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (39)
+## Relaterade nyheter (41)
+
+### [Viktor Frisk öppnar upp om adhd-diagnosen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlZjZ1g5Q1RIdVlpNHQ5aTVMZXk3dmd4MmRKSklNbDdzYzNEWVRva0dZdVZkMHR1aUF4QlpGYWlFWk9RS0loV1lHam8tdExMYVdwUWI5RFhnZDdaSDgzR3Y2aGtzRXFHRUwweWcxUWVwRTc5VWlhS3ZHbGN4SEZ6OGdiUmZTTEFudHZSVm5OVWFZbHhnVHF1ZQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlZjZ1g5Q1RIdVlpNHQ5aTVMZXk3dmd4MmRKSklNbDdzYzNEWVRva0dZdVZkMHR1aUF4QlpGYWlFWk9RS0loV1lHam8tdExMYVdwUWI5RFhnZDdaSDgzR3Y2aGtzRXFHRUwweWcxUWVwRTc5VWlhS3ZHbGN4SEZ6OGdiUmZTTEFudHZSVm5OVWFZbHhnVHF1ZQ?oc=5)
+
+---
 
 ### [”Är det adhd – eller bara brist på feminism i samhället?” - Dagens Nyheter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYURjbVQzUVNpcndRMFExQkRmQjFXelVRN2YtbHZ2ZVFVN0Vyd3Y1Zm9SLUF6elpQTER4dExCOW5OMVExNEltNC0xLTdvUUE2ZnR2bHU3YXpwbkJUNlMwbExyT0RVNXZmb0FYQ0FZM3MzRk50eWN6cUJZWDl5QzhyOXl0MFo?oc=5)
 
@@ -70,6 +80,16 @@ Källa: [Kvartal](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHRRVVlHc
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzEyanh1Zm1KeWN0UnpSbnBQemZYVEFZakQ4TDJxSW4wb191eUpzXzVzOThBMUFfX3I0bmN6V1F2TU1tR1B5ZExXZEFtX1VGVGZQQ3VnLWQ4YU1mUHRpemlnQ0JrU3AwSGxmNUVwZWxkMGs4MnlpdnFlcVdXX3lzRWNKOXoybkhDaGJF?oc=5)
+
+---
+
+### [Uppdrag granskning: Du har adhd](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OUjhGMHF6Qm55REsyWVRnLUQzN2sxQWkyenllbV80c3ZiTlhhY19RVHcydkR0b1RZRGk1cEFXTWFsekV6R3AzcFZCUFJXbDhjMnZmTm4wZkVGT1MyM2hzYnloVk1TTFU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV.nu](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OUjhGMHF6Qm55REsyWVRnLUQzN2sxQWkyenllbV80c3ZiTlhhY19RVHcydkR0b1RZRGk1cEFXTWFsekV6R3AzcFZCUFJXbDhjMnZmTm4wZkVGT1MyM2hzYnloVk1TTFU?oc=5)
 
 ---
 
