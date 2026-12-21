@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "cladribine"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "liver sarcoma"]
-last_modified_at: 2026-12-07
-description: "Cladribine: predikterad ny indikation Parameningeal embryonal rabdomyosarkom (parameningeal embryonal rhabdomyosarcoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 6 (giltiga: 6)"
+last_modified_at: 2026-12-21
+description: "Cladribine: predikterad ny indikation Parameningeal embryonal rabdomyosarkom (parameningeal embryonal rhabdomyosarcoma) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 7 (giltiga: 7)"
 ---
 
 # Cladribine
@@ -52,8 +52,8 @@ Kladribin är en purinnukleosidanalog som används vid hematologiska sjukdomar. 
 | Förutsagd ny indikation | Parameningeal embryonal rabdomyosarkom (parameningeal embryonal rhabdomyosarcoma) |
 | TxGNN-förutsägelsepoäng | 0,9977 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 6 av 6) |
-| Antal godkännanden | 6 (giltiga: 6) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 7 av 7) |
+| Antal godkännanden | 7 (giltiga: 7) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -90,7 +90,7 @@ Ingen relaterad litteratur tillgänglig för närvarande för parameningeal embr
 | EMEA/H/C/000504 | Litak | – | Lipomed GmbH | Godkänd (centralt EU-godkännande, EMA) |
 | EMEA/H/C/004230 | Mavenclad | – | Merck Europe B.V. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 3 av 6 godkännanden i uppgifterna.
+Tabellen visar 3 av 7 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 

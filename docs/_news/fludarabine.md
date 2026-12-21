@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fludarabine. 10 förutsagda indikationer."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Fludarabine
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Att förstå riktade läkemedel korrekt | HTV vinner mot cancer](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1Fqd3NxMU5UcThjdWVqdTNuZl9nQW9kbmc5blBwckJ3WjVEdmh2TUJacGd1czE5Mm9DVE9iX1NuVVZaTndlUFdFOGM4aUdVdmVrYURlOHlzOEdNYmVXWk9FTFBfekZob0UwY18zUjMtaXAwOVZfbzN1YUs3a2ZBd0dlZWVRTTNTUU1HZg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1Fqd3NxMU5UcThjdWVqdTNuZl9nQW9kbmc5blBwckJ3WjVEdmh2TUJacGd1czE5Mm9DVE9iX1NuVVZaTndlUFdFOGM4aUdVdmVrYURlOHlzOEdNYmVXWk9FTFBfekZob0UwY18zUjMtaXAwOVZfbzN1YUs3a2ZBd0dlZWVRTTNTUU1HZg?oc=5)
+
+---
 
 ### [Då kan vaccin mot cancer komma: ”Hoppas på en produkt om fem år” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlpuYkVGY0hFbG5nNjJQTE5lVkZtMW1zdHI1VUwxNFdfTFY1eWRIWjBoOTU0dGxQSzVyV3lZMGdDMDJ5V1ZNN1l2NlY2TnNpRVZ4VE1sazFJTG9CQ2IwYjJramhqc3NNRDNFR2d4X1VxYi1lVXlFM3B2S2xQYlR6U3I5OFh3TVY5Njc0QW8xcTRiOWNUeldJMDlRX0JqT0V1Z3otanBMMlNOTjZkUGg4?oc=5)
 
@@ -531,16 +541,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWd
 <span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2Y3d1pqWE4zeTJTOTlnaG9wdUhleURjb2pDYk1BbzlYUFRnVjdLa3hSWDQ5WnpPbGg5SEFPTnhNQmdWQllmRFczSnNMT3p5WGFael9ER0NUMm1DdE5SZ2pqM2lLX05tRXpncTh4V1FST0JTcEdwVExHSDhlS0lIdHotVnhWNFVVRzFwTXZOSWRCTUNtb1lYNEl3?oc=5)
-
----
-
-### [Camillas om kung Charles cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnZRb1AweFVXdVZGaThRbkZKTzFEUUc2YnNIUFByYjlhNzN5cDA1dzJnSmpzNDBRZ3RNei0xcjBtU1Zkb2YzeTRqbWpDSUNIOGRNbFdOUjJIalZmM3N3WGlHc0NRWnAwMVR5cm5QNVdVT083Qkk1cm9hazBWT3FTaDE4OFNHQXlQc1B3NVNCd2VfMkVSdTdwalAyeHE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnZRb1AweFVXdVZGaThRbkZKTzFEUUc2YnNIUFByYjlhNzN5cDA1dzJnSmpzNDBRZ3RNei0xcjBtU1Zkb2YzeTRqbWpDSUNIOGRNbFdOUjJIalZmM3N3WGlHc0NRWnAwMVR5cm5QNVdVT083Qkk1cm9hazBWT3FTaDE4OFNHQXlQc1B3NVNCd2VfMkVSdTdwalAyeHE?oc=5)
 
 ---
 

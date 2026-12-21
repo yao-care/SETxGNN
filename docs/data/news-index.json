@@ -1,27 +1,382 @@
 {
-  "generated": "2026-12-20T07:01:06.058106+00:00",
-  "count": 376,
+  "generated": "2026-12-21T20:25:46.183255+00:00",
+  "count": 394,
   "news": [
     {
-      "id": "34b9a47d9263",
-      "title": "Mammagrupp på Stadsmissionen hjälpte Mia med sin fobi - Sveriges Radio",
-      "published": "2026-12-20T05:56:37+00:00",
+      "id": "3f678602db8b",
+      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel”",
+      "published": "2026-12-21T12:35:06+00:00",
       "sources": [
         {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5"
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "fobi",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
           "related_drugs": [
             {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02a49ad26aea",
+      "title": "Så är livet med POTS: ”Väldigt begränsad i min vardag” - TV4 Nyheterna",
+      "published": "2026-12-20T18:46:08+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWdzNjZSZkxkeFAxZDlxSURmSjRNUGhyRzM2bFM3VHlLNmZ1em0yM2Q0UDJINXdSb3d0bE9nX0xXUDRXby15aHdsUXE5ajBUWmFtMklSelExdWhYYjlsYTlEbUdBdHMzVUJMZ1g3SnQyOER2QllLYUo0RGJTRkw4czZkVDdDay1xc2JNYnpwb1NFekRvZE1kaG9WNVJ4SF91SUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c51d96a1b58",
+      "title": "Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna",
+      "published": "2026-12-20T09:20:57+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinvägsinfektion",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T14:30:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
+    {
+      "id": "9cd6561ddec7",
+      "title": "Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin",
+      "published": "2026-12-16T05:45:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a486c175b7b",
+      "title": "Mantelcellslymfom kan behandlas utan cytostatika - Dagens Medicin",
+      "published": "2026-12-16T05:14:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUdCWElWaThQeS1jSV9vc1NBMDNqMlJfbFVCV1JfVVVhUVBYUVpTdG1LM2wxY2NyVlZXbFczbVI2Ul9TY1IxWEdJdllnY2xoeVJZX25pTm1JMmRuUjFpeXdqWEFHb295eFZnUVR3RWdGWTRKVVR0M0UzNHpEdkt2MEUxUTZoa2dGcFNJX0JmaG5BZDFXbHE5Vl9qcm1KYlJfcnBfYkt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelcellslymfom",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef14fb40ac97",
+      "title": "Ensam antikropp övertygar i tidigare linje vid myelom - Dagens Medicin",
+      "published": "2026-12-15T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myelom",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ba57c8ed902",
+      "title": "Dömd pappa beroende av läkemedel - TV4 Nyheterna",
+      "published": "2026-12-21T07:37:23+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RwVlFaZGsxa21zclFFVjVPb3hVNW1sU2k0R2x1aFQtVjc5VmJTUG5sanlKdGxXS19BTE1vY25UNHp6Zy1FdE5xTUNWRUF3dWRydkRHUk1Qa09OMHBESU95aUJmbTJDVUxSS3M2WUstdmM3azRMZkdHY205ZEdvOTFxZGgzbGRv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a57e617c920c",
+      "title": "Svårt kallt väder: Ökar risken för stroke.",
+      "published": "2026-12-21T01:14:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZHowNFFCVGVONHhXR0RlRjY2ZGhwZEV1VTJWZTBKY294QUFock1jdm9FSG1VNjVlcXV6VUNsR3BVbHFBb0hlUjhxalJhUlhwbWhoN2FrMVBuU0hRTmlxQmd0OTZ0a3JBcmphYnUtNHRjY1BM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbb37b0b3376",
+      "title": "Hur beroende är Ulf Kristersson av SD i riksdagen?",
+      "published": "2026-12-20T18:53:54+00:00",
+      "sources": [
+        {
+          "name": "HurBra.se",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVktnRlNpYzFRUnpQUGQ2RnVSRGJoQnRJUEl6T1pHSzVpWnpUbS1oREY0QmxwbXVtazNNb0NWanBZTmhjU0pkcW1hX3VncDAwREJzbjBFaFprSXMwRzhoV1FIWHBjWW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8b91c89c5c7",
+      "title": "Att resa till Vietnam gör dig beroende av att utforska Ha Nhi-folkets unika kultur.",
+      "published": "2026-12-20T09:59:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkE4T21uelN6N3p0Z01xZEFNblh3YkZRd0FPeTJScUg3Vk9hNVFUZkpyb1FNaVBSSWsxelA0SHRJSlJucGxJZ2F6N05PcmJTOF9wbXEwMXRXTzZJdXNIRUFkLVZ3UFctT2E3ejNMaTdfc1FJQVBPUUlFRWxKSkNlUlpxLTVsVXZkREpLelE5dzRUUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b9212a68e0c",
+      "title": "Doktorn om TBE och Borrelia - TV4 Nyheterna",
+      "published": "2026-12-20T08:45:50+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNC1EZGh0SlJtTVV5WTRGcVAtTTJwUnJYN3dpcjFlSTNpMHNSTlhQb0xpQTJRbDlqUWxCbUtLa1hpR3dRZjM3eUR6ZUloVG9CZXhNcDg4alo2dXkwVlY5ZVBiRE9nVV9MRWFyM0twbFBIcTFHU01Oa1d2UHpYdGxQeEJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "borrelia",
+          "related_drugs": [
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
             }
           ]
         }
@@ -63,13 +418,388 @@
       ]
     },
     {
-      "id": "66ba05bae70e",
-      "title": "Varför har Emma fobi för ost? - TV4 Nyheterna",
-      "published": "2026-12-19T19:47:34+00:00",
+      "id": "f7ce6e217ec1",
+      "title": "S6, A10: Veckans tema: Bipolär sjukdom - Yle Arenan",
+      "published": "2026-12-18T22:38:48+00:00",
       "sources": [
         {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFZHUUJDUmh0a1FfNmtnd0pVMWhtSzAwXzVSTjRnYmVUX1dtRy15ckhtRlQzTHlnZVgyWEpDR0IzaEItYU1URmZKNjBkNGdQeVJKa3RaRzFPbm1OUWRPWmZRWHRUb1V3SWI3ZjNkckE3NENGMVE0bS1LZmFIMDY5SUkwbw?oc=5"
+          "name": "Yle Arenan",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YMW9TT3JtX3RxZHJlYS0xTkhVUGR1V1lPcll2bE1NUV81MVBBYXNpWjIzNng1Q2l5ZS1MY2h0ZjZzS1JTVzZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolär sjukdom",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35c3944a546b",
+      "title": "Underskatta inte klåda efter att ha tagit medicin; risken för anafylaktisk chock är livshotande.",
+      "published": "2026-12-18T11:44:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEZETnZHcTNlYTVDSms2bFNuTWhEdGRaVnVtRVJTN0ZKZUdzeFVTeVNWUlV1SFdCU0N2bWJmVWM3R2xxRElUVU9ER2NQcU5PMFdXQmNXaWRIU3Z0bjhnY3dIZ3BmRl9KTDJUZlkwVXY5MkJLcEt6c1dGUTltUWNab2lPcmNCZEhsbHZkVGxlRmJfV29kRDQxeUQ1ajNpMG8z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk chock",
+          "related_drugs": [
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bdd4afea4e83",
+      "title": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.",
+      "published": "2026-12-15T22:28:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "håravfall",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31fddebf3242",
+      "title": "Novo Nordisk visar nya data för medicin mot blödarsjuka",
+      "published": "2026-12-15T06:22:55+00:00",
+      "sources": [
+        {
+          "name": "Affärsvärlden",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYk1KSENIY0VEYmFOZlotTzR1VGJ2YnZUNmZ2RmhsRW5PQ2NfaFRVUlVIODR4RWhEU3F6WVlESDh3cjZObkZLbjAzZUNyVlM4R0RvRUNCYXRyZWV4SG1UcWROVFJ2WXR5NWtyZ0tlbkNMTm5adjZrSVE3Tk1BTW1OalVVb245U3ZheldMRnlkWHdxYXFTOV9Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "blödarsjuka",
+          "related_drugs": [
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f33513765e5",
+      "title": "Obesitas får nytt kunskapsstöd om läkemedelsbehandling - Dagens Medicin",
+      "published": "2026-12-14T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffe2f8da9938",
+      "title": "Thanh Binh är fast besluten att bekämpa drogmissbruk.",
+      "published": "2026-12-21T01:54:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RcS1UaWQzMkQ0ZDNYTEtmTUdVT3I2UU9vUnJ4bzhxSHF0Nzkybzg2U24tZ3VIWGJpeHBGWUJ5bEl0NVJIOW83M2JsWHJlWUFLLWhNZ3R4VXFCVmtndHk3dFJKV3NPaUVRSmxqRVYzZWFXSzFwY2hJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drogmissbruk",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b81e533a37ee",
+      "title": "Får man träna med förkylning? - Sveriges Radio",
+      "published": "2026-12-20T23:44:50+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUGFFQUZNbU4yMVNJT0hzUjJ5SnRoRmM3ZWJJamRSWTE3STVjNEdxYWFZN2liUVYxUk5SSHFEMkJIOTg0NmhzUXhPUXEzSGd0V0VLS1EwQXhwM0I0LTJldlhJdllNNTFoSjZHanJ0V3NUUWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "förkylning",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f09bbad094d",
+      "title": "Att förstå riktade läkemedel korrekt | HTV vinner mot cancer",
+      "published": "2026-12-20T13:05:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1Fqd3NxMU5UcThjdWVqdTNuZl9nQW9kbmc5blBwckJ3WjVEdmh2TUJacGd1czE5Mm9DVE9iX1NuVVZaTndlUFdFOGM4aUdVdmVrYURlOHlzOEdNYmVXWk9FTFBfekZob0UwY18zUjMtaXAwOVZfbzN1YUs3a2ZBd0dlZWVRTTNTUU1HZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96e38762f634",
+      "title": "Poddsvepet: Finns det någon mirakelkur mot förkylning? - Omni – Alla nyheter. Alla perspektiv.",
+      "published": "2026-12-20T10:27:32+00:00",
+      "sources": [
+        {
+          "name": "Omni – Alla nyheter. Alla perspektiv.",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1BsTkVIaUt5YWV3d21jaU40blRKWVl0cmo4NWhVeV9oZ0VqYk1IRnkzMjVoUDhtQUFaYUxtN1pRQ1d5ak1xcGJELUdwb1oydnFFYTZtWmNNYk9iUVh4Vk5HeVBJYnFPeEdpY2t4VEp4cjJmWEoweU1HMlNvOExyekF6VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "förkylning",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34b9a47d9263",
+      "title": "Mammagrupp på Stadsmissionen hjälpte Mia med sin fobi - Sveriges Radio",
+      "published": "2026-12-20T05:57:32+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5"
         }
       ],
       "keywords": [
@@ -138,13 +868,13 @@
       ]
     },
     {
-      "id": "10260d765629",
-      "title": "\"Vi kan åka till månen, men inte stoppa en förkylning – förödmjukande för mänskligheten\" - TV4 Nyheterna",
-      "published": "2026-12-19T11:17:58+00:00",
+      "id": "ef683f33b72e",
+      "title": "Experten sågar populära husmorsknepet mot förkylning - TV4 Nyheterna",
+      "published": "2026-12-19T13:53:38+00:00",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5"
         }
       ],
       "keywords": [
@@ -173,60 +903,50 @@
       ]
     },
     {
-      "id": "345d801befa0",
-      "title": "Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna",
-      "published": "2026-12-19T09:18:03+00:00",
+      "id": "20bf9da83614",
+      "title": "Nouri tog sig ur drogmissbruk: \"Vill visa alla som sa att jag var körd\" - TV4 Nyheterna",
+      "published": "2026-12-19T07:59:17+00:00",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWxPNjR1Zk5lanpOdGRwRDZRQmxvaGdOTlM2aTNKeE92b0VLdk9NR250Z2Uwc29mOEpDdnpVbm9qeVY0d25ySWhOYVZTbDllYzBxVk9rQ1Y3Z1RiMnhpVEE1a2JYQ1RJNnREbkhJWURVM0w2RTcxdmlfWmFFRWc4djZ6d2c5RXNfd2hWbGxQT2VRaUNrdE9id2YwZzhqMjJYdWMtc2ZxT1RHVHBmM3VWZlJfUDl2b20w?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hjärnblödning",
+          "name": "substance abuse/dependence",
+          "keyword": "drogmissbruk",
           "related_drugs": [
             {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
             }
           ]
         }
       ]
     },
     {
-      "id": "8d00d4f288b1",
-      "title": "Sjukhuschefen identifierade de främsta riskfaktorerna för hjärt-kärlsjukdom och död.",
-      "published": "2026-12-18T09:58:18+00:00",
+      "id": "6f662e1a9384",
+      "title": "Ham Thang Ward-polisen organiserade drogtester och uppmuntrade till undertecknande av åtaganden för att förebygga och bekämpa drogmissbruk vid expressleveransställen i området.",
+      "published": "2026-12-18T11:08:17+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGc4RThRbGJtYzJ5NGpkR3BDM1NNMVA1S25jU05BNm9CSFM4dWY5SVRhQkZWMnN0Z3RycmUzUHJNN1FaVnlLd0dRYzBWbmFwOUpDTVFWZDU4Y1B3RW1GOVRlR3EwR2xhWGlfanpKZUN0XzdyTUtJYU10MW51UnVoZkxqUl9FcFlnT2pqQUhpMFoxQmRiZ0R3dzhsUzY3VVpUdFpJ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärt-kärlsjukdom",
+          "name": "substance abuse/dependence",
+          "keyword": "drogmissbruk",
           "related_drugs": [
             {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
             }
           ]
         }
@@ -252,6 +972,31 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1686b3f9bd5",
+      "title": "Nghe An bygger en \"sköld\" mot drogmissbruk i skolorna.",
+      "published": "2026-12-18T03:30:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drogmissbruk",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
             }
           ]
         }
@@ -373,22 +1118,1929 @@
       ]
     },
     {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T14:30:00+00:00",
+      "id": "a710b5cbd29d",
+      "title": "En 20-årig man upptäcker en sällsynt elakartad tumör efter dagar av bröstsmärtor.",
+      "published": "2026-12-17T08:06:38+00:00",
       "sources": [
         {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUk11LW9SV01DOXo1MUNEWHdObTU0QXZZa2FiWHJfSEwwNUowLUEtbGRZN1Q0VGNpZV9aZWE0Q096SF9VZHM3N2hrWkZ6bENfWWJlNVRIUk5wSjFkZHNkN1NpbVlmNzJpWUZtUXNSamR6RmVBVng2ZzJLQjRPXzcxdTA4YnFBRG9TQjNMRFNoUnREUy1CRGVKUDdVMk9YZw?oc=5"
         }
       ],
       "keywords": [
         {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumör",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33a09c35fb53",
+      "title": "Simon blir livrädd när han möter sin största fobi i grottan - TV4 Nyheterna",
+      "published": "2026-12-16T21:11:12+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU19SS3F2MWpHSEtPdF9RUWg1TE1mRzhDU1BERm1oWWlSRktRcFdPUGdUNmdCbk1lUDBvSDRMRVIzd0dBV2RKZWNGSVRkZzRzVGZmTzVXckdXUzBITG5ETTEwRHBvNzlCN05iOGJjWFdnc01CYWhZS2NXM1M3a2FidW5ELV9CR1RGRmR3bTZhNldBTEtmQlYtdEFqaVBaeUU3ZkNNdFZ6dm1pRUJ2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobi",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfbb2df1961e",
+      "title": "An Giang bygger en \"sköld\" mot drogmissbruk i skolorna.",
+      "published": "2026-12-16T11:37:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFdmVWt6SnhRLTFkZnRtekVSZXoxbE1JM0lGQS1sZDN3T2RPRk4zbWM0WlhqTmR5Nk16bVBZSFpBMHZhSXY5aEJGYkl4eC1fX1dqdHVtcFpaRmItdWR2UTJqMG1MeEo2VEVtLTFHbnFRUkMzVmgtU2J1MC1oaUVPMnNzVEdhLUVuWWRaeHRFYWY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "drogmissbruk",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d198eb8ce027",
+      "title": "Finnar i Sverige har svårt att rösta - TV4 Nyheterna",
+      "published": "2026-12-16T08:16:04+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "finnar",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "alitretinoin",
+              "name": "Alitretinoin",
+              "url": "/drugs/alitretinoin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazol",
+              "name": "Mebendazol",
+              "url": "/drugs/mebendazol/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df06a83bd39e",
+      "title": "Viktor Frisk öppnar upp om adhd-diagnosen - TV4 Nyheterna",
+      "published": "2026-12-20T11:16:16+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlZjZ1g5Q1RIdVlpNHQ5aTVMZXk3dmd4MmRKSklNbDdzYzNEWVRva0dZdVZkMHR1aUF4QlpGYWlFWk9RS0loV1lHam8tdExMYVdwUWI5RFhnZDdaSDgzR3Y2aGtzRXFHRUwweWcxUWVwRTc5VWlhS3ZHbGN4SEZ6OGdiUmZTTEFudHZSVm5OVWFZbHhnVHF1ZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "95449bc1d095",
+      "title": "”Är det adhd – eller bara brist på feminism i samhället?” - Dagens Nyheter",
+      "published": "2026-12-19T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYURjbVQzUVNpcndRMFExQkRmQjFXelVRN2YtbHZ2ZVFVN0Vyd3Y1Zm9SLUF6elpQTER4dExCOW5OMVExNEltNC0xLTdvUUE2ZnR2bHU3YXpwbkJUNlMwbExyT0RVNXZmb0FYQ0FZM3MzRk50eWN6cUJZWDl5QzhyOXl0MFo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "358291ee46bc",
+      "title": "Vem drabbas av akne? Hudläkaren reder ut - TV4 Nyheterna",
+      "published": "2026-12-19T15:49:21+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnpCUTZUYjN0Y3NwNmtlNUNaLUtVbXZVQ1ZLRURNb2hJY01rRmNRZVBUb1ZwRUhTRzJGSUVyUkpyRkp2NjZlcnVSTGd3cWZFZzZHNTE5eXpFZm5WZERZYzlPc1hoRUlucjN3UXAtX3lrbUs3b1J4UEZuWU1UaEhqTXkyeXlXbERIV0hERjdHZ29oUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "alitretinoin",
+              "name": "Alitretinoin",
+              "url": "/drugs/alitretinoin/"
+            },
+            {
+              "slug": "clotrimazole",
+              "name": "Clotrimazole",
+              "url": "/drugs/clotrimazole/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "famotidine",
+              "name": "Famotidine",
+              "url": "/drugs/famotidine/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "mebendazol",
+              "name": "Mebendazol",
+              "url": "/drugs/mebendazol/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97e5e74cea3f",
+      "title": "Adhd-kritiken slår tillbaka mot psykoanalysen",
+      "published": "2026-12-19T10:06:14+00:00",
+      "sources": [
+        {
+          "name": "Kvartal",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHRRVVlHc2hBZ3Q4Q2J0alRuT0FINlNxRDNUUzJ2bHpnT1NoSXMxaWYybjNUeTJhM0c5NDZReVh0RDhScVo2dVFSeDl2NDJIaFVLVk4tZTlVLUtFT01iTFFjbHh6bGFmaHFUT3dRRjk3OUxWVnZXalRRVXNFQVFtSXFUZkZmeWNSa2pMMnZWWXdBOEQ1Rk90a1pwWEJyenJzVWJr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e202740f4c8",
+      "title": "Uppdrag granskning: Du har adhd",
+      "published": "2026-12-19T05:44:15+00:00",
+      "sources": [
+        {
+          "name": "TV.nu",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OUjhGMHF6Qm55REsyWVRnLUQzN2sxQWkyenllbV80c3ZiTlhhY19RVHcydkR0b1RZRGk1cEFXTWFsekV6R3AzcFZCUFJXbDhjMnZmTm4wZkVGT1MyM2hzYnloVk1TTFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0283b8d63529",
+      "title": "Etikpodden: ADHD-diagnos på gott och ont - Region Skåne",
+      "published": "2026-12-18T08:57:49+00:00",
+      "sources": [
+        {
+          "name": "Region Skåne",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVpyNDBaYXFXUDl4UHNEZDIxVmJwRThnZEJidU5aTW9iaWRKT3dtcmVvRHRURk51NE9EV2NfMjAxZlFfLV9meVZIM3JvZzFRTDFvWk9nUHpuakRoLUZQNE1vdHR6aUstRm9XWUJLcmZRMVBxaTR4S0V4TUg3ODZRX0E4M0FaMHBTUndZT1FKdHp3MUdJMjQwdzJvUnNuUHV6TWJLTGtpb1J6RWpE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e88da1f93cad",
+      "title": "ADHD-krig och kokain i handskfacket: Frasse Levinssons årskrönika 2026",
+      "published": "2026-12-17T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "ETC.se",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03a25PTXBUTUxvYl9KcU9LYTdReVV0YW1qTWNlamZRcmlmTVBmbUxZVDhNalhMODBBbWxyenlFYTdOYTlqaFo3VXA1WFlqUG1KaWoydVc3aWxtRlQzOE5JcVZ5cU9sZ2dhN1F5amUyUl9OLUNz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9c8dac5ab87",
+      "title": "Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.",
+      "published": "2026-12-17T10:09:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gikt",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6640f471a421",
+      "title": "Modern varning för mental hälsa - Del 2: Ångestsyndrom orsakade av självbrister och självpåverkan av känslor",
+      "published": "2026-12-17T05:41:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSEdKZV9zSEZSallYa0dpc19VTjdzV3FIaHBINHN3ejZDSjJ1NENTOGx5WHBwN0JjNU5tUV9OWWpzNWJBSHdsV01DRnFvbmw2Q3VOMF9yOFZkVWpvTkdDTjd1dUlEejNUQXh0YlhnNFh4VURodWJNNlVJSTlNUXhfN0FleXlJNml4aVRBM2hYdHBxMVRsUnV0b2VaamtNdklmMjRycjgwc2xXTHZFdFhha2FWSEVTTGlvVGhHZFEwMlhvMGxmNlV5NjA4ellRbFF5eUZDOFFGanlXaGFiaWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "Ångestsyndrom",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3748bc4924f7",
+      "title": "8 kloka kliniska val vid hjärtsvikt",
+      "published": "2026-12-18T13:42:56+00:00",
+      "sources": [
+        {
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNkkzaGU4bWZ4SnNON0NHNzktd3pKYjJGME1WQTJNQTloX1JQcUgxaWhLazhZakh2aGJFRlZIeWxQTE1QVnFhOGotX3EyaXViZEJtMTBvT083el80R2RCWlkza2oyQjJnWG93WEtVNjVWaGJ0R0YxZ09RSkxMU2J5Ymt3TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärtsvikt",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abd6e53dec18",
+      "title": "Abort-attack och migrant-migrän",
+      "published": "2026-12-17T14:50:36+00:00",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migrän",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "Cisatracurium",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "mexiletine",
+              "name": "Mexiletine",
+              "url": "/drugs/mexiletine/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2754d27ee0c5",
+      "title": "Proaktiv vaccination: Skapa en \"sköld\" mot sjukdomen och minimera de olyckliga konsekvenserna av meningokockinfektion.",
+      "published": "2026-12-17T14:37:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV29yc1VsbnY2U3Z1ZERtMGFjTjdhempCS1E2VWNFUmgwd3NfandVVG9hYkh3SGtiak9HTHpoczM0RDd4ZUduaXVqVUJHb1MtTzlWVlZiUzN4dVM0Vk4wd0pNZHhBYmUxdDdLaVNSY1dsdFNsMzZrTlUyZXhrTEwwY0R0TC1GRWxfMTRQUV8yOHNXUFNaM2lSVUVoTlNWbW1mUWNlTGEtZXljRnY3d1pKRHZlMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningokockinfektion",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263640725629",
+      "title": "MENINGOKOCKINFEKTION: EXPERTER VARNAR FÖR RISK FÖR SPRIDNING OCH REKOMMENDERAR PROAKTIVA FÖREBYGGANDE ÅTGÄRDER",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFhRVWF2QzZBWklFV0hTWS0ydzgwWS1CN1NnSXF2QWM5Y0g4aUNtV1ViOW1vR3VkN2Q5YV9pMDhnVUkwdlZfY0d6OG9HNUpCVG9sSmZ6Vk1Zamg2UzVyWjhjTnlBUGQ3TGNhUVFoREdYRF9jb3pPZW52RWxwbzNOUHQ0SlZfRTVvOGEtM0dvbGZTYnppOHJ1bmY4a3doRkNrQkozbC1B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningokockinfektion",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12b7f9aa3940",
+      "title": "Vanliga missförstånd om migrän - TV4 Nyheterna",
+      "published": "2026-12-16T22:01:06+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migrän",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "Cisatracurium",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "mexiletine",
+              "name": "Mexiletine",
+              "url": "/drugs/mexiletine/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45b69b243e8a",
+      "title": "Ett bistick orsakade anafylaktisk chock hos en 91-årig man.",
+      "published": "2026-12-16T09:08:48+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMklxWDZrVlhkQjV1bFZJejB3b3k2RG9acEpieXlqSGkzdmZ3akl5T1Q1QkVYSE9CdDQ0c2hPR00ydlBQMmV2SE9RcUl1cnVmNEFBZzRUQmhjOEtKM2ZLcDBpcW5oaFlOVVBTb1NyZUdaSG91LXZZVjV4QnM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk chock",
+          "related_drugs": [
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6325a4015928",
+      "title": "Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik",
+      "published": "2026-12-16T07:33:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Juridik",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migrän",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "Cisatracurium",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "mexiletine",
+              "name": "Mexiletine",
+              "url": "/drugs/mexiletine/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb5fd345a028",
+      "title": "Tandgnissel kopplas till ångest och migrän men kan också vara till nytta",
+      "published": "2026-12-16T05:56:55+00:00",
+      "sources": [
+        {
+          "name": "Yle",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migrän",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "Cisatracurium",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "mexiletine",
+              "name": "Mexiletine",
+              "url": "/drugs/mexiletine/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c94db4bca0b",
+      "title": "Pfizers Elrexfio visar positiva resultat i fas 3-studie mot multipelt myelom",
+      "published": "2026-12-15T13:49:00+00:00",
+      "sources": [
+        {
+          "name": "Börsvärlden",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjFXUFE3SEVZdUhzTEpucXA3SHFEMUpxZDZPV09uR0tRbkppaDlmRERvYnpjNy10Y1JnM1VFb0VsOUUxSVVyNTlIanM5VVA5T2pRdjJVTGstMUM4cndvNmxEeWJfdWFRWTNMdmZvZW9RdUtQUnczRFdBODhVZmlKVlIxaFFkd0N6ZzF2aVh6MnliRDVyNGpPN3dWLTNIVGI3Mnl1djZlQzlLZS01T0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multipelt myelom",
+          "related_drugs": [
+            {
+              "slug": "amsacrine",
+              "name": "Amsacrine",
+              "url": "/drugs/amsacrine/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0187b97ce2cc",
+      "title": "Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna",
+      "published": "2026-12-17T15:56:53+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54bbcbd60582",
+      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
+      "published": "2026-11-28T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66ba05bae70e",
+      "title": "Varför har Emma fobi för ost? - TV4 Nyheterna",
+      "published": "2026-12-19T19:47:34+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFZHUUJDUmh0a1FfNmtnd0pVMWhtSzAwXzVSTjRnYmVUX1dtRy15ckhtRlQzTHlnZVgyWEpDR0IzaEItYU1URmZKNjBkNGdQeVJKa3RaRzFPbm1OUWRPWmZRWHRUb1V3SWI3ZjNkckE3NENGMVE0bS1LZmFIMDY5SUkwbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "fobi",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10260d765629",
+      "title": "\"Vi kan åka till månen, men inte stoppa en förkylning – förödmjukande för mänskligheten\" - TV4 Nyheterna",
+      "published": "2026-12-19T11:17:58+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "förkylning",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "345d801befa0",
+      "title": "Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna",
+      "published": "2026-12-19T09:18:03+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hjärnblödning",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d00d4f288b1",
+      "title": "Sjukhuschefen identifierade de främsta riskfaktorerna för hjärt-kärlsjukdom och död.",
+      "published": "2026-12-18T09:58:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGc4RThRbGJtYzJ5NGpkR3BDM1NNMVA1S25jU05BNm9CSFM4dWY5SVRhQkZWMnN0Z3RycmUzUHJNN1FaVnlLd0dRYzBWbmFwOUpDTVFWZDU4Y1B3RW1GOVRlR3EwR2xhWGlfanpKZUN0XzdyTUtJYU10MW51UnVoZkxqUl9FcFlnT2pqQUhpMFoxQmRiZ0R3dzhsUzY3VVpUdFpJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjärt-kärlsjukdom",
+          "related_drugs": [
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
         }
       ]
     },
@@ -650,146 +3302,6 @@
       ]
     },
     {
-      "id": "d198eb8ce027",
-      "title": "Finnar i Sverige har svårt att rösta - TV4 Nyheterna",
-      "published": "2026-12-16T08:16:04+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWgyTTVCanpUNFlRbkk2VjNlTVpjRnZzTDhiRVhJbUIzbFZtLWVZTUN3d0tCUFBDQzVDTFZ4el9wN0cyY3NraFdsQjZ4NGlyUU1hc3BfdWFENEFrUXZ3OHhjYzRBSjVUZ3BDUzV6QjdKbm1FSE0tNUpCdDd5SERFM19OWXhvUlVwbjZBUzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "finnar",
-          "related_drugs": [
-            {
-              "slug": "acitretin",
-              "name": "Acitretin",
-              "url": "/drugs/acitretin/"
-            },
-            {
-              "slug": "alitretinoin",
-              "name": "Alitretinoin",
-              "url": "/drugs/alitretinoin/"
-            },
-            {
-              "slug": "clotrimazole",
-              "name": "Clotrimazole",
-              "url": "/drugs/clotrimazole/"
-            },
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "famotidine",
-              "name": "Famotidine",
-              "url": "/drugs/famotidine/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            },
-            {
-              "slug": "mebendazol",
-              "name": "Mebendazol",
-              "url": "/drugs/mebendazol/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bdd4afea4e83",
-      "title": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.",
-      "published": "2026-12-15T22:28:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "håravfall",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c704bd2a48f3",
       "title": "Stärka insatserna för att förebygga HIV-infektion.",
       "published": "2026-12-15T12:18:51+00:00",
@@ -859,31 +3371,6 @@
               "slug": "simvastatin",
               "name": "Simvastatin",
               "url": "/drugs/simvastatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "31fddebf3242",
-      "title": "Novo Nordisk visar nya data för medicin mot blödarsjuka",
-      "published": "2026-12-15T06:22:55+00:00",
-      "sources": [
-        {
-          "name": "Affärsvärlden",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYk1KSENIY0VEYmFOZlotTzR1VGJ2YnZUNmZ2RmhsRW5PQ2NfaFRVUlVIODR4RWhEU3F6WVlESDh3cjZObkZLbjAzZUNyVlM4R0RvRUNCYXRyZWV4SG1UcWROVFJ2WXR5NWtyZ0tlbkNMTm5adjZrSVE3Tk1BTW1OalVVb245U3ZheldMRnlkWHdxYXFTOV9Z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemophilia",
-          "keyword": "blödarsjuka",
-          "related_drugs": [
-            {
-              "slug": "hemin",
-              "name": "Hemin",
-              "url": "/drugs/hemin/"
             }
           ]
         }
@@ -1074,81 +3561,6 @@
       ]
     },
     {
-      "id": "95449bc1d095",
-      "title": "”Är det adhd – eller bara brist på feminism i samhället?” - Dagens Nyheter",
-      "published": "2026-12-19T19:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYURjbVQzUVNpcndRMFExQkRmQjFXelVRN2YtbHZ2ZVFVN0Vyd3Y1Zm9SLUF6elpQTER4dExCOW5OMVExNEltNC0xLTdvUUE2ZnR2bHU3YXpwbkJUNlMwbExyT0RVNXZmb0FYQ0FZM3MzRk50eWN6cUJZWDl5QzhyOXl0MFo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7590a92cb474",
       "title": "Thanh Hoa provinsiella allmänna sjukhus får diamantpriset från World Stroke Organization.",
       "published": "2026-12-19T14:40:36+00:00",
@@ -1168,81 +3580,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "97e5e74cea3f",
-      "title": "Adhd-kritiken slår tillbaka mot psykoanalysen",
-      "published": "2026-12-19T10:06:14+00:00",
-      "sources": [
-        {
-          "name": "Kvartal",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHRRVVlHc2hBZ3Q4Q2J0alRuT0FINlNxRDNUUzJ2bHpnT1NoSXMxaWYybjNUeTJhM0c5NDZReVh0RDhScVo2dVFSeDl2NDJIaFVLVk4tZTlVLUtFT01iTFFjbHh6bGFmaHFUT3dRRjk3OUxWVnZXalRRVXNFQVFtSXFUZkZmeWNSa2pMMnZWWXdBOEQ1Rk90a1pwWEJyenJzVWJr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -1419,81 +3756,6 @@
       ]
     },
     {
-      "id": "0283b8d63529",
-      "title": "Etikpodden: ADHD-diagnos på gott och ont - Region Skåne",
-      "published": "2026-12-18T08:57:49+00:00",
-      "sources": [
-        {
-          "name": "Region Skåne",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVpyNDBaYXFXUDl4UHNEZDIxVmJwRThnZEJidU5aTW9iaWRKT3dtcmVvRHRURk51NE9EV2NfMjAxZlFfLV9meVZIM3JvZzFRTDFvWk9nUHpuakRoLUZQNE1vdHR6aUstRm9XWUJLcmZRMVBxaTR4S0V4TUg3ODZRX0E4M0FaMHBTUndZT1FKdHp3MUdJMjQwdzJvUnNuUHV6TWJLTGtpb1J6RWpE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b1df21e16fbd",
       "title": "Operation för att ta bort en 11 cm stor tumör som var fast fäst vid bäckenbenet, \"hård som betong\".",
       "published": "2026-12-18T04:50:58+00:00",
@@ -1583,81 +3845,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e88da1f93cad",
-      "title": "ADHD-krig och kokain i handskfacket: Frasse Levinssons årskrönika 2026",
-      "published": "2026-12-17T16:00:00+00:00",
-      "sources": [
-        {
-          "name": "ETC.se",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03a25PTXBUTUxvYl9KcU9LYTdReVV0YW1qTWNlamZRcmlmTVBmbUxZVDhNalhMODBBbWxyenlFYTdOYTlqaFo3VXA1WFlqUG1KaWoydVc3aWxtRlQzOE5JcVZ5cU9sZ2dhN1F5amUyUl9OLUNz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -1833,126 +4020,6 @@
               "slug": "rotigotine",
               "name": "Rotigotine",
               "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a710b5cbd29d",
-      "title": "En 20-årig man upptäcker en sällsynt elakartad tumör efter dagar av bröstsmärtor.",
-      "published": "2026-12-17T08:06:38+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUk11LW9SV01DOXo1MUNEWHdObTU0QXZZa2FiWHJfSEwwNUowLUEtbGRZN1Q0VGNpZV9aZWE0Q096SF9VZHM3N2hrWkZ6bENfWWJlNVRIUk5wSjFkZHNkN1NpbVlmNzJpWUZtUXNSamR6RmVBVng2ZzJLQjRPXzcxdTA4YnFBRG9TQjNMRFNoUnREUy1CRGVKUDdVMk9YZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumör",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6640f471a421",
-      "title": "Modern varning för mental hälsa - Del 2: Ångestsyndrom orsakade av självbrister och självpåverkan av känslor",
-      "published": "2026-12-17T05:41:45+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSEdKZV9zSEZSallYa0dpc19VTjdzV3FIaHBINHN3ejZDSjJ1NENTOGx5WHBwN0JjNU5tUV9OWWpzNWJBSHdsV01DRnFvbmw2Q3VOMF9yOFZkVWpvTkdDTjd1dUlEejNUQXh0YlhnNFh4VURodWJNNlVJSTlNUXhfN0FleXlJNml4aVRBM2hYdHBxMVRsUnV0b2VaamtNdklmMjRycjgwc2xXTHZFdFhha2FWSEVTTGlvVGhHZFEwMlhvMGxmNlV5NjA4ellRbFF5eUZDOFFGanlXaGFiaWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "Ångestsyndrom",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
             }
           ]
         }
@@ -2603,216 +4670,6 @@
       ]
     },
     {
-      "id": "abd6e53dec18",
-      "title": "Abort-attack och migrant-migrän",
-      "published": "2026-12-17T14:50:36+00:00",
-      "sources": [
-        {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrän",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "ethanol",
-              "name": "Ethanol",
-              "url": "/drugs/ethanol/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lynestrenol",
-              "name": "Lynestrenol",
-              "url": "/drugs/lynestrenol/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "mexiletine",
-              "name": "Mexiletine",
-              "url": "/drugs/mexiletine/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "rocuronium",
-              "name": "Rocuronium",
-              "url": "/drugs/rocuronium/"
-            },
-            {
-              "slug": "ropivacaine",
-              "name": "Ropivacaine",
-              "url": "/drugs/ropivacaine/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2754d27ee0c5",
-      "title": "Proaktiv vaccination: Skapa en \"sköld\" mot sjukdomen och minimera de olyckliga konsekvenserna av meningokockinfektion.",
-      "published": "2026-12-17T14:37:07+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV29yc1VsbnY2U3Z1ZERtMGFjTjdhempCS1E2VWNFUmgwd3NfandVVG9hYkh3SGtiak9HTHpoczM0RDd4ZUduaXVqVUJHb1MtTzlWVlZiUzN4dVM0Vk4wd0pNZHhBYmUxdDdLaVNSY1dsdFNsMzZrTlUyZXhrTEwwY0R0TC1GRWxfMTRQUV8yOHNXUFNaM2lSVUVoTlNWbW1mUWNlTGEtZXljRnY3d1pKRHZlMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningokockinfektion",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d520b526bde7",
       "title": "Case45 tar in 7,4 miljoner dollar i såddfinansiering för att expandera nollskottsbaserad AI inom onkologi",
       "published": "2026-12-17T13:39:08+00:00",
@@ -2933,36 +4790,6 @@
       ]
     },
     {
-      "id": "263640725629",
-      "title": "MENINGOKOCKINFEKTION: EXPERTER VARNAR FÖR RISK FÖR SPRIDNING OCH REKOMMENDERAR PROAKTIVA FÖREBYGGANDE ÅTGÄRDER",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFhRVWF2QzZBWklFV0hTWS0ydzgwWS1CN1NnSXF2QWM5Y0g4aUNtV1ViOW1vR3VkN2Q5YV9pMDhnVUkwdlZfY0d6OG9HNUpCVG9sSmZ6Vk1Zamg2UzVyWjhjTnlBUGQ3TGNhUVFoREdYRF9jb3pPZW52RWxwbzNOUHQ0SlZfRTVvOGEtM0dvbGZTYnppOHJ1bmY4a3doRkNrQkozbC1B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningokockinfektion",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "02d1e95681e6",
       "title": "Kina utfärdar varning för risken för hjärtinfarkter och stroke på grund av kallt väder.",
       "published": "2026-12-16T18:33:33+00:00",
@@ -3013,406 +4840,6 @@
       ]
     },
     {
-      "id": "45b69b243e8a",
-      "title": "Ett bistick orsakade anafylaktisk chock hos en 91-årig man.",
-      "published": "2026-12-16T09:08:48+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMklxWDZrVlhkQjV1bFZJejB3b3k2RG9acEpieXlqSGkzdmZ3akl5T1Q1QkVYSE9CdDQ0c2hPR00ydlBQMmV2SE9RcUl1cnVmNEFBZzRUQmhjOEtKM2ZLcDBpcW5oaFlOVVBTb1NyZUdaSG91LXZZVjV4QnM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk chock",
-          "related_drugs": [
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6325a4015928",
-      "title": "Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik",
-      "published": "2026-12-16T07:33:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Juridik",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrän",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "ethanol",
-              "name": "Ethanol",
-              "url": "/drugs/ethanol/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lynestrenol",
-              "name": "Lynestrenol",
-              "url": "/drugs/lynestrenol/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "mexiletine",
-              "name": "Mexiletine",
-              "url": "/drugs/mexiletine/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "rocuronium",
-              "name": "Rocuronium",
-              "url": "/drugs/rocuronium/"
-            },
-            {
-              "slug": "ropivacaine",
-              "name": "Ropivacaine",
-              "url": "/drugs/ropivacaine/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cb5fd345a028",
-      "title": "Tandgnissel kopplas till ångest och migrän men kan också vara till nytta",
-      "published": "2026-12-16T05:56:55+00:00",
-      "sources": [
-        {
-          "name": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT3Z4T2drRUhOVTlId18xWFJ5UU01TnFncE4wLUJrazRsWHAzRmtyaHloTHZ6U1I?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrän",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "ethanol",
-              "name": "Ethanol",
-              "url": "/drugs/ethanol/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lynestrenol",
-              "name": "Lynestrenol",
-              "url": "/drugs/lynestrenol/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "mexiletine",
-              "name": "Mexiletine",
-              "url": "/drugs/mexiletine/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "rocuronium",
-              "name": "Rocuronium",
-              "url": "/drugs/rocuronium/"
-            },
-            {
-              "slug": "ropivacaine",
-              "name": "Ropivacaine",
-              "url": "/drugs/ropivacaine/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6fe7333d02db",
       "title": "Doktor Mikael om njursten: \"Sitter en sten i vägen blir det kramp\" - TV4 Nyheterna",
       "published": "2026-12-16T05:15:17+00:00",
@@ -3432,36 +4859,6 @@
               "slug": "lactulose",
               "name": "Lactulose",
               "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7c94db4bca0b",
-      "title": "Pfizers Elrexfio visar positiva resultat i fas 3-studie mot multipelt myelom",
-      "published": "2026-12-15T13:49:00+00:00",
-      "sources": [
-        {
-          "name": "Börsvärlden",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjFXUFE3SEVZdUhzTEpucXA3SHFEMUpxZDZPV09uR0tRbkppaDlmRERvYnpjNy10Y1JnM1VFb0VsOUUxSVVyNTlIanM5VVA5T2pRdjJVTGstMUM4cndvNmxEeWJfdWFRWTNMdmZvZW9RdUtQUnczRFdBODhVZmlKVlIxaFFkd0N6ZzF2aVh6MnliRDVyNGpPN3dWLTNIVGI3Mnl1djZlQzlLZS01T0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multipelt myelom",
-          "related_drugs": [
-            {
-              "slug": "amsacrine",
-              "name": "Amsacrine",
-              "url": "/drugs/amsacrine/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
             }
           ]
         }
@@ -3502,31 +4899,6 @@
               "slug": "sulthiame",
               "name": "Sulthiame",
               "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ef14fb40ac97",
-      "title": "Ensam antikropp övertygar i tidigare linje vid myelom - Dagens Medicin",
-      "published": "2026-12-15T04:30:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myelom",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
             }
           ]
         }
@@ -4498,41 +5870,6 @@
       ]
     },
     {
-      "id": "ef683f33b72e",
-      "title": "Experten sågar populära husmorsknepet mot förkylning - TV4 Nyheterna",
-      "published": "2026-12-18T17:28:43+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "förkylning",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "515cf92ee5c2",
       "title": "Polisen i kommunen Bảo Lâm 4 har utplacerat ett socialt stödteam för rehabilitering efter drogmissbruk och intensifierar insatserna för att ge rådgivning, hantering och stöd till drogmissbrukare i deras familjer och samhällen.",
       "published": "2026-12-18T11:55:07+00:00",
@@ -4583,31 +5920,6 @@
       ]
     },
     {
-      "id": "6f662e1a9384",
-      "title": "Ham Thang Ward-polisen organiserade drogtester och uppmuntrade till undertecknande av åtaganden för att förebygga och bekämpa drogmissbruk vid expressleveransställen i området.",
-      "published": "2026-12-18T11:08:17+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnByeFJIZ2I0UVlFV25oc2JKbkk3OC0yVU9NY1R3RzJiUllwcEhURjVaN0liNEJCMjJTeWJHQks3YVc4YTNmanZpX0NRMkU5ZmJ4bmFDZnBlS1FLUUhLUHJuSzBjdDR6bTUxVGhOYW5VTnN4NEEtQXU4RWdDOU9BbGR3RndGQ0dBLUlEeHg1WnNfSGNoMEJvV3BPdXZqQ1RaNjBjZDJRNDFHZEdHRW9FSEVkLWFrNTFJQXltdlhrUGlyV2ptT3BsZFpfWnU1STI5NmVJLUZETHduT0VYVjh4OGVoVEswTXdoemFyMTViaFVObktJeFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "drogmissbruk",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "960e9505fbf0",
       "title": "Anette drabbades av burning mouth syndrome: ”Min enda önskan var att få slut på eländet”",
       "published": "2026-12-18T08:09:00+00:00",
@@ -4627,31 +5939,6 @@
               "slug": "rifaximin",
               "name": "Rifaximin",
               "url": "/drugs/rifaximin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d1686b3f9bd5",
-      "title": "Nghe An bygger en \"sköld\" mot drogmissbruk i skolorna.",
-      "published": "2026-12-18T03:30:20+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV25NWWtpWkVsTFFZUEpfR2ZmYURiVUNkODFuVWpZZFRfZ3ZfRFdfcTZVSzNHakFOOXp2SnBGY2Niczlwdlo3a3pQZHpNOFJMUTVGT1J4Mi16UkUzanFpUndzdkR0RWd5dUFreElVYXZEa3d2YlN1MTFJcGZ4YzFBdzREMlp1ZGFwSXR3ODdyTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "drogmissbruk",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
             }
           ]
         }
@@ -4778,106 +6065,6 @@
       ]
     },
     {
-      "id": "bfbb2df1961e",
-      "title": "An Giang bygger en \"sköld\" mot drogmissbruk i skolorna.",
-      "published": "2026-12-16T11:37:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFdmVWt6SnhRLTFkZnRtekVSZXoxbE1JM0lGQS1sZDN3T2RPRk4zbWM0WlhqTmR5Nk16bVBZSFpBMHZhSXY5aEJGYkl4eC1fX1dqdHVtcFpaRmItdWR2UTJqMG1MeEo2VEVtLTFHbnFRUkMzVmgtU2J1MC1oaUVPMnNzVEdhLUVuWWRaeHRFYWY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "drogmissbruk",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9cd6561ddec7",
-      "title": "Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin",
-      "published": "2026-12-16T05:45:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0194e6fdf794",
       "title": "O Lam kommun förebygger och bekämpar proaktivt drogmissbruk.",
       "published": "2026-12-15T09:32:01+00:00",
@@ -4897,31 +6084,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5f33513765e5",
-      "title": "Obesitas får nytt kunskapsstöd om läkemedelsbehandling - Dagens Medicin",
-      "published": "2026-12-14T20:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
             }
           ]
         }
@@ -4997,73 +6159,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a9c8dac5ab87",
-      "title": "Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.",
-      "published": "2026-12-17T10:09:41+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gikt",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "articaine",
-              "name": "Articaine",
-              "url": "/drugs/articaine/"
-            },
-            {
-              "slug": "balsalazide",
-              "name": "Balsalazide",
-              "url": "/drugs/balsalazide/"
-            },
-            {
-              "slug": "bosentan",
-              "name": "Bosentan",
-              "url": "/drugs/bosentan/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "Daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
             }
           ]
         }
@@ -5159,31 +6254,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f7ce6e217ec1",
-      "title": "S6, A10: Veckans tema: Bipolär sjukdom - Yle Arenan",
-      "published": "2026-12-18T22:38:48+00:00",
-      "sources": [
-        {
-          "name": "Yle Arenan",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YMW9TT3JtX3RxZHJlYS0xTkhVUGR1V1lPcll2bE1NUV81MVBBYXNpWjIzNng1Q2l5ZS1MY2h0ZjZzS1JTVzZn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolär sjukdom",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
             }
           ]
         }
@@ -5380,31 +6450,6 @@
       ]
     },
     {
-      "id": "0a486c175b7b",
-      "title": "Mantelcellslymfom kan behandlas utan cytostatika - Dagens Medicin",
-      "published": "2026-12-16T05:14:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUdCWElWaThQeS1jSV9vc1NBMDNqMlJfbFVCV1JfVVVhUVBYUVpTdG1LM2wxY2NyVlZXbFczbVI2Ul9TY1IxWEdJdllnY2xoeVJZX25pTm1JMmRuUjFpeXdqWEFHb295eFZnUVR3RWdGWTRKVVR0M0UzNHpEdkt2MEUxUTZoa2dGcFNJX0JmaG5BZDFXbHE5Vl9qcm1KYlJfcnBfYkt3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "mantle cell lymphoma",
-          "keyword": "Mantelcellslymfom",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d8837b82c1ab",
       "title": "Testar första vaccin mot borrelia: ”Spännande” - TV4 Nyheterna",
       "published": "2026-12-15T06:27:34+00:00",
@@ -5561,31 +6606,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3748bc4924f7",
-      "title": "8 kloka kliniska val vid hjärtsvikt",
-      "published": "2026-12-16T12:41:32+00:00",
-      "sources": [
-        {
-          "name": "Läkartidningen",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNkkzaGU4bWZ4SnNON0NHNzktd3pKYjJGME1WQTJNQTloX1JQcUgxaWhLazhZakh2aGJFRlZIeWxQTE1QVnFhOGotX3EyaXViZEJtMTBvT083el80R2RCWlkza2oyQjJnWG93WEtVNjVWaGJ0R0YxZ09RSkxMU2J5Ymt3TQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärtsvikt",
-          "related_drugs": [
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
             }
           ]
         }
@@ -6496,186 +7516,6 @@
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "12b7f9aa3940",
-      "title": "Vanliga missförstånd om migrän - TV4 Nyheterna",
-      "published": "2026-12-11T19:03:04+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrän",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "ethanol",
-              "name": "Ethanol",
-              "url": "/drugs/ethanol/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lynestrenol",
-              "name": "Lynestrenol",
-              "url": "/drugs/lynestrenol/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "mexiletine",
-              "name": "Mexiletine",
-              "url": "/drugs/mexiletine/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "rocuronium",
-              "name": "Rocuronium",
-              "url": "/drugs/rocuronium/"
-            },
-            {
-              "slug": "ropivacaine",
-              "name": "Ropivacaine",
-              "url": "/drugs/ropivacaine/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
             }
           ]
         }
@@ -7997,81 +8837,6 @@
       ]
     },
     {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5b7f6e3b3405",
       "title": "Miljonstöd till Luleås fjärrvärme – beroende av SSAB:s omställning - SVT Nyheter",
       "published": "2026-12-16T15:35:29+00:00",
@@ -8221,36 +8986,6 @@
               "slug": "simvastatin",
               "name": "Simvastatin",
               "url": "/drugs/simvastatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0187b97ce2cc",
-      "title": "Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna",
-      "published": "2026-12-12T01:17:45+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
             }
           ]
         }
@@ -14178,31 +14913,6 @@
               "slug": "simvastatin",
               "name": "Simvastatin",
               "url": "/drugs/simvastatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1c51d96a1b58",
-      "title": "Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna",
-      "published": "2026-12-07T11:41:20+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "Urinvägsinfektion",
-          "related_drugs": [
-            {
-              "slug": "micafungin",
-              "name": "Micafungin",
-              "url": "/drugs/micafungin/"
             }
           ]
         }

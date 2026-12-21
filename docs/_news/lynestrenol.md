@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lynestrenol. 4 förutsagda indikationer."
 permalink: /news/lynestrenol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Lynestrenol
@@ -48,6 +48,16 @@ Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwW
 
 ---
 
+### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+---
+
 ### [Frias från grovt rattfylleri – drack en flaska sprit mot migrän - Dagens Juridik](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVvS2RVcFV4WWJ1RGNCS0xCOXRLZlVHRUNXR0xIUTRIeWYtaWtDcUF3aXNtdFhacW1lb0U1VTg5TjBwNHB6OUNGOUIyM1hUdUsxc3NRQ3BuS0E4MFkzZi00VTJENFg2dDB2WEQ3aUN1ZlY2YU5mM0N1SDJxa0twT3I0cFNTakxVLS1IQzMwVTl4VEVXR2Z0b09iSmE1NmhU?oc=5)
 
 2026-12-16 <span class="news-indication-tag">migrän</span>
@@ -85,16 +95,6 @@ Källa: [Yle](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKcHN5MnhsZWlOT
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
-
----
-
-### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
 
 ---
 

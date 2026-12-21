@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Procaine. 10 förutsagda indikationer."
 permalink: /news/procaine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Procaine?">
-<strong>Procaine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Procaine</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Procaine med de 
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (7)
+
+### [Underskatta inte klåda efter att ha tagit medicin; risken för anafylaktisk chock är livshotande.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEZETnZHcTNlYTVDSms2bFNuTWhEdGRaVnVtRVJTN0ZKZUdzeFVTeVNWUlV1SFdCU0N2bWJmVWM3R2xxRElUVU9ER2NQcU5PMFdXQmNXaWRIU3Z0bjhnY3dIZ3BmRl9KTDJUZlkwVXY5MkJLcEt6c1dGUTltUWNab2lPcmNCZEhsbHZkVGxlRmJfV29kRDQxeUQ1ajNpMG8z?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anafylaktisk chock</span>
+
+<span class="news-basis">Koppling: “anafylaktisk chock” → förutsagd indikation ”anaphylaxis” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEZETnZHcTNlYTVDSms2bFNuTWhEdGRaVnVtRVJTN0ZKZUdzeFVTeVNWUlV1SFdCU0N2bWJmVWM3R2xxRElUVU9ER2NQcU5PMFdXQmNXaWRIU3Z0bjhnY3dIZ3BmRl9KTDJUZlkwVXY5MkJLcEt6c1dGUTltUWNab2lPcmNCZEhsbHZkVGxlRmJfV29kRDQxeUQ1ajNpMG8z?oc=5)
+
+---
 
 ### [Professorn: Så fungerar sjukdomen fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
 

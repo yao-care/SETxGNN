@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Bendamustine. 10 förutsagda indikationer."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Bendamustine
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Bendamustine med
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Att förstå riktade läkemedel korrekt | HTV vinner mot cancer](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1Fqd3NxMU5UcThjdWVqdTNuZl9nQW9kbmc5blBwckJ3WjVEdmh2TUJacGd1czE5Mm9DVE9iX1NuVVZaTndlUFdFOGM4aUdVdmVrYURlOHlzOEdNYmVXWk9FTFBfekZob0UwY18zUjMtaXAwOVZfbzN1YUs3a2ZBd0dlZWVRTTNTUU1HZg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1Fqd3NxMU5UcThjdWVqdTNuZl9nQW9kbmc5blBwckJ3WjVEdmh2TUJacGd1czE5Mm9DVE9iX1NuVVZaTndlUFdFOGM4aUdVdmVrYURlOHlzOEdNYmVXWk9FTFBfekZob0UwY18zUjMtaXAwOVZfbzN1YUs3a2ZBd0dlZWVRTTNTUU1HZg?oc=5)
+
+---
 
 ### [Då kan vaccin mot cancer komma: ”Hoppas på en produkt om fem år” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlpuYkVGY0hFbG5nNjJQTE5lVkZtMW1zdHI1VUwxNFdfTFY1eWRIWjBoOTU0dGxQSzVyV3lZMGdDMDJ5V1ZNN1l2NlY2TnNpRVZ4VE1sazFJTG9CQ2IwYjJramhqc3NNRDNFR2d4X1VxYi1lVXlFM3B2S2xQYlR6U3I5OFh3TVY5Njc0QW8xcTRiOWNUeldJMDlRX0JqT0V1Z3otanBMMlNOTjZkUGg4?oc=5)
 
@@ -531,16 +541,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXF
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWNvLXNJOU5MVWhSbzlfZGx4bk1lTTFsWlRQS3J5V0t2eWNZdmNqd1FHN2l4T2lYYklqekJCaEZkT0xvd3NGUENHUUpFdHh1Qmxwa3Z2ZkkwVm5XUnNacWE4Ql9jQ1FyRmcxRjNwcERuYmVGMzNoQ0tNT2w4Y0E1NmVtcHlMZVNEbTFvRlVBQ1c?oc=5)
-
----
-
-### [Genombrott mot cancer närmar sig TLV – oro för högt pris - Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
 
 ---
 

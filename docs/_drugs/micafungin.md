@@ -5,10 +5,10 @@ parent: Måttlig evidens (L3-L4)
 nav_order: 292
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-21
 monitor_inn: "micafungin"
 predicted_indications: ["urinary tract infection (disease)"]
-description: "Micafungin: predikterad ny indikation Urinvägsinfektion (urinary tract infection (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 10 (giltiga: 10)"
+description: "Micafungin: predikterad ny indikation Urinvägsinfektion (urinary tract infection (disease)) (evidensnivå L3). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)"
 ---
 
 # Micafungin
@@ -52,8 +52,8 @@ Mikafungin är ett antimykotikum av echinocandin-typen som ursprungligen använd
 | Förutsagd ny indikation | Urinvägsinfektion (urinary tract infection (disease)) |
 | TxGNN-förutsägelsepoäng | 0.9903 |
 | Evidensnivå | L3 (observationsstudier, inga avslutade RCT) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 10 av 10) |
-| Antal godkännanden | 10 (giltiga: 10) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
+| Antal godkännanden | 12 (giltiga: 12) |
 | Rekommenderat beslut | Fortsätt med försiktighet |
 
 ---
@@ -111,7 +111,7 @@ Indikationstext finns inte i de sammanställda data. De fem första visas nedan.
 | 66429 | Micafungin Hikma | Pulver till koncentrat till infusionsvätska, lösning | Hikma Farmacêutica (Portugal) S.A. | Godkänd |
 | EMEA/H/C/000734 | Mycamine | – | Sandoz Pharmaceuticals d.d. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 6 av 10 godkännanden i uppgifterna.
+Tabellen visar 6 av 12 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 

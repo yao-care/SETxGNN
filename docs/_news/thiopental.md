@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om Thiopental
@@ -42,6 +42,46 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 
 ## Relaterade nyheter (50)
 
+### [Dömd pappa beroende av läkemedel - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RwVlFaZGsxa21zclFFVjVPb3hVNW1sU2k0R2x1aFQtVjc5VmJTUG5sanlKdGxXS19BTE1vY25UNHp6Zy1FdE5xTUNWRUF3dWRydkRHUk1Qa09OMHBESU95aUJmbTJDVUxSS3M2WUstdmM3azRMZkdHY205ZEdvOTFxZGgzbGRv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RwVlFaZGsxa21zclFFVjVPb3hVNW1sU2k0R2x1aFQtVjc5VmJTUG5sanlKdGxXS19BTE1vY25UNHp6Zy1FdE5xTUNWRUF3dWRydkRHUk1Qa09OMHBESU95aUJmbTJDVUxSS3M2WUstdmM3azRMZkdHY205ZEdvOTFxZGgzbGRv?oc=5)
+
+---
+
+### [Thanh Binh är fast besluten att bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5RcS1UaWQzMkQ0ZDNYTEtmTUdVT3I2UU9vUnJ4bzhxSHF0Nzkybzg2U24tZ3VIWGJpeHBGWUJ5bEl0NVJIOW83M2JsWHJlWUFLLWhNZ3R4VXFCVmtndHk3dFJKV3NPaUVRSmxqRVYzZWFXSzFwY2hJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5RcS1UaWQzMkQ0ZDNYTEtmTUdVT3I2UU9vUnJ4bzhxSHF0Nzkybzg2U24tZ3VIWGJpeHBGWUJ5bEl0NVJIOW83M2JsWHJlWUFLLWhNZ3R4VXFCVmtndHk3dFJKV3NPaUVRSmxqRVYzZWFXSzFwY2hJ?oc=5)
+
+---
+
+### [Hur beroende är Ulf Kristersson av SD i riksdagen?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVktnRlNpYzFRUnpQUGQ2RnVSRGJoQnRJUEl6T1pHSzVpWnpUbS1oREY0QmxwbXVtazNNb0NWanBZTmhjU0pkcW1hX3VncDAwREJzbjBFaFprSXMwRzhoV1FIWHBjWW8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [HurBra.se](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVktnRlNpYzFRUnpQUGQ2RnVSRGJoQnRJUEl6T1pHSzVpWnpUbS1oREY0QmxwbXVtazNNb0NWanBZTmhjU0pkcW1hX3VncDAwREJzbjBFaFprSXMwRzhoV1FIWHBjWW8?oc=5)
+
+---
+
+### [Att resa till Vietnam gör dig beroende av att utforska Ha Nhi-folkets unika kultur.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkE4T21uelN6N3p0Z01xZEFNblh3YkZRd0FPeTJScUg3Vk9hNVFUZkpyb1FNaVBSSWsxelA0SHRJSlJucGxJZ2F6N05PcmJTOF9wbXEwMXRXTzZJdXNIRUFkLVZ3UFctT2E3ejNMaTdfc1FJQVBPUUlFRWxKSkNlUlpxLTVsVXZkREpLelE5dzRUUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkE4T21uelN6N3p0Z01xZEFNblh3YkZRd0FPeTJScUg3Vk9hNVFUZkpyb1FNaVBSSWsxelA0SHRJSlJucGxJZ2F6N05PcmJTOF9wbXEwMXRXTzZJdXNIRUFkLVZ3UFctT2E3ejNMaTdfc1FJQVBPUUlFRWxKSkNlUlpxLTVsVXZkREpLelE5dzRUUQ?oc=5)
+
+---
+
 ### [Nemo Hedén om åren i missbruk: ”Mitt liv var totalt kaos” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
 
 2026-12-19 <span class="news-indication-tag">missbruk</span>
@@ -49,6 +89,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+---
+
+### [Nouri tog sig ur drogmissbruk: "Vill visa alla som sa att jag var körd" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWxPNjR1Zk5lanpOdGRwRDZRQmxvaGdOTlM2aTNKeE92b0VLdk9NR250Z2Uwc29mOEpDdnpVbm9qeVY0d25ySWhOYVZTbDllYzBxVk9rQ1Y3Z1RiMnhpVEE1a2JYQ1RJNnREbkhJWURVM0w2RTcxdmlfWmFFRWc4djZ6d2c5RXNfd2hWbGxQT2VRaUNrdE9id2YwZzhqMjJYdWMtc2ZxT1RHVHBmM3VWZlJfUDl2b20w?oc=5)
+
+2026-12-19 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWxPNjR1Zk5lanpOdGRwRDZRQmxvaGdOTlM2aTNKeE92b0VLdk9NR250Z2Uwc29mOEpDdnpVbm9qeVY0d25ySWhOYVZTbDllYzBxVk9rQ1Y3Z1RiMnhpVEE1a2JYQ1RJNnREbkhJWURVM0w2RTcxdmlfWmFFRWc4djZ6d2c5RXNfd2hWbGxQT2VRaUNrdE9id2YwZzhqMjJYdWMtc2ZxT1RHVHBmM3VWZlJfUDl2b20w?oc=5)
 
 ---
 
@@ -189,6 +239,16 @@ Källa: [Börskollen](https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2dER
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmMtSm55LTNzQnZwZEloN2JXR0Z6aFotOGF1dHlvQzMwMW9za3hheEJTSDJYOEJPbEpqb0NyNERWaDNnY3RqckxLLURjS0xWWW9xblpBbmoyU1YxNjR3U2NYN3hFUFJHbkNJWDJBRTBQZWR1ZXotWFl0a3RjMjRpZ0M5c2NBeGdDWV9ILVpR?oc=5)
+
+---
+
+### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
 
 ---
 
@@ -352,16 +412,6 @@ Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95c
 
 ---
 
-### [Vanliga missförstånd om migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMidkFVX3lxTFBMM002REtVWk1UTUItd2kybGFCazViVGVpMkxCSE9UMFF4d1NoMHZIYVZEMHZ2QVZjZDNJYkdXalhqeDUyNWdxY1VlYXhFVjR6RzJmRDZnd1U3aVlzanVKWnJ6TkQ2VXVmckEzRmw2akFZUlRvekE?oc=5)
-
----
-
 ### [Tillväxtmarknader – Balanserat, trots stort IT-beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5)
 
 2026-12-11 <span class="news-indication-tag">beroende</span>
@@ -489,56 +539,6 @@ Källa: [Ekuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZ
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
-
----
-
-### [Doktor, jag är orolig över den ökande andelen tonårsdepressioner som härrör från sociala medier och AI-beroende.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
-
-2026-12-05 <span class="news-indication-tag">beroende</span>
-
-<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
-
----
-
-### [Washingtonmedia: Europas och Indo-Stillahavsområdets säkerhet är oskiljaktig, strategiskt beroende av Kina äventyrar demokratiernas suveränitet - Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">beroende</span>
-
-<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
-
----
-
-### [Pelle Sandstrak berättar hur det är att leva med tourettes syndrom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">Tourettes syndrom</span>
-
-<span class="news-basis">Koppling: “Tourettes syndrom” → förutsagd indikation ”Tourette syndrome” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
-
----
-
-### [Vinnaren av VinFuture 2026 Grand Prize varnar för "intellektuell atrofi" till följd av missbruk av AI.](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
-
----
-
-### [Lustgas förbjuds i Danmark: ”Vi har sett ett ökat missbruk” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
 
 ---
 

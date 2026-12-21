@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om missbruk (substance abuse/dependence)"
+title: "Nyheter om beroende (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om missbruk (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om beroende (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
-# Nyheter om missbruk (substance abuse/dependence)
+# Nyheter om beroende (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
-<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
+<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,51 @@ Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar se
 
 ## Relaterade nyheter (50)
 
+### [Dömd pappa beroende av läkemedel - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RwVlFaZGsxa21zclFFVjVPb3hVNW1sU2k0R2x1aFQtVjc5VmJTUG5sanlKdGxXS19BTE1vY25UNHp6Zy1FdE5xTUNWRUF3dWRydkRHUk1Qa09OMHBESU95aUJmbTJDVUxSS3M2WUstdmM3azRMZkdHY205ZEdvOTFxZGgzbGRv?oc=5)
+
+2026-12-21
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RwVlFaZGsxa21zclFFVjVPb3hVNW1sU2k0R2x1aFQtVjc5VmJTUG5sanlKdGxXS19BTE1vY25UNHp6Zy1FdE5xTUNWRUF3dWRydkRHUk1Qa09OMHBESU95aUJmbTJDVUxSS3M2WUstdmM3azRMZkdHY205ZEdvOTFxZGgzbGRv?oc=5)
+
+---
+
+### [Thanh Binh är fast besluten att bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5RcS1UaWQzMkQ0ZDNYTEtmTUdVT3I2UU9vUnJ4bzhxSHF0Nzkybzg2U24tZ3VIWGJpeHBGWUJ5bEl0NVJIOW83M2JsWHJlWUFLLWhNZ3R4VXFCVmtndHk3dFJKV3NPaUVRSmxqRVYzZWFXSzFwY2hJ?oc=5)
+
+2026-12-21
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5RcS1UaWQzMkQ0ZDNYTEtmTUdVT3I2UU9vUnJ4bzhxSHF0Nzkybzg2U24tZ3VIWGJpeHBGWUJ5bEl0NVJIOW83M2JsWHJlWUFLLWhNZ3R4VXFCVmtndHk3dFJKV3NPaUVRSmxqRVYzZWFXSzFwY2hJ?oc=5)
+
+---
+
+### [Hur beroende är Ulf Kristersson av SD i riksdagen?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVktnRlNpYzFRUnpQUGQ2RnVSRGJoQnRJUEl6T1pHSzVpWnpUbS1oREY0QmxwbXVtazNNb0NWanBZTmhjU0pkcW1hX3VncDAwREJzbjBFaFprSXMwRzhoV1FIWHBjWW8?oc=5)
+
+2026-12-20
+
+Källa: [HurBra.se](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVktnRlNpYzFRUnpQUGQ2RnVSRGJoQnRJUEl6T1pHSzVpWnpUbS1oREY0QmxwbXVtazNNb0NWanBZTmhjU0pkcW1hX3VncDAwREJzbjBFaFprSXMwRzhoV1FIWHBjWW8?oc=5)
+
+---
+
+### [Att resa till Vietnam gör dig beroende av att utforska Ha Nhi-folkets unika kultur.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkE4T21uelN6N3p0Z01xZEFNblh3YkZRd0FPeTJScUg3Vk9hNVFUZkpyb1FNaVBSSWsxelA0SHRJSlJucGxJZ2F6N05PcmJTOF9wbXEwMXRXTzZJdXNIRUFkLVZ3UFctT2E3ejNMaTdfc1FJQVBPUUlFRWxKSkNlUlpxLTVsVXZkREpLelE5dzRUUQ?oc=5)
+
+2026-12-20
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkE4T21uelN6N3p0Z01xZEFNblh3YkZRd0FPeTJScUg3Vk9hNVFUZkpyb1FNaVBSSWsxelA0SHRJSlJucGxJZ2F6N05PcmJTOF9wbXEwMXRXTzZJdXNIRUFkLVZ3UFctT2E3ejNMaTdfc1FJQVBPUUlFRWxKSkNlUlpxLTVsVXZkREpLelE5dzRUUQ?oc=5)
+
+---
+
 ### [Nemo Hedén om åren i missbruk: ”Mitt liv var totalt kaos” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
 
 2026-12-19
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+---
+
+### [Nouri tog sig ur drogmissbruk: "Vill visa alla som sa att jag var körd" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWxPNjR1Zk5lanpOdGRwRDZRQmxvaGdOTlM2aTNKeE92b0VLdk9NR250Z2Uwc29mOEpDdnpVbm9qeVY0d25ySWhOYVZTbDllYzBxVk9rQ1Y3Z1RiMnhpVEE1a2JYQ1RJNnREbkhJWURVM0w2RTcxdmlfWmFFRWc4djZ6d2c5RXNfd2hWbGxQT2VRaUNrdE9id2YwZzhqMjJYdWMtc2ZxT1RHVHBmM3VWZlJfUDl2b20w?oc=5)
+
+2026-12-19
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWxPNjR1Zk5lanpOdGRwRDZRQmxvaGdOTlM2aTNKeE92b0VLdk9NR250Z2Uwc29mOEpDdnpVbm9qeVY0d25ySWhOYVZTbDllYzBxVk9rQ1Y3Z1RiMnhpVEE1a2JYQ1RJNnREbkhJWURVM0w2RTcxdmlfWmFFRWc4djZ6d2c5RXNfd2hWbGxQT2VRaUNrdE9id2YwZzhqMjJYdWMtc2ZxT1RHVHBmM3VWZlJfUDl2b20w?oc=5)
 
 ---
 
@@ -389,46 +429,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxPMTl
 2026-12-03
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFRRU0hQWDlkTFYyd3Z5VGxFcmp2RFR5NWI2TXlGbk5RRlN5QzRZcUhBMU03NVFYRnRHZm03b21hSXI1TE5BQ0NSN25qaVVLMkVTTzVfSkZJOXFkTmZTN2ZRd09VZnRIRlNGcWthUHlJZU03QUtKMzZFbHJUZVFNUVRRSkwwci0yWnU1R0NvMFo0MkVJWG5FNURNSGlUdEtoNkJmeDFnVEZ1TGhIcUxCcld6b29FME9vcGlhaFJJYVVuVW9YUWdhUzVmTXV4Zw?oc=5)
-
----
-
-### [Sågar regeringen: ”Är helt beroende”](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUtsd3kxS1V0UWpnU1FXRE92NWoyb2hSckhKZ2ladjlPWGszX2ktY3BXdWtlZXR2UkFmMi1pMkRpbThOY0VUWmY0U2FtXzZKdmswT0I1R0F0c1ZMUDlmbV9QWmxPWDJqMEpCcjl6cUpMNmg4c3ZuazVGTC1GUW9fMi1kWXdGMGhZWHNJ?oc=5)
-
-2026-12-03
-
-Källa: [Expressen](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUtsd3kxS1V0UWpnU1FXRE92NWoyb2hSckhKZ2ladjlPWGszX2ktY3BXdWtlZXR2UkFmMi1pMkRpbThOY0VUWmY0U2FtXzZKdmswT0I1R0F0c1ZMUDlmbV9QWmxPWDJqMEpCcjl6cUpMNmg4c3ZuazVGTC1GUW9fMi1kWXdGMGhZWHNJ?oc=5)
-
----
-
-### [Ukraina är inte längre beroende av HIMARS nu när den "överlägsna" Vilkha-M är redo.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkNzakI5aHp5XzVsbzc1eXRLUWhJV0hUX1otektROFkwZzBKRElWNHZNMktwUWl5ZTJlZTNqRjNYMjRXRS1KRFlzeXlZQ0pUV2FWcEdXb0xtVU80YkNyVzdZZF9VbHJ4QkdaMlZhWm55MDRHNGxja3VhRHlvV0NNQWNEcWplZlNtTjQ3S0dRV25NeVJiQnBxNENuaw?oc=5)
-
-2026-12-03
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkNzakI5aHp5XzVsbzc1eXRLUWhJV0hUX1otektROFkwZzBKRElWNHZNMktwUWl5ZTJlZTNqRjNYMjRXRS1KRFlzeXlZQ0pUV2FWcEdXb0xtVU80YkNyVzdZZF9VbHJ4QkdaMlZhWm55MDRHNGxja3VhRHlvV0NNQWNEcWplZlNtTjQ3S0dRV25NeVJiQnBxNENuaw?oc=5)
-
----
-
-### [Natalie var kriminell: ”Blev beroende av det livet” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxQeWFtQmVkWnhmY2V1MENPTmc2N1JFS3Vtd29Ma1EtX0h2T1g3VlRNZ0gxbVhpNGNXRVdNZ0QwOHhCVGVVN3ltOU1wTlhWcmN6SFVuSUI0bFliOUZOWTBUb0JDTWhSRWdUZFVzeUE1Mk9sV3BKOUxiMVlZRXRGQ0F5aE13V1JSVFI5RGhRcUg1bDB5YXAwN056NUdCNmJ1QQ?oc=5)
-
-2026-12-03
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxQeWFtQmVkWnhmY2V1MENPTmc2N1JFS3Vtd29Ma1EtX0h2T1g3VlRNZ0gxbVhpNGNXRVdNZ0QwOHhCVGVVN3ltOU1wTlhWcmN6SFVuSUI0bFliOUZOWTBUb0JDTWhSRWdUZFVzeUE1Mk9sV3BKOUxiMVlZRXRGQ0F5aE13V1JSVFI5RGhRcUg1bDB5YXAwN056NUdCNmJ1QQ?oc=5)
-
----
-
-### [INSÄNDARE: Ta ert ansvar innan unga fastnar i livslångt beroende](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhsZ3VfNVpOSjJRSnlvUlFDdjU2cWZYT3V4QVBVWWhpMnlRR3hMcDZOSFpjSlFkenNvUXFtYmRNT3NEWHBBVkk2Q21qSmdIamhyMDlZakY3ZXNRUnlneTlZUmdDVFhEVDAtWXNBVU15eXNqMEpNQlRZXzZDZE5fTmdxdk92OWU0WjlvbEZlU0VXWXJKWkE?oc=5)
-
-2026-12-03
-
-Källa: [VLT](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhsZ3VfNVpOSjJRSnlvUlFDdjU2cWZYT3V4QVBVWWhpMnlRR3hMcDZOSFpjSlFkenNvUXFtYmRNT3NEWHBBVkk2Q21qSmdIamhyMDlZakY3ZXNRUnlneTlZUmdDVFhEVDAtWXNBVU15eXNqMEpNQlRZXzZDZE5fTmdxdk92OWU0WjlvbEZlU0VXWXJKWkE?oc=5)
-
----
-
-### [Låt oss arbeta tillsammans för att förebygga drogmissbruk.](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVzVzM2UyMTY3SUlvQnVHaEEzZE1NMElFX3VaOWItcXEzQ1E1a1JWR0FWbTBPejhHeHI1UnZLUnNpRzFDbWpmYTZMM3ZuUEVrN2VlbkFRZTVEQlR1aDRkeVduUlJzZXZ6bTRz?oc=5)
-
-2026-12-02
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WVzVzM2UyMTY3SUlvQnVHaEEzZE1NMElFX3VaOWItcXEzQ1E1a1JWR0FWbTBPejhHeHI1UnZLUnNpRzFDbWpmYTZMM3ZuUEVrN2VlbkFRZTVEQlR1aDRkeVduUlJzZXZ6bTRz?oc=5)
 
 ---
 

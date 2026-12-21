@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 357
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-21
 monitor_inn: "posaconazole"
 predicted_indications: ["pneumocystosis"]
-description: "Posaconazole: predikterad ny indikation Pneumocystosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
+description: "Posaconazole: predikterad ny indikation Pneumocystosis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)"
 ---
 
 # Posaconazole
@@ -52,8 +52,8 @@ Posakonazol är ett azolbaserat svampmedel som ursprungligen användes mot flera
 | Förutsagd ny indikation | Pneumocystosis |
 | TxGNN-förutsägelsepoäng | 0.9977 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
-| Antal godkännanden | 11 (giltiga: 11) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
+| Antal godkännanden | 12 (giltiga: 12) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -111,7 +111,7 @@ Ingen indikationstext är registrerad. Fem av dem listas nedan.
 | EMEA/H/C/005005 | Posaconazole Accord | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 | EMEA/H/C/005028 | Posaconazole AHCL | – | Accord Healthcare S.L.U. | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 8 av 11 godkännanden i uppgifterna.
+Tabellen visar 8 av 12 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 

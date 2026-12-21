@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om anafylaktisk chock (anaphylaxis)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om anafylaktisk chock (anaphylaxis). 2 artiklar, 4 relaterade läkemedel."
+description: "Hälsonyheter om anafylaktisk chock (anaphylaxis). 3 artiklar, 4 relaterade läkemedel."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om anafylaktisk chock (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om anafylaktisk chock (anaphylaxis)?">
-<strong>anafylaktisk chock (anaphylaxis)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 4 relaterade läkemedel.
+<strong>anafylaktisk chock (anaphylaxis)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 4 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”anafylaktisk chock” och
 </ul>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Underskatta inte klåda efter att ha tagit medicin; risken för anafylaktisk chock är livshotande.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEZETnZHcTNlYTVDSms2bFNuTWhEdGRaVnVtRVJTN0ZKZUdzeFVTeVNWUlV1SFdCU0N2bWJmVWM3R2xxRElUVU9ER2NQcU5PMFdXQmNXaWRIU3Z0bjhnY3dIZ3BmRl9KTDJUZlkwVXY5MkJLcEt6c1dGUTltUWNab2lPcmNCZEhsbHZkVGxlRmJfV29kRDQxeUQ1ajNpMG8z?oc=5)
+
+2026-12-18
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEZETnZHcTNlYTVDSms2bFNuTWhEdGRaVnVtRVJTN0ZKZUdzeFVTeVNWUlV1SFdCU0N2bWJmVWM3R2xxRElUVU9ER2NQcU5PMFdXQmNXaWRIU3Z0bjhnY3dIZ3BmRl9KTDJUZlkwVXY5MkJLcEt6c1dGUTltUWNab2lPcmNCZEhsbHZkVGxlRmJfV29kRDQxeUQ1ajNpMG8z?oc=5)
+
+---
 
 ### [Ett bistick orsakade anafylaktisk chock hos en 91-årig man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMklxWDZrVlhkQjV1bFZJejB3b3k2RG9acEpieXlqSGkzdmZ3akl5T1Q1QkVYSE9CdDQ0c2hPR00ydlBQMmV2SE9RcUl1cnVmNEFBZzRUQmhjOEtKM2ZLcDBpcW5oaFlOVVBTb1NyZUdaSG91LXZZVjV4QnM?oc=5)
 
