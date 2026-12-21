@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 392
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-21
 monitor_inn: "sapropterin"
 predicted_indications: ["disorder of tyrosine metabolism", "teratogenic Pierre Robin syndrome"]
-description: "Sapropterin: predikterad ny indikation Rubbning av tyrosinmetabolismen (disorder of tyrosine metabolism) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 2 (giltiga: 2)"
+description: "Sapropterin: predikterad ny indikation Rubbning av tyrosinmetabolismen (disorder of tyrosine metabolism) (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 3 (giltiga: 3)"
 ---
 
 # Sapropterin
@@ -52,8 +52,8 @@ Sapropterin är en syntetisk form av tetrahydrobiopterin (BH4), en kofaktor till
 | Förutsagd ny indikation | Rubbning av tyrosinmetabolismen (disorder of tyrosine metabolism) |
 | TxGNN-förutsägelsepoäng | 0.9989 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 2 av 2) |
-| Antal godkännanden | 2 (giltiga: 2) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 3 av 3) |
+| Antal godkännanden | 3 (giltiga: 3) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -98,6 +98,8 @@ Litteraturen nedan gäller huvudsakligen fenylketonuri och sapropterinbehandling
 |------|------|------|------|------|
 | 61616 | Sapropterin Teva | Löslig tablett | TEVA GmbH | Godkänd |
 | 63805 | Sapropterin STADA | Löslig tablett | STADA Arzneimittel AG | Godkänd |
+
+Tabellen visar 2 av 3 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus enligt Läkemedelsverkets uppgifter).
 

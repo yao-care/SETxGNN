@@ -478,8 +478,8 @@
     "u": "/drugs/micafungin/",
     "l": "L3",
     "i": "Urinvägsinfektion",
-    "lt": 10,
-    "lv": 10,
+    "lt": 12,
+    "lv": 12,
     "r": 3,
     "rs": "Borttaget: ”eftersom samtliga godkännanden är indragna”",
     "x": 0
@@ -1782,17 +1782,6 @@
     "x": 0
    },
    {
-    "t": "Ipratropium",
-    "u": "/drugs/ipratropium/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 0,
-    "lv": 18,
-    "r": 4,
-    "rs": "„- Utreda om någon produkt kan marknadsföras.“ → „- Utreda vilka produkter som marknadsförs; aktuella antal…",
-    "x": 0
-   },
-   {
     "t": "Isoleucine",
     "u": "/drugs/isoleucine/",
     "l": "L5",
@@ -2054,6 +2043,17 @@
     "lv": 16,
     "r": 2,
     "rs": "Rättat: förslagets premiss om indragna godkännanden",
+    "x": 0
+   },
+   {
+    "t": "Ipratropium",
+    "u": "/drugs/ipratropium/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 0,
+    "lv": 16,
+    "r": 4,
+    "rs": "„- Utreda om någon produkt kan marknadsföras.“ → „- Utreda vilka produkter som marknadsförs; aktuella antal…",
     "x": 0
    },
    {
@@ -2398,6 +2398,17 @@
     "x": 0
    },
    {
+    "t": "Posaconazole",
+    "u": "/drugs/posaconazole/",
+    "l": "L5",
+    "i": "pneumocystosis",
+    "lt": 12,
+    "lv": 12,
+    "r": 2,
+    "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
+    "x": 0
+   },
+   {
     "t": "Propranolol",
     "u": "/drugs/propranolol/",
     "l": "L5",
@@ -2494,17 +2505,6 @@
     "lv": 11,
     "r": 3,
     "rs": "Rättat: antal godkännanden",
-    "x": 0
-   },
-   {
-    "t": "Posaconazole",
-    "u": "/drugs/posaconazole/",
-    "l": "L5",
-    "i": "pneumocystosis",
-    "lt": 11,
-    "lv": 11,
-    "r": 2,
-    "rs": "Borttaget: ”Dessutom är alla svenska godkännanden indragna”",
     "x": 0
    },
    {
@@ -2615,6 +2615,17 @@
     "lv": 10,
     "r": 3,
     "rs": "Borttaget: ”Alla svenska godkännanden är indragna, och u”",
+    "x": 0
+   },
+   {
+    "t": "Ethosuximide",
+    "u": "/drugs/ethosuximide/",
+    "l": "L5",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "lt": 10,
+    "lv": 10,
+    "r": 1,
+    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
     "x": 0
    },
    {
@@ -2747,17 +2758,6 @@
     "lv": 9,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Ethosuximide",
-    "u": "/drugs/ethosuximide/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 9,
-    "lv": 9,
-    "r": 1,
-    "rs": "Rättat: godkännandena är inte indragna/ogiltiga",
     "x": 0
    },
    {
@@ -2992,6 +2992,17 @@
     "x": 0
    },
    {
+    "t": "Cladribine",
+    "u": "/drugs/cladribine/",
+    "l": "L5",
+    "i": "Parameningeal embryonal rabdomyosarkom",
+    "lt": 7,
+    "lv": 7,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Decitabine",
     "u": "/drugs/decitabine/",
     "l": "L5",
@@ -3132,17 +3143,6 @@
     "lv": 6,
     "r": 1,
     "rs": "Artikain: godkännandena gäller kombinationsprodukter med adrenalin, inte enkomponentsprodukter",
-    "x": 0
-   },
-   {
-    "t": "Cladribine",
-    "u": "/drugs/cladribine/",
-    "l": "L5",
-    "i": "Parameningeal embryonal rabdomyosarkom",
-    "lt": 6,
-    "lv": 6,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -3982,6 +3982,17 @@
     "x": 0
    },
    {
+    "t": "Sapropterin",
+    "u": "/drugs/sapropterin/",
+    "l": "L5",
+    "i": "Rubbning av tyrosinmetabolismen",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
+    "x": 0
+   },
+   {
     "t": "Sorbitol",
     "u": "/drugs/sorbitol/",
     "l": "L5",
@@ -4364,17 +4375,6 @@
     "lv": 2,
     "r": 3,
     "rs": "Borttaget: ”Aktuell marknadsstatus, eftersom båda svenska godkännandena är indragna”",
-    "x": 0
-   },
-   {
-    "t": "Sapropterin",
-    "u": "/drugs/sapropterin/",
-    "l": "L5",
-    "i": "Rubbning av tyrosinmetabolismen",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "„fast status/antal“ → borttaget (tabellen står direkt ovanför)",
     "x": 0
    },
    {
