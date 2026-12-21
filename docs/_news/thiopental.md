@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om Thiopental
@@ -33,7 +33,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <li>Tourette syndrome</li>
 <li>Migrän med hjärnstamsaura (migraine with brainstem aura)</li>
 <li>obsolet grenblock (obsolete bundle branch block)</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 missbruk</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 beroende</span></li>
 <li>Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
@@ -42,6 +42,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 
 ## Relaterade nyheter (50)
 
+### [Thanh Binh är fast besluten att bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5RcS1UaWQzMkQ0ZDNYTEtmTUdVT3I2UU9vUnJ4bzhxSHF0Nzkybzg2U24tZ3VIWGJpeHBGWUJ5bEl0NVJIOW83M2JsWHJlWUFLLWhNZ3R4VXFCVmtndHk3dFJKV3NPaUVRSmxqRVYzZWFXSzFwY2hJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5RcS1UaWQzMkQ0ZDNYTEtmTUdVT3I2UU9vUnJ4bzhxSHF0Nzkybzg2U24tZ3VIWGJpeHBGWUJ5bEl0NVJIOW83M2JsWHJlWUFLLWhNZ3R4VXFCVmtndHk3dFJKV3NPaUVRSmxqRVYzZWFXSzFwY2hJ?oc=5)
+
+---
+
 ### [Nemo Hedén om åren i missbruk: ”Mitt liv var totalt kaos” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
 
 2026-12-19 <span class="news-indication-tag">missbruk</span>
@@ -49,6 +59,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVmp5aVhkRy1wRUlCUnFTUkdXWS04SDVlZDllbDltclR4WTdOOEt4YzRjV1h1NWNVdXFkZVJQa1dRRlNtSnMtWGZ5RnkycHl4ZGl1NE54Rm5BMG9LVEc3d0pSbDlxa3NnbzdBQ3BSOWF3cG03VGZrS0lRNldMZE8xQ0JkOVRLVG1ERHBzQmdkeWhjLUNTcEE?oc=5)
+
+---
+
+### [Nouri tog sig ur drogmissbruk: "Vill visa alla som sa att jag var körd" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWxPNjR1Zk5lanpOdGRwRDZRQmxvaGdOTlM2aTNKeE92b0VLdk9NR250Z2Uwc29mOEpDdnpVbm9qeVY0d25ySWhOYVZTbDllYzBxVk9rQ1Y3Z1RiMnhpVEE1a2JYQ1RJNnREbkhJWURVM0w2RTcxdmlfWmFFRWc4djZ6d2c5RXNfd2hWbGxQT2VRaUNrdE9id2YwZzhqMjJYdWMtc2ZxT1RHVHBmM3VWZlJfUDl2b20w?oc=5)
+
+2026-12-19 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWxPNjR1Zk5lanpOdGRwRDZRQmxvaGdOTlM2aTNKeE92b0VLdk9NR250Z2Uwc29mOEpDdnpVbm9qeVY0d25ySWhOYVZTbDllYzBxVk9rQ1Y3Z1RiMnhpVEE1a2JYQ1RJNnREbkhJWURVM0w2RTcxdmlfWmFFRWc4djZ6d2c5RXNfd2hWbGxQT2VRaUNrdE9id2YwZzhqMjJYdWMtc2ZxT1RHVHBmM3VWZlJfUDl2b20w?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Källa: [Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhF
 <span class="news-basis">Koppling: “Tourettes syndrom” → förutsagd indikation ”Tourette syndrome” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
-
----
-
-### [Vinnaren av VinFuture 2026 Grand Prize varnar för "intellektuell atrofi" till följd av missbruk av AI.](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
-
----
-
-### [Lustgas förbjuds i Danmark: ”Vi har sett ett ökat missbruk” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om förkylning (common cold)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om förkylning (common cold). 3 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om förkylning (common cold). 5 artiklar, 3 relaterade läkemedel."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om förkylning (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om förkylning (common cold)?">
-<strong>förkylning (common cold)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>förkylning (common cold)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,21 +32,37 @@ Den här sidan samlar de senaste hälsonyheterna om ”förkylning” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (5)
+
+### [Får man träna med förkylning? - Sveriges Radio](https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUGFFQUZNbU4yMVNJT0hzUjJ5SnRoRmM3ZWJJamRSWTE3STVjNEdxYWFZN2liUVYxUk5SSHFEMkJIOTg0NmhzUXhPUXEzSGd0V0VLS1EwQXhwM0I0LTJldlhJdllNNTFoSjZHanJ0V3NUUWc?oc=5)
+
+2026-12-20
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUGFFQUZNbU4yMVNJT0hzUjJ5SnRoRmM3ZWJJamRSWTE3STVjNEdxYWFZN2liUVYxUk5SSHFEMkJIOTg0NmhzUXhPUXEzSGd0V0VLS1EwQXhwM0I0LTJldlhJdllNNTFoSjZHanJ0V3NUUWc?oc=5)
+
+---
+
+### [Poddsvepet: Finns det någon mirakelkur mot förkylning? - Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1BsTkVIaUt5YWV3d21jaU40blRKWVl0cmo4NWhVeV9oZ0VqYk1IRnkzMjVoUDhtQUFaYUxtN1pRQ1d5ak1xcGJELUdwb1oydnFFYTZtWmNNYk9iUVh4Vk5HeVBJYnFPeEdpY2t4VEp4cjJmWEoweU1HMlNvOExyekF6VQ?oc=5)
+
+2026-12-20
+
+Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1BsTkVIaUt5YWV3d21jaU40blRKWVl0cmo4NWhVeV9oZ0VqYk1IRnkzMjVoUDhtQUFaYUxtN1pRQ1d5ak1xcGJELUdwb1oydnFFYTZtWmNNYk9iUVh4Vk5HeVBJYnFPeEdpY2t4VEp4cjJmWEoweU1HMlNvOExyekF6VQ?oc=5)
+
+---
+
+### [Experten sågar populära husmorsknepet mot förkylning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
+
+2026-12-19
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
+
+---
 
 ### ["Vi kan åka till månen, men inte stoppa en förkylning – förödmjukande för mänskligheten" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5)
 
 2026-12-19
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLW11dHQ2b25yeFVFZDNsOV9VQkhfUW5nb1pPcDlpaUZTZmwxQmF5MjEtblZvM0U2eTNpTl9kdlpKVjFMdVJkbFJTcFRDR3NUcTF3TkhKUUxaRG5rcEhiTHVjaVQ2dVI0QUJpbmpGUVpXcHNndnR6ZkU0REcxM3huT1dnZG5ZaWRONllMamplMVV3NjR1bE8xVUR6dG5haTk5Wkd3TkxHdWpiQXMwODlZYmIxVXRSRDhyNFc5R0UwVUdRd0NOaUlwMWdLQ3o?oc=5)
-
----
-
-### [Experten sågar populära husmorsknepet mot förkylning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
-
-2026-12-18
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3EtLV9EYklMZFRjZ1F0aWgyb3NsVDlMRndwWExXcGQ5bWFmUEtoeS1rajJDN3RDcUlSUGFGV1pOX3dvOW8xenE0aXpwN2RpVXZqMW1laEY5WC1vMVNwYXhIakVWM0dHb0RsQ0MyV2czeVd4ZEJIbnItanNjQ2tPUE41anBJQVhwOHpoNER3UGlMc0pfTzR4cTRqQ2JXLUJKZkJZ?oc=5)
 
 ---
 

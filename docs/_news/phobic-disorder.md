@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om fobi (phobic disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om fobi (phobic disorder). 11 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om fobi (phobic disorder). 12 artiklar, 1 relaterade läkemedel."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om fobi (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om fobi (phobic disorder)?">
-<strong>fobi (phobic disorder)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>fobi (phobic disorder)</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”fobi” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (12)
 
 ### [Mammagrupp på Stadsmissionen hjälpte Mia med sin fobi - Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5)
 
@@ -69,6 +69,14 @@ Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNE
 2026-12-17
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFU0TmlueE9mMGdxa3VkeE44a0VJMzFSMmhJWS1uQnE4bFpVQnVtQ1FFU3otemg2MWxyMjY5NXcxWnRLdHcwVmF1dVNhVTFMZFp0X3hBU0NTeUhSNUFKeHJ2Nkd0YzZYaFZqd3VSSzNsandfRUNUS3hEbWdrdFc2WQ?oc=5)
+
+---
+
+### [Simon blir livrädd när han möter sin största fobi i grottan - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxPU19SS3F2MWpHSEtPdF9RUWg1TE1mRzhDU1BERm1oWWlSRktRcFdPUGdUNmdCbk1lUDBvSDRMRVIzd0dBV2RKZWNGSVRkZzRzVGZmTzVXckdXUzBITG5ETTEwRHBvNzlCN05iOGJjWFdnc01CYWhZS2NXM1M3a2FidW5ELV9CR1RGRmR3bTZhNldBTEtmQlYtdEFqaVBaeUU3ZkNNdFZ6dm1pRUJ2?oc=5)
+
+2026-12-16
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxPU19SS3F2MWpHSEtPdF9RUWg1TE1mRzhDU1BERm1oWWlSRktRcFdPUGdUNmdCbk1lUDBvSDRMRVIzd0dBV2RKZWNGSVRkZzRzVGZmTzVXckdXUzBITG5ETTEwRHBvNzlCN05iOGJjWFdnc01CYWhZS2NXM1M3a2FidW5ELV9CR1RGRmR3bTZhNldBTEtmQlYtdEFqaVBaeUU3ZkNNdFZ6dm1pRUJ2?oc=5)
 
 ---
 
