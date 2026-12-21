@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om obesitas (obesity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om obesitas (obesity disorder). 13 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om obesitas (obesity disorder). 14 artiklar, 1 relaterade läkemedel."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om obesitas (obesity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om obesitas (obesity disorder)?">
-<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”obesitas” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (13)
+## Relaterade nyheter (14)
+
+### [Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5)
+
+2026-12-21
+
+Källa: [Metro Mode](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5)
+
+---
 
 ### [Obesitas har ökat med 28 procent i Örebro län](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ29zbE1ibVE3RldpTjVDY2RDd3JfODhtSGxkcURjZ1M1WnBHZ0ExekhkM09kS2VBcS1jYW5XSDF2SWZZUjBzMEIzdHVLREpFSUdzN1o5ZFJDeFIzTGZ5b0lvV1o4X1RnWXQ3bUxONlA0R0ZQaFJfS2pWREJKdWdPbmFR?oc=5)
 

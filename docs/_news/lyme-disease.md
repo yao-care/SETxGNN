@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om borrelia (lyme disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om borrelia (lyme disease). 5 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om borrelia (lyme disease). 6 artiklar, 1 relaterade läkemedel."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om borrelia (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om borrelia (lyme disease)?">
-<strong>borrelia (lyme disease)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>borrelia (lyme disease)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”borrelia” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (6)
+
+### [Doktorn om TBE och Borrelia - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNC1EZGh0SlJtTVV5WTRGcVAtTTJwUnJYN3dpcjFlSTNpMHNSTlhQb0xpQTJRbDlqUWxCbUtLa1hpR3dRZjM3eUR6ZUloVG9CZXhNcDg4alo2dXkwVlY5ZVBiRE9nVV9MRWFyM0twbFBIcTFHU01Oa1d2UHpYdGxQeEJn?oc=5)
+
+2026-12-20
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNC1EZGh0SlJtTVV5WTRGcVAtTTJwUnJYN3dpcjFlSTNpMHNSTlhQb0xpQTJRbDlqUWxCbUtLa1hpR3dRZjM3eUR6ZUloVG9CZXhNcDg4alo2dXkwVlY5ZVBiRE9nVV9MRWFyM0twbFBIcTFHU01Oa1d2UHpYdGxQeEJn?oc=5)
+
+---
 
 ### [Testar första vaccin mot borrelia: ”Spännande” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0tfVHRLVE1RWjZ5djZNMldsd1kzWTZCbmZQQ3NBelA2V0g3MTN6NkEwYzRoQmJQZ2dEbU4zRUF2NURDT0E0WFl0b00yMllSR3hDMkc0WFkzWERyRTZKMEllM0pnZjlwUEMtMTl6QlROeGxZZHNBV3FROFdGQnk1NVhtMnFNaXpSV1ZFSEotTll4cEJZOExqMkRDWQ?oc=5)
 
