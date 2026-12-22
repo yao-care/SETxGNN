@@ -1,421 +1,317 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T09:27:08.265971+00:00",
-  "count": 27,
+  "fetched_at": "2026-12-22T16:08:49.106974+00:00",
+  "count": 19,
   "queries": [
-    "endemisk struma",
-    "endokardit",
-    "endometriepolyp",
-    "enkondrom",
-    "eosinofili-myalgisyndrom",
-    "epidemisk keratokonjunktivit",
-    "epiglottit",
-    "epitelioitt mesoteliom",
-    "erythroblastosis fetalis",
-    "esofaguscandidos",
-    "esotropi",
-    "exostos",
-    "extern otit",
-    "faciodigitogenitalt syndrom",
-    "faktor XI-brist",
-    "falciparummalaria",
-    "falsk krupp",
-    "familjär kombinerad hyperlipidemi",
-    "felint immunbristsyndrom",
-    "felint immunbristsyndrom hos katt",
-    "fettnekros i bröstet",
-    "fibroepitelial polyp",
-    "fibromyalgi",
-    "finnar",
-    "fläckvis håravfall",
-    "fobi",
-    "fobier",
-    "folliculitis decalvans",
-    "funktionella rörelsestörningar",
-    "förkylning",
-    "föråldrad D-vitaminbrist",
-    "galaktosemi",
-    "gallgångscancer",
-    "gallreflux",
-    "gallvägscancer",
-    "gastroduodenit",
-    "giftstruma",
-    "gingival fibromatos",
-    "gingival retraktion",
-    "gingivit",
-    "glaukom",
-    "glykogeninlagringssjukdom",
-    "glykogenos",
-    "glykogenos typ 1",
-    "godartad prostataförstoring",
-    "graviditetsassocierad osteoporos",
-    "grenblock",
-    "grön starr",
-    "gula stafylokocker",
-    "hallucinogenmissbruk",
-    "halsfluss",
-    "havandeskapsförgiftning",
-    "hemangioendoteliom",
-    "hemofili",
-    "hemofili C",
-    "hemoglobinopati",
-    "hemoglobinopatier",
-    "hemolytiskt uremiskt syndrom",
-    "heparinkofaktor 2-brist",
-    "hepatisk porfyri"
+    "Hodgkins lymfom",
+    "Hodgkins sjukdom",
+    "Huvudvärkssjukdom",
+    "Hypertrikos",
+    "Hypofyscancer",
+    "Hypotrichosis simplex i hårbotten",
+    "INAD",
+    "IPMN",
+    "Infektiös mellanöreinflammation",
+    "Kallmanns syndrom",
+    "Katekolaminerg polymorf ventrikeltakykardi",
+    "Klassiskt stelmanssyndrom",
+    "Kohlschütter-Tönz syndrom",
+    "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
+    "Konjunktivit",
+    "Krabbes sjukdom",
+    "Kraniofacial konodysplasi",
+    "Kranskärlssjukdom",
+    "Kronisk hepatit C-virusinfektion",
+    "Kvinnlig bröstcancer",
+    "Köldurtikaria",
+    "LAL-brist",
+    "Lesch-Nyhans syndrom",
+    "Lewy body-demens",
+    "Lymfosarkom",
+    "MALS",
+    "MALT-lymfom",
+    "MEN1",
+    "MEN2",
+    "MGUS",
+    "Malans syndrom",
+    "Malign hypertensiv njursjukdom",
+    "Manisk bipolär sjukdom",
+    "Mantelcellslymfom",
+    "May-Thurners syndrom",
+    "Migrän med hjärnstamsaura",
+    "Miller-Diekers syndrom",
+    "Mucinöst adenokarcinom i rektum",
+    "Mönckebergs arterioskleros",
+    "Mönckebergs skleros",
+    "Nasal sjukdom",
+    "Neuroblastom",
+    "Neurotiskt tillstånd",
+    "Osteoklastisk jättecellstumör i bukspottkörteln",
+    "PAPA-syndrom",
+    "POTS",
+    "PPHN",
+    "Pagets sjukdom",
+    "Pagets sjukdom i skelettet",
+    "Pagets skelettsjukdom",
+    "Pancoasttumör",
+    "Papillär konjunktivit",
+    "Paratyfoidfeber",
+    "Perikoronit",
+    "Phelan-McDermid syndrom",
+    "Phelan-McDermids syndrom",
+    "Plasmodium falciparum-malaria",
+    "Plummer-Vinsons syndrom",
+    "Pneumocystos",
+    "Polyklonalt hyperviskositetssyndrom"
   ],
-  "failed": 1,
+  "failed": 3,
   "news": [
     {
-      "id": "c1edae2e0026",
-      "title": "USA:s vård – sjukast i hela världen - Aftonbladet",
-      "published": "2026-12-19T12:21:54+00:00",
-      "summary": "USA:s vård – sjukast i hela världen&nbsp;&nbsp;Aftonbladet",
+      "id": "43e639babc99",
+      "title": "NT-rådet säger nej till två cancerläkemedel - Dagens Medicin",
+      "published": "2026-12-21T23:48:00+00:00",
+      "summary": "NT-rådet säger nej till två cancerläkemedel&nbsp;&nbsp;Dagens Medicin",
       "sources": [
         {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1pYUDhiYUNqUFdLTEptNkliMWpYbVZPalNrbk8wSm44OGJFNlBsbGpCU0NnaHJwTXJ5SDhjeUZMempSbkJkcW5jMTBtZmo3YVVUaXl5UjFwY255S3FoMjM2bGg2Vy1xSkZmUGxCU3FZeEJ3Ym5YMGdvcmRzN0dsMnpLRQ?oc=5"
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQktPd05NUGwwZ3QwVnN1WGt4bXQ0Yms3cC1qMWtMblQxaU5sNnI3YjdDMnVNVHZaNmpmT1dyYUNwSkdZX1MyYXJIUjBveG5JVGNqNzRhTjZ2TjlzaEwzUWtsM3hIYXl6VU9zOWxEN2ZaWVVMVW53R2tVMmdNYmNVSWVSVHd3WEtnNGZxVnBwSmM3aWl2aXhONzFiYzc?oc=5"
         }
       ],
-      "query": "falsk krupp"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "1074d6a50f3a",
-      "title": "Professorn: Så fungerar sjukdomen fibromyalgi - TV4 Nyheterna",
-      "published": "2026-12-17T19:52:18+00:00",
-      "summary": "Professorn: Så fungerar sjukdomen fibromyalgi&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5"
-        }
-      ],
-      "query": "fibromyalgi"
-    },
-    {
-      "id": "9874b2e6521f",
-      "title": "INSÄNDARE: Är det höga elpriset i söder vårt fel? - PT.se",
-      "published": "2026-12-22T07:00:00+00:00",
-      "summary": "INSÄNDARE: Är det höga elpriset i söder vårt fel?&nbsp;&nbsp;PT.se",
-      "sources": [
-        {
-          "name": "PT.se",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3Q4Q3FNcGs4QmhUMV9lS3VoN1BwRE5VclVMSmktc2VtYjBsZ2xXU0l4ZV9lbGo0LUdFMlNkenFoUWhOdXhIYUdZa0FvSHlZb0QxTlJ3bnBNZGhqWHFlUXdxMEEzX0txMmF2dzk1aDJrS3NjRHJQTVBjMHY2T3BqTUROVzRUZ0V1ZlpZ?oc=5"
-        }
-      ],
-      "query": "finnar"
-    },
-    {
-      "id": "deb147a22ee8",
-      "title": "Bara i dag: 30 procent på K-beauty hos Apotea – våra favoriter - Metro Mode",
-      "published": "2026-12-20T08:46:49+00:00",
-      "summary": "Bara i dag: 30 procent på K-beauty hos Apotea – våra favoriter&nbsp;&nbsp;Metro Mode",
+      "id": "34c0e01fdcbb",
+      "title": "Khloé Kardashians Good American ska betala 9 miljoner dollar - Metro Mode",
+      "published": "2026-12-17T16:38:33+00:00",
+      "summary": "Khloé Kardashians Good American ska betala 9 miljoner dollar&nbsp;&nbsp;Metro Mode",
       "sources": [
         {
           "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcGF1Y2FQbEE4Q0k4U2tGbm9vUjNfaTVTWmk2V0ljamM2WTRCRUpPVWpSaW9mWVM2NllIMW93eHIzZjhWOFNZYWx2NFBDSm52WElDM2lYd043bmF2TTZUdnFEZF9zalJPTzN6NFMwWmlVTzJTVUlIblFGV3c3XzhCY200bnlJOUZlOVNyWEsxRHhtWlk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWVrTkNqWldONWpZV0VNa2ZaZTEzd25naE5TNjhnemFhazNQV2F0YmFFSjFIRWNMU3NLQW5ucEZRZ3NzS0tRQm01UmJfeFZoWml5SHJsbXJQTkxrSGNxclFfZG94bWJUS2M3MXNielRmOHJERVA1dTJCTFpPR0tYTnFhQ2VTSjdiRDB2RlVBd18?oc=5"
         }
       ],
-      "query": "finnar"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "684b87d48bb4",
-      "title": "Är svenskar mer fake än finnar? - Yle",
-      "published": "2026-12-17T23:49:55+00:00",
-      "summary": "Är svenskar mer fake än finnar?&nbsp;&nbsp;Yle",
+      "id": "334b67a77ce9",
+      "title": "Kina bekräftar tre fall av MERS till WHO, varav ett dödsfall. - Vietnam.vn",
+      "published": "2026-12-21T13:49:22+00:00",
+      "summary": "Kina bekräftar tre fall av MERS till WHO, varav ett dödsfall.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEZRdlRmSjhKdFNaaEUta29aMW43WDFyVjRWbTZqWjNVV1NBMlc4Y09kR2tDbnFKbFBXbXFwNU1XUnQ2WGpKeTVGeFRIU3FCNVRFS1MwaVA2WV9vZmM1ekt0ZldPdDNwdVhZZUhoNUtHSDZIT2lXMmk1N25lNDJwZTZETThJMTBINW96RDBwclc?oc=5"
+        }
+      ],
+      "query": "Kranskärlssjukdom"
+    },
+    {
+      "id": "772ba15b786a",
+      "title": "Kina har upptäckt tre fall av MERS, inklusive ett dödsfall. - Vietnam.vn",
+      "published": "2026-12-19T09:47:49+00:00",
+      "summary": "Kina har upptäckt tre fall av MERS, inklusive ett dödsfall.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUlmVHZVX05aV3ltQjN3TVBFUHlvWHYzMUppeTNmNHpJQlFEYUpnZVZkNkRmMGxlOFd1bUNaV0w0a3JPcmg3T3FIeGEzWXUyd2Fob3VXU2NSNVVMc0s1TFQxOUpUeTlrOW1jOXF0X1pSaUhoR2NGLXNHRndlRFpkRjE0Y29JclF4YlQ3RlR5aw?oc=5"
+        }
+      ],
+      "query": "Kranskärlssjukdom"
+    },
+    {
+      "id": "ee1fc103d5e0",
+      "title": "Läkare avslöjar den \"gyllene\" temperaturen hos te och kaffe som hjälper till att skydda hjärt-kärl- och tarmhälsan. - Vietnam.vn",
+      "published": "2026-12-18T22:51:57+00:00",
+      "summary": "Läkare avslöjar den \"gyllene\" temperaturen hos te och kaffe som hjälper till att skydda hjärt-kärl- och tarmhälsan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdVBDbkxOZEs4VTdwcTZjbUktNGNaM042Yk5OUlVpdWM2TUxObXBqTjRoOUtrcDZRc2p0dG1Kczl3Y21MR21KdHMwX1d2VnFoUEd3MFNnVE5LU3owN0RUY0tDdlBEaUJGTFZ4Zl9ja3JMTFdjSnNIcUZXQmxLNlVCRlRmOWp1djEyMG5Ya21hU2hxZTk1cFIyemN3WlBHV21GODdB?oc=5"
+        }
+      ],
+      "query": "Kranskärlssjukdom"
+    },
+    {
+      "id": "b9eb48a7f8b1",
+      "title": "3 vanliga livsmedelsgrupper som skadar hjärt-kärlhälsan. - Vietnam.vn",
+      "published": "2026-12-18T00:30:21+00:00",
+      "summary": "3 vanliga livsmedelsgrupper som skadar hjärt-kärlhälsan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VZGluMnhDWkl5SjlseTFjWjFIOXVody11RkJDUHpSbW1iV3V4MlpOSkVVX01mZV9ZSkNxaTY4S05nTDZDbjRleTRLem81dFk5cTlabkV4a3NUMFhIMTFGS1NlSTNERjFreVRWX3hlLVhVeVJIUjBZVENB?oc=5"
+        }
+      ],
+      "query": "Kranskärlssjukdom"
+    },
+    {
+      "id": "6a466926e5b6",
+      "title": "Joddböle efter stålverksdrömmen: Krympt projekt, cementfabrik och utdragna besvär - Yle",
+      "published": "2026-12-22T04:12:33+00:00",
+      "summary": "Joddböle efter stålverksdrömmen: Krympt projekt, cementfabrik och utdragna besvär&nbsp;&nbsp;Yle",
       "sources": [
         {
           "name": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wN05YMk9FNHZSOE41STcwUjYtWFZxRlAxZUpiUktJMmpHVlBLQ1RJaWczaUpoRVZ4UnN3UmROU2FsbkM5cnFVSmY4SnZzQTJjb1BiV3ZxaE9lb3dhckJpTzhocTB4cXJCZVM4TUhWVQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ZTmY2dGFJNUJURmxfRGtlYnpBTFZCODJDc05qR2NDSldZMkpic3ZoTzJoXzRuZGthcWY4RDlVWUg?oc=5"
         }
       ],
-      "query": "finnar"
+      "query": "MALS"
     },
     {
-      "id": "5f5fc525830e",
-      "title": "\"Man kommer inte så här långt med bara tuttar\" - TV4 Nyheterna",
-      "published": "2026-12-17T02:48:03+00:00",
-      "summary": "\"Man kommer inte så här långt med bara tuttar\"&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVpkbTJlY1JSeFItSXo5VGhLSUNNSnAwdUo3anNncDNZTjJLMVVzeW5pdG5Xd3JXVDJORHlGN0xvTmRHa0xKTG9RQ1VwTHExdzBrTWNCR2FCWkhIUUlZdU9zMzJGRG5vLUUxeWx3dE42eEwyUGRFX3IzQVVnbmNHajR4ZTBnQ25lZjNrU0VDZTlCNkFreExEV1h3ZjM?oc=5"
-        }
-      ],
-      "query": "finnar"
-    },
-    {
-      "id": "e1d06d12925f",
-      "title": "Skönhetsredaktörens tips till klimakteriehud - Femina",
-      "published": "2026-12-16T09:27:59+00:00",
-      "summary": "Skönhetsredaktörens tips till klimakteriehud&nbsp;&nbsp;Femina",
-      "sources": [
-        {
-          "name": "Femina",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVBlcDhZSUFkOVZsMnNmVm94RndTbjFPYUFZZllnSldyNDBmUU9HWE1tbDQ0YlZzVEVOYlBzUWZ6QVI4VnBoV3ZudlZaYTYydXpIQVBGaUUzVlh4djNGT1lCb1VQdWh3T1c4dllsZWFpVkJ5MlBmaUlHUVpRR1N1NnRJbXpUekVXYUhr?oc=5"
-        }
-      ],
-      "query": "finnar"
-    },
-    {
-      "id": "bdd4afea4e83",
-      "title": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor. - Vietnam.vn",
-      "published": "2026-12-15T22:28:33+00:00",
-      "summary": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6c2981d2dbb0",
+      "title": "Kan växtbaserad mjölk ersätta komjölk? - Vietnam.vn",
+      "published": "2026-12-19T04:57:45+00:00",
+      "summary": "Kan växtbaserad mjölk ersätta komjölk?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaURkY3J2RFdUQkpyN2RvMnFWWF82cXV1eHFWSmNiNHNhcnVPZDBZSlhLeVNsaG1pV1dNb3RYbThURGZCSXhWcFVJbmN2cTRXSG91U2E1LUpOdnRtOFloTEl1Rmk0ZTRQMkpwam5HYm9PWnRGb2FrQ0psV1dpWW1sazFMLWk5R1F5eGo1MGRJaHBZWnNCVHVreXBrOFZxY0o5N3ZDSnZPSzdnX2pLOVAxTXYwTW5kWExP?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiYzhSMU1sRFVpUjVVN3ZmT1F5Y3FHaXVIOHZPWnNMWVpWTzM2YTRWRHRZRDcycEJoU1pBbWZ5b0pIMmpTMERteGtBZzNYM0pjUS1uTkJHMVd3WmhGczYtazZqWkIzOFYw?oc=5"
         }
       ],
-      "query": "fläckvis håravfall"
+      "query": "MALS"
     },
     {
-      "id": "7d15ff72d882",
-      "title": "Caroline lever med kräkfobi - TV4 Nyheterna",
-      "published": "2026-12-20T19:56:03+00:00",
-      "summary": "Caroline lever med kräkfobi&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "572629fb505c",
+      "title": "”Måste tandguldet också bli jord?” - Svenska Dagbladet",
+      "published": "2026-12-18T10:15:00+00:00",
+      "summary": "”Måste tandguldet också bli jord?”&nbsp;&nbsp;Svenska Dagbladet",
+      "sources": [
+        {
+          "name": "Svenska Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUlJIR05vOXpKVlo0ZlgwandMcXlmS3YwbWdhWURoTHJSaXNLUTNIU3FzVzdtbU5zbEZYZHZxOEZkMmxxenhGUDViaHZhYW4zckd1ZVpVMy1FeThJYXlzN0QyQVQ0dUttcVRuMmFLaGR4NlZyN3g0ZnBOYWRUdE1RME50MmllVmRy?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "555bcc7e2ef3",
+      "title": "Nytt läkemedel ökar tolerans för solljus vid protoporfyri - Dagens Medicin",
+      "published": "2026-12-17T01:20:00+00:00",
+      "summary": "Nytt läkemedel ökar tolerans för solljus vid protoporfyri&nbsp;&nbsp;Dagens Medicin",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk5GLTBoQmZaTFNUZXY0VUlMOHcydXYyQW9xUEZYZ0JmbWN0SlJlWFBZQnhjOGNIVGlFWjR3ZlpNN3dmSGdCRWhRcU5ObGlvWEFpbVVGWXRCLUFGUTh6QVo2aW4ydGdLUVpCR3c5WmRrWlcxMGJLZUc5QUVGQWpiQTUtZ25MejBXLTFZZWRWSDlNY2dWMlA2aFVpeU96WkctWmN2MzFaS3hvTXdyQ0FN?oc=5"
+        }
+      ],
+      "query": "Mantelcellslymfom"
+    },
+    {
+      "id": "0a486c175b7b",
+      "title": "Mantelcellslymfom kan behandlas utan cytostatika - Dagens Medicin",
+      "published": "2026-12-16T05:14:00+00:00",
+      "summary": "Mantelcellslymfom kan behandlas utan cytostatika&nbsp;&nbsp;Dagens Medicin",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUdCWElWaThQeS1jSV9vc1NBMDNqMlJfbFVCV1JfVVVhUVBYUVpTdG1LM2wxY2NyVlZXbFczbVI2Ul9TY1IxWEdJdllnY2xoeVJZX25pTm1JMmRuUjFpeXdqWEFHb295eFZnUVR3RWdGWTRKVVR0M0UzNHpEdkt2MEUxUTZoa2dGcFNJX0JmaG5BZDFXbHE5Vl9qcm1KYlJfcnBfYkt3?oc=5"
+        }
+      ],
+      "query": "Mantelcellslymfom"
+    },
+    {
+      "id": "d6b6d0cea789",
+      "title": "1,6 miljoner kronor till barncancerforskning vid Umeå universitet - Mynewsdesk",
+      "published": "2026-12-21T13:05:06+00:00",
+      "summary": "1,6 miljoner kronor till barncancerforskning vid Umeå universitet&nbsp;&nbsp;Mynewsdesk",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVlBwbkhQVF9CYXhUYWZlcHRxeE9lVUVFaFVyeFE2dUtjd1d3VWN5Z3FTZDRrWGo0RExVWDlUX3NLRGJyR3c1ZFBsZ05YTnA5c2hjeXJIbDlvOU1ialZWRG00MDNzN2FhX3VVVkdaMURaRmxoS09raEhsV3hxM2FjSENIb284RUQtTnRybHZtZG9ObHRIQnF5QUdDaDU1MVR2TU5jREQ0VWM3Um9neWJjeGVRYjRBamlmTTZ6ZHlKVFFvdDdvMEZwNTRPZlhONEk?oc=5"
+        }
+      ],
+      "query": "Neuroblastom"
+    },
+    {
+      "id": "a77cb7e2b89e",
+      "title": "67,6 miljoner kronor till barncancerforskning vid Karolinska institutet och Karolinska universitetssjukhuset - Mynewsdesk",
+      "published": "2026-12-21T13:02:20+00:00",
+      "summary": "67,6 miljoner kronor till barncancerforskning vid Karolinska institutet och Karolinska universitetssjukhuset&nbsp;&nbsp;Mynewsdesk",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQU2d0dnhobEU4VE9OdWd1UU43ZGpfcVM5UGU2ZFY4T3JCLTBoUjhIY3lESEphaE1mdElDenVjZWxVdkpvVkE5ZzZBaTdmRzNac1lya0E1alowd1Q1STBTdndNQjBXRmRaZGhrMzNkTVQ3NDhKXzJSaDA3MmJ1aHRTMHZhclRrLTQ2TTAwODVlTWkxeWpsY0R3U2hLSDFWMXB2MjJLTThmNmJYUU5tdVBjTzNSRDRIemsyamFZdXhpU3F0R2tib3BVSXBkV2ludVFaeTRhRjJDYlZINmJnZDkxd0xVYVVwZDFKNkw4bGVqZWF4QksxLW9FY3BCUnFTMUdmMG1tOGdxYw?oc=5"
+        }
+      ],
+      "query": "Neuroblastom"
+    },
+    {
+      "id": "f5f3acbd2676",
+      "title": "34,7 miljoner kronor till barncancerforskning vid Lunds universitet och Skånes universitetssjukhus | Barncancerfonden - Mynewsdesk",
+      "published": "2026-12-21T13:00:49+00:00",
+      "summary": "34,7 miljoner kronor till barncancerforskning vid Lunds universitet och Skånes universitetssjukhus | Barncancerfonden&nbsp;&nbsp;Mynewsdesk",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOS1VRcTJWVUZ1SUJPZkowRWRNM2FoWW9NaEs4eVFVZ1VFeGkzZVgxMGRvMVFtSWl5WmwxZktrX2RXbXpVeFRiRTcxdTgyRWNUT1RLMlVHRkhHRkFQYVdVc0tQYi1HeGttUDBuVnJxVGxPWEpnNnllUkkwT2V1THlTak5VOG1mVVhMMGI1X1NwZEM2N3lIaUNiZ25ZVmMwclo1eldRNnlCT29qOExTMGd1VTZKTUFMQ05pdXRjVTlhYVBuZGgzZDAzNnEzOE9GOW9lckNBMkFJSG0tU0NlZllmcWkzUzh4WlUwLUwtbVFNTWdXcnF0S290ZkFlazBnYmFFOE13ME93OGtCZVZsbFRtM05Vc0RIaTA5eldxYWtybGpXMzNaQzh0OWZuNlNwbXNMU0lnWENubnpreFUwOWh6TDhVMDlQNms1OVNTTTd4eDd6MDBDQnd6NXRJbmlaQQ?oc=5"
+        }
+      ],
+      "query": "Neuroblastom"
+    },
+    {
+      "id": "6cb6a867c7fb",
+      "title": "Tidigare okänd mekanism i cancercellens ämnesomsättning kartlagd - Göteborgs universitet",
+      "published": "2026-12-17T08:55:57+00:00",
+      "summary": "Tidigare okänd mekanism i cancercellens ämnesomsättning kartlagd&nbsp;&nbsp;Göteborgs universitet",
+      "sources": [
+        {
+          "name": "Göteborgs universitet",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmtWekU0dmJmTUFqSE9obTRkTUQxTUZIMmNhT0lUNTRxX3lTalFNWmNEeC1jVERaUGdhOHpWeXNXUTFLVHlIY0I2V2lKY2VVQ3d0dnkxQ0U4TXZ2YWo5dWVuSzVUd0RZbEFVc2d4ZFM2Xy1fTTUxdU5HalgzU2Y4SUtOVnBIbmMtTFhBQl95bWFndm1n?oc=5"
+        }
+      ],
+      "query": "Neuroblastom"
+    },
+    {
+      "id": "3f678602db8b",
+      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel” - Expressen",
+      "published": "2026-12-21T12:35:06+00:00",
+      "summary": "Freja, 22, har POTS: ”Väntar på ett mirakel”&nbsp;&nbsp;Expressen",
+      "sources": [
+        {
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
+        }
+      ],
+      "query": "POTS"
+    },
+    {
+      "id": "0187b97ce2cc",
+      "title": "Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna",
+      "published": "2026-12-17T15:56:53+00:00",
+      "summary": "Mathilda drabbades av sjukdomen POTS – efter covid-19&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWItVEw3T1FVYWQ5NTl2X1V6LUVOVk9KU0hwR0M0ZUVXQ2hjOXYwUlNCaGlPVjBaMTVPV0R3cDFoNm50U1ZqcV9VRWZsNUhuMVkxVXk1NWlQLUlhVjhQM3J4cjBaUXZVOVBmRk9yanlVUHAyQlp5R1pXZWR2S2VrQ3BlUEJnZkRfWldvX0s4SVpKcjN4TXpyMXZFNDE4eTYwMFprVTdIbjRzQzN5?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5"
         }
       ],
-      "query": "fobi"
+      "query": "POTS"
     },
     {
-      "id": "34b9a47d9263",
-      "title": "Mammagrupp på Stadsmissionen hjälpte Mia med sin fobi - Sveriges Radio",
-      "published": "2026-12-20T05:57:32+00:00",
-      "summary": "Mammagrupp på Stadsmissionen hjälpte Mia med sin fobi&nbsp;&nbsp;Sveriges Radio",
+      "id": "4703a244e994",
+      "title": "Danmarks funktionella samlings­diag­noser är skadliga - Läkartidningen",
+      "published": "2026-12-17T10:10:09+00:00",
+      "summary": "Danmarks funktionella samlings­diag­noser är skadliga&nbsp;&nbsp;Läkartidningen",
       "sources": [
         {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5"
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVVU1SHlOakI1SEc5cV9LRXpyZjg5ekJFYjdNMWpKLXNzdGpVTVUwN2w0QmhjWHFpTXRUeExwZV9Ma0pmYVVCMGx3dlY1elhKczR3WUpFQTFHVGZiUGpFZ3FxX08taUpMUVJZaDNyUTZaSU8xOXlsdTFRYUYzM1lHYlBIcHNkMFhvdl9QRGZfeF9uWVpHX2VNdg?oc=5"
         }
       ],
-      "query": "fobi"
+      "query": "POTS"
     },
     {
-      "id": "66ba05bae70e",
-      "title": "Varför har Emma fobi för ost? - TV4 Nyheterna",
-      "published": "2026-12-19T19:47:34+00:00",
-      "summary": "Varför har Emma fobi för ost?&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "d3b163183cbf",
+      "title": "Är högt alkaliskt fosfatas farligt? Varningssignaler - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Är högt alkaliskt fosfatas farligt? Varningssignaler&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFZHUUJDUmh0a1FfNmtnd0pVMWhtSzAwXzVSTjRnYmVUX1dtRy15ckhtRlQzTHlnZVgyWEpDR0IzaEItYU1URmZKNjBkNGdQeVJKa3RaRzFPbm1OUWRPWmZRWHRUb1V3SWI3ZjNkckE3NENGMVE0bS1LZmFIMDY5SUkwbw?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPam5hdzhaYXdwV3lzRk1fRG13U0x6dEM1aDZxNUpuTjV6bzl6Z2VtNFBTNlZKTGZSUUJCd3FCVENWUm1KV0VrUEE5M0VmYkVFN2s1VnQ1TnlzR3N6b0Z0VmNQZVE0VDlTcjZXYk0yTlhab2Y4clBDUDBvalJyUVE3SjZZdkhWbm52YkYyNmhmZ1BwZEJndFFwMkNB?oc=5"
         }
       ],
-      "query": "fobi"
-    },
-    {
-      "id": "6ee386f2e53c",
-      "title": "RECENSION: Nour El Refai gör social fobi till stor komik - Jönköpings-Posten",
-      "published": "2026-12-19T17:12:00+00:00",
-      "summary": "RECENSION: Nour El Refai gör social fobi till stor komik&nbsp;&nbsp;Jönköpings-Posten",
-      "sources": [
-        {
-          "name": "Jönköpings-Posten",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdTlIQmFidlYzMWkyMDNXUXF6UV9odFRGa1drZDBXb2xlMVNhbEJyWGVIajJ6MmhzeDJkMzFKNDdLVTItT1JlSGg4NVV0NTQwN056b2RjcUJsYnpoUVM5Vk1ENkl6UEtFV0J3X1JNdnhlTUJGVUhhMDg2bFlHX3VXVTF3?oc=5"
-        }
-      ],
-      "query": "fobi"
-    },
-    {
-      "id": "39458cdaa394",
-      "title": "Caroline i Grums har fobi för att kräkas - Sveriges Radio",
-      "published": "2026-12-19T06:55:26+00:00",
-      "summary": "Caroline i Grums har fobi för att kräkas&nbsp;&nbsp;Sveriges Radio",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNER0N2JFd0t5Y2xvNWEyTnpRNlpCR2Exb1Vuc1d5M2laWTZWSkFPZnFNdlM2ZmlWMzlva0x3emRrM2tRWC1Mb0hDRnI3azBBd2d5dGV3V2NpbkNZZU1JODUxOHotLWl4aXcxVWFpUnhlN1NhTDNCOHA2Zk9aeEwyTDctMA?oc=5"
-        }
-      ],
-      "query": "fobi"
-    },
-    {
-      "id": "eb9b63d7f800",
-      "title": "Rädslor och fobier hos barn – kan vara ärftliga - TV4 Nyheterna",
-      "published": "2026-12-20T04:17:31+00:00",
-      "summary": "Rädslor och fobier hos barn – kan vara ärftliga&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSmJKSkxMX2dSVnlSdFVhYU5vZXZ4bkRLTjhwclNLMUxMSjFybHp1SEVZMEdvRUtDSm5BRkFKYTdtbTJpTmtpenVRUzd0SjM4ZmlkdnRNNWZkeFNwLURyT01pVFhia0ZPbDdHR0ZRblJ1d0pIc2lsLUd5RWdHSXNfdE5aclNtV1Z0OTV0OHg4WjdSRnlUR1l3YmNn?oc=5"
-        }
-      ],
-      "query": "fobier"
-    },
-    {
-      "id": "07461bdfe453",
-      "title": "Prinsessan Sofia berättar om Epstein - Aftonbladet",
-      "published": "2026-12-17T07:57:22+00:00",
-      "summary": "Prinsessan Sofia berättar om Epstein&nbsp;&nbsp;Aftonbladet",
-      "sources": [
-        {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLUDNVbFIyMy0wdlpQS19zUElxU3RmU3RVOE9FZDFGaDdVR2lqUFF0NmRyR3FvZ1J6SE1WSFpXd1ZhelFXZjlqVHk3a19MeTZmMkQ4MzBlVlFjSVp2bDVMcm1sTXRIQQ?oc=5"
-        }
-      ],
-      "query": "fobier"
-    },
-    {
-      "id": "8ea0ff73b464",
-      "title": "Små barn riskerar lunginflammation från detta mycket smittsamma virus. - Vietnam.vn",
-      "published": "2026-12-21T17:39:16+00:00",
-      "summary": "Små barn riskerar lunginflammation från detta mycket smittsamma virus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjBXdVRGOGtmVW9oSTFpdjBZTldPTWlDalZEczVNVkhVZXRtWTZ6TTJ4RlZBTHloN0wwamlQdVpENEpGc2JDVlRqSXpCVW9xRWg2eGxoa1MwWDRxX3pUZllBWHpodHNFMzI3VWxyWGdLUXlxRGFGbVRnQ2FNbkoxRlFPeXY3ejFOODRVWQ?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "b0d6eec86a7f",
-      "title": "Mildra förkylning - Metro Mode",
-      "published": "2026-12-21T11:24:10+00:00",
-      "summary": "Mildra förkylning&nbsp;&nbsp;Metro Mode",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zSU5FSFh0eGUwRXpYT0lMd3NFZU1XWG5aNk1mcVN5R2pReW9xSEpYZU1rUzRMS1QzNW9pd3U5UFBicV9Sc3hLLTVQZlJjekZLdUJjRmpTbnZkUQ?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "99dde741ae3c",
-      "title": "Husmorsknepen mot förkylning – vad funkar egentligen? - TV4 Nyheterna",
-      "published": "2026-12-21T09:02:54+00:00",
-      "summary": "Husmorsknepen mot förkylning – vad funkar egentligen?&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWtzYk5UcWhjVGcwY09MSWNRSEhVbFp3VEJvdkVwbE1KUUt5ZVVycnpINmFlUW1uZ1MxQk9fX3hjX1pveEtCMGUxSWJMdU9udjdfNm0ySWlkMEZueTZqdzhnbU5fSk5FUG1IQVEtdmw0MUl0T05WN0R4V0lGQmZ4SzNiYkFnQVpuWWFMWlEzczJEYkwzZHQ1dUNfUkVJNEdG?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "38ad58211040",
-      "title": "DIREKT: Stjärnan saknades på Örebros träning - Nerikes Allehanda",
-      "published": "2026-12-20T22:19:06+00:00",
-      "summary": "DIREKT: Stjärnan saknades på Örebros träning&nbsp;&nbsp;Nerikes Allehanda",
-      "sources": [
-        {
-          "name": "Nerikes Allehanda",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLc1dqYTBjSjNsQmRUelFmVFg5aTNtb1RIRmdzd0FHaGVkUHNfemhrN05QTUx0MGVxWFhoSDVqT1FSOGRUTTNfSDg3a3hNVEVlRDBoOXplNlVIWEV4MTM4QzFNdXRvMlhBLUUyZElDUVBKUzA?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "b81e533a37ee",
-      "title": "Får man träna med förkylning? - Sveriges Radio",
-      "published": "2026-12-20T15:48:40+00:00",
-      "summary": "Får man träna med förkylning?&nbsp;&nbsp;Sveriges Radio",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUGFFQUZNbU4yMVNJT0hzUjJ5SnRoRmM3ZWJJamRSWTE3STVjNEdxYWFZN2liUVYxUk5SSHFEMkJIOTg0NmhzUXhPUXEzSGd0V0VLS1EwQXhwM0I0LTJldlhJdllNNTFoSjZHanJ0V3NUUWc?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "380665ae8af1",
-      "title": "Finns ”manflu” på riktigt? - Sveriges Radio",
-      "published": "2026-12-20T15:00:41+00:00",
-      "summary": "Finns ”manflu” på riktigt?&nbsp;&nbsp;Sveriges Radio",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xSHN1VWgzZWM1d2ZmVjRINl9wNzE2Zm8tcUtUOWkxeWs0UW1vS0RJejNFWnZkU3BZaUJIRzF2WFd5MWd6enkzYnlKdXBndzVLb1dUUnhIVHJheHlocU1kTlM0elVZU2dhWjJTOA?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "98969664d3e8",
-      "title": "Kongressen kör över Trumps veto om två miljoner Epsteinfiler - https://morgonbladet.se/",
-      "published": "2026-12-20T10:36:32+00:00",
-      "summary": "Kongressen kör över Trumps veto om två miljoner Epsteinfiler&nbsp;&nbsp;https://morgonbladet.se/",
-      "sources": [
-        {
-          "name": "https://morgonbladet.se/",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkJ2bW51Rzl0WHFSaEJtU3VUU2FnYTZSSmd4R3lFSE1jbVpUaUltbXVjR1R0VHlJRUlnUi14M3huRzFfOG0xUWY2eGlHY2dKUlFOSW5LcHZNSEVIWHZNV3JyeXBlZndiVHBsdm1UQjEtdXE3Yjg1ZEN2SGdqekFQRTNTSDI1Y3BkMk5zQ0VHRW9KYndfQjV1YU5hYUQ?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "96e38762f634",
-      "title": "Poddsvepet: Finns det någon mirakelkur mot förkylning? - Omni – Alla nyheter. Alla perspektiv.",
-      "published": "2026-12-20T10:27:32+00:00",
-      "summary": "Poddsvepet: Finns det någon mirakelkur mot förkylning?&nbsp;&nbsp;Omni – Alla nyheter. Alla perspektiv.",
-      "sources": [
-        {
-          "name": "Omni – Alla nyheter. Alla perspektiv.",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1BsTkVIaUt5YWV3d21jaU40blRKWVl0cmo4NWhVeV9oZ0VqYk1IRnkzMjVoUDhtQUFaYUxtN1pRQ1d5ak1xcGJELUdwb1oydnFFYTZtWmNNYk9iUVh4Vk5HeVBJYnFPeEdpY2t4VEp4cjJmWEoweU1HMlNvOExyekF6VQ?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "99b6975c3584",
-      "title": "Fakel Voronezh skador & avstängningar: vem saknas och återkomst | All Football - 懂球帝",
-      "published": "2026-12-17T11:59:56+00:00",
-      "summary": "Fakel Voronezh skador & avstängningar: vem saknas och återkomst | All Football&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xVmZwblplTnk4MURlbjRLX0Nrb0RkYmtoSFFGc05KTHNUUjJtYWw5bVZiUHA3Z3hIcDltVWlVeVlYYnJNYUhwaGdsMS1NZER2Q3lQUnI1bw?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "1042f8c8aa8b",
-      "title": "Maträtten som hjälper mot förkylning – forskare bekräftar - Marcus Oscarsson",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "Maträtten som hjälper mot förkylning – forskare bekräftar&nbsp;&nbsp;Marcus Oscarsson",
-      "sources": [
-        {
-          "name": "Marcus Oscarsson",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW8tSTZXcTM0cExoRlo3czRTVERZekVvek9wMi1vMjB1RjcyMzVTdERTNTJzd1F4aUlhQnd0MU5LbjZ6VGU2dllGYkE4RGlPNGVla2tjc2RLTjhvdzhKbHdua05ORkprejl3aHhSTklGc0t6U3dxNUZ6NEF3QUQ4Nkw4TlBFbWVFQ0hz?oc=5"
-        }
-      ],
-      "query": "förkylning"
-    },
-    {
-      "id": "7fe5d589aab9",
-      "title": "Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna",
-      "published": "2026-12-21T09:52:27+00:00",
-      "summary": "Christinas halsfluss slutade med amputerade armar och ben&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5"
-        }
-      ],
-      "query": "halsfluss"
-    },
-    {
-      "id": "e79704d44d7e",
-      "title": "Barn dog av streptokocker – smittskyddsläkaren: ”Extremt sällsynt“ - TV4 Nyheterna",
-      "published": "2026-12-19T04:48:22+00:00",
-      "summary": "Barn dog av streptokocker – smittskyddsläkaren: ”Extremt sällsynt“&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRVNoUnNNUDM2Q0kxTTVtRmZINTR1MGdLTzV1RGpiY2k1ZmFGNW9HbFdHOWE5OXFxa0lFamFvdk5wUkg0Z3hfdDJrMWF1ME5ndUJZM0NwSlBQVkxDb19XaG1EX0VzLVdodlVHV05iRGg1WG1ORFVnSUJ1cXFfX3VzT0Y4VXVFZkoydjROZWd5aXVycUlFUHJIUWJHWTktelBUSXM3NnFRWkhTb19BSVRuQTNiSnJSaHNu?oc=5"
-        }
-      ],
-      "query": "halsfluss"
+      "query": "Pagets sjukdom"
     }
   ]
 }
