@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Theophylline. 6 förutsagda indikationer."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Theophylline?">
-<strong>Theophylline</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 6 förutsagda indikationer.
+<strong>Theophylline</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 6 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Theophylline med
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">halsfluss</span>
+
+<span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+---
 
 ### [Så gör du när barnet får "falsk krupp" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1ZfR2FKbTlrRXA1NUItMkJtMGVVV1FUSmR2Nnd6SGhOcjJoNkJCN3h6UGZFQXZDNHBHSU1SQ2QtYVRFQjh2WV9mXzVfNkxWQkpGdy1VQlIzdjRDTWVoWmlKbGR0ZHdYb1VqdFRVTnJDTnRsWFNPNE1TUkRkajlTWW9XYTcxZjZFMnEyZVRn?oc=5)
 

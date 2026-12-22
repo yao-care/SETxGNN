@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Cysteine. 7 förutsagda indikationer."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Cysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Cysteine?">
-<strong>Cysteine</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Cysteine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Cysteine med de 
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">halsfluss</span>
+
+<span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+---
 
 ### [Anna Sahlin tar vaginalkräm i ansiktet – mot torra ögon - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdjB3MGxTT2JzN3JIQjhHbklybVA1cFdsazVvT1Z6MGwyVVU3dmM4SWlXVjVTN1VWd1hvbFIwRVBPMGpBODZDckFzNlBXekFsc2ZsbkxLSGJMV2ltWVc4QXNrcElxSUUyd2pOT1Jtb0ctQUM1cEw4cWRYMl94SlVLLWo2RlhWVVItejZQRGdHQ1luTlhNenRmTjI4YlNPTHQzNFBHdGFhNzgtYVA1R0FaQVgyRzE?oc=5)
 

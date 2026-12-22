@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Acetylcysteine. 10 förutsagda indikationer."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Acetylcysteine?">
-<strong>Acetylcysteine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Acetylcysteine</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Acetylcysteine m
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">halsfluss</span>
+
+<span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+---
 
 ### [Anna Sahlin tar vaginalkräm i ansiktet – mot torra ögon - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdjB3MGxTT2JzN3JIQjhHbklybVA1cFdsazVvT1Z6MGwyVVU3dmM4SWlXVjVTN1VWd1hvbFIwRVBPMGpBODZDckFzNlBXekFsc2ZsbkxLSGJMV2ltWVc4QXNrcElxSUUyd2pOT1Jtb0ctQUM1cEw4cWRYMl94SlVLLWo2RlhWVVItejZQRGdHQ1luTlhNenRmTjI4YlNPTHQzNFBHdGFhNzgtYVA1R0FaQVgyRzE?oc=5)
 

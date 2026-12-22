@@ -3,7 +3,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Nyheter om Acetylcysteine",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Nyheter om halsfluss (pharyngitis)",
+      "count": 1
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -461,6 +466,11 @@
     {
       "url": "/news/cysteine/",
       "title": "Nyheter om Cysteine",
+      "count": 2
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Nyheter om halsfluss (pharyngitis)",
       "count": 1
     },
     {
@@ -697,7 +707,7 @@
     {
       "url": "/news/droperidol/",
       "title": "Nyheter om Droperidol",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -707,7 +717,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Nyheter om förkylning (common cold)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -907,12 +917,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Nyheter om Fluoxetine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "Nyheter om fobi (phobic disorder)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/flutamide/": [
@@ -990,6 +1000,18 @@
       "count": 1
     }
   ],
+  "/drugs/hydromorphone/": [
+    {
+      "url": "/news/hydromorphone/",
+      "title": "Nyheter om Hydromorphone",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Nyheter om halsfluss (pharyngitis)",
+      "count": 1
+    }
+  ],
   "/drugs/imipenem/": [
     {
       "url": "/news/imipenem/",
@@ -1006,12 +1028,17 @@
     {
       "url": "/news/ipratropium/",
       "title": "Nyheter om Ipratropium",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nyheter om anafylaktisk chock (anaphylaxis)",
       "count": 3
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Nyheter om halsfluss (pharyngitis)",
+      "count": 1
     }
   ],
   "/drugs/isoflurane/": [
@@ -1028,6 +1055,18 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nyheter om Tourettes syndrom (tourette syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/isoprenaline/": [
+    {
+      "url": "/news/isoprenaline/",
+      "title": "Nyheter om Isoprenaline",
+      "count": 1
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Nyheter om halsfluss (pharyngitis)",
       "count": 1
     }
   ],
@@ -1201,12 +1240,12 @@
     {
       "url": "/news/methadone/",
       "title": "Nyheter om Methadone",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/common-cold/",
       "title": "Nyheter om förkylning (common cold)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1478,13 +1517,13 @@
       "count": 7
     },
     {
-      "url": "/news/anaphylaxis/",
-      "title": "Nyheter om anafylaktisk chock (anaphylaxis)",
+      "url": "/news/fibromyalgia/",
+      "title": "Nyheter om fibromyalgi (fibromyalgia)",
       "count": 3
     },
     {
-      "url": "/news/fibromyalgia/",
-      "title": "Nyheter om fibromyalgi (fibromyalgia)",
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om anafylaktisk chock (anaphylaxis)",
       "count": 3
     },
     {
@@ -1654,17 +1693,22 @@
     {
       "url": "/news/salbutamol/",
       "title": "Nyheter om Salbutamol",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/common-cold/",
       "title": "Nyheter om förkylning (common cold)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nyheter om anafylaktisk chock (anaphylaxis)",
       "count": 3
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Nyheter om halsfluss (pharyngitis)",
+      "count": 1
     }
   ],
   "/drugs/selegiline/": [
@@ -1789,12 +1833,17 @@
     {
       "url": "/news/theophylline/",
       "title": "Nyheter om Theophylline",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/asthma/",
       "title": "Nyheter om bronkialastma (asthma)",
       "count": 2
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Nyheter om halsfluss (pharyngitis)",
+      "count": 1
     },
     {
       "url": "/news/laryngotracheitis/",

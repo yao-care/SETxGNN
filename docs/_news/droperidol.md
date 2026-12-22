@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Droperidol. 10 förutsagda indikationer."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Droperidol?">
-<strong>Droperidol</strong> har för närvarande <strong>43 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Droperidol</strong> har för närvarande <strong>45 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (43)
+## Relaterade nyheter (45)
+
+### [Mildra förkylning - Metro Mode](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zSU5FSFh0eGUwRXpYT0lMd3NFZU1XWG5aNk1mcVN5R2pReW9xSEpYZU1rUzRMS1QzNW9pd3U5UFBicV9Sc3hLLTVQZlJjekZLdUJjRmpTbnZkUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [Metro Mode](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zSU5FSFh0eGUwRXpYT0lMd3NFZU1XWG5aNk1mcVN5R2pReW9xSEpYZU1rUzRMS1QzNW9pd3U5UFBicV9Sc3hLLTVQZlJjekZLdUJjRmpTbnZkUQ?oc=5)
+
+---
+
+### [Husmorsknepen mot förkylning – vad funkar egentligen? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWtzYk5UcWhjVGcwY09MSWNRSEhVbFp3VEJvdkVwbE1KUUt5ZVVycnpINmFlUW1uZ1MxQk9fX3hjX1pveEtCMGUxSWJMdU9udjdfNm0ySWlkMEZueTZqdzhnbU5fSk5FUG1IQVEtdmw0MUl0T05WN0R4V0lGQmZ4SzNiYkFnQVpuWWFMWlEzczJEYkwzZHQ1dUNfUkVJNEdG?oc=5)
+
+2026-12-21 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWtzYk5UcWhjVGcwY09MSWNRSEhVbFp3VEJvdkVwbE1KUUt5ZVVycnpINmFlUW1uZ1MxQk9fX3hjX1pveEtCMGUxSWJMdU9udjdfNm0ySWlkMEZueTZqdzhnbU5fSk5FUG1IQVEtdmw0MUl0T05WN0R4V0lGQmZ4SzNiYkFnQVpuWWFMWlEzczJEYkwzZHQ1dUNfUkVJNEdG?oc=5)
+
+---
 
 ### [Får man träna med förkylning? - Sveriges Radio](https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUGFFQUZNbU4yMVNJT0hzUjJ5SnRoRmM3ZWJJamRSWTE3STVjNEdxYWFZN2liUVYxUk5SSHFEMkJIOTg0NmhzUXhPUXEzSGd0V0VLS1EwQXhwM0I0LTJldlhJdllNNTFoSjZHanJ0V3NUUWc?oc=5)
 

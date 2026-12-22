@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om fobi (phobic disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om fobi (phobic disorder). 12 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om fobi (phobic disorder). 13 artiklar, 1 relaterade läkemedel."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om fobi (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om fobi (phobic disorder)?">
-<strong>fobi (phobic disorder)</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>fobi (phobic disorder)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Den här sidan samlar de senaste hälsonyheterna om ”fobi” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (12)
+## Relaterade nyheter (13)
 
 ### [Mammagrupp på Stadsmissionen hjälpte Mia med sin fobi - Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5)
 
 2026-12-20
 
 Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUdOT0YxZWliLTdfZklxdUVrYnpjWlJDdTBHUTdVYTBibVFvLWxzSUpXQndGN0N1cFVmb2xDQTBpYmk1RDdPSDFka0lPcTVZWk41U0QxRjAwUlYxQTFSTGdOYjZLYWg3aHJvMEdmX05WV1drSmZKYnpxSmp5TjNXSlYxQmtGM1I5cVo3NHpnUy1JMDh2?oc=5)
+
+---
+
+### [Rädslor och fobier hos barn – kan vara ärftliga - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSmJKSkxMX2dSVnlSdFVhYU5vZXZ4bkRLTjhwclNLMUxMSjFybHp1SEVZMEdvRUtDSm5BRkFKYTdtbTJpTmtpenVRUzd0SjM4ZmlkdnRNNWZkeFNwLURyT01pVFhia0ZPbDdHR0ZRblJ1d0pIc2lsLUd5RWdHSXNfdE5aclNtV1Z0OTV0OHg4WjdSRnlUR1l3YmNn?oc=5)
+
+2026-12-20
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSmJKSkxMX2dSVnlSdFVhYU5vZXZ4bkRLTjhwclNLMUxMSjFybHp1SEVZMEdvRUtDSm5BRkFKYTdtbTJpTmtpenVRUzd0SjM4ZmlkdnRNNWZkeFNwLURyT01pVFhia0ZPbDdHR0ZRblJ1d0pIc2lsLUd5RWdHSXNfdE5aclNtV1Z0OTV0OHg4WjdSRnlUR1l3YmNn?oc=5)
 
 ---
 
