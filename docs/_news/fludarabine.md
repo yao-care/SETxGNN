@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fludarabine. 10 förutsagda indikationer."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Fludarabine
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Elranatamab minskade risken för sjukdomsprogression eller död med 59 procent i fas 3-studie vid multipelt myelom](https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2hCdDA4Q2ZwRVdCZjJ2bTFUM0V2aGJyaGxJVkJQTWpucmstdERCRjlJRWMxdEtwWDdSSnJRakg4NDI2bVJLUDZiWXN0dFNGc1c1MmRreHlMeWNDcUtXWHc5S0tPcTJobGxodWI0aU9XZUp5SXhCTGZGdU5GY1NIRENrYkFJbWs2RDBBeUVFa1J0RTJHcG1TaXpyUl9haDJldnV0d3dINlV1MkVCbmxsLW1ZRlN3MDA1VzRpWUZwejR0T0NuWTl3bTdTeUt1bmtOdExHWVlRVDNHdkpkVThXWjE3U25uUnRxZ3BfbzlxLVcxWHVSaXlPZzF1RWRSUTc3S2NR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multipelt myelom</span>
+
+<span class="news-basis">Koppling: “multipelt myelom” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2hCdDA4Q2ZwRVdCZjJ2bTFUM0V2aGJyaGxJVkJQTWpucmstdERCRjlJRWMxdEtwWDdSSnJRakg4NDI2bVJLUDZiWXN0dFNGc1c1MmRreHlMeWNDcUtXWHc5S0tPcTJobGxodWI0aU9XZUp5SXhCTGZGdU5GY1NIRENrYkFJbWs2RDBBeUVFa1J0RTJHcG1TaXpyUl9haDJldnV0d3dINlV1MkVCbmxsLW1ZRlN3MDA1VzRpWUZwejR0T0NuWTl3bTdTeUt1bmtOdExHWVlRVDNHdkpkVThXWjE3U25uUnRxZ3BfbzlxLVcxWHVSaXlPZzF1RWRSUTc3S2NR?oc=5)
+
+---
 
 ### [Att förstå riktade läkemedel korrekt | HTV vinner mot cancer](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1Fqd3NxMU5UcThjdWVqdTNuZl9nQW9kbmc5blBwckJ3WjVEdmh2TUJacGd1czE5Mm9DVE9iX1NuVVZaTndlUFdFOGM4aUdVdmVrYURlOHlzOEdNYmVXWk9FTFBfekZob0UwY18zUjMtaXAwOVZfbzN1YUs3a2ZBd0dlZWVRTTNTUU1HZg?oc=5)
 
@@ -531,16 +541,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjFSUz
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWdGUEVueXdPdXFlYkdLRHExVERCeXNTWExUUXNmMDJMbGJWQkNMZlFMcWx0dlM0ZGo2b2l5cWZhS0FBb2FwTlFtVW5xVlh3dU5fN0FEU0VXUk16WUFNNWdlbVF5SW5mOERyMHdZLTE4VWZQR2duRFFaYUNCalI4UFoyVllIak9mbVFLUU5Way10TjBnOWpjWVl2Ti1sZHJsVTFxRG9iVVNNTHdua3Qtb3hOMnhEbEY0cUE?oc=5)
-
----
-
-### [Intersjukhussamarbete för behandling av en tumör nära ögonlocket hos en patient med cirros.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2Y3d1pqWE4zeTJTOTlnaG9wdUhleURjb2pDYk1BbzlYUFRnVjdLa3hSWDQ5WnpPbGg5SEFPTnhNQmdWQllmRFczSnNMT3p5WGFael9ER0NUMm1DdE5SZ2pqM2lLX05tRXpncTh4V1FST0JTcEdwVExHSDhlS0lIdHotVnhWNFVVRzFwTXZOSWRCTUNtb1lYNEl3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2Y3d1pqWE4zeTJTOTlnaG9wdUhleURjb2pDYk1BbzlYUFRnVjdLa3hSWDQ5WnpPbGg5SEFPTnhNQmdWQllmRFczSnNMT3p5WGFael9ER0NUMm1DdE5SZ2pqM2lLX05tRXpncTh4V1FST0JTcEdwVExHSDhlS0lIdHotVnhWNFVVRzFwTXZOSWRCTUNtb1lYNEl3?oc=5)
 
 ---
 

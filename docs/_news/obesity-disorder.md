@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om obesitas (obesity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om obesitas (obesity disorder). 17 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om obesitas (obesity disorder). 21 artiklar, 1 relaterade läkemedel."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om obesitas (obesity disorder)?">
-<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>obesitas (obesity disorder)</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Den här sidan samlar de senaste hälsonyheterna om ”obesitas” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (21)
+
+### [Läkaren: ”Obesitas bland unga exploderade under pandemin” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVklLcXNhODFZaVhaZ0RzVlJORm85SU0xb19WZGVpNmtHV2FqWnlUNkpLUjdwdFZadERZZ24zV19admlueG5pWklTYlBHZ1c4azJsRFp0SDc4Zk94RXZVZ3dVUTlVb2pvelRsNmFSRHZ6LThBZXFpbUhBRlNEcE1McHRoMUY1ZVh5QmVVOTllZkQ3WFRDN3g0ejJBS3liMElwODBOWFd3?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVklLcXNhODFZaVhaZ0RzVlJORm85SU0xb19WZGVpNmtHV2FqWnlUNkpLUjdwdFZadERZZ24zV19admlueG5pWklTYlBHZ1c4azJsRFp0SDc4Zk94RXZVZ3dVUTlVb2pvelRsNmFSRHZ6LThBZXFpbUhBRlNEcE1McHRoMUY1ZVh5QmVVOTllZkQ3WFRDN3g0ejJBS3liMElwODBOWFd3?oc=5)
+
+---
+
+### [Rekordmånga barn samt kvinnor med tidigare ätstörning får obesitas­läkemedel - Svensk Farmaci](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekdEUFVMYjZONVhIOGE1T05GUWh6NmtCN3hKQnhLOFJOaGdKU3F0ZEtSVFFmVUdXTmV0QVpKREFEYXhPdzc5c2Job0NrYTBNaEFNYk9HaEZFMGd4LWttNmNTa3dYc0p4R0FHYWpXM3VtVm5tc3F1NjhoUEs1RmM1ZzNYVkV6ckdIZ0JRU3o1cGNETkVPaHBuYUZJZnpDNVVBdWd0d0tjQnhERzZyN3BsQlZGYkRCYTQ?oc=5)
+
+2026-12-22
+
+Källa: [Svensk Farmaci](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekdEUFVMYjZONVhIOGE1T05GUWh6NmtCN3hKQnhLOFJOaGdKU3F0ZEtSVFFmVUdXTmV0QVpKREFEYXhPdzc5c2Job0NrYTBNaEFNYk9HaEZFMGd4LWttNmNTa3dYc0p4R0FHYWpXM3VtVm5tc3F1NjhoUEs1RmM1ZzNYVkV6ckdIZ0JRU3o1cGNETkVPaHBuYUZJZnpDNVVBdWd0d0tjQnhERzZyN3BsQlZGYkRCYTQ?oc=5)
+
+---
+
+### [Fler barn i Gävleborg behandlas med läkemedel mot obesitas - Sveriges Radio](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFlfc0VuUGFPV0NsVmxUb3RlRTFSNXk2MzJ2T21jLXZoa3ktMWtzX2M4QzFQRGtDYk1yYnhiejcwQkZ1YnAxM0NmeTB2ckQxWmNJZjgzNTZBMkZNRUtxNWlZTHAybkhIOHQtcXpabnNIRG5DdC1SVTVvN182TGJ1WlM1T2ZOV2NNWlZvbEk2YmsxQ29zeDctbWp4Zw?oc=5)
+
+2026-12-22
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFlfc0VuUGFPV0NsVmxUb3RlRTFSNXk2MzJ2T21jLXZoa3ktMWtzX2M4QzFQRGtDYk1yYnhiejcwQkZ1YnAxM0NmeTB2ckQxWmNJZjgzNTZBMkZNRUtxNWlZTHAybkhIOHQtcXpabnNIRG5DdC1SVTVvN182TGJ1WlM1T2ZOV2NNWlZvbEk2YmsxQ29zeDctbWp4Zw?oc=5)
+
+---
+
+### [Fortsatt övertag för Eli Lilly inom obesitas - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Hb2tOVVZoejFqdFJ0OWZrX1JNcUhLU1NiYTV5V0p4VGc2Q2x0Qml0aTdVVmo1ajZtdEtrSHNaRTZrTVNLUWt1WUQtWnF4bkxZblU3R0RkQUswQi10QlVVSzl3VW5KbHZNa2pJdnBjRG1fZkNCajZ1RVdB?oc=5)
+
+2026-12-22
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Hb2tOVVZoejFqdFJ0OWZrX1JNcUhLU1NiYTV5V0p4VGc2Q2x0Qml0aTdVVmo1ajZtdEtrSHNaRTZrTVNLUWt1WUQtWnF4bkxZblU3R0RkQUswQi10QlVVSzl3VW5KbHZNa2pJdnBjRG1fZkNCajZ1RVdB?oc=5)
+
+---
 
 ### [Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt” - SVT Nyheter](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVkzaXpfa3VYLUkxZUo3NGR0QVpCaWViT1EtYUpSZnM3Xzl6ckw0ZGFITkNvUUZvNDVxSTQyMzVRc2ZVV0Y0UnNnUTR3dVMyNVNEVU1vTDhvb3RHMVFXVlJWcEFDRXo5QVhBQUpvQUd6aXdCNmZkTEdMV19XVENwSXd4WE44ZDFQSnV3d2ZYaTkzX050VDNpRWg5ZURYZXBmbXc?oc=5)
 

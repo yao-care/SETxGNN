@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Urofollitropin. 9 förutsagda indikationer."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Urofollitropin?">
-<strong>Urofollitropin</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Urofollitropin</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Urofollitropin m
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (16)
+## Relaterade nyheter (18)
 
 ### [Freja, 22, har POTS: ”Väntar på ett mirakel”](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5)
 
@@ -53,6 +53,16 @@ Källa: [Expressen](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkV
 
 ---
 
+### [Doktor Mikael: Vanligt att man ärver migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1ZOdGRsNUtUS0QwaHpSem9BejZYWDBrSTVJTmk0WUtQVFd0OWo4OGdCX1FZR0wtWXpkTTlvU25VR2R6ZFR4RXZZWlBVdE5BLWhCR2ozMVk1bENPZU9vZVBac3liTFhibkxkM2JoNXlMNDJmQ2RVS3pjNzl2c2dEeWk2TDQtak05Y2hNQk0ybDZrTnRNTWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1ZOdGRsNUtUS0QwaHpSem9BejZYWDBrSTVJTmk0WUtQVFd0OWo4OGdCX1FZR0wtWXpkTTlvU25VR2R6ZFR4RXZZWlBVdE5BLWhCR2ozMVk1bENPZU9vZVBac3liTFhibkxkM2JoNXlMNDJmQ2RVS3pjNzl2c2dEeWk2TDQtak05Y2hNQk0ybDZrTnRNTWc?oc=5)
+
+---
+
 ### [Så är livet med POTS: ”Väldigt begränsad i min vardag” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWdzNjZSZkxkeFAxZDlxSURmSjRNUGhyRzM2bFM3VHlLNmZ1em0yM2Q0UDJINXdSb3d0bE9nX0xXUDRXby15aHdsUXE5ajBUWmFtMklSelExdWhYYjlsYTlEbUdBdHMzVUJMZ1g3SnQyOER2QllLYUo0RGJTRkw4czZkVDdDay1xc2JNYnpwb1NFekRvZE1kaG9WNVJ4SF91SUE?oc=5)
 
 2026-12-20 <span class="news-indication-tag">POTS</span>
@@ -60,6 +70,16 @@ Källa: [Expressen](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkV
 <span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWdzNjZSZkxkeFAxZDlxSURmSjRNUGhyRzM2bFM3VHlLNmZ1em0yM2Q0UDJINXdSb3d0bE9nX0xXUDRXby15aHdsUXE5ajBUWmFtMklSelExdWhYYjlsYTlEbUdBdHMzVUJMZ1g3SnQyOER2QllLYUo0RGJTRkw4czZkVDdDay1xc2JNYnpwb1NFekRvZE1kaG9WNVJ4SF91SUE?oc=5)
+
+---
+
+### [Var tredje tonåring lider av migrän - "Så mycket mer än bara smärtan" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUZ3blJESC1Pc3lCcHhSaEZXeDJvaXZUamxXajZsX3RkTVZ1elo2bEdwTjNGeUUySEc3aEk4cDNoODNXTVM1MllTanhBeTNPejBNQmdtckZ3R1hjZ0Y2SXBEYW54emI0M0RfMVBuTUc3cHpqaDZiMzUtOFFqNzZtTGVtMVd0bWtURnZlT2RZLV9GSlpqbkNSQ3ppSzFkMUtxWlg5Z001WnNZYlFpSXFrRTVnbTU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUZ3blJESC1Pc3lCcHhSaEZXeDJvaXZUamxXajZsX3RkTVZ1elo2bEdwTjNGeUUySEc3aEk4cDNoODNXTVM1MllTanhBeTNPejBNQmdtckZ3R1hjZ0Y2SXBEYW54emI0M0RfMVBuTUc3cHpqaDZiMzUtOFFqNzZtTGVtMVd0bWtURnZlT2RZLV9GSlpqbkNSQ3ppSzFkMUtxWlg5Z001WnNZYlFpSXFrRTVnbTU?oc=5)
 
 ---
 

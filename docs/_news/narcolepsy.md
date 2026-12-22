@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om narkolepsi (narcolepsy)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om narkolepsi (narcolepsy). 3 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om narkolepsi (narcolepsy). 4 artiklar, 1 relaterade läkemedel."
 permalink: /news/narcolepsy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om narkolepsi (narcolepsy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om narkolepsi (narcolepsy)?">
-<strong>narkolepsi (narcolepsy)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>narkolepsi (narcolepsy)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”narkolepsi” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Maja fick narkolepsi efter svininfluensavaccinet: ”Somnade överallt och hade mycket mardrömmar” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa1ZaLVUwejZNTUlQYnFMSmd3bHRFeXUtRVp0MGxZdGZIbHR5MDRsRnR4VlVUckFaMV9ydXQ3UjZZZWk0RXhFS1NaOWhkQkhBLTdXWmdIV2dCemd0MjdMcm9ZTVZPSDRXV1hCS1RKc2dfYWRXY1pKdUpBclJROFc3RnNOVWF1bXZiZXA5dWMtbzZZVGhDVlgxMkVITk9zQmJINlV5SmJ4M0pWd18xTFdqbmI2VXZrWTA2N1N6MXd4ZHdZUnBucFNaOVhmVDlZcjJ6RHhGRW5VSDA?oc=5)
+
+2026-12-19
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa1ZaLVUwejZNTUlQYnFMSmd3bHRFeXUtRVp0MGxZdGZIbHR5MDRsRnR4VlVUckFaMV9ydXQ3UjZZZWk0RXhFS1NaOWhkQkhBLTdXWmdIV2dCemd0MjdMcm9ZTVZPSDRXV1hCS1RKc2dfYWRXY1pKdUpBclJROFc3RnNOVWF1bXZiZXA5dWMtbzZZVGhDVlgxMkVITk9zQmJINlV5SmJ4M0pWd18xTFdqbmI2VXZrWTA2N1N6MXd4ZHdZUnBucFNaOVhmVDlZcjJ6RHhGRW5VSDA?oc=5)
+
+---
 
 ### [Paula fick narkolepsi och sov i skolan: ”Jag skämdes – som om jag var lat” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlNuVC0xeXhTbnV4d3hlWm5wempIQUg3UVc0X253Y1I4Mkl0d2E1YzhudGJMOVl3WkloNGhHQlhSTndOTmxGQVdfRlR1OVNXSFJDNGxFbDdrWlVNZUZHbUptcUJTeGlNWWpXak5pOU4zVmlwYi1FY3k2b3VUMVNIQUZLNXNweXFneVJtRnhWVEJReUIwV241YkQ0eXJHamsxaktId1hDVUxWakNLUG9JWGtBSHFfVDVXZEE?oc=5)
 

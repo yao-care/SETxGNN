@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dobutamine. 10 förutsagda indikationer."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Dobutamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dobutamine?">
-<strong>Dobutamine</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Dobutamine</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dobutamine med d
 <p><a href="{{ '/drugs/dobutamine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (19)
+## Relaterade nyheter (21)
+
+### [Doktor Mikael: Vanligt att man ärver migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1ZOdGRsNUtUS0QwaHpSem9BejZYWDBrSTVJTmk0WUtQVFd0OWo4OGdCX1FZR0wtWXpkTTlvU25VR2R6ZFR4RXZZWlBVdE5BLWhCR2ozMVk1bENPZU9vZVBac3liTFhibkxkM2JoNXlMNDJmQ2RVS3pjNzl2c2dEeWk2TDQtak05Y2hNQk0ybDZrTnRNTWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1ZOdGRsNUtUS0QwaHpSem9BejZYWDBrSTVJTmk0WUtQVFd0OWo4OGdCX1FZR0wtWXpkTTlvU25VR2R6ZFR4RXZZWlBVdE5BLWhCR2ozMVk1bENPZU9vZVBac3liTFhibkxkM2JoNXlMNDJmQ2RVS3pjNzl2c2dEeWk2TDQtak05Y2hNQk0ybDZrTnRNTWc?oc=5)
+
+---
+
+### [Var tredje tonåring lider av migrän - "Så mycket mer än bara smärtan" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUZ3blJESC1Pc3lCcHhSaEZXeDJvaXZUamxXajZsX3RkTVZ1elo2bEdwTjNGeUUySEc3aEk4cDNoODNXTVM1MllTanhBeTNPejBNQmdtckZ3R1hjZ0Y2SXBEYW54emI0M0RfMVBuTUc3cHpqaDZiMzUtOFFqNzZtTGVtMVd0bWtURnZlT2RZLV9GSlpqbkNSQ3ppSzFkMUtxWlg5Z001WnNZYlFpSXFrRTVnbTU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUZ3blJESC1Pc3lCcHhSaEZXeDJvaXZUamxXajZsX3RkTVZ1elo2bEdwTjNGeUUySEc3aEk4cDNoODNXTVM1MllTanhBeTNPejBNQmdtckZ3R1hjZ0Y2SXBEYW54emI0M0RfMVBuTUc3cHpqaDZiMzUtOFFqNzZtTGVtMVd0bWtURnZlT2RZLV9GSlpqbkNSQ3ppSzFkMUtxWlg5Z001WnNZYlFpSXFrRTVnbTU?oc=5)
+
+---
 
 ### [Abort-attack och migrant-migrän](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aU3MwWFlVcUZPSkJhZUg5NndSZlo5MVZldEVfR2ozZm1PSGp4OUdpYjYtd2J0b28tR0JGODgzS21vR05fUWhla0NJVng4WWk3ay1YbE5ISG0ySEN6OUhfa1FTVDhQQQ?oc=5)
 
