@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om njursten (nephrolithiasis). 3 artiklar, 1 relaterade läkemedel."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om njursten (nephrolithiasis)
@@ -34,7 +34,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”njursten” och listar se
 
 ### [Doktor Mikael om njursten: "Sitter en sten i vägen blir det kramp" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5)
 
-2026-12-16
+2026-12-20
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5)
 

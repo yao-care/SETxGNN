@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lactulose. 8 förutsagda indikationer."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Lactulose
@@ -44,7 +44,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lactulose med de
 
 ### [Doktor Mikael om njursten: "Sitter en sten i vägen blir det kramp" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5)
 
-2026-12-16 <span class="news-indication-tag">njursten</span>
+2026-12-20 <span class="news-indication-tag">njursten</span>
 
 <span class="news-basis">Koppling: “njursten” → förutsagd indikation ”nephrolithiasis” (L5)</span>
 

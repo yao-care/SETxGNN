@@ -1,213 +1,460 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T20:24:27.940039+00:00",
-  "count": 17,
+  "fetched_at": "2026-12-22T02:20:47.301167+00:00",
+  "count": 39,
   "queries": [
-    "Malans syndrom",
-    "Malign hypertensiv njursjukdom",
-    "Manisk bipolär sjukdom",
-    "Mantelcellslymfom",
-    "May-Thurners syndrom",
-    "Migrän med hjärnstamsaura",
-    "Miller-Diekers syndrom",
-    "Mucinöst adenokarcinom i rektum",
-    "Mönckebergs arterioskleros",
-    "Mönckebergs skleros",
-    "Nasal sjukdom",
-    "Neuroblastom",
-    "Neurotiskt tillstånd",
-    "Osteoklastisk jättecellstumör i bukspottkörteln",
-    "PAPA-syndrom",
-    "POTS",
-    "PPHN",
-    "Pagets sjukdom",
-    "Pagets sjukdom i skelettet",
-    "Pagets skelettsjukdom",
-    "Pancoasttumör",
-    "Papillär konjunktivit",
-    "Paratyfoidfeber",
-    "Perikoronit",
-    "Phelan-McDermid syndrom",
-    "Phelan-McDermids syndrom",
-    "Plasmodium falciparum-malaria",
-    "Plummer-Vinsons syndrom",
-    "Pneumocystos",
-    "Polyklonalt hyperviskositetssyndrom",
-    "Potters sekvens",
-    "Potters syndrom",
-    "Primär trombocytfrisättningsstörning",
-    "Primärt pulmonellt lymfom",
-    "Prinzmetals angina",
-    "Progeria–kort växt–pigmenterade nevi-syndrom",
-    "Punktat epitelial keratokonjunktivit",
-    "Quinckes ödem",
-    "RRMS",
-    "Rasmussens encefalit",
-    "Rasmussens subakuta encefalit",
-    "Raynauds fenomen",
-    "Raynauds sjukdom",
-    "Refraktär cytopeni hos barn",
-    "Renal hypourikemi",
-    "Restless legs-syndrom",
-    "SA-block",
-    "SCAD",
-    "Simian immunbristvirusinfektion",
-    "Småcellig lungcancer",
-    "Staphylococcus aureus-infektion",
-    "Stor affektiv sjukdom",
-    "Tay-Sachs sjukdom",
-    "Torrt öga-syndrom",
-    "Tourette",
-    "Tourettes syndrom",
-    "Trigeminusnervtumör",
-    "Trombotisk sjukdom",
-    "Tumör i cauda equina",
-    "Urinvägsinfektion"
+    "nervsmärta",
+    "neuralgi",
+    "neurogent thoracic outlet syndrom",
+    "neuros",
+    "neurotrofisk keratopati",
+    "nikotinberoende",
+    "njursten",
+    "nokardios",
+    "nukleär katarakt",
+    "obesitas",
+    "obsolet grenblock",
+    "obstruktiv gulsot",
+    "obstruktiv ikterus",
+    "obstruktiv lungsjukdom",
+    "onkologi",
+    "oral mukosit",
+    "orbital cellulit",
+    "ortostatisk tremor",
+    "osjälvständig personlighetsstörning",
+    "osteitis deformans",
+    "osteoradionekros",
+    "otosalpingit",
+    "parameningeal embryonal rabdomyosarkom",
+    "paranoid personlighetsstörning",
+    "paratyfus",
+    "pelvospondylit",
+    "peptiskt sår",
+    "periodisk paralys",
+    "peritonit",
+    "persisterande fetal cirkulation",
+    "pleuramesoteliom",
+    "pneumocystis-pneumoni",
+    "pneumokocklunginflammation",
+    "pneumokockpneumoni",
+    "podager",
+    "postcovid",
+    "postcovid-tillstånd",
+    "postinfektiös vaskulit",
+    "postinfektiöst syndrom",
+    "postmenopausal osteoporos",
+    "posturalt ortostatiskt takykardisyndrom",
+    "preeklampsi",
+    "prematur ovariell insufficiens",
+    "primär ärftlig glaukom",
+    "primärt kutant B-cellslymfom",
+    "proktit",
+    "propp i hjärnan",
+    "prostataförstoring",
+    "protesstomatit",
+    "protrombinbrist",
+    "pseudo-von Willebrands sjukdom",
+    "pseudoakondroplasi",
+    "psykogena rörelsestörningar",
+    "pulmonalisklaffsjukdom",
+    "pulmonell arteriell hypertension",
+    "pulmonell arteriovenös malformation",
+    "pulmonell hypertension",
+    "pulmonellt blastom",
+    "pyelit",
+    "pyelonefrit"
   ],
-  "failed": 0,
+  "failed": 5,
   "news": [
     {
-      "id": "555bcc7e2ef3",
-      "title": "Nytt läkemedel ökar tolerans för solljus vid protoporfyri - Dagens Medicin",
-      "published": "2026-12-17T01:20:00+00:00",
-      "summary": "Nytt läkemedel ökar tolerans för solljus vid protoporfyri&nbsp;&nbsp;Dagens Medicin",
+      "id": "23ee8c71097b",
+      "title": "Ryska i skolan och förbud mot regnbågsflaggor: Här är programmet som AfD vill genomföra - Altinget.se",
+      "published": "2026-12-18T19:29:35+00:00",
+      "summary": "Ryska i skolan och förbud mot regnbågsflaggor: Här är programmet som AfD vill genomföra&nbsp;&nbsp;Altinget.se",
       "sources": [
         {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk5GLTBoQmZaTFNUZXY0VUlMOHcydXYyQW9xUEZYZ0JmbWN0SlJlWFBZQnhjOGNIVGlFWjR3ZlpNN3dmSGdCRWhRcU5ObGlvWEFpbVVGWXRCLUFGUTh6QVo2aW4ydGdLUVpCR3c5WmRrWlcxMGJLZUc5QUVGQWpiQTUtZ25MejBXLTFZZWRWSDlNY2dWMlA2aFVpeU96WkctWmN2MzFaS3hvTXdyQ0FN?oc=5"
+          "name": "Altinget.se",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFNWTV9sTmdnQVZsQVZVYThMMHpSMC1Wam5NMGxTcGpodmhDU0oyOUF3MDlMQjdoUDZYYVVKalpFUWgwUS11YkRiVzIxSi1ERkQySDNqb3NKSUwtWjd5YWNsc0ZNcHFrdUhiX2tNQjRqLVJvSHFZWEZWNU9lZ1BnY1duUVNEM1h2WnJrWkFXSjdocDdCQXRUcFJwOHBLeTZPV0txOUg0WDlBRWxGbzEwMzU5LUlMeWhQX0tz?oc=5"
         }
       ],
-      "query": "Mantelcellslymfom"
+      "query": "neuros"
     },
     {
-      "id": "0a486c175b7b",
-      "title": "Mantelcellslymfom kan behandlas utan cytostatika - Dagens Medicin",
-      "published": "2026-12-16T05:14:00+00:00",
-      "summary": "Mantelcellslymfom kan behandlas utan cytostatika&nbsp;&nbsp;Dagens Medicin",
+      "id": "c23b76c751b0",
+      "title": "Morgonvanor kan i det tysta skada njurarna. - Vietnam.vn",
+      "published": "2026-12-21T23:33:36+00:00",
+      "summary": "Morgonvanor kan i det tysta skada njurarna.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUdCWElWaThQeS1jSV9vc1NBMDNqMlJfbFVCV1JfVVVhUVBYUVpTdG1LM2wxY2NyVlZXbFczbVI2Ul9TY1IxWEdJdllnY2xoeVJZX25pTm1JMmRuUjFpeXdqWEFHb295eFZnUVR3RWdGWTRKVVR0M0UzNHpEdkt2MEUxUTZoa2dGcFNJX0JmaG5BZDFXbHE5Vl9qcm1KYlJfcnBfYkt3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZENlcWhFNXpEYkZmaThaajdOYUM3M240UnhzSjRfZWhWNW93UmhGUTdrZ3lkRU9qbFpFTDZ6SGN1U0l0WjJGRWgxckdmcHZvRzJCYlBuaU5TbEZBNHRIQ0tGUFJ0RDNseGxtcDZUM3VudUhjQkdRQ3ptbkpqM0FkcUJjMA?oc=5"
         }
       ],
-      "query": "Mantelcellslymfom"
+      "query": "njursten"
     },
     {
-      "id": "ca2c5d8b8ae4",
+      "id": "a25a97d2cae7",
+      "title": "Nästan två timmar till sjöss under natten förde den kritiskt sjuka besättningsmedlemmen i land. - Vietnam.vn",
+      "published": "2026-12-21T10:37:40+00:00",
+      "summary": "Nästan två timmar till sjöss under natten förde den kritiskt sjuka besättningsmedlemmen i land.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2Q1dEoxOTV2ZjNIaktNeTlfelFrV0IwN0RSZDFXQ2ViWTBYeUtIYmd5MHpleDJJOVRYckhWemJueDc5U3FQNVdnZjN0Xy13a2xlaDFFWGhMWmR5MF93b0hSRHhEWUwxbE42SVBGNjU5Z2NtNWpmNjE1TEVqaF8xMDVlbFZOR2dOS2dfSTB2RjBKdw?oc=5"
+        }
+      ],
+      "query": "njursten"
+    },
+    {
+      "id": "6fe7333d02db",
+      "title": "Doktor Mikael om njursten: \"Sitter en sten i vägen blir det kramp\" - TV4 Nyheterna",
+      "published": "2026-12-20T04:46:16+00:00",
+      "summary": "Doktor Mikael om njursten: \"Sitter en sten i vägen blir det kramp\"&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDVORHZqZzc2OXFUUXQ0cnlUeTRjalJfcEhBNVhLZktaQ3Roa29CRUpCQk5IRTZGSmcydkRsR1ppVVQxOEZmblhEcGdRTjhMMTFmNlZ3X0loOG5EUkFhVkhidFZEM3hWSUFQR3VzREtaa3RJNnBKZnZWcTlfVnFaTUhJUVc5QklOODBNNDlUaE1hcjJfU1RsbUJoS25WRzRtMFE?oc=5"
+        }
+      ],
+      "query": "njursten"
+    },
+    {
+      "id": "35065810f8f8",
+      "title": "Kalciumoxalatkristaller i urinen: Vad händer härnäst? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Kalciumoxalatkristaller i urinen: Vad händer härnäst?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNkNGWERWd0xnVHVnWXQ3S2lEeFVEWFNCd0tINHZVTEZWc25RWGlIVkNvQncwTXFLa0R6dHp2bDIxWXVJS2Ziemd4dFN3MWZfTGJDX2wydl8zVk9QQldVM1VHajFoOURkMi0yUmFFTENpVUtrY003UTJMQndrcC1zamtHZTFIYVU?oc=5"
+        }
+      ],
+      "query": "njursten"
+    },
+    {
+      "id": "f28f22686c19",
+      "title": "Urin-pH-resultat: Surt, alkaliskt och tecken på UVI - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Urin-pH-resultat: Surt, alkaliskt och tecken på UVI&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEtRUHVyNzNBNnlTdl83MlA1T3lvVDZ0aURvZ2psd1ViRHJUZWl0dWg5cHlPcXpUMEpjVW16NFB6Q01YRVhrT21QZHJYMGpxcWVDNnVYSkNXZGd2MEF5Yy1EMkN6WlhFNGpuT0lLeGFXWnZrR2lBY1FYc0lpRUNGUldPVkh2TXNp?oc=5"
+        }
+      ],
+      "query": "njursten"
+    },
+    {
+      "id": "5f5489d25fc4",
+      "title": "Allt fler barn får läkemedel mot fetma. Stor ökning sedan 2018. - Feber",
+      "published": "2026-12-21T20:04:21+00:00",
+      "summary": "Allt fler barn får läkemedel mot fetma. Stor ökning sedan 2018.&nbsp;&nbsp;Feber",
+      "sources": [
+        {
+          "name": "Feber",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12Tnl0S2JCWm9vUjVNVWFIRUVPSlo3UHpWNU9tWXpHblUxOTdCUk54VXJScGlVZFA1Mm5yWGlYUmFEcmtGQWZIMi1GS2dJekxQY1VZYmxISzZGSUlTSzh1ODQ0RnZxVmdmd0tieERsY21uX3d1VHdleDdmdUc?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "7a0bc487ec60",
+      "title": "Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt” - SVT Nyheter",
+      "published": "2026-12-21T17:57:44+00:00",
+      "summary": "Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt”&nbsp;&nbsp;SVT Nyheter",
+      "sources": [
+        {
+          "name": "SVT Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVkzaXpfa3VYLUkxZUo3NGR0QVpCaWViT1EtYUpSZnM3Xzl6ckw0ZGFITkNvUUZvNDVxSTQyMzVRc2ZVV0Y0UnNnUTR3dVMyNVNEVU1vTDhvb3RHMVFXVlJWcEFDRXo5QVhBQUpvQUd6aXdCNmZkTEdMV19XVENwSXd4WE44ZDFQSnV3d2ZYaTkzX050VDNpRWg5ZURYZXBmbXc?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "ec6b1585a6d9",
+      "title": "Malin Lernfelt Äntligen kan fler barn slippa fetma - Hallands Nyheter",
+      "published": "2026-12-21T15:00:48+00:00",
+      "summary": "Malin Lernfelt Äntligen kan fler barn slippa fetma&nbsp;&nbsp;Hallands Nyheter",
+      "sources": [
+        {
+          "name": "Hallands Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZF9oMFl6eEt3Vk15SzdhZ3RRbGpqcHhpeWQ0V1pDQmltdlNWZDJLSkE4UTF4U1FkcmZzbDl0ZXRlZUJFUi1oeEVvWnJfc3ZkUC1yQTJQLWt5VFRKQTlTWkk3NE52LTR2RzVmNThfYkZjbzNvZmJKcm5MSFA0MFk3XzNhSC1RckFDUjZiLVFMMzg2TFdkSnpITnFjZGNfa3VtMzNYV3JzSWY?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "847fff80c46b",
+      "title": "”Tidigare anorexi kräver tät uppföljning och vaksamhet vid behandling” - LäkemedelsVärlden",
+      "published": "2026-12-21T14:15:55+00:00",
+      "summary": "”Tidigare anorexi kräver tät uppföljning och vaksamhet vid behandling”&nbsp;&nbsp;LäkemedelsVärlden",
+      "sources": [
+        {
+          "name": "LäkemedelsVärlden",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGJaWTRTSk9yQmNlNHhCQjcxLXd2ck9qTURPaDg3QU5OdkhDbFliQnlxZC1ScTAyY09PUkJzaU41cVZqSEFYdHpMMFg5ZV9TRmxWQzBFX0ctWkVpZ09qQUtHR0lITmIxc3hSeW44bU1Xcno5V2Q0a3lxc1pUNDYtNWFOcldGVGhZN0dmNThnTXZONWx2MDdkSGhRWU93QjVOeks0Vw?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "e5739b1434f3",
+      "title": "Hundratals kvinnor med anorexi-historik får läkemedel mot obesitas - LäkemedelsVärlden",
+      "published": "2026-12-21T12:30:32+00:00",
+      "summary": "Hundratals kvinnor med anorexi-historik får läkemedel mot obesitas&nbsp;&nbsp;LäkemedelsVärlden",
+      "sources": [
+        {
+          "name": "LäkemedelsVärlden",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcU80WFhpUkZtTDJTY0JEX0gzbjAwRThpVHBMMUl2aDEyNmhXeWd1NUVBRU5CMVZiRXZ5Y1RDdWhNQmd6RW80VklwNXBzQUg0aWpvVTZYT2dZUEVHRzViNmZUNUxZZnNRTGpFc0d1RFJqdDV3N3ZwQ2NWdS03bmphMmVmaXhvN2tGVkNheGtGbXEwRXE2V1M4?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "2b56eda42dfd",
+      "title": "Sebastian tar Ozempic – önskar han fått börja tidigare - Sveriges Radio",
+      "published": "2026-12-21T12:20:53+00:00",
+      "summary": "Sebastian tar Ozempic – önskar han fått börja tidigare&nbsp;&nbsp;Sveriges Radio",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1BQQ1dOYlYwX29Yekk3ZHVXVTdjT05aY3VzVm9QYlRER3R4eXJsSlZ5Q281YkRDRDk4blFhcnM1dXdGMm9YaF9EQjVWS0d0NUdqVnZrYkxydHZsZ0F4ZjN2YXBRYzhtdV9kaGxiSm1tRUd1M1dHYU41RHAwNmRRcy05ZkVaRlJkcmdOaG1FOHJWMHM?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "96dedf1560d5",
+      "title": "Allt fler barn får mediciner för att gå ner i vikt - Sveriges Radio",
+      "published": "2026-12-21T11:17:01+00:00",
+      "summary": "Allt fler barn får mediciner för att gå ner i vikt&nbsp;&nbsp;Sveriges Radio",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUpkdmpNaDB2dE9QQmxZREJaa2RNM2pKVDFlVEVHM2VrUURTX2RubW13MEZ5XzM4d1I2YXEzNEhqdVY2a0NEMHU5aTg1XzZGdHNpRGFqaFdON0Z6LWZmM0Rwd1dNSk5CbUtWRnFNUV80cUtIXzdoT0R1cVZkRUlicTNoc1lTUWFJVDA2cFctZUQ?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "b71b8693e5e4",
+      "title": "Obesitasläkemedlen har gjort en socioekonomisk helomvändning - LäkemedelsVärlden",
+      "published": "2026-12-21T09:24:49+00:00",
+      "summary": "Obesitasläkemedlen har gjort en socioekonomisk helomvändning&nbsp;&nbsp;LäkemedelsVärlden",
+      "sources": [
+        {
+          "name": "LäkemedelsVärlden",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlNxNUI2VjcyeVRHeWRmSnFmSnNoZ2U5RlVCa3hqYjh3NkpJdDFSbUZLblRaUEpGbGdhYWs4RzlCTm5rT3BfOXROdzJFMFk1ZFYydEN6c21yeG54LTg0Z0xvWGl4dUxhWVVnT293Ty1rd3E3REdPc0JHLWk1SW1KVUVHYUNkbzh1Rm11ak5pczhQdjNpLUpWa0xR?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "8d83e8487529",
+      "title": "Fyra av tio med obesitas får oönskade kommentarer i jul - oftast från mamma - Cision News",
+      "published": "2026-12-21T09:17:55+00:00",
+      "summary": "Fyra av tio med obesitas får oönskade kommentarer i jul - oftast från mamma&nbsp;&nbsp;Cision News",
+      "sources": [
+        {
+          "name": "Cision News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMzRmcHB5OFFPdkNEMHFSSVJ6eDhGZVlQd0hkTzFNTHNaT0lxbjBNRUFpLWtBazRHSFViczRSSHJ2Q2NHX1NFWS1EbURyaWtPZVdlRFg1ZDNlVzY1bmhON1psZ1VKX2I3c1RMNlJwM3BzNk84V3UxakJUZmhfWlp6eFZ5QnhuX3B5ZmxiNS1ONlVuQlJRODhKRHNuMF9rd3N4U2tvRHViVVdjZVozYTRmZVhJeFF0Q0NZMFlJ?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "408a72ffba04",
+      "title": "Allt fler barn får läkemedel mot fetma. Stor ökning sedan 2018. - Feber",
+      "published": "2026-12-21T09:05:24+00:00",
+      "summary": "Allt fler barn får läkemedel mot fetma. Stor ökning sedan 2018.&nbsp;&nbsp;Feber",
+      "sources": [
+        {
+          "name": "Feber",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GNGlOU2NkUm03T3pMcWJfNmVqNTRQSmFiZ0dTZlJXczNtTEZydXlqa1k1S09ieFI3YzhV?oc=5"
+        }
+      ],
+      "query": "obesitas"
+    },
+    {
+      "id": "334b67a77ce9",
+      "title": "Kina bekräftar tre fall av MERS till WHO, varav ett dödsfall. - Vietnam.vn",
+      "published": "2026-12-21T13:49:22+00:00",
+      "summary": "Kina bekräftar tre fall av MERS till WHO, varav ett dödsfall.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEZRdlRmSjhKdFNaaEUta29aMW43WDFyVjRWbTZqWjNVV1NBMlc4Y09kR2tDbnFKbFBXbXFwNU1XUnQ2WGpKeTVGeFRIU3FCNVRFS1MwaVA2WV9vZmM1ekt0ZldPdDNwdVhZZUhoNUtHSDZIT2lXMmk1N25lNDJwZTZETThJMTBINW96RDBwclc?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "2e1bbaf8464f",
+      "title": "De ekonomiska resurserna för att förebygga och kontrollera tuberkulos står inför många svårigheter. - Vietnam.vn",
+      "published": "2026-12-21T09:43:31+00:00",
+      "summary": "De ekonomiska resurserna för att förebygga och kontrollera tuberkulos står inför många svårigheter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVnlWVEM0OHdsYjR5aThkcWFxUFFFa3l1VjRjeDFjeV9FR1hUOHExUnFRTFFSaTBXaDJDenZldGVEV2ZDNlE1MlQ4UURKOVBpcy1PdFZOQmI0enhVWnROZzFldUNsbUY3RExyR3hNNFdJS3I2RlZhdTRpWExHSGFsMzJHaEg2Mlc4cG5WSnd6X19obmNFeXdVM0M2c0R1Y3NwdFE?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "48db852ad6c5",
+      "title": "I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död. - Vietnam.vn",
+      "published": "2026-12-21T02:01:15+00:00",
+      "summary": "I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "a57e617c920c",
+      "title": "Svårt kallt väder: Ökar risken för stroke. - Vietnam.vn",
+      "published": "2026-12-21T01:14:45+00:00",
+      "summary": "Svårt kallt väder: Ökar risken för stroke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZHowNFFCVGVONHhXR0RlRjY2ZGhwZEV1VTJWZTBKY294QUFock1jdm9FSG1VNjVlcXV6VUNsR3BVbHFBb0hlUjhxalJhUlhwbWhoN2FrMVBuU0hRTmlxQmd0OTZ0a3JBcmphYnUtNHRjY1BM?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "27b008b37318",
+      "title": "Svårt väder: Håll dig varm ordentligt för att förhindra hypotermi. - Vietnam.vn",
+      "published": "2026-12-20T19:01:47+00:00",
+      "summary": "Svårt väder: Håll dig varm ordentligt för att förhindra hypotermi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTGpLalpkZXVZeUR4WDJFakdfXzRtQjR1TmplUXNtd0laNnJyeXhZeUZIVXVCTDc5YzU4OXdFd0ZjdlVnUWpZMFc5Rm5kM1JhOWFGOFo3MDJaVzJvWjZzTmZ0VUo2V0IyNVRDTlhsM0VzMWR3WFJqWWtjVTY4clE4Q1RPVEFZZC1vSl9JNGpSOA?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "772ba15b786a",
+      "title": "Kina har upptäckt tre fall av MERS, inklusive ett dödsfall. - Vietnam.vn",
+      "published": "2026-12-19T09:47:49+00:00",
+      "summary": "Kina har upptäckt tre fall av MERS, inklusive ett dödsfall.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUlmVHZVX05aV3ltQjN3TVBFUHlvWHYzMUppeTNmNHpJQlFEYUpnZVZkNkRmMGxlOFd1bUNaV0w0a3JPcmg3T3FIeGEzWXUyd2Fob3VXU2NSNVVMc0s1TFQxOUpUeTlrOW1jOXF0X1pSaUhoR2NGLXNHRndlRFpkRjE0Y29JclF4YlQ3RlR5aw?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "05341fdd7466",
+      "title": "Förbättra behandlingseffektiviteten och minska kostnaderna för personer med kronisk lungsjukdom. - Vietnam.vn",
+      "published": "2026-12-17T12:37:41+00:00",
+      "summary": "Förbättra behandlingseffektiviteten och minska kostnaderna för personer med kronisk lungsjukdom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlo3cUpnVklzdXBucVBlemdjYlV5Vkx5d3Q4RkY1TldhbXpNN01vdDNhT0ViUjhRcXZGenQ0WXRfX2M1RVhfNUNyd1otNngzVFJHNzhaQkdheWRISzhUWUNuNTZ1OEt2YXVmeXZoS20zSGxEQTNrUUxzZDFUMG1hTmRUTGdZY0gzcFdJNWhBUUVZSmtPQXNEOGtabl94VU0?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "aa3bb3141c0c",
+      "title": "När Tet (vietnamesiskt nyår) närmar sig rekommenderar läkare att man lägger till dessa välbekanta livsmedel i sin kost. - Vietnam.vn",
+      "published": "2026-12-17T11:04:13+00:00",
+      "summary": "När Tet (vietnamesiskt nyår) närmar sig rekommenderar läkare att man lägger till dessa välbekanta livsmedel i sin kost.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWm5qQkdobGdvRGFnX19JLUVFXzdNbVBOSXcxSXF2cmRhMHl0dzIyRVdiTWVORUk3dnBoQkZHeUNjR0RCUGZDZUFFNlFrN2ZJM1RzZVhidHVkeXUtdkRVLV95LVAwdmx5ampZOFJTcTQ4bTQwZk45S0NDVHhfc3BtVzhCbGtKS3p2bFoyQkdSTQ?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "02d1e95681e6",
+      "title": "Kina utfärdar varning för risken för hjärtinfarkter och stroke på grund av kallt väder. - Vietnam.vn",
+      "published": "2026-12-16T18:33:33+00:00",
+      "summary": "Kina utfärdar varning för risken för hjärtinfarkter och stroke på grund av kallt väder.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0pCSnphNi1tVzF3TG1oZUVjcWdkR3AxNllQMlJfeHBRRUpsY0tDNmpFQW54a0N3eXQ4Q29sM2lxa0w2SmVYemVrTzRDbWhsNlIyZUdZcjg5MXppNG9waDRPVmJobzZiUWc2Zk9zOGlkbUl4YlVieDZVSy1aTTZ6cFFKaEtwbVE5S25DTFItckdka2hWbmZEWGRsWGtiQnhXdFpYdzRraFZudw?oc=5"
+        }
+      ],
+      "query": "obstruktiv lungsjukdom"
+    },
+    {
+      "id": "87fe9087bde8",
       "title": "1,7 miljoner kronor till barncancerforskning vid Linköpings universitet - Mynewsdesk",
       "published": "2026-12-21T13:10:05+00:00",
       "summary": "1,7 miljoner kronor till barncancerforskning vid Linköpings universitet&nbsp;&nbsp;Mynewsdesk",
       "sources": [
         {
           "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxORUE4azlJZ3J0ZDhvX01EdXlraVFKSGcyTmZsQnRVOEdVQk4wT3ZvdllqSENCN09VQmgyVTJkbHZPTHl2OGdSU3RiTHNuYnY0aU5OREVvS3B5QkU1OEJZUXU0OXloTjRLdnA0a2dkbENXeHBkU2hVcjk1NzIwMFFOMHFmU1FPRG9nNEFNMUN0b3h6OE1IS1ktd2pULVlTa0xFNFJtTm5HRnF5TXZoQzJDODljUFpidmNvSlVwQ3F6VGs5WmRVNU5XN1lFX2JSelhOWkFVRkZpY1ZZSG4yeTM3dHAyUFkxVkk5STQ2ZlFnRUd5R1VNSFd5OGxlSHc5U1NqV2lmUGNULUpUMnhhUUtYRDMwNERnSnFJaWhBZk5DQndLcUpDb3VzSEtncFE2UVJHejFvT0pMVXpOUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZWVkbHNqa29WY1lMdm1NdHZzdW9aOXBzRnZIYnFUd1hQQkxaYjl5aHFCTmNBZTM3c1FrelFxR09QM3FIa01RUVFXRVY5Y1U2N1hmaHhmMUdqVmhxc09oSnZjdmhXMTZpZkhYYU5aLVZLV2tGREpWRXU1dmVUQUlsVnFCbWtaUEU4TFBTVE1iOElDQWstYnFrcy1OOG5LYmtmb1JUejl3X2hfTmNvSnN3dy1aWU8xOHVTVHZhcnNEcFl1dDV3cGhSTlRUUFJkX0lwbkx0Q1Mxdw?oc=5"
         }
       ],
-      "query": "Neuroblastom"
+      "query": "onkologi"
     },
     {
-      "id": "edf2007ad661",
-      "title": "1,6 miljoner kronor till barncancerforskning vid Umeå universitet - Mynewsdesk",
-      "published": "2026-12-21T13:05:06+00:00",
-      "summary": "1,6 miljoner kronor till barncancerforskning vid Umeå universitet&nbsp;&nbsp;Mynewsdesk",
+      "id": "170cffab61c2",
+      "title": "Tidig screening med avancerad teknik och internationella standarder: - Vietnam.vn",
+      "published": "2026-12-19T09:56:47+00:00",
+      "summary": "Tidig screening med avancerad teknik och internationella standarder:&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMTd2eUpMRDg5Vk11czlRUVNhUTlzM1dwcWppS05NTkN1bXQ5TldmOWJrNFdfeU1Vcm1NZE40UGxLOFhVVzFtOFkzOWxER3BqSDlQT2tfR1hTRU1aRXpPSW9sa042TWRHWUxnQnJZblJteTBzOE14bGM3VjhCbDBHcEtWWlpRLWMzNkJudGRpS05sOGxJZmQzcktGeW9VREJuU0dmZ0RRd3FLY3RSNUNDcHRCdlBhVkt2WFlRcXFBTDByM1BlWW9aWDZTMElNdm0yVmg5Sm5sQUFsQmVmbUQtVFdwUDdsWktqV3pHb3E2bFduUVU4OXpWZnhKYWplR3JKTnlVZVIzb0dCLUFmdjRjYzU0RVNZQ2wyV1AxcW90VjIzbE9RcXg1MG1uR1d3SjZRVUE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeXB6MXpGQ1VRenhmVzNIV2NzOC1wZHVFNlFmTkJUWWFiY0k3Y1JfWENsNUpfYjlKemdNSDFkdVI0WVU2ZHZhYXUtRG92TlZVVzhOVzgzdVBJMHNGUUxQVEpESmE2V3MxeDhzSER0LUF5aFFfckRwYkxRQnBoaFRROWJreEo?oc=5"
         }
       ],
-      "query": "Neuroblastom"
+      "query": "onkologi"
     },
     {
-      "id": "b8e0fecb3835",
-      "title": "34,7 miljoner kronor till barncancerforskning vid Lunds universitet och Skånes universitetssjukhus | Barncancerfonden - Mynewsdesk",
-      "published": "2026-12-21T13:00:49+00:00",
-      "summary": "34,7 miljoner kronor till barncancerforskning vid Lunds universitet och Skånes universitetssjukhus | Barncancerfonden&nbsp;&nbsp;Mynewsdesk",
+      "id": "ba030f2d6f82",
+      "title": "Vilka metoder gör att leukemipatienter kan leva i årtionden? - Vietnam.vn",
+      "published": "2026-12-19T05:03:32+00:00",
+      "summary": "Vilka metoder gör att leukemipatienter kan leva i årtionden?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNlgwZmZnNENzaG5CSTIyd1FiQTRneTdsaGlZOWpiVkFZSlVsS3NDWlRJbTM1N19KajlWWDNZdnVXc1Y0Ml81S2IwcWc5LXVrODZwdlJlYlp5Y2xEQmhEbjQwQkt2dFBXUkR2N0lsSmxJaVhfODR5NnVzXzMyWVNEZ1VfdHNQRW1FeWNLYnV3Q1JFSHJiR2tiUUlUbWpiSENhb2owb0g2TnA0RWZCN3ZtQWZkWnUxQm5pUjJ5bWZYbnhJcUx1b2xzUEVsNXhZbGVmZXlfaFQyQ2lPaGNmdnZwc0t2bEpVS0lLWFM2bE93S2ZCWUhENE1KYnJ4WQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWExSQXV1X3dyeFFETXdOQVRyUjg2TGhUakpwaDh1ZkRXYnF6RGp0SlF3b1E1STR0cGZFUGV4WjliU3ZZd0VDcFNYNDJJb1d4RUZvb3pnQXJHSkU4M2t0X2plNHAtYUFqZDUwcEdhR2NDc2FRRDhVYnY3Q0xybXNoeWxIUVdJVUpPREZyQjdXUnhqdmNmT19iMVlqMDNwazkw?oc=5"
         }
       ],
-      "query": "Neuroblastom"
+      "query": "onkologi"
     },
     {
-      "id": "6cb6a867c7fb",
-      "title": "Tidigare okänd mekanism i cancercellens ämnesomsättning kartlagd - Göteborgs universitet",
-      "published": "2026-12-17T08:55:57+00:00",
-      "summary": "Tidigare okänd mekanism i cancercellens ämnesomsättning kartlagd&nbsp;&nbsp;Göteborgs universitet",
+      "id": "b626c64ea84e",
+      "title": "Främja tillämpningen av nya tekniker för behandling av gynekologiska och obstetriska sjukdomar. - Vietnam.vn",
+      "published": "2026-12-18T08:16:17+00:00",
+      "summary": "Främja tillämpningen av nya tekniker för behandling av gynekologiska och obstetriska sjukdomar.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Göteborgs universitet",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmtWekU0dmJmTUFqSE9obTRkTUQxTUZIMmNhT0lUNTRxX3lTalFNWmNEeC1jVERaUGdhOHpWeXNXUTFLVHlIY0I2V2lKY2VVQ3d0dnkxQ0U4TXZ2YWo5dWVuSzVUd0RZbEFVc2d4ZFM2Xy1fTTUxdU5HalgzU2Y4SUtOVnBIbmMtTFhBQl95bWFndm1n?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzRFcTAtd2dTeV84YkgtVi1mRHNISlRGTEdKSjlpOFRJUHVwdXRuWldiU1NyVGJZMHIzcmp4ZU9rNVVFZVhQWGotU0tDdm9XU25ScVZsT0RxbDNWamNBVGFieVFWY191TjUzOVdPN2FhOGFsU1Z1OU9VTmNEQ2tObmRXRlJTVERPUXc1ajBTNjJpemZwSGdfX041dzM?oc=5"
         }
       ],
-      "query": "Neuroblastom"
+      "query": "onkologi"
     },
     {
-      "id": "3f678602db8b",
-      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel” - Expressen",
-      "published": "2026-12-21T12:35:06+00:00",
-      "summary": "Freja, 22, har POTS: ”Väntar på ett mirakel”&nbsp;&nbsp;Expressen",
+      "id": "d520b526bde7",
+      "title": "Case45 tar in 7,4 miljoner dollar i såddfinansiering för att expandera nollskottsbaserad AI inom onkologi - Unite.AI",
+      "published": "2026-12-17T13:39:08+00:00",
+      "summary": "Case45 tar in 7,4 miljoner dollar i såddfinansiering för att expandera nollskottsbaserad AI inom onkologi&nbsp;&nbsp;Unite.AI",
       "sources": [
         {
-          "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1FRRTBwcExzd0I2YVZ0aUJaT0k4QUJWS25SbnloOUlPTWNTczMzUmpBOXk1MEROcVhFX0I3UnhrSXZnNzQ3aTdvY0JvMG9SaTdoU0hhV0RVeGZURC1NMlMwVEdoaGx3Qjhyc2YtalZtYl85cEZqYmJJbDRLWENYaWI3SjZ5YWs?oc=5"
         }
       ],
-      "query": "POTS"
-    },
-    {
-      "id": "02a49ad26aea",
-      "title": "Så är livet med POTS: ”Väldigt begränsad i min vardag” - TV4 Nyheterna",
-      "published": "2026-12-20T18:46:08+00:00",
-      "summary": "Så är livet med POTS: ”Väldigt begränsad i min vardag”&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWdzNjZSZkxkeFAxZDlxSURmSjRNUGhyRzM2bFM3VHlLNmZ1em0yM2Q0UDJINXdSb3d0bE9nX0xXUDRXby15aHdsUXE5ajBUWmFtMklSelExdWhYYjlsYTlEbUdBdHMzVUJMZ1g3SnQyOER2QllLYUo0RGJTRkw4czZkVDdDay1xc2JNYnpwb1NFekRvZE1kaG9WNVJ4SF91SUE?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "422f042dfe98",
-      "title": "\"Dina misstag minus dina motståndares misstag är din vinst\" - RetroGrade87 - PokerStrategy.com",
-      "published": "2026-12-15T15:28:03+00:00",
-      "summary": "\"Dina misstag minus dina motståndares misstag är din vinst\" - RetroGrade87&nbsp;&nbsp;PokerStrategy.com",
-      "sources": [
-        {
-          "name": "PokerStrategy.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2tOcHNzWTcxbk1OcVM4dzJfV00zWWM4SjRURlF6aHd4anczVWJxbllIUldSWlBycWozdTNubXRVbzZkVVdyWFg2U2JWeUlveGlOU0Z6SHRFcXdTMXNnTzJibzRoOXlyUTNXNWh1aVMzWmR3cVZwQUZLNUNGLVpUN3c5ZFM0X042aUFHYXg0ZjBuVFY2MnRSNWtyZ2RXOGdIQmYtY3UwMDJmajQwSEFmMUFvXzJxZ2RH?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "d3b163183cbf",
-      "title": "Är högt alkaliskt fosfatas farligt? Varningssignaler - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Är högt alkaliskt fosfatas farligt? Varningssignaler&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPam5hdzhaYXdwV3lzRk1fRG13U0x6dEM1aDZxNUpuTjV6bzl6Z2VtNFBTNlZKTGZSUUJCd3FCVENWUm1KV0VrUEE5M0VmYkVFN2s1VnQ1TnlzR3N6b0Z0VmNQZVE0VDlTcjZXYk0yTlhab2Y4clBDUDBvalJyUVE3SjZZdkhWbm52YkYyNmhmZ1BwZEJndFFwMkNB?oc=5"
-        }
-      ],
-      "query": "Pagets sjukdom"
-    },
-    {
-      "id": "6786dc1fa54b",
-      "title": "Anti-Centromer-Antikropp: Sklerodermi-testgränser - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Anti-Centromer-Antikropp: Sklerodermi-testgränser&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZVhCdks3X1JyMGJFUUNfYTF6Zzk3VllfRk5td2h3V3hzV0dWT21ZQW1hZmFFRzdEbjV3MG9SVk9zSWVDbzQweU5uaUdraWYzSm9KSUlzTWlmZmNpYjN6YzBnYU9qcTZfd21fdXBOYmZUQUdRSlhmalFNTjJZSHJXUlExcEFwaU0wMENlLXpCVV9VSVFU?oc=5"
-        }
-      ],
-      "query": "Raynauds fenomen"
+      "query": "onkologi"
     },
     {
       "id": "e73afb532301",
@@ -220,72 +467,111 @@
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcmRubXBlemRXSElIOEZxb29EeDFSZTJTbFoxWjBORlhndU05Ukx2X0NscWZLUHhBUHhFS1RBSFowUkw4eWxfUjg3UkFSYTB5MTgxeGhYR3UzNkdVQ29DNGdyVkRpVVdHdVdVaDAwcEpPR1l1NmJXSFZkNnFvYnc2LUp4YndDdGwxX0E2ZDkyZkhub2hVbmRIMUkwRGR2SkZiRzdsLXFuNzhnRUk?oc=5"
         }
       ],
-      "query": "Småcellig lungcancer"
+      "query": "onkologi"
     },
     {
-      "id": "f7592a2a6de9",
-      "title": "Utblick: Ny europeisk databas för genetisk forskning om autism - | Special Nest",
-      "published": "2026-12-18T02:00:00+00:00",
-      "summary": "Utblick: Ny europeisk databas för genetisk forskning om autism&nbsp;&nbsp;| Special Nest",
+      "id": "765dad63d233",
+      "title": "Många ledande sjukhus har fått i uppdrag att ansvara för specialiserade tjänster i Ha Tinh. - Vietnam.vn",
+      "published": "2026-12-17T01:46:14+00:00",
+      "summary": "Många ledande sjukhus har fått i uppdrag att ansvara för specialiserade tjänster i Ha Tinh.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "| Special Nest",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ2ZEeVFJRjB4THRpN05pbC13blB1RXVfMlFwN0hZOXhUSlhoOXY0Nkl1UXBPZG1VeW1jeWh1OVEtNG1qSDRqUG5qcjNtWUY4eWNNbXFxT3BfNHVnYWZySnJaTm1pRC1YMTRyc0IxblAxQ2FMd0RPMXowbG5ZN0YtWFYyRVcwa1IwRnBGc0xSQ043RWoxWVdvSUF3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS01WeVNKbzV1eUpLWE1BUEFHNU5YRmpjc1FRcXE4aHp1V2dsbzQ1dmQ0QUwwWWNTNU9GVjZsRnJnaExDV1U2dTFmOVNHNlNqSXhGNXUySGNyWGw1amZrVDNQWVBWWDA0R3kwVngzNXh6ZzhjZkJmcVlLcUFSZGNlNUR5UHM1Q0JMenRNemtxbFlfdlRvYlFoYkhn?oc=5"
         }
       ],
-      "query": "Tourettes syndrom"
+      "query": "onkologi"
     },
     {
-      "id": "d66ca37bd344",
-      "title": "Attention Växjö tog emot bidrag från Bifrostorden - lokaltidningenvaxjo.se",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Attention Växjö tog emot bidrag från Bifrostorden&nbsp;&nbsp;lokaltidningenvaxjo.se",
+      "id": "f4187d3d1560",
+      "title": "Skulle du betala nära tre miljoner för att leva ett extra halvår? - Dagens Medicin",
+      "published": "2026-12-16T04:21:00+00:00",
+      "summary": "Skulle du betala nära tre miljoner för att leva ett extra halvår?&nbsp;&nbsp;Dagens Medicin",
       "sources": [
         {
-          "name": "lokaltidningenvaxjo.se",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDNzemhyTTJDRHBjeE1wYmVXcGh3OENNTG1ZWUl1Y253c190cm5hU0FiaUFlZ3pkWExtQWdURWdxNFFPWU9NdExyaGpTUVJRczVrdDMwZk04S2NELTUxZmhBWHhXby1JOUhhSXNjdlZCVUw3LWZpcDJGXzdUaDA0NkdsQUpDMGV0V2FycjJCbEpWZ1NYU3Bn?oc=5"
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUNNTTg2cnRHTXR6akxBZVZzcUdPdU45Q0FaQ1poTFY0UGVFZTY4M1FOdUtvdGVNQlRMV1VsdTBHbW1TWGF6RHpwUkU0MTdsb05KU2JtTjg0b3YtWGNQS1hKYU1lUHR1NW4wMGRnTG5TdU1nVFNzaWpIZUVpM3cwTjFvcFZHZUhRMGZtbHA5bFFPUUs1V1plUllveHhhNy1Zel9tYV8xbDZhd29JS0E?oc=5"
         }
       ],
-      "query": "Tourettes syndrom"
+      "query": "onkologi"
     },
     {
-      "id": "1c51d96a1b58",
-      "title": "Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna",
-      "published": "2026-12-20T09:20:57+00:00",
-      "summary": "Doktorn om urinvägsinfektion – Då ska du söka vård&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "4703a244e994",
+      "title": "Danmarks funktionella samlings­diag­noser är skadliga - Läkartidningen",
+      "published": "2026-12-17T10:10:09+00:00",
+      "summary": "Danmarks funktionella samlings­diag­noser är skadliga&nbsp;&nbsp;Läkartidningen",
       "sources": [
         {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5"
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVVU1SHlOakI1SEc5cV9LRXpyZjg5ekJFYjdNMWpKLXNzdGpVTVUwN2w0QmhjWHFpTXRUeExwZV9Ma0pmYVVCMGx3dlY1elhKczR3WUpFQTFHVGZiUGpFZ3FxX08taUpMUVJZaDNyUTZaSU8xOXlsdTFRYUYzM1lHYlBIcHNkMFhvdl9QRGZfeF9uWVpHX2VNdg?oc=5"
         }
       ],
-      "query": "Urinvägsinfektion"
+      "query": "posturalt ortostatiskt takykardisyndrom"
     },
     {
-      "id": "e1e2df88998b",
-      "title": "Dödligt sjuk patient skickades hem med penicillin - Smålänningen",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "Dödligt sjuk patient skickades hem med penicillin&nbsp;&nbsp;Smålänningen",
+      "id": "98b6c478df04",
+      "title": "Alembic Pharma får FDA-godkännande för Riociguat-tabletter; aktien stiger 4 % - Investing.com Sverige",
+      "published": "2026-12-21T09:07:18+00:00",
+      "summary": "Alembic Pharma får FDA-godkännande för Riociguat-tabletter; aktien stiger 4 %&nbsp;&nbsp;Investing.com Sverige",
       "sources": [
         {
-          "name": "Smålänningen",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0p5aFdDcVUtY3Q3SGdKU1Y1VjdldTRoUWtqaFQ5TENKblpkUmN1enRnV3RZV1MwMWNfRF9ab1dGYW93MDZrU3dFQzBQM0NoVE1BenQyWlFrWC1TWUJLX3BQWVJtQTRpUUtlMVJhVU1uZXpoR1lTS1U1aS1mVmEycXFJOWVCS0FsbHc1T1Z5Zw?oc=5"
+          "name": "Investing.com Sverige",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeEJzalJBRTE5VGdnVnlwRGJTMGc5VEZQUVpNclh3ZkZpRzhyREppS0FZU2JSamg2cGYyQ3pVZE54QkplOWZfOXZNc2VKcUZPODBjREg2djlTUk9rMFUtV01NNGhScmNGLUVYWUhzdGNITXhPeTJoZ3ZFRW9SZjM4MWs2dTg3ekR0YmZTZTRoc2RCelFmNm1feGkzRlBtdFQ1NlZQRXBaV2x3Qzc5dE9nWlFoMnhmOE56N1lTdTNzbWZNX2NlQ0NFbzVWREZNdw?oc=5"
         }
       ],
-      "query": "Urinvägsinfektion"
+      "query": "pulmonell arteriell hypertension"
     },
     {
-      "id": "6d3d9dca7e5a",
-      "title": "Urinanalys vs urindyrkning: guide för UVI-tester 2026 - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Urinanalys vs urindyrkning: guide för UVI-tester 2026&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "cbfce2cd3ff2",
+      "title": "Varför stiger Alembic Pharmaceuticals aktie idag? av Investing.com - Investing.com Sverige",
+      "published": "2026-12-21T08:01:16+00:00",
+      "summary": "Varför stiger Alembic Pharmaceuticals aktie idag? av Investing.com&nbsp;&nbsp;Investing.com Sverige",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzFySElQSlBvNTlBbk9QWFVtMFhmbGF6U3FDWFFvcWxwX0l6UUZZaU9EUmRENzk2Q3RwSkRERXlza3NGN2k5bnNpSmFNNmJES19BQUFsYWlqTUJobDNleEZfVWpYc2h3eEFPVnZuWENia3JZdGVaV3A3Mm44TDRpaXFpbTVYUmFlNUZTMUJiZ3Bpc2VLbFE4Ylp5cw?oc=5"
+          "name": "Investing.com Sverige",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0w0aHBQTDNqN21qVzJQOVBTX01TYURvejhFazZJTk9aaWl5MGlQYm4yZ2cwSmY5Z0dnY1VvUV8xWEdIYzdiSDUxaGtoQW92cjBuWTNzazJKaVZHRU81UERvcl9QTDhVMjNvR3dscGNwWURfQ1VoQklTVXliZWUyaGZIS3pMM3BZRWoxcXQ2YTZEem9ocnF1UDdkWTZUVmpBMnFid1ZlcXgxU2dE?oc=5"
         }
       ],
-      "query": "Urinvägsinfektion"
+      "query": "pulmonell hypertension"
+    },
+    {
+      "id": "3487d9764e1c",
+      "title": "En 49-årig kvinna upplever ihållande ångest och hjärtklappning och upptäcker att hon har haft ett hjärtfel sedan barndomen. - Vietnam.vn",
+      "published": "2026-12-18T05:14:43+00:00",
+      "summary": "En 49-årig kvinna upplever ihållande ångest och hjärtklappning och upptäcker att hon har haft ett hjärtfel sedan barndomen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2M5eDFuNm8teFdOSTFQeVJ3ZUtVM1FOOHRMNjR0OFZJM2l0azc2X1NPQVFidTZoTTRwRmx4bWI2ZkpGVXV4WjVaU05zenRVSkU0TVBiZHRldHJLVlNXMUtxbFZUU1B3dnFvOFR3VGtiWHB1VWtwSjMyUEp1NVU1Q1k3ME1aTC1xb3JNdEtzNjNJVk01WjRuaUFaYy0xdTVfcUlr?oc=5"
+        }
+      ],
+      "query": "pulmonell hypertension"
+    },
+    {
+      "id": "e3a6314e788a",
+      "title": "Ångest, hjärtklappning – vad kan det vara? - Vietnam.vn",
+      "published": "2026-12-17T08:27:03+00:00",
+      "summary": "Ångest, hjärtklappning – vad kan det vara?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RMjFZN09VRWhuRDdNakhaX2pzZ2t3WDlOT2twaW5RbDl6amZua3I3U1V1NEdjYUtFQWJXYk85LThRLVBFUlk5QUhRb0d1MDZvZmhyM3IwYXY0OXhIdWdHNEMtZFNsYTNy?oc=5"
+        }
+      ],
+      "query": "pulmonell hypertension"
+    },
+    {
+      "id": "d60670331d50",
+      "title": "CalciMedica utser Lexicon Pharmaceuticals vd till sin styrelse av Investing.com - Investing.com Sverige",
+      "published": "2026-12-16T12:53:17+00:00",
+      "summary": "CalciMedica utser Lexicon Pharmaceuticals vd till sin styrelse av Investing.com&nbsp;&nbsp;Investing.com Sverige",
+      "sources": [
+        {
+          "name": "Investing.com Sverige",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2ZESU53OTNTMWhJM1JkN3ppbjQ4MV9qenEwZ0ZrTDFCSjNCOWs2dERzdW9TbUNaTkJGU1k1T1VGbHBYN0haWUVqUU5YU1NURHFkOVYzU1ZlaWFNRmxVeExTYkljUmpBNlk3aHVibFdRaDQzeW9YdTVRYzVJNDRtbWpucXhQRlZITkt6OEx3Yl9mU2syai1KTXhvOHRWZjdvdVRoVlVXT2ZWRmdxLXJ1aktTb25TMW9S?oc=5"
+        }
+      ],
+      "query": "pulmonell hypertension"
     }
   ]
 }

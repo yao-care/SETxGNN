@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Epinephrine. 3 förutsagda indikationer."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Epinephrine?">
-<strong>Epinephrine</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+<strong>Epinephrine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 3 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Epinephrine med 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (6)
+
+### [I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">andningssvikt</span> <span class="news-indication-tag">obstruktiv lungsjukdom</span>
+
+<span class="news-basis">Koppling: “obstruktiv lungsjukdom” → förutsagd indikation ”obstructive lung disease” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5)
+
+---
 
 ### [Främja strategier för hantering av kroniskt obstruktiv lungsjukdom (KOL) och utöka tidig behandling för att minska bördan på 2,6 biljoner VND.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWxyQmhwc1RvaGg5akJ0OXB5bnRZZC05NHhuaXMxQkRRejVGSElubVI4a1M2R0trcGQxQ1pET1hLYWg2MXhLeU1YcDFpdTBHVUtUUEpPbngzVnprTHRSRjAtV1hmSnZ6Rm55QVdnckpHNXp3MkNSS1VmdVRPNEk4VFVVcVd1LTBVNzR0MDhFcnNqQzMxZEdqdDNDVTZ1Wmx4dnA1dk9DZWNpMXhoMDhCRUZPUkxVU0N3dHZQcG1qbW9tbklTM1JKSkVPeWlHU19rWWRHOTRB?oc=5)
 

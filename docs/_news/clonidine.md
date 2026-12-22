@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonidine. 10 förutsagda indikationer."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonidine?">
-<strong>Clonidine</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Clonidine</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (25)
+## Relaterade nyheter (28)
+
+### [Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt” - SVT Nyheter](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVkzaXpfa3VYLUkxZUo3NGR0QVpCaWViT1EtYUpSZnM3Xzl6ckw0ZGFITkNvUUZvNDVxSTQyMzVRc2ZVV0Y0UnNnUTR3dVMyNVNEVU1vTDhvb3RHMVFXVlJWcEFDRXo5QVhBQUpvQUd6aXdCNmZkTEdMV19XVENwSXd4WE44ZDFQSnV3d2ZYaTkzX050VDNpRWg5ZURYZXBmbXc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVkzaXpfa3VYLUkxZUo3NGR0QVpCaWViT1EtYUpSZnM3Xzl6ckw0ZGFITkNvUUZvNDVxSTQyMzVRc2ZVV0Y0UnNnUTR3dVMyNVNEVU1vTDhvb3RHMVFXVlJWcEFDRXo5QVhBQUpvQUd6aXdCNmZkTEdMV19XVENwSXd4WE44ZDFQSnV3d2ZYaTkzX050VDNpRWg5ZURYZXBmbXc?oc=5)
+
+---
+
+### [Hundratals kvinnor med anorexi-historik får läkemedel mot obesitas](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcU80WFhpUkZtTDJTY0JEX0gzbjAwRThpVHBMMUl2aDEyNmhXeWd1NUVBRU5CMVZiRXZ5Y1RDdWhNQmd6RW80VklwNXBzQUg0aWpvVTZYT2dZUEVHRzViNmZUNUxZZnNRTGpFc0d1RFJqdDV3N3ZwQ2NWdS03bmphMmVmaXhvN2tGVkNheGtGbXEwRXE2V1M4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [LäkemedelsVärlden](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcU80WFhpUkZtTDJTY0JEX0gzbjAwRThpVHBMMUl2aDEyNmhXeWd1NUVBRU5CMVZiRXZ5Y1RDdWhNQmd6RW80VklwNXBzQUg0aWpvVTZYT2dZUEVHRzViNmZUNUxZZnNRTGpFc0d1RFJqdDV3N3ZwQ2NWdS03bmphMmVmaXhvN2tGVkNheGtGbXEwRXE2V1M4?oc=5)
+
+---
+
+### [Fyra av tio med obesitas får oönskade kommentarer i jul - oftast från mamma - Cision News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMzRmcHB5OFFPdkNEMHFSSVJ6eDhGZVlQd0hkTzFNTHNaT0lxbjBNRUFpLWtBazRHSFViczRSSHJ2Q2NHX1NFWS1EbURyaWtPZVdlRFg1ZDNlVzY1bmhON1psZ1VKX2I3c1RMNlJwM3BzNk84V3UxakJUZmhfWlp6eFZ5QnhuX3B5ZmxiNS1ONlVuQlJRODhKRHNuMF9rd3N4U2tvRHViVVdjZVozYTRmZVhJeFF0Q0NZMFlJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [Cision News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMzRmcHB5OFFPdkNEMHFSSVJ6eDhGZVlQd0hkTzFNTHNaT0lxbjBNRUFpLWtBazRHSFViczRSSHJ2Q2NHX1NFWS1EbURyaWtPZVdlRFg1ZDNlVzY1bmhON1psZ1VKX2I3c1RMNlJwM3BzNk84V3UxakJUZmhfWlp6eFZ5QnhuX3B5ZmxiNS1ONlVuQlJRODhKRHNuMF9rd3N4U2tvRHViVVdjZVozYTRmZVhJeFF0Q0NZMFlJ?oc=5)
+
+---
 
 ### [Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5)
 

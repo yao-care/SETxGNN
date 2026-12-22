@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om andningssvikt (respiratory failure)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om andningssvikt (respiratory failure). 4 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om andningssvikt (respiratory failure). 5 artiklar, 1 relaterade läkemedel."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om andningssvikt (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om andningssvikt (respiratory failure)?">
-<strong>andningssvikt (respiratory failure)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>andningssvikt (respiratory failure)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”andningssvikt” och list
 </ul>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5)
+
+2026-12-21
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5)
+
+---
 
 ### [Akut andningssvikt efter 2 dagars influensa A-infektion.](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQ3ZadlBFTUtqNE9wM201dDFTaTVOVmloZnRVcjV2UFlBQlIydkR5RFJJWnJkc3ZQd014TTUwY19MZk4weWkwczdxUkE0U1YtU1A3LXBzZjk3UDBTaC16TURCMlFQT0RiZTE3elRB?oc=5)
 
