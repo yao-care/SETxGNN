@@ -1,32 +1,27 @@
 {
-  "generated": "2026-12-22T16:10:10.859920+00:00",
-  "count": 402,
+  "generated": "2026-12-22T17:10:30.045945+00:00",
+  "count": 405,
   "news": [
     {
-      "id": "3f678602db8b",
-      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel”",
-      "published": "2026-12-21T12:35:06+00:00",
+      "id": "006c04bd9204",
+      "title": "Finns två sorters urinvägsinfektion: ”Kan i värsta fall drabbas av blodförgiftning” - TV4 Nyheterna",
+      "published": "2026-12-21T11:55:32+00:00",
       "sources": [
         {
-          "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlIzSGNQZzhZLW0wM0cxbWszdnZ1dGVZMkVaMzFQVjN2dXdwWWFZZEdoOXFiczFTR09vUkphUmoySUlBRUpBNG9tY0JIbHZ3S29lUmM0bFZtYlh0SUdzOU9ZcHNyR2xYaFFleldVMF94SUppRGswWFZId2VPMU5QMUhrdUxzODk0UUdubzZSSHUyU25hTW5Nd0l3cl9tNHJFRktFdGpHdnRGZmVycjVQaUtfd05fXzFpVmlCU1VZdFgwQ1c1SEVxRQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
+          "name": "urinary tract infection",
+          "keyword": "Urinvägsinfektion",
           "related_drugs": [
             {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
             }
           ]
         }
@@ -58,30 +53,227 @@
       ]
     },
     {
-      "id": "0187b97ce2cc",
-      "title": "Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna",
-      "published": "2026-12-17T15:56:53+00:00",
+      "id": "48db852ad6c5",
+      "title": "I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.",
+      "published": "2026-12-21T02:01:15+00:00",
       "sources": [
         {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
+          "name": "respiratory failure",
+          "keyword": "andningssvikt",
           "related_drugs": [
             {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "obstruktiv lungsjukdom",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7bc1a8411471",
+      "title": "Proaktiv förebyggande och kontroll av infektionssjukdomar och hiv/aids.",
+      "published": "2026-12-20T18:12:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
             },
             {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d15021354b4",
+      "title": "Han var först i Sverige att överleva aids: ”Inget man pratade högt om” - TV4 Nyheterna",
+      "published": "2026-12-19T19:27:33+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35c3944a546b",
+      "title": "Underskatta inte klåda efter att ha tagit medicin; risken för anafylaktisk chock är livshotande.",
+      "published": "2026-12-18T11:44:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEZETnZHcTNlYTVDSms2bFNuTWhEdGRaVnVtRVJTN0ZKZUdzeFVTeVNWUlV1SFdCU0N2bWJmVWM3R2xxRElUVU9ER2NQcU5PMFdXQmNXaWRIU3Z0bjhnY3dIZ3BmRl9KTDJUZlkwVXY5MkJLcEt6c1dGUTltUWNab2lPcmNCZEhsbHZkVGxlRmJfV29kRDQxeUQ1ajNpMG8z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk chock",
+          "related_drugs": [
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
             }
           ]
         }
@@ -108,25 +300,150 @@
       ]
     },
     {
-      "id": "0a486c175b7b",
-      "title": "Mantelcellslymfom kan behandlas utan cytostatika - Dagens Medicin",
-      "published": "2026-12-16T05:14:00+00:00",
+      "id": "812e324c323d",
+      "title": "Anslag för studier om hiv och aids",
+      "published": "2026-12-17T13:15:54+00:00",
       "sources": [
         {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUdCWElWaThQeS1jSV9vc1NBMDNqMlJfbFVCV1JfVVVhUVBYUVpTdG1LM2wxY2NyVlZXbFczbVI2Ul9TY1IxWEdJdllnY2xoeVJZX25pTm1JMmRuUjFpeXdqWEFHb295eFZnUVR3RWdGWTRKVVR0M0UzNHpEdkt2MEUxUTZoa2dGcFNJX0JmaG5BZDFXbHE5Vl9qcm1KYlJfcnBfYkt3?oc=5"
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXlKZmNmb3ZtOVN4bGpPWFBrRnlfY2F0Z29hdE1WdGczNE9pRkEwSXZnUVhHOUMtRWFQVm13N29lNUFMVGJ3NXJMTU9uUVBzUm9kMWFPem50YlpsYzFZRDdhZHFxa3NvVjQ5R0o3eTNNbmxPS04ycXpVQ0NDODZaQkdPZWZ6V05fblE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "mantle cell lymphoma",
-          "keyword": "Mantelcellslymfom",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
           "related_drugs": [
             {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9cd6561ddec7",
+      "title": "Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin",
+      "published": "2026-12-16T05:45:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -177,6 +494,91 @@
               "slug": "clonidine",
               "name": "Clonidine",
               "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f678602db8b",
+      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel”",
+      "published": "2026-12-21T12:35:06+00:00",
+      "sources": [
+        {
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0187b97ce2cc",
+      "title": "Mathilda drabbades av sjukdomen POTS – efter covid-19 - TV4 Nyheterna",
+      "published": "2026-12-17T15:56:53+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlMd3FNa0swZk5Nd2ZYdDRaWklQS2NlUkZXcndwUXlhcWpWdndlUHg3MzBGSndIS2stc2hYZzlsSmZEYTJma1MtTkZlUFNWakxGbGtGQVV6ZWZLUmpuNkM1OHhPNUFnQk5FV2p5anExVFFEVGlpcjBjb2g4NkMyZXc5RkotWElTdVppUnRiNnBKREZsV3VFRjRzRGVEUmhMSnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a486c175b7b",
+      "title": "Mantelcellslymfom kan behandlas utan cytostatika - Dagens Medicin",
+      "published": "2026-12-16T05:14:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUdCWElWaThQeS1jSV9vc1NBMDNqMlJfbFVCV1JfVVVhUVBYUVpTdG1LM2wxY2NyVlZXbFczbVI2Ul9TY1IxWEdJdllnY2xoeVJZX25pTm1JMmRuUjFpeXdqWEFHb295eFZnUVR3RWdGWTRKVVR0M0UzNHpEdkt2MEUxUTZoa2dGcFNJX0JmaG5BZDFXbHE5Vl9qcm1KYlJfcnBfYkt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelcellslymfom",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
             }
           ]
         }
@@ -678,81 +1080,6 @@
       ]
     },
     {
-      "id": "9cd6561ddec7",
-      "title": "Nej till adhd-dispens för allmänläkare: ”I princip fri förskrivningsrätt” - Dagens Medicin",
-      "published": "2026-12-16T05:45:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTIyN2gtMDBmbWVnUjVpcjdlV040QkRyMDdRQ3puMnNsZjI4ZTFQbzQzbFd0a3VRQXdKckJNZGJHRG9Rcm5melhMeTI3NFRIcWQtel9pbnZ4eWNLbTNhZ1BqS2xqVzgyX0x3RzViOVU2QzlpZGNrZWZxVHJGdF9fdzE2SFVSQnJMUTg1VU1BOG45QXc0bmgwM01lUS1ydDlBanR0VkJvTmxIV2dHdGxtdHNJeHNOOUlrNFQ3OGZZQ1Q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bdd4afea4e83",
       "title": "Vid bara 25 års ålder är han redan skallig precis som sin far i 50-årsåldern: Dermatologer varnar för för tidigt håravfall hos unga människor.",
       "published": "2026-12-15T22:28:33+00:00",
@@ -867,43 +1194,6 @@
               "slug": "clonidine",
               "name": "Clonidine",
               "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "48db852ad6c5",
-      "title": "I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.",
-      "published": "2026-12-21T02:01:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "andningssvikt",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "obstruktiv lungsjukdom",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
             }
           ]
         }
@@ -1289,46 +1579,6 @@
               "slug": "clozapine",
               "name": "Clozapine",
               "url": "/drugs/clozapine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "35c3944a546b",
-      "title": "Underskatta inte klåda efter att ha tagit medicin; risken för anafylaktisk chock är livshotande.",
-      "published": "2026-12-18T11:44:43+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEZETnZHcTNlYTVDSms2bFNuTWhEdGRaVnVtRVJTN0ZKZUdzeFVTeVNWUlV1SFdCU0N2bWJmVWM3R2xxRElUVU9ER2NQcU5PMFdXQmNXaWRIU3Z0bjhnY3dIZ3BmRl9KTDJUZlkwVXY5MkJLcEt6c1dGUTltUWNab2lPcmNCZEhsbHZkVGxlRmJfV29kRDQxeUQ1ajNpMG8z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk chock",
-          "related_drugs": [
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
             }
           ]
         }
@@ -9261,31 +9511,6 @@
         {
           "name": "TV4 Nyheterna",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUZjc3hnNzlnNWUzSEF0NEVxWklYRm5ORTNMb0hwZlVmZ2I5TFN6VUY1aWxpQVJtZVYya1drMzlWMmtCVHNfZU1YdTVLQVZ1X25BWGdvZ1dabFBDb29tZl9uNW9Qbk53a0J5MGQtMU1YX0RYbG9aakVzR2JSems5U2MwajlUR3dvdkNfVDN6RDdKOG4wTnEtT1RtbV9LbFdpM2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "Urinvägsinfektion",
-          "related_drugs": [
-            {
-              "slug": "micafungin",
-              "name": "Micafungin",
-              "url": "/drugs/micafungin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "006c04bd9204",
-      "title": "Finns två sorters urinvägsinfektion: ”Kan i värsta fall drabbas av blodförgiftning” - TV4 Nyheterna",
-      "published": "2026-12-10T13:22:14+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlIzSGNQZzhZLW0wM0cxbWszdnZ1dGVZMkVaMzFQVjN2dXdwWWFZZEdoOXFiczFTR09vUkphUmoySUlBRUpBNG9tY0JIbHZ3S29lUmM0bFZtYlh0SUdzOU9ZcHNyR2xYaFFleldVMF94SUppRGswWFZId2VPMU5QMUhrdUxzODk0UUdubzZSSHUyU25hTW5Nd0l3cl9tNHJFRktFdGpHdnRGZmVycjVQaUtfd05fXzFpVmlCU1VZdFgwQ1c1SEVxRQ?oc=5"
         }
       ],
       "keywords": [

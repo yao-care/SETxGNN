@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om aids (hiv infectious disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om aids (hiv infectious disease). 17 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om aids (hiv infectious disease). 20 artiklar, 11 relaterade läkemedel."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om aids (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om aids (hiv infectious disease)?">
-<strong>aids (hiv infectious disease)</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>aids (hiv infectious disease)</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,31 @@ Den här sidan samlar de senaste hälsonyheterna om ”aids” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (20)
+
+### [Proaktiv förebyggande och kontroll av infektionssjukdomar och hiv/aids.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5)
+
+2026-12-20
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5)
+
+---
+
+### [Han var först i Sverige att överleva aids: ”Inget man pratade högt om” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5)
+
+2026-12-19
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5)
+
+---
+
+### [Anslag för studier om hiv och aids](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXlKZmNmb3ZtOVN4bGpPWFBrRnlfY2F0Z29hdE1WdGczNE9pRkEwSXZnUVhHOUMtRWFQVm13N29lNUFMVGJ3NXJMTU9uUVBzUm9kMWFPem50YlpsYzFZRDdhZHFxa3NvVjQ5R0o3eTNNbmxPS04ycXpVQ0NDODZaQkdPZWZ6V05fblE?oc=5)
+
+2026-12-17
+
+Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXlKZmNmb3ZtOVN4bGpPWFBrRnlfY2F0Z29hdE1WdGczNE9pRkEwSXZnUVhHOUMtRWFQVm13N29lNUFMVGJ3NXJMTU9uUVBzUm9kMWFPem50YlpsYzFZRDdhZHFxa3NvVjQ5R0o3eTNNbmxPS04ycXpVQ0NDODZaQkdPZWZ6V05fblE?oc=5)
+
+---
 
 ### ["Att få slut på AIDS börjar med tillgång."](https://news.google.com/rss/articles/CBMid0FVX3lxTE00OGJua2xjMS1lY3F2UkF0azllUTJmc2FyTWZQTko3ZnJnQ1ZqNlFtVm5oWmNqQUpkX05FbXJoVi01WnBfbFdqUzBTejlyNDB5MkhwXzNydXhfOEVpNmhuUDJOZDgwZ204bklDcWFuUnoyQjMySWZz?oc=5)
 

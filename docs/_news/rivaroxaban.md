@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rivaroxaban. 4 förutsagda indikationer."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rivaroxaban?">
-<strong>Rivaroxaban</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 4 förutsagda indikationer.
+<strong>Rivaroxaban</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 4 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rivaroxaban med 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (20)
+## Relaterade nyheter (23)
+
+### [Proaktiv förebyggande och kontroll av infektionssjukdomar och hiv/aids.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5)
+
+---
+
+### [Han var först i Sverige att överleva aids: ”Inget man pratade högt om” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5)
+
+2026-12-19 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5)
+
+---
+
+### [Anslag för studier om hiv och aids](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXlKZmNmb3ZtOVN4bGpPWFBrRnlfY2F0Z29hdE1WdGczNE9pRkEwSXZnUVhHOUMtRWFQVm13N29lNUFMVGJ3NXJMTU9uUVBzUm9kMWFPem50YlpsYzFZRDdhZHFxa3NvVjQ5R0o3eTNNbmxPS04ycXpVQ0NDODZaQkdPZWZ6V05fblE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXlKZmNmb3ZtOVN4bGpPWFBrRnlfY2F0Z29hdE1WdGczNE9pRkEwSXZnUVhHOUMtRWFQVm13N29lNUFMVGJ3NXJMTU9uUVBzUm9kMWFPem50YlpsYzFZRDdhZHFxa3NvVjQ5R0o3eTNNbmxPS04ycXpVQ0NDODZaQkdPZWZ6V05fblE?oc=5)
+
+---
 
 ### [Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
 
