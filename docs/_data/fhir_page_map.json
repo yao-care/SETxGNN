@@ -2759,6 +2759,7 @@
         "COTxGNN",
         "CaTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "ITTxGNN",
@@ -3276,6 +3277,7 @@
         "KrTxGNN",
         "MyTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN"
       ]
@@ -6191,6 +6193,7 @@
         "HkTxGNN",
         "KrTxGNN",
         "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN"
       ]
     },
@@ -6417,6 +6420,7 @@
       "sources": [
         "AuTxGNN",
         "CHTxGNN",
+        "SgTxGNN",
         "UsTxGNN"
       ]
     },
