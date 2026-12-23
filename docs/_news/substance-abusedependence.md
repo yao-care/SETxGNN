@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om missbruk (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om missbruk (substance abuse/dependence)
@@ -31,6 +31,30 @@ Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar se
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Hanoi har inrättat en tvärpolitisk grupp för att bekämpa överträdelser inom tryckeriverksamhet och missbruk av tryckeri för produktion av förfalskade varor.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTh6WW9BSUZ5WkNSSTY1NmQ0THVhX3NuRGdHeFU0Zk5MOUhIU0NGamthM2c3ak5OVkZaSV9zRG5Fd0JGclMtS29ZNWEyZWV0VHY3NmNTQ2RsM3N1YzE3MXhMN3BNMGFyWU5YSVRSYmVMZGFwSFBydlRRTUdHY1pnMGtFU1BJTzNMQVdqbjFIQUloSzlWd3dyaUQwYXhpSXZBa1U5eHBobHhiR0M1aGRoLTh3bXhfQkdLS01uTEtZal9KX0N3UFJFdUZidzc4RkxxVlItUFhPdVMyMGhJZVJRLVd3SXVwLWdtelE?oc=5)
+
+2026-12-23
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTh6WW9BSUZ5WkNSSTY1NmQ0THVhX3NuRGdHeFU0Zk5MOUhIU0NGamthM2c3ak5OVkZaSV9zRG5Fd0JGclMtS29ZNWEyZWV0VHY3NmNTQ2RsM3N1YzE3MXhMN3BNMGFyWU5YSVRSYmVMZGFwSFBydlRRTUdHY1pnMGtFU1BJTzNMQVdqbjFIQUloSzlWd3dyaUQwYXhpSXZBa1U5eHBobHhiR0M1aGRoLTh3bXhfQkdLS01uTEtZal9KX0N3UFJFdUZidzc4RkxxVlItUFhPdVMyMGhJZVJRLVd3SXVwLWdtelE?oc=5)
+
+---
+
+### [Kina tar bort över 300 000 korta videor i en kampanj mot AI-missbruk.](https://news.google.com/rss/articles/CBMingFBVV95cUxObmh0MW0zZmRRTTFfVkpxeXpndXF4VmtyeVVwMkFTcFN4LVllNkEwRmQ5Rmhsbi1tazZObGVfR2xjNTdYZFliekFjX3E2bGZVSm8xdnVkdFlIbDdVQkI5T1RpbllEZHNYcFRzd1pGRmJvTEZNQnlEOE5FMVFrbFNfYURmT3ZkTDFnRE9KeG1fcEFGekVPU3FEZjBnRlo3UQ?oc=5)
+
+2026-12-23
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxObmh0MW0zZmRRTTFfVkpxeXpndXF4VmtyeVVwMkFTcFN4LVllNkEwRmQ5Rmhsbi1tazZObGVfR2xjNTdYZFliekFjX3E2bGZVSm8xdnVkdFlIbDdVQkI5T1RpbllEZHNYcFRzd1pGRmJvTEZNQnlEOE5FMVFrbFNfYURmT3ZkTDFnRE9KeG1fcEFGekVPU3FEZjBnRlo3UQ?oc=5)
+
+---
+
+### [Strikt kontroll behövs för att förhindra missbruk av policyn för villkorligt viseringsundantag.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU4xZnZ1S1NzcGpoLVlueHFsbHN4cGw2cUlGN3hzbTRBeWNVZ0JlTkNQdFdsWU50bW0zT1NBVG5kNHdReUhDT3M5VHJBMWc5Njh1M0tjaFB3VWl3UUg1cVUwaEFwRlZWXzdMM09RQnBsX0czUm5xTFN4N3ZsTXRYSmxmbkIzV0ZsajhZVDNCQ2loNmJUYWY0ZGlWUlRsMXlrWFE?oc=5)
+
+2026-12-22
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU4xZnZ1S1NzcGpoLVlueHFsbHN4cGw2cUlGN3hzbTRBeWNVZ0JlTkNQdFdsWU50bW0zT1NBVG5kNHdReUhDT3M5VHJBMWc5Njh1M0tjaFB3VWl3UUg1cVUwaEFwRlZWXzdMM09RQnBsX0czUm5xTFN4N3ZsTXRYSmxmbkIzV0ZsajhZVDNCQ2loNmJUYWY0ZGlWUlRsMXlrWFE?oc=5)
+
+---
 
 ### [HD utesluter advokat efter efter missbruk av enrumsprivilegiet - Svenska Epoch Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1h0dmVDd2dIRjJmdXRZZ0tLYzNqMXBiLWRvVGl4TkU2cHhKdG5ZekNIX1NQUWg2MTJsQzRWSUpzT0xQNzUwbHhjU29fYmZIVVlVOVpITEF2dkFmWF9EWjdhdXlLNUJBMFNPeGJNMVVBM0gyR21vakhidnBNUVg5QzJNd0FnTzNjVnVYREFlb0xudw?oc=5)
 
@@ -405,30 +429,6 @@ Källa: [Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhF
 2026-12-05
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
-
----
-
-### [Lustgas förbjuds i Danmark: ”Vi har sett ett ökat missbruk” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
-
-2026-12-05
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
-
----
-
-### [Stort tryck på stöd till unga med missbruk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNzMjJudjA5cC11dEhqclhsSkdqVFZvdWJma2trOUtmaUZIS0N2MXJyNmpLX1QtRG04dVJhX0NsZ3hzT2VuV0dxWlpZejJnVk9JajB3eDNHM29WNFpvOWl0aVlDWW4zZFg2eG0zZndKR0g0V2pRTjdUNURDZnBaRXdGMXRSaXYzR3c?oc=5)
-
-2026-12-05
-
-Källa: [Arbetarbladet](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNzMjJudjA5cC11dEhqclhsSkdqVFZvdWJma2trOUtmaUZIS0N2MXJyNmpLX1QtRG04dVJhX0NsZ3hzT2VuV0dxWlpZejJnVk9JajB3eDNHM29WNFpvOWl0aVlDWW4zZFg2eG0zZndKR0g0V2pRTjdUNURDZnBaRXdGMXRSaXYzR3c?oc=5)
-
----
-
-### [Kristerssons regering blir mer beroende av utskotten - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
-
-2026-12-03
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
 
 ---
 

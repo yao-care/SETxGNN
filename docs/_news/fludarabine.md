@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fludarabine. 10 förutsagda indikationer."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Fludarabine
@@ -51,6 +51,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 <span class="news-basis">Koppling: “multipelt myelom” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2hCdDA4Q2ZwRVdCZjJ2bTFUM0V2aGJyaGxJVkJQTWpucmstdERCRjlJRWMxdEtwWDdSSnJRakg4NDI2bVJLUDZiWXN0dFNGc1c1MmRreHlMeWNDcUtXWHc5S0tPcTJobGxodWI0aU9XZUp5SXhCTGZGdU5GY1NIRENrYkFJbWs2RDBBeUVFa1J0RTJHcG1TaXpyUl9haDJldnV0d3dINlV1MkVCbmxsLW1ZRlN3MDA1VzRpWUZwejR0T0NuWTl3bTdTeUt1bmtOdExHWVlRVDNHdkpkVThXWjE3U25uUnRxZ3BfbzlxLVcxWHVSaXlPZzF1RWRSUTc3S2NR?oc=5)
+
+---
+
+### [Anvisningar och ytterligare information för personer som drabbats av cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDhZaGl4TDBhNUc4ZERPM2VBNmpWUnBhZHNuU2FyUlJBQzRaS1dlcWZJa1o5ZWRydFZwbkdha3BCZDJfQWpNM1dlSG9lVGwydVpqeHp0dlhaeDdYSFJZUTVNTkRyakdPWFFXc2JaaW9laDcxNDM3TmRkRmdFQmJHalVIM3I5NkJQOG8xeEJkTVlvb2xPNG1NSlhqQkVQNG8zLTVsZV9fU1FNelBkRktReVlPb3pzSmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [www.hus.fi](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDhZaGl4TDBhNUc4ZERPM2VBNmpWUnBhZHNuU2FyUlJBQzRaS1dlcWZJa1o5ZWRydFZwbkdha3BCZDJfQWpNM1dlSG9lVGwydVpqeHp0dlhaeDdYSFJZUTVNTkRyakdPWFFXc2JaaW9laDcxNDM3TmRkRmdFQmJHalVIM3I5NkJQOG8xeEJkTVlvb2xPNG1NSlhqQkVQNG8zLTVsZV9fU1FNelBkRktReVlPb3pzSmc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Källa: [Mölndals-Posten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQ
 <span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjFSUzlVX3Z1M1o4M2o1X1RtS0p2cFgyOGRkZjNuZmNhaEJBb0dfUFhJNDJJNUd0MVNiLXJzSFNBcHl4aGgtTTFKNnZ3aTYzQ1lpMWFLalI2Rm5FRGlZc2NSVEdvU3Zadk0wU3NjV3U2cEd3UG84MDhQd0FJcnhXUHk2SURhTWljVHBQRlFCdVNRZw?oc=5)
-
----
-
-### [Täta bröst en riskfaktor för cancer: ”5-6 gånger högre risk att drabbas” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWdGUEVueXdPdXFlYkdLRHExVERCeXNTWExUUXNmMDJMbGJWQkNMZlFMcWx0dlM0ZGo2b2l5cWZhS0FBb2FwTlFtVW5xVlh3dU5fN0FEU0VXUk16WUFNNWdlbVF5SW5mOERyMHdZLTE4VWZQR2duRFFaYUNCalI4UFoyVllIak9mbVFLUU5Way10TjBnOWpjWVl2Ti1sZHJsVTFxRG9iVVNNTHdua3Qtb3hOMnhEbEY0cUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWdGUEVueXdPdXFlYkdLRHExVERCeXNTWExUUXNmMDJMbGJWQkNMZlFMcWx0dlM0ZGo2b2l5cWZhS0FBb2FwTlFtVW5xVlh3dU5fN0FEU0VXUk16WUFNNWdlbVF5SW5mOERyMHdZLTE4VWZQR2duRFFaYUNCalI4UFoyVllIak9mbVFLUU5Way10TjBnOWpjWVl2Ti1sZHJsVTFxRG9iVVNNTHdua3Qtb3hOMnhEbEY0cUE?oc=5)
 
 ---
 

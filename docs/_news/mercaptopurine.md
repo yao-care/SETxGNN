@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Mercaptopurine. 8 förutsagda indikationer."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Mercaptopurine
@@ -41,6 +41,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Mercaptopurine m
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Anvisningar och ytterligare information för personer som drabbats av cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDhZaGl4TDBhNUc4ZERPM2VBNmpWUnBhZHNuU2FyUlJBQzRaS1dlcWZJa1o5ZWRydFZwbkdha3BCZDJfQWpNM1dlSG9lVGwydVpqeHp0dlhaeDdYSFJZUTVNTkRyakdPWFFXc2JaaW9laDcxNDM3TmRkRmdFQmJHalVIM3I5NkJQOG8xeEJkTVlvb2xPNG1NSlhqQkVQNG8zLTVsZV9fU1FNelBkRktReVlPb3pzSmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”myeloid leukemia” (L2)</span>
+
+Källa: [www.hus.fi](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDhZaGl4TDBhNUc4ZERPM2VBNmpWUnBhZHNuU2FyUlJBQzRaS1dlcWZJa1o5ZWRydFZwbkdha3BCZDJfQWpNM1dlSG9lVGwydVpqeHp0dlhaeDdYSFJZUTVNTkRyakdPWFFXc2JaaW9laDcxNDM3TmRkRmdFQmJHalVIM3I5NkJQOG8xeEJkTVlvb2xPNG1NSlhqQkVQNG8zLTVsZV9fU1FNelBkRktReVlPb3pzSmc?oc=5)
+
+---
 
 ### [Att förstå riktade läkemedel korrekt | HTV vinner mot cancer](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1Fqd3NxMU5UcThjdWVqdTNuZl9nQW9kbmc5blBwckJ3WjVEdmh2TUJacGd1czE5Mm9DVE9iX1NuVVZaTndlUFdFOGM4aUdVdmVrYURlOHlzOEdNYmVXWk9FTFBfekZob0UwY18zUjMtaXAwOVZfbzN1YUs3a2ZBd0dlZWVRTTNTUU1HZg?oc=5)
 
@@ -529,16 +539,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXF
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”myeloid leukemia” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWNvLXNJOU5MVWhSbzlfZGx4bk1lTTFsWlRQS3J5V0t2eWNZdmNqd1FHN2l4T2lYYklqekJCaEZkT0xvd3NGUENHUUpFdHh1Qmxwa3Z2ZkkwVm5XUnNacWE4Ql9jQ1FyRmcxRjNwcERuYmVGMzNoQ0tNT2w4Y0E1NmVtcHlMZVNEbTFvRlVBQ1c?oc=5)
-
----
-
-### [Genombrott mot cancer närmar sig TLV – oro för högt pris - Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”myeloid leukemia” (L2)</span>
-
-Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYndzLXZVSEZyaWJ3RWNNS0NUc3hJdi1oX09aVENadDZuR25nMDViVHlhbmNnTjRadlh2SmhDYVpYTFZGdHgyLWo0Zkc5bnJrVXE0eEFzNGlpbURWR0ZMaEN4WEJKc3U4c05EZTRJRHNaQ1JXdG9Yd2U5M3A5RUhjRm51UEtobDl0bWhIeURPQURUd1d1dUs4a1lrWFo1aEVUNF9QTGZGaFkzU0h1MWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonidine. 10 förutsagda indikationer."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonidine?">
-<strong>Clonidine</strong> har för närvarande <strong>34 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Clonidine</strong> har för närvarande <strong>35 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (34)
+## Relaterade nyheter (35)
 
 ### [Läkaren: ”Obesitas bland unga exploderade under pandemin” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVklLcXNhODFZaVhaZ0RzVlJORm85SU0xb19WZGVpNmtHV2FqWnlUNkpLUjdwdFZadERZZ24zV19admlueG5pWklTYlBHZ1c4azJsRFp0SDc4Zk94RXZVZ3dVUTlVb2pvelRsNmFSRHZ6LThBZXFpbUhBRlNEcE1McHRoMUY1ZVh5QmVVOTllZkQ3WFRDN3g0ejJBS3liMElwODBOWFd3?oc=5)
 
@@ -91,6 +91,16 @@ Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiekFVX3lxT
 <span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
 
 Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVkzaXpfa3VYLUkxZUo3NGR0QVpCaWViT1EtYUpSZnM3Xzl6ckw0ZGFITkNvUUZvNDVxSTQyMzVRc2ZVV0Y0UnNnUTR3dVMyNVNEVU1vTDhvb3RHMVFXVlJWcEFDRXo5QVhBQUpvQUd6aXdCNmZkTEdMV19XVENwSXd4WE44ZDFQSnV3d2ZYaTkzX050VDNpRWg5ZURYZXBmbXc?oc=5)
+
+---
+
+### [Rekordmånga unga lider av migrän - "Debuterar tidigt i livet" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaGFtbkhCeHdjbzctckRjLWh3cUZWb21kX24xTFNlY2NOWVdXbmJLSUpYazJ1VEVWUTN1eWxVVS1kZDZERkgtMDhjamowYlIyMWdPMHJZaFN4NVpNZ0lLbWNYX2RBMFlFbmZPdkl3bDA1cC14TG12QnJqaGxfV3AyYklhTkxpdzZfN09vTTlDYnR6aTRWUkNFWUdzbmdpNXdEX1lsZmhDMmhBQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaGFtbkhCeHdjbzctckRjLWh3cUZWb21kX24xTFNlY2NOWVdXbmJLSUpYazJ1VEVWUTN1eWxVVS1kZDZERkgtMDhjamowYlIyMWdPMHJZaFN4NVpNZ0lLbWNYX2RBMFlFbmZPdkl3bDA1cC14TG12QnJqaGxfV3AyYklhTkxpdzZfN09vTTlDYnR6aTRWUkNFWUdzbmdpNXdEX1lsZmhDMmhBQQ?oc=5)
 
 ---
 

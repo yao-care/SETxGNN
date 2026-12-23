@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lisdexamfetamine. 9 förutsagda indikationer."
 permalink: /news/lisdexamfetamine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Lisdexamfetamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lisdexamfetamine?">
-<strong>Lisdexamfetamine</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Lisdexamfetamine</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lisdexamfetamine
 <p><a href="{{ '/drugs/lisdexamfetamine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Sarah lider fortfarande av narkolepsi – 10 år efter vaccinet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3V1NEZsMXRDMTZFa1VXQWZiZW9WWU5HcG1HNkI5T0lya0ZRVTZ3U2RGWk0wa1E4VTBkWWh5eXJlN1NxNDBpa1M0VzBaYU9mMUJSNk5MbV9RcXZWWHdTTTF4ZnR2Vnp4N0tQS2Z2d1NRM2NxcW5pY0J3X05LQXBDbXlCYVJaUHZqNjFmT0lHSEd3RUxHMmNIcnEzMm1vOW8tZ01DQUtRZlhremc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">narkolepsi</span>
+
+<span class="news-basis">Koppling: “narkolepsi” → förutsagd indikation ”narcolepsy” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3V1NEZsMXRDMTZFa1VXQWZiZW9WWU5HcG1HNkI5T0lya0ZRVTZ3U2RGWk0wa1E4VTBkWWh5eXJlN1NxNDBpa1M0VzBaYU9mMUJSNk5MbV9RcXZWWHdTTTF4ZnR2Vnp4N0tQS2Z2d1NRM2NxcW5pY0J3X05LQXBDbXlCYVJaUHZqNjFmT0lHSEd3RUxHMmNIcnEzMm1vOW8tZ01DQUtRZlhremc?oc=5)
+
+---
 
 ### [Maja fick narkolepsi efter svininfluensavaccinet: ”Somnade överallt och hade mycket mardrömmar” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa1ZaLVUwejZNTUlQYnFMSmd3bHRFeXUtRVp0MGxZdGZIbHR5MDRsRnR4VlVUckFaMV9ydXQ3UjZZZWk0RXhFS1NaOWhkQkhBLTdXWmdIV2dCemd0MjdMcm9ZTVZPSDRXV1hCS1RKc2dfYWRXY1pKdUpBclJROFc3RnNOVWF1bXZiZXA5dWMtbzZZVGhDVlgxMkVITk9zQmJINlV5SmJ4M0pWd18xTFdqbmI2VXZrWTA2N1N6MXd4ZHdZUnBucFNaOVhmVDlZcjJ6RHhGRW5VSDA?oc=5)
 
