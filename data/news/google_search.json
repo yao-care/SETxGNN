@@ -1,69 +1,434 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-23T02:51:35.881606+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-23T10:45:23.268727+00:00",
+  "count": 28,
   "queries": [
-    "FNAIT",
-    "Familjär horisontell blickpares med progressiv skolios",
-    "Faryngit",
-    "Fibromatos i tandköttet",
-    "Fokalt stelbensyndrom",
-    "Förhöjt plasmazink",
-    "Förvärvat angioödem",
-    "GAPPS",
-    "Gastropares",
-    "Gikt",
-    "Glanzmanns trombasteni",
-    "Griscellis syndrom",
-    "HBOC",
-    "HIV-sjukdom",
-    "Hirayamas sjukdom",
-    "Hodgkins lymfom",
-    "Hodgkins sjukdom",
-    "Huvudvärkssjukdom",
-    "Hypertrikos",
-    "Hypofyscancer",
-    "Hypotrichosis simplex i hårbotten",
-    "INAD",
-    "IPMN",
-    "Infektiös mellanöreinflammation",
-    "Kallmanns syndrom",
-    "Katekolaminerg polymorf ventrikeltakykardi",
-    "Klassiskt stelmanssyndrom",
-    "Kohlschütter-Tönz syndrom",
-    "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
-    "Konjunktivit",
-    "Krabbes sjukdom",
-    "Kraniofacial konodysplasi",
-    "Kranskärlssjukdom",
-    "Kronisk hepatit C-virusinfektion",
-    "Kvinnlig bröstcancer",
-    "Köldurtikaria",
-    "LAL-brist",
-    "Lesch-Nyhans syndrom",
-    "Lewy body-demens",
-    "Lymfosarkom",
-    "MALS",
-    "MALT-lymfom",
-    "MEN1",
-    "MEN2",
-    "MGUS",
-    "Malans syndrom",
-    "Malign hypertensiv njursjukdom",
-    "Manisk bipolär sjukdom",
-    "Mantelcellslymfom",
-    "May-Thurners syndrom",
-    "Migrän med hjärnstamsaura",
-    "Miller-Diekers syndrom",
-    "Mucinöst adenokarcinom i rektum",
-    "Mönckebergs arterioskleros",
-    "Mönckebergs skleros",
-    "Nasal sjukdom",
-    "Neuroblastom",
-    "Neurotiskt tillstånd",
-    "Osteoklastisk jättecellstumör i bukspottkörteln",
-    "PAPA-syndrom"
+    "salmonella",
+    "salmonellainfektion",
+    "salmonellos",
+    "schizofreni",
+    "schizofreniformt syndrom",
+    "schizoid personlighetsstörning",
+    "schizotyp personlighetsstörning",
+    "schizotypisk personlighetsstörning",
+    "seborroisk dermatit",
+    "seborroisk keratos",
+    "seborroiskt eksem",
+    "sekretorisk otit",
+    "sen Pompes sjukdom",
+    "seninflammation",
+    "septikemisk pest",
+    "septisk artrit",
+    "septisk ledinfektion",
+    "septumdefekt",
+    "sick sinus syndrome",
+    "sickelcellsbetatalassemi",
+    "sinoatriellt block",
+    "sinuit",
+    "sinus cavernosus-trombos",
+    "sjuk sinusknuta",
+    "skallighet",
+    "skleroserande kolangit",
+    "skovvis förlöpande MS",
+    "skovvis förlöpande multipel skleros",
+    "slaganfall",
+    "smittsam ögoninflammation",
+    "smoldering myelom",
+    "smärtsam neuropati",
+    "spastisk tetrapares",
+    "spastisk tetraplegi",
+    "specifik utvecklingsstörning",
+    "spetälska",
+    "spinal stenos",
+    "spinocerebellär ataxi",
+    "spontan kranskärlsdissektion",
+    "stafylokockinfektion",
+    "stelmanssyndrom",
+    "stiff person syndrome",
+    "stora levermasken",
+    "stroke",
+    "struphuvudinflammation",
+    "struplocksinflammation",
+    "stämbandspolyp",
+    "substansbrukssyndrom",
+    "svampinfektion candida",
+    "svampinfektion i matstrupen",
+    "sveda i munnen",
+    "svår havandeskapsförgiftning",
+    "svår preeklampsi",
+    "syrebrist i hjärtmuskeln",
+    "sömnbesvär",
+    "tandköttsinflammation",
+    "tandköttsretraktion",
+    "tarmstopp",
+    "tarmvred",
+    "telogent effluvium"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 5,
+  "news": [
+    {
+      "id": "dbadf24c9f3f",
+      "title": "Ny salmonellaskadefond inom svinsektorn - Valtioneuvosto",
+      "published": "2026-12-21T14:04:00+00:00",
+      "summary": "Ny salmonellaskadefond inom svinsektorn&nbsp;&nbsp;Valtioneuvosto",
+      "sources": [
+        {
+          "name": "Valtioneuvosto",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVo0ZHFVWThhaEFpRE5kdFppTXk5OUZEbzhQVDhKT2g0YkxmUEpqeGwyMHdRX1BaT1NKeWxQcUgwdVp5cGNRT0tmYnRyYUhmV3RJTmFHcng3WV9jaUNYZmw3VjMwWmdtMHZJeTM3TUI1eHlKaV9BZHZlTFlsUE1TQ0xwY2U?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "a213a4e4bda7",
+      "title": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna",
+      "published": "2026-12-21T08:02:39+00:00",
+      "summary": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts.&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "3c2b286da233",
+      "title": "Coop återkallar ägg – misstänkt salmonella - TV4 Nyheterna",
+      "published": "2026-12-20T04:18:22+00:00",
+      "summary": "Coop återkallar ägg – misstänkt salmonella&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "7ab4eb8bd40b",
+      "title": "Hung Yen: Föreslagna lösningar för att kontrollera mikrobiell kontaminering i färskt kött. - Vietnam.vn",
+      "published": "2026-12-18T04:00:48+00:00",
+      "summary": "Hung Yen: Föreslagna lösningar för att kontrollera mikrobiell kontaminering i färskt kött.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2xuR1JPck5uVnJJQS1WSTBMTzBEWVZ6S0xWZVc1dXVQU2dVWkxUb1NLT2hTNEUtZXpVN0JNdDNnMkh0eGhxcE1qU0hMMGNYeG5sdWptMHhuM1REVXBGNmdZVFdVSi1tV3d4NUF4ek5tdE5qamh1TTkwUk14T3M1UE9IRldnemtSYUV3VFVVUXQ3R29ibWFPNXJRSDNicWxqejRWVg?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "1e38f436c44d",
+      "title": "Svenska journalisten om brevväxlingen med Gershkovich: ”Skickat dikter till varandra” - TV4 Nyheterna",
+      "published": "2026-12-17T10:30:30+00:00",
+      "summary": "Svenska journalisten om brevväxlingen med Gershkovich: ”Skickat dikter till varandra”&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOME1VMDBZTmtfaUg2OWZJMGI4dVh6YVRZRHdBTG1KX0xxa0pjd2pwb2JwcTlRUmw3WElxNkpwYlVQOC1Td09xWFQwRXNKVUpNcEdyU1lLeWs1N3ViaGctZ2xiWGwxRmp1STgtYUhLQ0dDTnhmbVRWMXdncDU1eXp6dHVnZ3BaTHNfODdHNWRPUzh0b2ZJaE5QXzlFcHJ2U1FIS2ZsWW9EbHZrU2sxdzBjZWc0R0JlM2MySjh2eGxRWW1oRGVOQUZuel9Jbw?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "567fd91571f4",
+      "title": "Höjdpunkter: Björklöven vann borta mot Mora - TV4 Nyheterna",
+      "published": "2026-12-17T08:09:45+00:00",
+      "summary": "Höjdpunkter: Björklöven vann borta mot Mora&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGdYWFdod2E5OEtKbjB0N3d3LTJUM004UDFyYXkzUzBHOUNlOEd2aFNBTHRydHk1UnFNR3h6cVVGaE9URUZ5cXhoZ3loN0psdEthUGFEZHRPQlAybkdZdnpaN3NmeGVWTmhBUkY4eTBQR2ZpM0xaLWpnUEtrUmVQMWlBdFI1MW16SGRONEp2T2plWTh0cWc?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "f3cd9cf17255",
+      "title": "Studie vid University of Florida undersöker värmebehandling av terapeutiska livsmedel - Unite.AI",
+      "published": "2026-12-16T23:16:37+00:00",
+      "summary": "Studie vid University of Florida undersöker värmebehandling av terapeutiska livsmedel&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sWVpiYXRub2pmXzVPQ2VxWUlrUmxma0M0QnBlbEN0dXpydWhSM3BLeUoxYTRqd01oRVlqZjZoUmhGcVV5NHRvQy1hVGhjS0VtWl96aFh5SmMwRnpHUExxWWh6R0Zmak1SVFFFSjNYZjBwb3JCTnZqS0xnY3g5QQ?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "4e271ae79cae",
+      "title": "Vitost återkallas – risk för salmonella - TV4 Nyheterna",
+      "published": "2026-12-16T20:28:46+00:00",
+      "summary": "Vitost återkallas – risk för salmonella&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkJFZnNGU0FZNG00STFpWVBhUldHXzFTbUtjSEltNVRHLUFUOUJIalhodHJnLXMwalUxZkxvRDFyQ3IyZ1I2dUhBbU9iZXdCV1FKdGVxYlBWdWN3SWExd2RqREx2a0hKZ3c4TXBDal9nS2g2YXpmbWkyQVJGRjM1Z2xYSnIxa1BCeVBDejJHSXI?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "05b441fed1b6",
+      "title": "Vitost återkallas – risk för salmonella - Ålandstidningen",
+      "published": "2026-12-16T20:12:43+00:00",
+      "summary": "Vitost återkallas – risk för salmonella&nbsp;&nbsp;Ålandstidningen",
+      "sources": [
+        {
+          "name": "Ålandstidningen",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXFyRDl3aG1TTFdIRUJFMmRRQnJIVHBFY3FUeVE3YXkxREtXU1Zzd2RDclQ4aU1GOWNrQ3hZdU9ESUE0SFo0QUNlTHhraXY3TTlMNTVBemNrWFl5R2h5aGdraWtsalpubUxsa2xud0JXcGoxM2J3ZjN0RXVsS2VUMG5peWVUX2c?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "b7114c6ea573",
+      "title": "Vitost återkallas – risk för salmonella: \"Släng den direkt\" - Nyheter24",
+      "published": "2026-12-16T20:12:00+00:00",
+      "summary": "Vitost återkallas – risk för salmonella: \"Släng den direkt\"&nbsp;&nbsp;Nyheter24",
+      "sources": [
+        {
+          "name": "Nyheter24",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlhlZ1d4M0U5M19zS2Z2ZDltRXhGZHN3UC01dXJVbmw2VTNTZ1B5SEptUEJUZnF0ZGZxcGdJZUxIRzhtdlZwNzNaUGNCSllQWUlaYUZlWEw2Z3VPd0gxV05NTTAzUi1tVWk4QlJWTGJKem9UVFZzYUV3QjZua1lDa3JzMFdfOXpYdVE?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "afbcbfa4f3da",
+      "title": "DIREKT: Knapp förlust för Juniorkronorna i genrepet - Sydsvenskan",
+      "published": "2026-12-21T13:44:45+00:00",
+      "summary": "DIREKT: Knapp förlust för Juniorkronorna i genrepet&nbsp;&nbsp;Sydsvenskan",
+      "sources": [
+        {
+          "name": "Sydsvenskan",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOMEotWXV2NG9WWTE4WFZocmhfdWx4bVRuRWJHRU9abWNTdngxVXdEZDZRc0ZZMHg0bGpsQ1hIQjg0YU9ycXU5OTZLNXdkaFRVUTVDR2tQc1RydzYyVWVNLUU2QzZmdjZnNWgtMjF4SjZUUktFTGFnTWhnZWJoZjBYN1plRHc4RHNvWFZMOU9vTzhRaHpOOFNBTjRvMHEzQlBTcWFrOTk1d2VhZkJIV0JoaXJRd1pLZVY4eTc5Rm5VWFJ2RDh6VzVPNFNvSkRuVVR4YTI1bXJTVWNULUp0QU81cFY5ZzFRbm1kX3ZJempXS3BxbjJTWDhrQThVUm1BNlBCVjNTU1BzaHBGcGhFOEV6SjVXd2F0WkZXOW5uMDMzME5TanNwbWliRVhiSVFvQk1BdlF6bE9iMW9VU0dYUEttbG45TWhGdw?oc=5"
+        }
+      ],
+      "query": "schizofreni"
+    },
+    {
+      "id": "7dd0d5da42ff",
+      "title": "Mats Konradsson utses till Lancet Cover Artist 2027 – Institutionen för läkemedelskemi - Uppsala universitet",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "Mats Konradsson utses till Lancet Cover Artist 2027 – Institutionen för läkemedelskemi&nbsp;&nbsp;Uppsala universitet",
+      "sources": [
+        {
+          "name": "Uppsala universitet",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV2g5VWN6MF9hMzZROEZSb3JsRDc5V0NDNjFiNzU0cVhxeXdYOUNkX3puYjFabHk0ZllvRU5OWDRzWmJ1blFhS0hNZlpQSVFNNlo1b2VtR3pKMi1vSXJjN1BGWndKOENZUHdSdG53eUFudEhiY1RQU1lJY1V0czNvVXpVeTl2TEduMUZ4RHUtQ1pSVHpPVmt0SjRjV1RJRGVmcUdCa0owZW1tSG1NNDVSX0N0aG13MDF5Mk9tZmpqbzI4X3E0czZySUllX194c2Vu?oc=5"
+        }
+      ],
+      "query": "schizofreni"
+    },
+    {
+      "id": "d58b68c74374",
+      "title": "Forskare kan ha hittat orsaken till schizofreni - TV4 Nyheterna",
+      "published": "2026-12-20T06:15:09+00:00",
+      "summary": "Forskare kan ha hittat orsaken till schizofreni&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa09mMEhpWk5ZU01iT3RJaGNrOGpFODFsYnI5WkR0SXFxNHg0THBWUlA2Wk50dFJ6MktONTdHaTgyU1RYWF9pWV80NHJRRTg3N192QkF4WUdRT1VSdC1GaGdMS1k0LUd4STlNUGNGdU96YmNmMmg4SXlkR0VHV2lOT2U3UG5UYTRINFJzS0xNQmlrQlR6eUZVc0hsLVQ?oc=5"
+        }
+      ],
+      "query": "schizofreni"
+    },
+    {
+      "id": "e390aca9d771",
+      "title": "Många får diagnosen leversjukdom i ett sent skede - Medicinsk Access",
+      "published": "2026-12-16T13:36:48+00:00",
+      "summary": "Många får diagnosen leversjukdom i ett sent skede&nbsp;&nbsp;Medicinsk Access",
+      "sources": [
+        {
+          "name": "Medicinsk Access",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFN5TVU3cDlJOFN2dzNQZ3M2VDZKZXJXZDEzZDFlRWREN3pVMEV3LVZITVc2Tl8wM2wtZ0VCeWhfUmdnR09vQmRRQmNzeFhnblZsSURfc1M2THVrWG80Sl9WZVRkM0dvVHNlWkFtUGhVNTBDS1o5QndidnlJd3FTbGdrVzFvNk9xQm5HWVhDMnlmZw?oc=5"
+        }
+      ],
+      "query": "skleroserande kolangit"
+    },
+    {
+      "id": "954bcf807acb",
+      "title": "Kajsa Bergströms rullatorgympa blev en succé – ett års träning och smärtan är borta - hemtrevligt",
+      "published": "2026-12-16T11:00:00+00:00",
+      "summary": "Kajsa Bergströms rullatorgympa blev en succé – ett års träning och smärtan är borta&nbsp;&nbsp;hemtrevligt",
+      "sources": [
+        {
+          "name": "hemtrevligt",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00SDVoX3NUaFRobDNVYmNvcmpmRVZSNWhLamwyMUk3V3FCNTV3RmhBNFRuQ1BHUTREZWFFN1dWTmhpQldmWG52UERRaUVlRXN0WjI1Mk1WWmJTdnBYMkwwbFJXbWdhNkdsY2FydUxuT1cxQ2NaN2tJV0hR?oc=5"
+        }
+      ],
+      "query": "spinal stenos"
+    },
+    {
+      "id": "c1f9f352d815",
+      "title": "Celine Dion intar Hyde Park - TV4 Nyheterna",
+      "published": "2026-12-22T03:48:05+00:00",
+      "summary": "Celine Dion intar Hyde Park&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnlHN2pvNU5TNF9IbWNyeVgtaW00R1I0ZWFmZGR2S0JWd2ZXMWFNYm42Z0w3TXFzbVgyaXFRbktpQXYxVXZDREJ6U2ZraThmSWlOb3FxdkdyWE5HS1dzT2xzRWJ6d0hJR0hpTnJBY2RlWnFpaUV2M21pQnVvb0NoaVVmR0FuLWdwZFdfWGd6NDA?oc=5"
+        }
+      ],
+      "query": "stiff person syndrome"
+    },
+    {
+      "id": "bfe574e83ee5",
+      "title": "Första lyckade cerebrala trombektomi på Vinh Long General Hospital. - Vietnam.vn",
+      "published": "2026-12-23T10:02:16+00:00",
+      "summary": "Första lyckade cerebrala trombektomi på Vinh Long General Hospital.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM29EQzlDamFmVDJ6UHpiNW9QYWZRTHhaVElpSDNSaW9WU28wUzNTRGVXMDM5MzcwanFBYlczVHFKZHlSNDhCSUp5bDNvbjhRYlJsb3RYVFdscEJqTDhwWVliejgxT3pfMUY5MEV1ZExYMERjU284R25hQU9VRVFjUDQzMVBXWFFYeC1GM1FGc2tLUFBRUUs5YlpINUZiSzRCZFE?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "b308c6e1a948",
+      "title": "Vinh Long General Hospital har framgångsrikt behandlat sin första akuta ischemiska stroke orsakad av ett större blodkärlsblockering. - Vietnam.vn",
+      "published": "2026-12-23T09:12:16+00:00",
+      "summary": "Vinh Long General Hospital har framgångsrikt behandlat sin första akuta ischemiska stroke orsakad av ett större blodkärlsblockering.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3g5SEdKaG9Fenh5VzZkTUVDRjdaRGV0MFpheGtqQ0hubzFNY1FBUmJVd0I0UV8zTElFb2hjOURHNWhfOGFmSl81bFA0VmE5RG43a3g1cmhwMjVuZTVQUzVqalhSLWM2VTk4MjdndGVHcnZjMGxKTG03a3ZhdmtKZ2l0bFVhdm1tVHktbGRENHNZbDQ5c0FxckV6WFFDeHZSZGpiV19VWW12SXVuR1UtZjR2TGo5b3dQbXN0eG1xUUY?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "b82419023627",
+      "title": "3 små förändringar du kan göra varje dag för att minska risken för hjärtinfarkt och stroke. - Vietnam.vn",
+      "published": "2026-12-22T19:31:25+00:00",
+      "summary": "3 små förändringar du kan göra varje dag för att minska risken för hjärtinfarkt och stroke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHJxY1J4emJieGlNMFgzU2lXWkJOLVVNUWxZaEN0blVIbUY0R2V2enk5dXIzWkYyNjI2TGp6TU8tZG5fYS0yZEhzd1JFODRoTUc2YkZaRU9zcGdXUWZPLVU5VFlkWkJwdld2MV93UDdjbUg2UktzcC1GQW9LNVhDdkJraVBWcVd3bERF?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "86a51ec9f7de",
+      "title": "När risken för stroke ökar varnar läkare för typiska tecken. - Vietnam.vn",
+      "published": "2026-12-22T13:26:34+00:00",
+      "summary": "När risken för stroke ökar varnar läkare för typiska tecken.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlVyUGpPbUxXcWhvLVhBWFdPaFBjXzFKemVkSXJncVZmWE5QT180RFQ4bjBMUVJsdGxzemJsVFc4dEVOUzEzbDgybWJQTkIzYmVidHJob3BRb014REw3dW02WWhZNHN3U0VBN05FMTQ1RUlLeEYyUkZhdXpTRXE0SlJJOU0ySG5WYy10RW00aHlBYXkxekE?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "4741a043b03b",
+      "title": "Vid mycket kallt väder ökar risken för stroke. - Vietnam.vn",
+      "published": "2026-12-22T11:41:28+00:00",
+      "summary": "Vid mycket kallt väder ökar risken för stroke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lUkFXYUl1NkE1YkZJakpIeEJhbV96UlJJZlh6TEFvYnhxQ3RfUnJhR2ZIX2k4eXhXbXVXajczZDM3bGhUcF9nbU56MWN3eVdOb1FkM1ZSYnRydmtDVk1aSXFfT1J1RDBjd3A4TVE4bzZHUQ?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "3c103652816a",
+      "title": "Med det kalla vädret bör äldre vara försiktiga med risken för hälsokomplikationer. - Vietnam.vn",
+      "published": "2026-12-22T07:19:02+00:00",
+      "summary": "Med det kalla vädret bör äldre vara försiktiga med risken för hälsokomplikationer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbndGbkVGcGJCVG5sZnJ3ZjBCUE1UdmR2V1dDU0JBbkhybU5pdFFhR2dPWUxEZmRwSnJYelBXaVZkeGVQNEFETktxVFo1MW9xWVRMVVlJUTR5VEp0b191QmlxNHN6RlFEWGJVd3d1SHVPcEhDSElxOTlhTERuU1kxY3pNWWktamdvZTExNVln?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "b580a8ef7940",
+      "title": "Hälsonyhetsuppdatering 22 december: Ökad risk för stroke på grund av kallt väder. - Vietnam.vn",
+      "published": "2026-12-22T06:21:11+00:00",
+      "summary": "Hälsonyhetsuppdatering 22 december: Ökad risk för stroke på grund av kallt väder.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2xBZmxDdVlwbUQwN3E2VVA5bDdaQ2ctc2t6Mm9ZVEJWeGZBdi14QlZmOVlRbXpWXzZLOE11TzgzbEtqOUg0Q1Z1Yms4QjN2N3FxRWhtVkhWZElMSVFIYjFiamQ1NWNhNm9ZbHhFenNxRDMtLUR5dnQyRDFuNE5KU1lNQWM3dkVrLVJsOFpXT3RTMFBtVVBr?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "61099259f82c",
+      "title": "Kallt väder ökar risken för stroke. - Vietnam.vn",
+      "published": "2026-12-22T05:00:37+00:00",
+      "summary": "Kallt väder ökar risken för stroke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXQTE3MkxreTF0V2VoemRnbWlpeUxUSXNvcGxpdXR3YzFNeFpST1ZxdFhReHg0XzZxUk43S2JOcHgxaFV1R3JpMk52N291TlRySG1GVmxQZV92Z1RueUtTWmt1VUowbTRoS0Y4?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "812cc6026c19",
+      "title": "Djupa temperaturfall ökar risken för stroke, särskilt hos äldre. - Vietnam.vn",
+      "published": "2026-12-22T04:53:17+00:00",
+      "summary": "Djupa temperaturfall ökar risken för stroke, särskilt hos äldre.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmZxQjM5ck9TYW5SbGs2M1RXSlY1R1d6SkZ4b1NsY1FoTGlQc0pJZ3JDbzBQQ2ZoT1Q0M3ZQY1I5NXpKVUNvRXE0bmxQVUxYQUptaHMzT3lVS19QcU1tSDFaT2xqbGdjRWVRTzh5MG9wWFZHLUhuNXg5OE45Qk44cE9IcE9ZZDI2RUtDVU9oRmJaQkV2ODVwU2xwdUNXdTBLZmpTVw?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "14a6e2162584",
+      "title": "Läkare på Bach Mai-sjukhuset rekommenderar 7 principer för att förebygga stroke under den kalla årstiden. - Vietnam.vn",
+      "published": "2026-12-22T04:43:02+00:00",
+      "summary": "Läkare på Bach Mai-sjukhuset rekommenderar 7 principer för att förebygga stroke under den kalla årstiden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU9yS1hjRlR5MThCNlQ1UUtQaWpZY244RXpxODNKQ3ZWVG1xNGtXc2l6Nk5sSkZCdHFKV3kxb0hKRWpzaDYyalZERExSNWliWDlzRE1CRWN2amhHYVd1TEdVcHJVWmcydzNlNXpVRXhOczROa2hsRjc1S0puLXU1a1d5TTd0QmIyaDdLbTQ2WEpXZ0dsRjVYLWR3Y1lxaWlBeE05TGdmSVdmVUFJS0E?oc=5"
+        }
+      ],
+      "query": "stroke"
+    },
+    {
+      "id": "a684d9ea94ac",
+      "title": "Hjärtinfarkt missades – nekades ambulans - Nerikes Allehanda",
+      "published": "2026-12-21T10:56:14+00:00",
+      "summary": "Hjärtinfarkt missades – nekades ambulans&nbsp;&nbsp;Nerikes Allehanda",
+      "sources": [
+        {
+          "name": "Nerikes Allehanda",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0ZldVNIczkwLW9icElZeEw5amZqbU9icjlESlFOaG1wVnpxd1NYOGg3UzhlN01aZHNIRjYxU0Qwc2V4VHlGNWxGT0k5RlJRMTFYWWdOUnBpazFfSldXdTdpd2EwdVZRa2g5NjZYeDk5T3hDUXlnbHNFZ3JqdE1FMG0ycTU?oc=5"
+        }
+      ],
+      "query": "syrebrist i hjärtmuskeln"
+    },
+    {
+      "id": "50e40f671d80",
+      "title": "Ozempic utreds för allvarliga biverkningar - TV4 Nyheterna",
+      "published": "2026-12-21T18:11:23+00:00",
+      "summary": "Ozempic utreds för allvarliga biverkningar&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2JwZG41QXNBeU9rcTRUU1RoNEZpUWh1SnVxWlVVQ25BNU9kUmtqZ1kxVGJUeVhtU09vTnl1Wnp1eDNwaVFDYTV4QzJJWVhkS2xDSkRBQk0zUzhNZ3RNV1BiNGVIUjl0VUl6VG83YXZadVVuU1c2OURGRVZzVXhMSkpzZnpGX1o5VjNldXZHbFVYMWdrejhkX2RlVXozSW5yQXc?oc=5"
+        }
+      ],
+      "query": "tarmvred"
+    }
+  ]
 }

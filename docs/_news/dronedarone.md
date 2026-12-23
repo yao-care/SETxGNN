@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dronedarone. 9 förutsagda indikationer."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dronedarone?">
-<strong>Dronedarone</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Dronedarone</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dronedarone med 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (24)
+
+### [Vinh Long General Hospital har framgångsrikt behandlat sin första akuta ischemiska stroke orsakad av ett större blodkärlsblockering.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3g5SEdKaG9Fenh5VzZkTUVDRjdaRGV0MFpheGtqQ0hubzFNY1FBUmJVd0I0UV8zTElFb2hjOURHNWhfOGFmSl81bFA0VmE5RG43a3g1cmhwMjVuZTVQUzVqalhSLWM2VTk4MjdndGVHcnZjMGxKTG03a3ZhdmtKZ2l0bFVhdm1tVHktbGRENHNZbDQ5c0FxckV6WFFDeHZSZGpiV19VWW12SXVuR1UtZjR2TGo5b3dQbXN0eG1xUUY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3g5SEdKaG9Fenh5VzZkTUVDRjdaRGV0MFpheGtqQ0hubzFNY1FBUmJVd0I0UV8zTElFb2hjOURHNWhfOGFmSl81bFA0VmE5RG43a3g1cmhwMjVuZTVQUzVqalhSLWM2VTk4MjdndGVHcnZjMGxKTG03a3ZhdmtKZ2l0bFVhdm1tVHktbGRENHNZbDQ5c0FxckV6WFFDeHZSZGpiV19VWW12SXVuR1UtZjR2TGo5b3dQbXN0eG1xUUY?oc=5)
+
+---
+
+### [3 små förändringar du kan göra varje dag för att minska risken för hjärtinfarkt och stroke.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHJxY1J4emJieGlNMFgzU2lXWkJOLVVNUWxZaEN0blVIbUY0R2V2enk5dXIzWkYyNjI2TGp6TU8tZG5fYS0yZEhzd1JFODRoTUc2YkZaRU9zcGdXUWZPLVU5VFlkWkJwdld2MV93UDdjbUg2UktzcC1GQW9LNVhDdkJraVBWcVd3bERF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHJxY1J4emJieGlNMFgzU2lXWkJOLVVNUWxZaEN0blVIbUY0R2V2enk5dXIzWkYyNjI2TGp6TU8tZG5fYS0yZEhzd1JFODRoTUc2YkZaRU9zcGdXUWZPLVU5VFlkWkJwdld2MV93UDdjbUg2UktzcC1GQW9LNVhDdkJraVBWcVd3bERF?oc=5)
+
+---
+
+### [När risken för stroke ökar varnar läkare för typiska tecken.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlVyUGpPbUxXcWhvLVhBWFdPaFBjXzFKemVkSXJncVZmWE5QT180RFQ4bjBMUVJsdGxzemJsVFc4dEVOUzEzbDgybWJQTkIzYmVidHJob3BRb014REw3dW02WWhZNHN3U0VBN05FMTQ1RUlLeEYyUkZhdXpTRXE0SlJJOU0ySG5WYy10RW00aHlBYXkxekE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlVyUGpPbUxXcWhvLVhBWFdPaFBjXzFKemVkSXJncVZmWE5QT180RFQ4bjBMUVJsdGxzemJsVFc4dEVOUzEzbDgybWJQTkIzYmVidHJob3BRb014REw3dW02WWhZNHN3U0VBN05FMTQ1RUlLeEYyUkZhdXpTRXE0SlJJOU0ySG5WYy10RW00aHlBYXkxekE?oc=5)
+
+---
+
+### [Hälsonyhetsuppdatering 22 december: Ökad risk för stroke på grund av kallt väder.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2xBZmxDdVlwbUQwN3E2VVA5bDdaQ2ctc2t6Mm9ZVEJWeGZBdi14QlZmOVlRbXpWXzZLOE11TzgzbEtqOUg0Q1Z1Yms4QjN2N3FxRWhtVkhWZElMSVFIYjFiamQ1NWNhNm9ZbHhFenNxRDMtLUR5dnQyRDFuNE5KU1lNQWM3dkVrLVJsOFpXT3RTMFBtVVBr?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2xBZmxDdVlwbUQwN3E2VVA5bDdaQ2ctc2t6Mm9ZVEJWeGZBdi14QlZmOVlRbXpWXzZLOE11TzgzbEtqOUg0Q1Z1Yms4QjN2N3FxRWhtVkhWZElMSVFIYjFiamQ1NWNhNm9ZbHhFenNxRDMtLUR5dnQyRDFuNE5KU1lNQWM3dkVrLVJsOFpXT3RTMFBtVVBr?oc=5)
+
+---
+
+### [Vid mycket kallt väder ökar risken för stroke.](https://news.google.com/rss/articles/CBMickFVX3lxTE5lUkFXYUl1NkE1YkZJakpIeEJhbV96UlJJZlh6TEFvYnhxQ3RfUnJhR2ZIX2k4eXhXbXVXajczZDM3bGhUcF9nbU56MWN3eVdOb1FkM1ZSYnRydmtDVk1aSXFfT1J1RDBjd3A4TVE4bzZHUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE5lUkFXYUl1NkE1YkZJakpIeEJhbV96UlJJZlh6TEFvYnhxQ3RfUnJhR2ZIX2k4eXhXbXVXajczZDM3bGhUcF9nbU56MWN3eVdOb1FkM1ZSYnRydmtDVk1aSXFfT1J1RDBjd3A4TVE4bzZHUQ?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFBXQTE3MkxreTF0V2VoemRnbWlpeUxUSXNvcGxpdXR3YzFNeFpST1ZxdFhReHg0XzZxUk43S2JOcHgxaFV1R3JpMk52N291TlRySG1GVmxQZV92Z1RueUtTWmt1VUowbTRoS0Y4?oc=5)
+
+---
+
+### [Djupa temperaturfall ökar risken för stroke, särskilt hos äldre.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmZxQjM5ck9TYW5SbGs2M1RXSlY1R1d6SkZ4b1NsY1FoTGlQc0pJZ3JDbzBQQ2ZoT1Q0M3ZQY1I5NXpKVUNvRXE0bmxQVUxYQUptaHMzT3lVS19QcU1tSDFaT2xqbGdjRWVRTzh5MG9wWFZHLUhuNXg5OE45Qk44cE9IcE9ZZDI2RUtDVU9oRmJaQkV2ODVwU2xwdUNXdTBLZmpTVw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmZxQjM5ck9TYW5SbGs2M1RXSlY1R1d6SkZ4b1NsY1FoTGlQc0pJZ3JDbzBQQ2ZoT1Q0M3ZQY1I5NXpKVUNvRXE0bmxQVUxYQUptaHMzT3lVS19QcU1tSDFaT2xqbGdjRWVRTzh5MG9wWFZHLUhuNXg5OE45Qk44cE9IcE9ZZDI2RUtDVU9oRmJaQkV2ODVwU2xwdUNXdTBLZmpTVw?oc=5)
+
+---
+
+### [Läkare på Bach Mai-sjukhuset rekommenderar 7 principer för att förebygga stroke under den kalla årstiden.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU9yS1hjRlR5MThCNlQ1UUtQaWpZY244RXpxODNKQ3ZWVG1xNGtXc2l6Nk5sSkZCdHFKV3kxb0hKRWpzaDYyalZERExSNWliWDlzRE1CRWN2amhHYVd1TEdVcHJVWmcydzNlNXpVRXhOczROa2hsRjc1S0puLXU1a1d5TTd0QmIyaDdLbTQ2WEpXZ0dsRjVYLWR3Y1lxaWlBeE05TGdmSVdmVUFJS0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU9yS1hjRlR5MThCNlQ1UUtQaWpZY244RXpxODNKQ3ZWVG1xNGtXc2l6Nk5sSkZCdHFKV3kxb0hKRWpzaDYyalZERExSNWliWDlzRE1CRWN2amhHYVd1TEdVcHJVWmcydzNlNXpVRXhOczROa2hsRjc1S0puLXU1a1d5TTd0QmIyaDdLbTQ2WEpXZ0dsRjVYLWR3Y1lxaWlBeE05TGdmSVdmVUFJS0E?oc=5)
+
+---
 
 ### [Svårt kallt väder: Ökar risken för stroke.](https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZHowNFFCVGVONHhXR0RlRjY2ZGhwZEV1VTJWZTBKY294QUFock1jdm9FSG1VNjVlcXV6VUNsR3BVbHFBb0hlUjhxalJhUlhwbWhoN2FrMVBuU0hRTmlxQmd0OTZ0a3JBcmphYnUtNHRjY1BM?oc=5)
 

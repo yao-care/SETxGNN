@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om salmonella (salmonellosis)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om salmonella (salmonellosis). 10 artiklar, 4 relaterade läkemedel."
+description: "Hälsonyheter om salmonella (salmonellosis). 11 artiklar, 4 relaterade läkemedel."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 4 relaterade läkemedel.
+<strong>salmonella (salmonellosis)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 4 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ Den här sidan samlar de senaste hälsonyheterna om ”salmonella” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (10)
+## Relaterade nyheter (11)
+
+### [Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
+
+2026-12-21
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
+
+---
+
+### [Coop återkallar ägg – misstänkt salmonella - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
+
+2026-12-20
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
+
+---
+
+### [Vitost återkallas – risk för salmonella - TV4 Nyheterna](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkJFZnNGU0FZNG00STFpWVBhUldHXzFTbUtjSEltNVRHLUFUOUJIalhodHJnLXMwalUxZkxvRDFyQ3IyZ1I2dUhBbU9iZXdCV1FKdGVxYlBWdWN3SWExd2RqREx2a0hKZ3c4TXBDal9nS2g2YXpmbWkyQVJGRjM1Z2xYSnIxa1BCeVBDejJHSXI?oc=5)
+
+2026-12-16
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkJFZnNGU0FZNG00STFpWVBhUldHXzFTbUtjSEltNVRHLUFUOUJIalhodHJnLXMwalUxZkxvRDFyQ3IyZ1I2dUhBbU9iZXdCV1FKdGVxYlBWdWN3SWExd2RqREx2a0hKZ3c4TXBDal9nS2g2YXpmbWkyQVJGRjM1Z2xYSnIxa1BCeVBDejJHSXI?oc=5) · [Ålandstidningen](https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXFyRDl3aG1TTFdIRUJFMmRRQnJIVHBFY3FUeVE3YXkxREtXU1Zzd2RDclQ4aU1GOWNrQ3hZdU9ESUE0SFo0QUNlTHhraXY3TTlMNTVBemNrWFl5R2h5aGdraWtsalpubUxsa2xud0JXcGoxM2J3ZjN0RXVsS2VUMG5peWVUX2c?oc=5)
+
+---
 
 ### [Vitost återkallas – risk för salmonella](https://news.google.com/rss/articles/CBMifEFVX3lxTFB0ZG9zTnU1c29oM25ZZEJXeEdDYUZxRTBSWXY2Szl4dDJ0cV9pRkR3QWZ4N3RQdWdUMVRfYUxnV0F6WWttZ2hjWVVkWjA2NHh2elhRUHU5RzR2Z3pZQWU0Rnl4Q3Z6NTNiQU5MemxwODVHU0owaDVQa2NUZ3I?oc=5)
 
@@ -48,22 +72,6 @@ Källa: [Västerbottens-Kuriren](https://news.google.com/rss/articles/CBMifEFVX3
 2026-12-16
 
 Källa: [Nyheter24](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlhlZ1d4M0U5M19zS2Z2ZDltRXhGZHN3UC01dXJVbmw2VTNTZ1B5SEptUEJUZnF0ZGZxcGdJZUxIRzhtdlZwNzNaUGNCSllQWUlaYUZlWEw2Z3VPd0gxV05NTTAzUi1tVWk4QlJWTGJKem9UVFZzYUV3QjZua1lDa3JzMFdfOXpYdVE?oc=5)
-
----
-
-### [Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
-
-2026-12-16
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
-
----
-
-### [Coop återkallar ägg – misstänkt salmonella - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
-
-2026-12-04
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWhBSlk5RTRDa2x2SUVsS0RHRmEzRzRyUGZ5ZGhEMDZzamZSenk5Q2J2Wl9meTV4eXgzYlFXbktUcEkwNUNUT2RHcm56aEtlaWpkcThXQ2JnSUVfNExqOXpUUjFQQzQ2UXlJVndkRXpnRm5wMlg2UHZUUDhoc2pxVTVSNlNkQnpTcjYtS3otWWNGRm0yTW9J?oc=5)
 
 ---
 

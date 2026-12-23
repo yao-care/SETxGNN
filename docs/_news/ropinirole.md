@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Ropinirole. 10 förutsagda indikationer."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Ropinirole?">
-<strong>Ropinirole</strong> har för närvarande <strong>40 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Ropinirole</strong> har för närvarande <strong>41 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ropinirole med d
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (40)
+## Relaterade nyheter (41)
 
 ### [Viktor Frisk öppnar upp om adhd-diagnosen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlZjZ1g5Q1RIdVlpNHQ5aTVMZXk3dmd4MmRKSklNbDdzYzNEWVRva0dZdVZkMHR1aUF4QlpGYWlFWk9RS0loV1lHam8tdExMYVdwUWI5RFhnZDdaSDgzR3Y2aGtzRXFHRUwweWcxUWVwRTc5VWlhS3ZHbGN4SEZ6OGdiUmZTTEFudHZSVm5OVWFZbHhnVHF1ZQ?oc=5)
 
@@ -51,6 +51,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ropinirole med d
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L3)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlZjZ1g5Q1RIdVlpNHQ5aTVMZXk3dmd4MmRKSklNbDdzYzNEWVRva0dZdVZkMHR1aUF4QlpGYWlFWk9RS0loV1lHam8tdExMYVdwUWI5RFhnZDdaSDgzR3Y2aGtzRXFHRUwweWcxUWVwRTc5VWlhS3ZHbGN4SEZ6OGdiUmZTTEFudHZSVm5OVWFZbHhnVHF1ZQ?oc=5)
+
+---
+
+### [Forskare kan ha hittat orsaken till schizofreni - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa09mMEhpWk5ZU01iT3RJaGNrOGpFODFsYnI5WkR0SXFxNHg0THBWUlA2Wk50dFJ6MktONTdHaTgyU1RYWF9pWV80NHJRRTg3N192QkF4WUdRT1VSdC1GaGdMS1k0LUd4STlNUGNGdU96YmNmMmg4SXlkR0VHV2lOT2U3UG5UYTRINFJzS0xNQmlrQlR6eUZVc0hsLVQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Koppling: “schizofreni” → förutsagd indikation ”schizophrenia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa09mMEhpWk5ZU01iT3RJaGNrOGpFODFsYnI5WkR0SXFxNHg0THBWUlA2Wk50dFJ6MktONTdHaTgyU1RYWF9pWV80NHJRRTg3N192QkF4WUdRT1VSdC1GaGdMS1k0LUd4STlNUGNGdU96YmNmMmg4SXlkR0VHV2lOT2U3UG5UYTRINFJzS0xNQmlrQlR6eUZVc0hsLVQ?oc=5)
 
 ---
 
