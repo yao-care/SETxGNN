@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om håravfall (alopecia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om håravfall (alopecia). 11 artiklar, 10 relaterade läkemedel."
+description: "Hälsonyheter om håravfall (alopecia). 12 artiklar, 10 relaterade läkemedel."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om håravfall (alopecia)?">
-<strong>håravfall (alopecia)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+<strong>håravfall (alopecia)</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 10 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ Den här sidan samlar de senaste hälsonyheterna om ”håravfall” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (12)
 
 ### [Elektrisk kam visar lovande resultat mot håravfall](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
 
 2026-12-22
 
 Källa: [Teknikveckan](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
+
+---
+
+### [Nektar inleder fas 3-studie med rezpegaldesleukin mot alopecia areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxQc01EVVBjTkNJdldkaFRvZmZLaXZCU0xLZEhSUzZFaThZUjNOYW5JYy1rNDE4LVBkRkhZXy1KeEF6Z2NQR3ZfQ01JRDBCUmw0U1lPcW1WNkY3bXJPVnJ3QmEwZzFhbTJTY0pmd01kWnFKTkV5M0NJSGlBcEREOE8wdDNyVGpmaHBjLWhQMWF2THBfUnE1U0JBMnlB?oc=5)
+
+2026-12-22
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxQc01EVVBjTkNJdldkaFRvZmZLaXZCU0xLZEhSUzZFaThZUjNOYW5JYy1rNDE4LVBkRkhZXy1KeEF6Z2NQR3ZfQ01JRDBCUmw0U1lPcW1WNkY3bXJPVnJ3QmEwZzFhbTJTY0pmd01kWnFKTkV5M0NJSGlBcEREOE8wdDNyVGpmaHBjLWhQMWF2THBfUnE1U0JBMnlB?oc=5)
 
 ---
 

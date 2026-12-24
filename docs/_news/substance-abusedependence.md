@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om missbruk (substance abuse/dependence)"
+title: "Nyheter om beroende (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om missbruk (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om beroende (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Nyheter om missbruk (substance abuse/dependence)
+# Nyheter om beroende (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
-<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
+<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar se
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Barn under 16 år genomgår regelbundna hälsokontroller beroende på sin ålder.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTRTb2JTX0gyQ2ViaDNYRDFrcjdWZndRUW9EUVFtbjhxOEtvU1lpQXNhTjhQR1loZWFoZE9aVVlOVFRsQTJpQjgyTmNFcWZ5VXBzanVCZlhGc1ZyRmdXTkkxV2lHRk92ZXhYODhrS21Ec01mVGRDb3ZYNUt5WHkzUjZTTjR3LVgzQmFWdjdB?oc=5)
+
+2026-12-24
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTRTb2JTX0gyQ2ViaDNYRDFrcjdWZndRUW9EUVFtbjhxOEtvU1lpQXNhTjhQR1loZWFoZE9aVVlOVFRsQTJpQjgyTmNFcWZ5VXBzanVCZlhGc1ZyRmdXTkkxV2lHRk92ZXhYODhrS21Ec01mVGRDb3ZYNUt5WHkzUjZTTjR3LVgzQmFWdjdB?oc=5)
+
+---
+
+### [Fryst bistånd väcker oro hos hjälporganisationer: ”Vi är väldigt beroende” - Dagens Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGhjbXk1N0NJRzh4SmcyeWRONjNISk92anJUa0Jnb0U0S1NHSGo1Qm1RZ25MeGdtZURXMzhwZDFGLVdoWV81NU5KdlJ6cHg1SEF6ZXNHbDlHajRKSEVUM0RmRW5rMmM5UUpFQ0hlTUgtZ2N2YWpreFBlZ2xkZDB1c3UwZlpTd1FPTHFiN0thUTdRY2M2cmtKdEhYMC1BVGc?oc=5)
+
+2026-12-23
+
+Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGhjbXk1N0NJRzh4SmcyeWRONjNISk92anJUa0Jnb0U0S1NHSGo1Qm1RZ25MeGdtZURXMzhwZDFGLVdoWV81NU5KdlJ6cHg1SEF6ZXNHbDlHajRKSEVUM0RmRW5rMmM5UUpFQ0hlTUgtZ2N2YWpreFBlZ2xkZDB1c3UwZlpTd1FPTHFiN0thUTdRY2M2cmtKdEhYMC1BVGc?oc=5)
+
+---
 
 ### [Hanoi har inrättat en tvärpolitisk grupp för att bekämpa överträdelser inom tryckeriverksamhet och missbruk av tryckeri för produktion av förfalskade varor.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTh6WW9BSUZ5WkNSSTY1NmQ0THVhX3NuRGdHeFU0Zk5MOUhIU0NGamthM2c3ak5OVkZaSV9zRG5Fd0JGclMtS29ZNWEyZWV0VHY3NmNTQ2RsM3N1YzE3MXhMN3BNMGFyWU5YSVRSYmVMZGFwSFBydlRRTUdHY1pnMGtFU1BJTzNMQVdqbjFIQUloSzlWd3dyaUQwYXhpSXZBa1U5eHBobHhiR0M1aGRoLTh3bXhfQkdLS01uTEtZal9KX0N3UFJFdUZidzc4RkxxVlItUFhPdVMyMGhJZVJRLVd3SXVwLWdtelE?oc=5)
 
@@ -53,6 +69,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxObmh0MW
 2026-12-22
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU4xZnZ1S1NzcGpoLVlueHFsbHN4cGw2cUlGN3hzbTRBeWNVZ0JlTkNQdFdsWU50bW0zT1NBVG5kNHdReUhDT3M5VHJBMWc5Njh1M0tjaFB3VWl3UUg1cVUwaEFwRlZWXzdMM09RQnBsX0czUm5xTFN4N3ZsTXRYSmxmbkIzV0ZsajhZVDNCQ2loNmJUYWY0ZGlWUlRsMXlrWFE?oc=5)
+
+---
+
+### [Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Källa: [Ekuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZ
 2026-12-06
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
-
----
-
-### [Doktor, jag är orolig över den ökande andelen tonårsdepressioner som härrör från sociala medier och AI-beroende.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
-
-2026-12-05
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
-
----
-
-### [Washingtonmedia: Europas och Indo-Stillahavsområdets säkerhet är oskiljaktig, strategiskt beroende av Kina äventyrar demokratiernas suveränitet - Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
-
-2026-12-05
-
-Källa: [Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
-
----
-
-### [Vinnaren av VinFuture 2026 Grand Prize varnar för "intellektuell atrofi" till följd av missbruk av AI.](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
-
-2026-12-05
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
 
 ---
 

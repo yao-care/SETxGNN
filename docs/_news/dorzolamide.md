@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (16)
+## Relaterade nyheter (17)
 
 ### [Elektrisk kam visar lovande resultat mot håravfall](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
 
@@ -48,6 +48,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [Teknikveckan](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
+
+---
+
+### [Nektar inleder fas 3-studie med rezpegaldesleukin mot alopecia areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxQc01EVVBjTkNJdldkaFRvZmZLaXZCU0xLZEhSUzZFaThZUjNOYW5JYy1rNDE4LVBkRkhZXy1KeEF6Z2NQR3ZfQ01JRDBCUmw0U1lPcW1WNkY3bXJPVnJ3QmEwZzFhbTJTY0pmd01kWnFKTkV5M0NJSGlBcEREOE8wdDNyVGpmaHBjLWhQMWF2THBfUnE1U0JBMnlB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Koppling: “alopecia” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxQc01EVVBjTkNJdldkaFRvZmZLaXZCU0xLZEhSUzZFaThZUjNOYW5JYy1rNDE4LVBkRkhZXy1KeEF6Z2NQR3ZfQ01JRDBCUmw0U1lPcW1WNkY3bXJPVnJ3QmEwZzFhbTJTY0pmd01kWnFKTkV5M0NJSGlBcEREOE8wdDNyVGpmaHBjLWhQMWF2THBfUnE1U0JBMnlB?oc=5)
 
 ---
 

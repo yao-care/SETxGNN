@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Doxorubicin. 8 förutsagda indikationer."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Doxorubicin
@@ -41,6 +41,66 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Doxorubicin med 
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Amelia Adamo fick cancer – som änka: ”Ingen famn där jag kunde gråta”](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWlubkw3SEJON3BIU3lOWmYtZnJyNkpIT0g3V1ZjQXVnVDVNOEtFYXNfb3RzMk9oY0g2YVBYbVJWMk5Ld1VEMjgwZVRlRmYwUFJ6QlNCQWtJSHR4eWRXM0hnVlJpX2F4OElsQ3JIOTBqUkdnaWhLaElBYU5qcGJlQkVhSW83akpLYUdlM3NNM0NlTFk0RG1J?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [News55](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWlubkw3SEJON3BIU3lOWmYtZnJyNkpIT0g3V1ZjQXVnVDVNOEtFYXNfb3RzMk9oY0g2YVBYbVJWMk5Ld1VEMjgwZVRlRmYwUFJ6QlNCQWtJSHR4eWRXM0hnVlJpX2F4OElsQ3JIOTBqUkdnaWhLaElBYU5qcGJlQkVhSW83akpLYUdlM3NNM0NlTFk0RG1J?oc=5)
+
+---
+
+### [Från cancer till kosmos: 11 sätt AI förändrade vetenskapen 2026](https://news.google.com/rss/articles/CBMipwFBVV95cUxONlI2NnJ6NF83elF0S1hjUGRBLWZPQUF4T3VyQ3RJcklyZndMclNxQ1ZLbm5HOUpmdlczSy1HYUhhRkdNTmh2dWpYekp5ZUt1TkdnYkdraGV4cFp0UUhQajVsT3A1Mjhlb0tJRlFyUTZMemNuMV90cWFDZ2RfaldLOXA1WDI0UXNpYi1zNmdDWHY2WDFPXzNwWGo1MmpjSFBZYVdkendhaw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Invezz](https://news.google.com/rss/articles/CBMipwFBVV95cUxONlI2NnJ6NF83elF0S1hjUGRBLWZPQUF4T3VyQ3RJcklyZndMclNxQ1ZLbm5HOUpmdlczSy1HYUhhRkdNTmh2dWpYekp5ZUt1TkdnYkdraGV4cFp0UUhQajVsT3A1Mjhlb0tJRlFyUTZMemNuMV90cWFDZ2RfaldLOXA1WDI0UXNpYi1zNmdDWHY2WDFPXzNwWGo1MmpjSFBZYVdkendhaw?oc=5)
+
+---
+
+### [Malign cancer upptäcks från ovanliga tecken på foten.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDhJNmJDZ3BGalU5dzRkTGhJV1M2SUpKQzRJaTNXSVc4eHNCc0VGU0tIc1FLQ1BSRWd4Ynh1SDRwWlBia2pQeW1fZGstTlFzNzBxZmVyVEx0d0JQUHJDbFdkeWdwVHNLRWdGbmFWUE42ZklHM3ZqV3JvdkcyVHdUYUt1WQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDhJNmJDZ3BGalU5dzRkTGhJV1M2SUpKQzRJaTNXSVc4eHNCc0VGU0tIc1FLQ1BSRWd4Ynh1SDRwWlBia2pQeW1fZGstTlFzNzBxZmVyVEx0d0JQUHJDbFdkeWdwVHNLRWdGbmFWUE42ZklHM3ZqV3JvdkcyVHdUYUt1WQ?oc=5)
+
+---
+
+### [Stort svenskt genombrott – nytt vaccin stoppar cancer i djurförsök](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOS1oclpYN3JGTU45dWgtUUFFQXhaWnRGdUtDa0YzcFRwZ25YWmNubVR1MGxacU1sTm15bloyU1NOX3RhZVdjYVN1YzlxYnBUUEhwMElOMWMxZ0t5ZHpWODdURnFzWklDS0luMU0wTjJSUFB0aUVhQ0pwVllJbzd5bHI2U1Vndw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Nu.se](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOS1oclpYN3JGTU45dWgtUUFFQXhaWnRGdUtDa0YzcFRwZ25YWmNubVR1MGxacU1sTm15bloyU1NOX3RhZVdjYVN1YzlxYnBUUEhwMElOMWMxZ0t5ZHpWODdURnFzWklDS0luMU0wTjJSUFB0aUVhQ0pwVllJbzd5bHI2U1Vndw?oc=5)
+
+---
+
+### [Kayo om återfallet i cancer: ”Jag blev skitförbannad och tyckte det var orättvist” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
+
+---
+
+### [Experter varnar för kolorektal cancer hos unga människor: 3 tecken som lätt kan misstas för matsmältningsproblem.](https://news.google.com/rss/articles/CBMivAFBVV95cUxOdTE1WUxTR0lrV01rR016Rzh0TTFGRDlEN0ctU3ZEMWxjSklGT1ZuVlNkUWM1Mm8zMmVEYmQtZ1VkMXdKQldoamRVM0gxN2szV1RZQ3ViVVppVGZId2FvdWJ0azloVEJDVlZta2VKaWI3Z215U0hLb18tYlVQOWdYbURqQk9qVHI3RUFDM3RKem14Qk50bUZRMEhfMWNhNTAyeTFmdXNTcmxqQ3NWTlM5UVNKcnBBb19PU0ZZaA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxOdTE1WUxTR0lrV01rR016Rzh0TTFGRDlEN0ctU3ZEMWxjSklGT1ZuVlNkUWM1Mm8zMmVEYmQtZ1VkMXdKQldoamRVM0gxN2szV1RZQ3ViVVppVGZId2FvdWJ0azloVEJDVlZta2VKaWI3Z215U0hLb18tYlVQOWdYbURqQk9qVHI3RUFDM3RKem14Qk50bUZRMEhfMWNhNTAyeTFmdXNTcmxqQ3NWTlM5UVNKcnBBb19PU0ZZaA?oc=5)
+
+---
 
 ### [Anvisningar och ytterligare information för personer som drabbats av cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDhZaGl4TDBhNUc4ZERPM2VBNmpWUnBhZHNuU2FyUlJBQzRaS1dlcWZJa1o5ZWRydFZwbkdha3BCZDJfQWpNM1dlSG9lVGwydVpqeHp0dlhaeDdYSFJZUTVNTkRyakdPWFFXc2JaaW9laDcxNDM3TmRkRmdFQmJHalVIM3I5NkJQOG8xeEJkTVlvb2xPNG1NSlhqQkVQNG8zLTVsZV9fU1FNelBkRktReVlPb3pzSmc?oc=5)
 
@@ -129,16 +189,6 @@ Källa: [Skånska Dagbladet](https://news.google.com/rss/articles/CBMikwFBVV95cU
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZS1ZXy1YOF9JZFhxeE9YVUVzM1FNUHJ3cVBWX1FGV3V2NFNlR05EUUVrbFpmRmphTTA4Z05fc2hKQTF1WTlqSC1ZYzZiSktFeUNSRDdKYXdhckJ6b3VJbWNWSmdwM2x2eFNwSWlEOHhBQUNST3FpOUhTRy03ejk5bjJZdDFhN0R6Q2MwMw?oc=5)
-
----
-
-### [Kayo om återfallet i cancer: ”Jag blev skitförbannad och tyckte det var orättvist” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Källa: [Mölndals-Posten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQ
 <span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjFSUzlVX3Z1M1o4M2o1X1RtS0p2cFgyOGRkZjNuZmNhaEJBb0dfUFhJNDJJNUd0MVNiLXJzSFNBcHl4aGgtTTFKNnZ3aTYzQ1lpMWFLalI2Rm5FRGlZc2NSVEdvU3Zadk0wU3NjV3U2cEd3UG84MDhQd0FJcnhXUHk2SURhTWljVHBQRlFCdVNRZw?oc=5)
-
----
-
-### [Täta bröst en riskfaktor för cancer: ”5-6 gånger högre risk att drabbas” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWdGUEVueXdPdXFlYkdLRHExVERCeXNTWExUUXNmMDJMbGJWQkNMZlFMcWx0dlM0ZGo2b2l5cWZhS0FBb2FwTlFtVW5xVlh3dU5fN0FEU0VXUk16WUFNNWdlbVF5SW5mOERyMHdZLTE4VWZQR2duRFFaYUNCalI4UFoyVllIak9mbVFLUU5Way10TjBnOWpjWVl2Ti1sZHJsVTFxRG9iVVNNTHdua3Qtb3hOMnhEbEY0cUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWdGUEVueXdPdXFlYkdLRHExVERCeXNTWExUUXNmMDJMbGJWQkNMZlFMcWx0dlM0ZGo2b2l5cWZhS0FBb2FwTlFtVW5xVlh3dU5fN0FEU0VXUk16WUFNNWdlbVF5SW5mOERyMHdZLTE4VWZQR2duRFFaYUNCalI4UFoyVllIak9mbVFLUU5Way10TjBnOWpjWVl2Ti1sZHJsVTFxRG9iVVNNTHdua3Qtb3hOMnhEbEY0cUE?oc=5)
-
----
-
-### [Intersjukhussamarbete för behandling av en tumör nära ögonlocket hos en patient med cirros.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2Y3d1pqWE4zeTJTOTlnaG9wdUhleURjb2pDYk1BbzlYUFRnVjdLa3hSWDQ5WnpPbGg5SEFPTnhNQmdWQllmRFczSnNMT3p5WGFael9ER0NUMm1DdE5SZ2pqM2lLX05tRXpncTh4V1FST0JTcEdwVExHSDhlS0lIdHotVnhWNFVVRzFwTXZOSWRCTUNtb1lYNEl3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2Y3d1pqWE4zeTJTOTlnaG9wdUhleURjb2pDYk1BbzlYUFRnVjdLa3hSWDQ5WnpPbGg5SEFPTnhNQmdWQllmRFczSnNMT3p5WGFael9ER0NUMm1DdE5SZ2pqM2lLX05tRXpncTh4V1FST0JTcEdwVExHSDhlS0lIdHotVnhWNFVVRzFwTXZOSWRCTUNtb1lYNEl3?oc=5)
-
----
-
-### [Camillas om kung Charles cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnZRb1AweFVXdVZGaThRbkZKTzFEUUc2YnNIUFByYjlhNzN5cDA1dzJnSmpzNDBRZ3RNei0xcjBtU1Zkb2YzeTRqbWpDSUNIOGRNbFdOUjJIalZmM3N3WGlHc0NRWnAwMVR5cm5QNVdVT083Qkk1cm9hazBWT3FTaDE4OFNHQXlQc1B3NVNCd2VfMkVSdTdwalAyeHE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnZRb1AweFVXdVZGaThRbkZKTzFEUUc2YnNIUFByYjlhNzN5cDA1dzJnSmpzNDBRZ3RNei0xcjBtU1Zkb2YzeTRqbWpDSUNIOGRNbFdOUjJIalZmM3N3WGlHc0NRWnAwMVR5cm5QNVdVT083Qkk1cm9hazBWT3FTaDE4OFNHQXlQc1B3NVNCd2VfMkVSdTdwalAyeHE?oc=5)
-
----
-
-### [Här tas ett vaccin mot cancer fram – ”Kan komma ut på marknaden snart” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXFXOW1selBXZkJ0VWdtalA0TkFoY0ZoWnFsLW1KNmxmZE16bWJJZ0E5d00xWXJ3WTBlVG8yM0xwRng4cUVlbzRnc3AybkNtRDVFMFdoYjU0YURoVV8zZjN3Y1hLZnZhbWRTTGY0VmtRVzhqU0VYV0NldGVJbkN1Y09JRXdodDNkNDdUOF96WUlJNktUYVRydGFOVWNDcy1qTVZnalBxYXJhM0tDcGJ3WG5fWTc4Zw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXFXOW1selBXZkJ0VWdtalA0TkFoY0ZoWnFsLW1KNmxmZE16bWJJZ0E5d00xWXJ3WTBlVG8yM0xwRng4cUVlbzRnc3AybkNtRDVFMFdoYjU0YURoVV8zZjN3Y1hLZnZhbWRTTGY0VmtRVzhqU0VYV0NldGVJbkN1Y09JRXdodDNkNDdUOF96WUlJNktUYVRydGFOVWNDcy1qTVZnalBxYXJhM0tDcGJ3WG5fWTc4Zw?oc=5)
-
----
-
-### [Hur mycket kostar dessa maskiner som används för att diagnostisera och behandla cancer?](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWNvLXNJOU5MVWhSbzlfZGx4bk1lTTFsWlRQS3J5V0t2eWNZdmNqd1FHN2l4T2lYYklqekJCaEZkT0xvd3NGUENHUUpFdHh1Qmxwa3Z2ZkkwVm5XUnNacWE4Ql9jQ1FyRmcxRjNwcERuYmVGMzNoQ0tNT2w4Y0E1NmVtcHlMZVNEbTFvRlVBQ1c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWNvLXNJOU5MVWhSbzlfZGx4bk1lTTFsWlRQS3J5V0t2eWNZdmNqd1FHN2l4T2lYYklqekJCaEZkT0xvd3NGUENHUUpFdHh1Qmxwa3Z2ZkkwVm5XUnNacWE4Ql9jQ1FyRmcxRjNwcERuYmVGMzNoQ0tNT2w4Y0E1NmVtcHlMZVNEbTFvRlVBQ1c?oc=5)
 
 ---
 

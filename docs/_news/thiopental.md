@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Thiopental
@@ -42,6 +42,26 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 
 ## Relaterade nyheter (50)
 
+### [Barn under 16 år genomgår regelbundna hälsokontroller beroende på sin ålder.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTRTb2JTX0gyQ2ViaDNYRDFrcjdWZndRUW9EUVFtbjhxOEtvU1lpQXNhTjhQR1loZWFoZE9aVVlOVFRsQTJpQjgyTmNFcWZ5VXBzanVCZlhGc1ZyRmdXTkkxV2lHRk92ZXhYODhrS21Ec01mVGRDb3ZYNUt5WHkzUjZTTjR3LVgzQmFWdjdB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTRTb2JTX0gyQ2ViaDNYRDFrcjdWZndRUW9EUVFtbjhxOEtvU1lpQXNhTjhQR1loZWFoZE9aVVlOVFRsQTJpQjgyTmNFcWZ5VXBzanVCZlhGc1ZyRmdXTkkxV2lHRk92ZXhYODhrS21Ec01mVGRDb3ZYNUt5WHkzUjZTTjR3LVgzQmFWdjdB?oc=5)
+
+---
+
+### [Fryst bistånd väcker oro hos hjälporganisationer: ”Vi är väldigt beroende” - Dagens Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGhjbXk1N0NJRzh4SmcyeWRONjNISk92anJUa0Jnb0U0S1NHSGo1Qm1RZ25MeGdtZURXMzhwZDFGLVdoWV81NU5KdlJ6cHg1SEF6ZXNHbDlHajRKSEVUM0RmRW5rMmM5UUpFQ0hlTUgtZ2N2YWpreFBlZ2xkZDB1c3UwZlpTd1FPTHFiN0thUTdRY2M2cmtKdEhYMC1BVGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGhjbXk1N0NJRzh4SmcyeWRONjNISk92anJUa0Jnb0U0S1NHSGo1Qm1RZ25MeGdtZURXMzhwZDFGLVdoWV81NU5KdlJ6cHg1SEF6ZXNHbDlHajRKSEVUM0RmRW5rMmM5UUpFQ0hlTUgtZ2N2YWpreFBlZ2xkZDB1c3UwZlpTd1FPTHFiN0thUTdRY2M2cmtKdEhYMC1BVGc?oc=5)
+
+---
+
 ### [Hanoi har inrättat en tvärpolitisk grupp för att bekämpa överträdelser inom tryckeriverksamhet och missbruk av tryckeri för produktion av förfalskade varor.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTh6WW9BSUZ5WkNSSTY1NmQ0THVhX3NuRGdHeFU0Zk5MOUhIU0NGamthM2c3ak5OVkZaSV9zRG5Fd0JGclMtS29ZNWEyZWV0VHY3NmNTQ2RsM3N1YzE3MXhMN3BNMGFyWU5YSVRSYmVMZGFwSFBydlRRTUdHY1pnMGtFU1BJTzNMQVdqbjFIQUloSzlWd3dyaUQwYXhpSXZBa1U5eHBobHhiR0M1aGRoLTh3bXhfQkdLS01uTEtZal9KX0N3UFJFdUZidzc4RkxxVlItUFhPdVMyMGhJZVJRLVd3SXVwLWdtelE?oc=5)
 
 2026-12-23 <span class="news-indication-tag">missbruk</span>
@@ -69,6 +89,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxObmh0MW
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU4xZnZ1S1NzcGpoLVlueHFsbHN4cGw2cUlGN3hzbTRBeWNVZ0JlTkNQdFdsWU50bW0zT1NBVG5kNHdReUhDT3M5VHJBMWc5Njh1M0tjaFB3VWl3UUg1cVUwaEFwRlZWXzdMM09RQnBsX0czUm5xTFN4N3ZsTXRYSmxmbkIzV0ZsajhZVDNCQ2loNmJUYWY0ZGlWUlRsMXlrWFE?oc=5)
+
+---
+
+### [Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Källa: [Aktiellt](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Bulletin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vMTZORkEtalU3b1d3ZUhmdk80NE5BQWRZQXp3NU9uVGNKdGZtaTJva29Bc1Y4NDRNNTJrbXozSEZKUGlfeUV2eHJwekpmZnJWS0dCbU5CWVRRVTRDS3NJRjc5czczdTJkenZoUHBsRnB0ajNIODVPd1JCVQ?oc=5)
-
----
-
-### [Klagomål mot lärarutnämningar i Esbo och Helsingfors var missbruk av besvärsrätt](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1KQ1NnVUxheTE0ZkRxb2Vad2daVDN1dkdCRnByeUg4VGVjMG51X1kzYzg5Ykx1ZTViemZrZWRoZXo?oc=5)
-
-2026-12-10 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Yle](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1KQ1NnVUxheTE0ZkRxb2Vad2daVDN1dkdCRnByeUg4VGVjMG51X1kzYzg5Ykx1ZTViemZrZWRoZXo?oc=5)
-
----
-
-### [Lam Dong-polisen intensifierar sina insatser för att bekämpa försäkringsbedrägerier och missbruk.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFQ4YzFKYllwR05hSU5mZFdyR1NXVi1vVUdIYXBweTJvbk1LaW5ob3hhY05Db1pUUk03RFVOQ3pnOTNkMnpxNTMxTVpfNmZ6NW9MN1diWklXYUtoX0NwWWJVY2JlU0NSbGg2Tzl1ams5YkdNOUpFX1VhUHBZaGs3MHlmZ2hsdFJCTERXNmFTQlFtOG04dVU5ZkJLeXBid0JJM3hFSw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFQ4YzFKYllwR05hSU5mZFdyR1NXVi1vVUdIYXBweTJvbk1LaW5ob3hhY05Db1pUUk03RFVOQ3pnOTNkMnpxNTMxTVpfNmZ6NW9MN1diWklXYUtoX0NwWWJVY2JlU0NSbGg2Tzl1ams5YkdNOUpFX1VhUHBZaGs3MHlmZ2hsdFJCTERXNmFTQlFtOG04dVU5ZkJLeXBid0JJM3hFSw?oc=5)
-
----
-
-### ["Inte bara en huvudvärk för Kristersson - det är en migrän" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjlobGNSbGN0aF9jTjRzZ29lNFFoZDFOM3dzTjJSMGI1V3RTQ1FUUlowVDh3YTltV3lhS2k1bktVWlJ2bmpuYjdfRE9wVHFpVlFVa1hFeE9WdzJzbDFBSlZuTVNYbzZiZmFqMXFPNFdNR2FqM09wQldONkp4Ukk2VDFHbkk0MFh3d29TWUlvYzhHT0RXUnlOWEVpeUYwdExkQi16aXFjVQ?oc=5)
 
 ---
 
