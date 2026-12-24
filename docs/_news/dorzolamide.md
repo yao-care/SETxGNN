@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dorzolamide. 7 förutsagda indikationer."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (14)
+## Relaterade nyheter (16)
+
+### [Elektrisk kam visar lovande resultat mot håravfall](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Teknikveckan](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
+
+---
+
+### [Orsakerna bakom manligt håravfall - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUW1nQkhBbFl0MFVYbkUxNmFCc3VjdklQUUNkdkRja0NBb29QemR3eE15S3FuR1M2MzdRalRGSWpYYVBhbS1rMEhIZWRyNWVhVE9kZ1N1cUI3dVZDc3V5Q19zTkh2NWxWZEY5SkhKZXdndVFxdC1GSEJzNTUwUmNDczAtZFlzNEFfS0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUW1nQkhBbFl0MFVYbkUxNmFCc3VjdklQUUNkdkRja0NBb29QemR3eE15S3FuR1M2MzdRalRGSWpYYVBhbS1rMEhIZWRyNWVhVE9kZ1N1cUI3dVZDc3V5Q19zTkh2NWxWZEY5SkhKZXdndVFxdC1GSEJzNTUwUmNDczAtZFlzNEFfS0E?oc=5)
+
+---
 
 ### [I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5)
 

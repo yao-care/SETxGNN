@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,65 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (23)
+
+### [Tidig upptäckt av hjärtsvikt och kronisk njursjukdom: Patienter har fler behandlingsalternativ.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRXlwMTdQVGtDTDlwcWc1WjRQM05haDRXc2xYMDA2M09FOERYblpqb3lORkFnSnlWaExJZVYwT0pOVVdERFdHVVJ5YUZ1eERyd1RXRFBPQ3RZUVppdlUwbVFSbUlaOWtQQmZRd0xGeTg5S3liVWMycm9TaUNiRXNRQXdDcEVwb0I2bExnV0RvcUZLa2s0LUNGd2Y5aTE4MU0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRXlwMTdQVGtDTDlwcWc1WjRQM05haDRXc2xYMDA2M09FOERYblpqb3lORkFnSnlWaExJZVYwT0pOVVdERFdHVVJ5YUZ1eERyd1RXRFBPQ3RZUVppdlUwbVFSbUlaOWtQQmZRd0xGeTg5S3liVWMycm9TaUNiRXNRQXdDcEVwb0I2bExnV0RvcUZLa2s0LUNGd2Y5aTE4MU0?oc=5)
+
+---
+
+### [Vanliga symtom vid hjärtsvikt – då bör du uppsöka vård - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxORWxiX3hzSnE4VG9aR0lrcXNFVGVLS1d4ZkVDUHhNWV9jS3VlWlhueUV0enZVaERqR1dxeGxYemc3c3pSaGhIRzljOWJSTndDbWc3enpJV2dTcVU4ZnFFdTdsVUZWQmhFRlIxRGtVa2h0RWFfVDBTLUNUWGgtanNTaVBuZWJNeEU5bER0SWwxcDVDeUFzWU5sbV8teHBLTk1xeUVV?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxORWxiX3hzSnE4VG9aR0lrcXNFVGVLS1d4ZkVDUHhNWV9jS3VlWlhueUV0enZVaERqR1dxeGxYemc3c3pSaGhIRzljOWJSTndDbWc3enpJV2dTcVU4ZnFFdTdsVUZWQmhFRlIxRGtVa2h0RWFfVDBTLUNUWGgtanNTaVBuZWJNeEU5bER0SWwxcDVDeUFzWU5sbV8teHBLTk1xeUVV?oc=5)
+
+---
+
+### [Samtalsgrupp för dig som har hjärtsjukdom, start 9 februari 2027 - Riksförbundet](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDJiTDJRb0dYaWxod2VWV2M2RXBlaFpnemtLeUhHTFNLZlJ3Y2NyYWI0NkJvdVNUaDJwNThqWm5BUktTTnNiVmp3bFU5LVdMLTBaUVd0THkyNlo2Zmg4QVpZbjNvblI0UlhYSkk2TGU1R214OUVSQlFJYkxoUW1nRHRFaTFuc0otQzRQVlRQOS1sckRiQlhkSlVOQU5QbUppNXAzUE1HTDduMGM2amJFM2NQUTJhcGJuS0p2NQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hjärtsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Riksförbundet – HjärtLung](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDJiTDJRb0dYaWxod2VWV2M2RXBlaFpnemtLeUhHTFNLZlJ3Y2NyYWI0NkJvdVNUaDJwNThqWm5BUktTTnNiVmp3bFU5LVdMLTBaUVd0THkyNlo2Zmg4QVpZbjNvblI0UlhYSkk2TGU1R214OUVSQlFJYkxoUW1nRHRFaTFuc0otQzRQVlRQOS1sckRiQlhkSlVOQU5QbUppNXAzUE1HTDduMGM2amJFM2NQUTJhcGJuS0p2NQ?oc=5)
+
+---
 
 ### [8 kloka kliniska val vid hjärtsvikt](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNkkzaGU4bWZ4SnNON0NHNzktd3pKYjJGME1WQTJNQTloX1JQcUgxaWhLazhZakh2aGJFRlZIeWxQTE1QVnFhOGotX3EyaXViZEJtMTBvT083el80R2RCWlkza2oyQjJnWG93WEtVNjVWaGJ0R0YxZ09RSkxMU2J5Ymt3TQ?oc=5)
 
-2026-12-18 <span class="news-indication-tag">hjärtsvikt</span>
+2026-12-21 <span class="news-indication-tag">hjärtsvikt</span>
 
 <span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
 
 Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNkkzaGU4bWZ4SnNON0NHNzktd3pKYjJGME1WQTJNQTloX1JQcUgxaWhLazhZakh2aGJFRlZIeWxQTE1QVnFhOGotX3EyaXViZEJtMTBvT083el80R2RCWlkza2oyQjJnWG93WEtVNjVWaGJ0R0YxZ09RSkxMU2J5Ymt3TQ?oc=5)
+
+---
+
+### [Utan behov av öppen kirurgi återhämtade sig en 73-årig patient med svår hjärtsjukdom snabbt efter en 3 timmar lång procedur.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNHFjOTgtX1NPQTRYM282U3RKUU1lVnhWR3ZlZFZ0QndRdkJyMjZrTDNwdHNUNjZOV3ZXTFM0ZzU1WUk4WUN3N0VwOVRvcGhMNlI3WEdSTklKU24xeUJtQldEcEhVNkYzczE4UkM3QnVvTTVVVlpEdEhlb08zVE9SOFpOdDhoTUdOSHV3WHV4ZXFGclpGelpNS25JZ1RXMmhRd3I3a3IwM1ZfeVBJRnVnaHdNMWJlRW4zOVNvVWUzMi1BS3llbnlfWg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hjärtsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNHFjOTgtX1NPQTRYM282U3RKUU1lVnhWR3ZlZFZ0QndRdkJyMjZrTDNwdHNUNjZOV3ZXTFM0ZzU1WUk4WUN3N0VwOVRvcGhMNlI3WEdSTklKU24xeUJtQldEcEhVNkYzczE4UkM3QnVvTTVVVlpEdEhlb08zVE9SOFpOdDhoTUdOSHV3WHV4ZXFGclpGelpNS25JZ1RXMmhRd3I3a3IwM1ZfeVBJRnVnaHdNMWJlRW4zOVNvVWUzMi1BS3llbnlfWg?oc=5)
+
+---
+
+### [Det är bästa medicinen mot hjärtsjukdomar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxNaDByM0R3MzA3QWM1LURnQnBCb3lPNDdZcWdMcDRBX1RhWDc2eGtXdnRfTnFtaXhpc1I3S01pZzNYT3k0czB0NUNXb2ZGUVd0RFVGWWxyTzF4S1E3cUtnWHAwQlNLcXFTWHJrbkNsbFdxckpDSXZLMDM0MDl1Y3VwMktZSVNNOXA2bS1UNS15aVJsTkFu?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hjärtsjukdomar</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdomar” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxNaDByM0R3MzA3QWM1LURnQnBCb3lPNDdZcWdMcDRBX1RhWDc2eGtXdnRfTnFtaXhpc1I3S01pZzNYT3k0czB0NUNXb2ZGUVd0RFVGWWxyTzF4S1E3cUtnWHAwQlNLcXFTWHJrbkNsbFdxckpDSXZLMDM0MDl1Y3VwMktZSVNNOXA2bS1UNS15aVJsTkFu?oc=5)
 
 ---
 
@@ -61,6 +111,16 @@ Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN
 <span class="news-basis">Koppling: “hjärt-kärlsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGc4RThRbGJtYzJ5NGpkR3BDM1NNMVA1S25jU05BNm9CSFM4dWY5SVRhQkZWMnN0Z3RycmUzUHJNN1FaVnlLd0dRYzBWbmFwOUpDTVFWZDU4Y1B3RW1GOVRlR3EwR2xhWGlfanpKZUN0XzdyTUtJYU10MW51UnVoZkxqUl9FcFlnT2pqQUhpMFoxQmRiZ0R3dzhsUzY3VVpUdFpJ?oc=5)
+
+---
+
+### [Medfödda hjärtfel i vänster sida är förknippade med ökad risk för förmaksflimmer och hjärtsvikt - STT Info](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm5CRS1zNnowSk9wTkZwRHpPcFUzR1NRZ0puNV8xSTdGdXl2UXFKOEloRjBuQm9LZTNTcUY2ek9kbm5KM1dIaDN1TkM1bGhVMkJ5cHpyMzdqLWQ1eTlGbFNWUHhJSmtDQWF4TG9LWlNXWVVjV0g4MkNYOGd3VnQ4UDZRNUJxUmY2MkNja2RxTkt0SVROY2VaUnJEaU1HemhGanNHWlFUSDIwcmFEUWRUa2dBQnprTFVaYk1lemJyN19WR2xkcGpDX2hqdm9RME9DS2xuWHAtVHJ6eWEtSHVfMHVzSjc4RFJORDBEZGNla1p2T2NuZXZr?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [STT Info](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQm5CRS1zNnowSk9wTkZwRHpPcFUzR1NRZ0puNV8xSTdGdXl2UXFKOEloRjBuQm9LZTNTcUY2ek9kbm5KM1dIaDN1TkM1bGhVMkJ5cHpyMzdqLWQ1eTlGbFNWUHhJSmtDQWF4TG9LWlNXWVVjV0g4MkNYOGd3VnQ4UDZRNUJxUmY2MkNja2RxTkt0SVROY2VaUnJEaU1HemhGanNHWlFUSDIwcmFEUWRUa2dBQnprTFVaYk1lemJyN19WR2xkcGpDX2hqdm9RME9DS2xuWHAtVHJ6eWEtSHVfMHVzSjc4RFJORDBEZGNla1p2T2NuZXZr?oc=5)
 
 ---
 
