@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Tyrosine. 10 förutsagda indikationer."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Tyrosine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Tyrosine?">
-<strong>Tyrosine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Tyrosine</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Tyrosine med de 
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (7)
+
+### [Covid-19 kan utlösa sjukdomen POTS: "Finns jättestor kunskapslucka" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
+
+---
 
 ### [Freja, 22, har POTS: ”Väntar på ett mirakel”](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5)
 

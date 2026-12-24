@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om POTS (postural orthostatic tachycardia syndrome)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om POTS (postural orthostatic tachycardia syndrome). 6 artiklar, 2 relaterade läkemedel."
+description: "Hälsonyheter om POTS (postural orthostatic tachycardia syndrome). 7 artiklar, 2 relaterade läkemedel."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 2 relaterade läkemedel.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 2 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”POTS” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (7)
+
+### [Covid-19 kan utlösa sjukdomen POTS: "Finns jättestor kunskapslucka" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
+
+---
 
 ### [Freja, 22, har POTS: ”Väntar på ett mirakel”](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5)
 

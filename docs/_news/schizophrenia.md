@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om schizofreni (schizophrenia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om schizofreni (schizophrenia). 3 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om schizofreni (schizophrenia). 4 artiklar, 3 relaterade läkemedel."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om schizofreni (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om schizofreni (schizophrenia)?">
-<strong>schizofreni (schizophrenia)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>schizofreni (schizophrenia)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”schizofreni” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Forskare kan ha hittat orsaken till schizofreni - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa09mMEhpWk5ZU01iT3RJaGNrOGpFODFsYnI5WkR0SXFxNHg0THBWUlA2Wk50dFJ6MktONTdHaTgyU1RYWF9pWV80NHJRRTg3N192QkF4WUdRT1VSdC1GaGdMS1k0LUd4STlNUGNGdU96YmNmMmg4SXlkR0VHV2lOT2U3UG5UYTRINFJzS0xNQmlrQlR6eUZVc0hsLVQ?oc=5)
+
+2026-12-20
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa09mMEhpWk5ZU01iT3RJaGNrOGpFODFsYnI5WkR0SXFxNHg0THBWUlA2Wk50dFJ6MktONTdHaTgyU1RYWF9pWV80NHJRRTg3N192QkF4WUdRT1VSdC1GaGdMS1k0LUd4STlNUGNGdU96YmNmMmg4SXlkR0VHV2lOT2U3UG5UYTRINFJzS0xNQmlrQlR6eUZVc0hsLVQ?oc=5)
+
+---
 
 ### [Så förstod hjärnforskaren att hon hade schizofreni - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnl2Ylp2N3JqLXFSMjAza0tXYzh3ZTVVZER4SzNpcXRLOVRKRk4wbTFjVUhobk9zUVRMd29KaFBBZC1nTFVQZEp2WFNQTDdWX2ZIX3dyUUM2V0RoeDM0TDlhQmU5b1VTWE9XREdVellJMktSQmdZcWEyYlpMaVRpbnZzVVRfeXlsTEUyZGlWRnhsR3RtcVR4NDN6RVdrYXJr?oc=5)
 

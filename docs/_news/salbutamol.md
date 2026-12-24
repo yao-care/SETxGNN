@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Salbutamol. 8 förutsagda indikationer."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Salbutamol?">
-<strong>Salbutamol</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Salbutamol</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Salbutamol med d
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (12)
+
+### [Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.](https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anafylaktisk chock</span>
+
+<span class="news-basis">Koppling: “anafylaktisk chock” → förutsagd indikation ”anaphylaxis” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5)
+
+---
 
 ### [Mildra förkylning - Metro Mode](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zSU5FSFh0eGUwRXpYT0lMd3NFZU1XWG5aNk1mcVN5R2pReW9xSEpYZU1rUzRMS1QzNW9pd3U5UFBicV9Sc3hLLTVQZlJjekZLdUJjRmpTbnZkUQ?oc=5)
 

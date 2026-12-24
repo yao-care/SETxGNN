@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om bipolär sjukdom (bipolar disorder). 4 artiklar, 1 relaterade läkemedel."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om bipolär sjukdom (bipolar disorder)
@@ -32,19 +32,19 @@ Den här sidan samlar de senaste hälsonyheterna om ”bipolär sjukdom” och l
 
 ## Relaterade nyheter (4)
 
+### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+---
+
 ### [S6, A10: Veckans tema: Bipolär sjukdom - Yle Arenan](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YMW9TT3JtX3RxZHJlYS0xTkhVUGR1V1lPcll2bE1NUV81MVBBYXNpWjIzNng1Q2l5ZS1MY2h0ZjZzS1JTVzZn?oc=5)
 
 2026-12-18
 
 Källa: [Yle Arenan](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YMW9TT3JtX3RxZHJlYS0xTkhVUGR1V1lPcll2bE1NUV81MVBBYXNpWjIzNng1Q2l5ZS1MY2h0ZjZzS1JTVzZn?oc=5)
-
----
-
-### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
-
-2026-12-14
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
 
 ---
 

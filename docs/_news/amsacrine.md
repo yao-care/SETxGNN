@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Amsacrine. 5 förutsagda indikationer."
 permalink: /news/amsacrine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Amsacrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Amsacrine?">
-<strong>Amsacrine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 5 förutsagda indikationer.
+<strong>Amsacrine</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 5 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Amsacrine med de
 <p><a href="{{ '/drugs/amsacrine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Elranatamab minskade risken för sjukdomsprogression eller död med 59 procent i fas 3-studie vid multipelt myelom](https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2hCdDA4Q2ZwRVdCZjJ2bTFUM0V2aGJyaGxJVkJQTWpucmstdERCRjlJRWMxdEtwWDdSSnJRakg4NDI2bVJLUDZiWXN0dFNGc1c1MmRreHlMeWNDcUtXWHc5S0tPcTJobGxodWI0aU9XZUp5SXhCTGZGdU5GY1NIRENrYkFJbWs2RDBBeUVFa1J0RTJHcG1TaXpyUl9haDJldnV0d3dINlV1MkVCbmxsLW1ZRlN3MDA1VzRpWUZwejR0T0NuWTl3bTdTeUt1bmtOdExHWVlRVDNHdkpkVThXWjE3U25uUnRxZ3BfbzlxLVcxWHVSaXlPZzF1RWRSUTc3S2NR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multipelt myelom</span>
+
+<span class="news-basis">Koppling: “multipelt myelom” → förutsagd indikation ”plasma cell myeloma” (L5)</span>
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2hCdDA4Q2ZwRVdCZjJ2bTFUM0V2aGJyaGxJVkJQTWpucmstdERCRjlJRWMxdEtwWDdSSnJRakg4NDI2bVJLUDZiWXN0dFNGc1c1MmRreHlMeWNDcUtXWHc5S0tPcTJobGxodWI0aU9XZUp5SXhCTGZGdU5GY1NIRENrYkFJbWs2RDBBeUVFa1J0RTJHcG1TaXpyUl9haDJldnV0d3dINlV1MkVCbmxsLW1ZRlN3MDA1VzRpWUZwejR0T0NuWTl3bTdTeUt1bmtOdExHWVlRVDNHdkpkVThXWjE3U25uUnRxZ3BfbzlxLVcxWHVSaXlPZzF1RWRSUTc3S2NR?oc=5)
+
+---
 
 ### [Pfizers Elrexfio visar positiva resultat i fas 3-studie mot multipelt myelom](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjFXUFE3SEVZdUhzTEpucXA3SHFEMUpxZDZPV09uR0tRbkppaDlmRERvYnpjNy10Y1JnM1VFb0VsOUUxSVVyNTlIanM5VVA5T2pRdjJVTGstMUM4cndvNmxEeWJfdWFRWTNMdmZvZW9RdUtQUnczRFdBODhVZmlKVlIxaFFkd0N6ZzF2aVh6MnliRDVyNGpPN3dWLTNIVGI3Mnl1djZlQzlLZS01T0E?oc=5)
 

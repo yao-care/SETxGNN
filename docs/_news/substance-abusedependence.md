@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om beroende (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om beroende (substance abuse/dependence)
@@ -31,6 +31,62 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Barn under 16 år genomgår regelbundna hälsokontroller beroende på sin ålder.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTRTb2JTX0gyQ2ViaDNYRDFrcjdWZndRUW9EUVFtbjhxOEtvU1lpQXNhTjhQR1loZWFoZE9aVVlOVFRsQTJpQjgyTmNFcWZ5VXBzanVCZlhGc1ZyRmdXTkkxV2lHRk92ZXhYODhrS21Ec01mVGRDb3ZYNUt5WHkzUjZTTjR3LVgzQmFWdjdB?oc=5)
+
+2026-12-24
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTRTb2JTX0gyQ2ViaDNYRDFrcjdWZndRUW9EUVFtbjhxOEtvU1lpQXNhTjhQR1loZWFoZE9aVVlOVFRsQTJpQjgyTmNFcWZ5VXBzanVCZlhGc1ZyRmdXTkkxV2lHRk92ZXhYODhrS21Ec01mVGRDb3ZYNUt5WHkzUjZTTjR3LVgzQmFWdjdB?oc=5)
+
+---
+
+### [Fryst bistånd väcker oro hos hjälporganisationer: ”Vi är väldigt beroende” - Dagens Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGhjbXk1N0NJRzh4SmcyeWRONjNISk92anJUa0Jnb0U0S1NHSGo1Qm1RZ25MeGdtZURXMzhwZDFGLVdoWV81NU5KdlJ6cHg1SEF6ZXNHbDlHajRKSEVUM0RmRW5rMmM5UUpFQ0hlTUgtZ2N2YWpreFBlZ2xkZDB1c3UwZlpTd1FPTHFiN0thUTdRY2M2cmtKdEhYMC1BVGc?oc=5)
+
+2026-12-23
+
+Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGhjbXk1N0NJRzh4SmcyeWRONjNISk92anJUa0Jnb0U0S1NHSGo1Qm1RZ25MeGdtZURXMzhwZDFGLVdoWV81NU5KdlJ6cHg1SEF6ZXNHbDlHajRKSEVUM0RmRW5rMmM5UUpFQ0hlTUgtZ2N2YWpreFBlZ2xkZDB1c3UwZlpTd1FPTHFiN0thUTdRY2M2cmtKdEhYMC1BVGc?oc=5)
+
+---
+
+### [Hanoi har inrättat en tvärpolitisk grupp för att bekämpa överträdelser inom tryckeriverksamhet och missbruk av tryckeri för produktion av förfalskade varor.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTh6WW9BSUZ5WkNSSTY1NmQ0THVhX3NuRGdHeFU0Zk5MOUhIU0NGamthM2c3ak5OVkZaSV9zRG5Fd0JGclMtS29ZNWEyZWV0VHY3NmNTQ2RsM3N1YzE3MXhMN3BNMGFyWU5YSVRSYmVMZGFwSFBydlRRTUdHY1pnMGtFU1BJTzNMQVdqbjFIQUloSzlWd3dyaUQwYXhpSXZBa1U5eHBobHhiR0M1aGRoLTh3bXhfQkdLS01uTEtZal9KX0N3UFJFdUZidzc4RkxxVlItUFhPdVMyMGhJZVJRLVd3SXVwLWdtelE?oc=5)
+
+2026-12-23
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTh6WW9BSUZ5WkNSSTY1NmQ0THVhX3NuRGdHeFU0Zk5MOUhIU0NGamthM2c3ak5OVkZaSV9zRG5Fd0JGclMtS29ZNWEyZWV0VHY3NmNTQ2RsM3N1YzE3MXhMN3BNMGFyWU5YSVRSYmVMZGFwSFBydlRRTUdHY1pnMGtFU1BJTzNMQVdqbjFIQUloSzlWd3dyaUQwYXhpSXZBa1U5eHBobHhiR0M1aGRoLTh3bXhfQkdLS01uTEtZal9KX0N3UFJFdUZidzc4RkxxVlItUFhPdVMyMGhJZVJRLVd3SXVwLWdtelE?oc=5)
+
+---
+
+### [Kina tar bort över 300 000 korta videor i en kampanj mot AI-missbruk.](https://news.google.com/rss/articles/CBMingFBVV95cUxObmh0MW0zZmRRTTFfVkpxeXpndXF4VmtyeVVwMkFTcFN4LVllNkEwRmQ5Rmhsbi1tazZObGVfR2xjNTdYZFliekFjX3E2bGZVSm8xdnVkdFlIbDdVQkI5T1RpbllEZHNYcFRzd1pGRmJvTEZNQnlEOE5FMVFrbFNfYURmT3ZkTDFnRE9KeG1fcEFGekVPU3FEZjBnRlo3UQ?oc=5)
+
+2026-12-23
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxObmh0MW0zZmRRTTFfVkpxeXpndXF4VmtyeVVwMkFTcFN4LVllNkEwRmQ5Rmhsbi1tazZObGVfR2xjNTdYZFliekFjX3E2bGZVSm8xdnVkdFlIbDdVQkI5T1RpbllEZHNYcFRzd1pGRmJvTEZNQnlEOE5FMVFrbFNfYURmT3ZkTDFnRE9KeG1fcEFGekVPU3FEZjBnRlo3UQ?oc=5)
+
+---
+
+### [Strikt kontroll behövs för att förhindra missbruk av policyn för villkorligt viseringsundantag.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU4xZnZ1S1NzcGpoLVlueHFsbHN4cGw2cUlGN3hzbTRBeWNVZ0JlTkNQdFdsWU50bW0zT1NBVG5kNHdReUhDT3M5VHJBMWc5Njh1M0tjaFB3VWl3UUg1cVUwaEFwRlZWXzdMM09RQnBsX0czUm5xTFN4N3ZsTXRYSmxmbkIzV0ZsajhZVDNCQ2loNmJUYWY0ZGlWUlRsMXlrWFE?oc=5)
+
+2026-12-22
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU4xZnZ1S1NzcGpoLVlueHFsbHN4cGw2cUlGN3hzbTRBeWNVZ0JlTkNQdFdsWU50bW0zT1NBVG5kNHdReUhDT3M5VHJBMWc5Njh1M0tjaFB3VWl3UUg1cVUwaEFwRlZWXzdMM09RQnBsX0czUm5xTFN4N3ZsTXRYSmxmbkIzV0ZsajhZVDNCQ2loNmJUYWY0ZGlWUlRsMXlrWFE?oc=5)
+
+---
+
+### [Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
+
+---
+
+### [HD utesluter advokat efter efter missbruk av enrumsprivilegiet - Svenska Epoch Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1h0dmVDd2dIRjJmdXRZZ0tLYzNqMXBiLWRvVGl4TkU2cHhKdG5ZekNIX1NQUWg2MTJsQzRWSUpzT0xQNzUwbHhjU29fYmZIVVlVOVpITEF2dkFmWF9EWjdhdXlLNUJBMFNPeGJNMVVBM0gyR21vakhidnBNUVg5QzJNd0FnTzNjVnVYREFlb0xudw?oc=5)
+
+2026-12-21
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1h0dmVDd2dIRjJmdXRZZ0tLYzNqMXBiLWRvVGl4TkU2cHhKdG5ZekNIX1NQUWg2MTJsQzRWSUpzT0xQNzUwbHhjU29fYmZIVVlVOVpITEF2dkFmWF9EWjdhdXlLNUJBMFNPeGJNMVVBM0gyR21vakhidnBNUVg5QzJNd0FnTzNjVnVYREFlb0xudw?oc=5)
+
+---
 
 ### [Dömd pappa beroende av läkemedel - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RwVlFaZGsxa21zclFFVjVPb3hVNW1sU2k0R2x1aFQtVjc5VmJTUG5sanlKdGxXS19BTE1vY25UNHp6Zy1FdE5xTUNWRUF3dWRydkRHUk1Qa09OMHBESU95aUJmbTJDVUxSS3M2WUstdmM3azRMZkdHY205ZEdvOTFxZGgzbGRv?oc=5)
 
@@ -61,6 +117,14 @@ Källa: [HurBra.se](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVktnRlN
 2026-12-20
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkE4T21uelN6N3p0Z01xZEFNblh3YkZRd0FPeTJScUg3Vk9hNVFUZkpyb1FNaVBSSWsxelA0SHRJSlJucGxJZ2F6N05PcmJTOF9wbXEwMXRXTzZJdXNIRUFkLVZ3UFctT2E3ejNMaTdfc1FJQVBPUUlFRWxKSkNlUlpxLTVsVXZkREpLelE5dzRUUQ?oc=5)
+
+---
+
+### [Binjureinsufficiens på grund av missbruk av smärtstillande medel.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VbEdSSDBiQVlxN1lNWEtkMWNDbzRNSGNqTzN0Z1Utc0pWUlFXWDlaX0VDb2RVcFhPdEpfWTlfVU9OZ2RpTkhNemhsRDhMYm54OEpJcFBqYkFsek1UY2RsZnllUTJwZWhydDhDQmNoaWJicnBINzIwTHZ6RFZDc1U?oc=5)
+
+2026-12-20
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5VbEdSSDBiQVlxN1lNWEtkMWNDbzRNSGNqTzN0Z1Utc0pWUlFXWDlaX0VDb2RVcFhPdEpfWTlfVU9OZ2RpTkhNemhsRDhMYm54OEpJcFBqYkFsek1UY2RsZnllUTJwZWhydDhDQmNoaWJicnBINzIwTHZ6RFZDc1U?oc=5)
 
 ---
 
@@ -365,70 +429,6 @@ Källa: [Ekuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZ
 2026-12-06
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
-
----
-
-### [Doktor, jag är orolig över den ökande andelen tonårsdepressioner som härrör från sociala medier och AI-beroende.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
-
-2026-12-05
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPelB5N2hKTnFsanVtLU8tOWRqMlhBQnZ2UGNIdkk0NlkxTGlFbC16UlYyZ3MwanhldGo5bVpQdFM5eVNsRXBoZXlMbnYwRFpkQ29HazJiU0pJQTc2VzM2eGVTZ1FlQmJHRHVIOHpOblVwYVdFYUY3ZmxHVHJxbjFDYjdYdzhmZ0FQbjkxaF9lUzF2VHBuUnJMQ1E2VVhiWHRRMlR6V1hQb2VGZldDWm4w?oc=5)
-
----
-
-### [Washingtonmedia: Europas och Indo-Stillahavsområdets säkerhet är oskiljaktig, strategiskt beroende av Kina äventyrar demokratiernas suveränitet - Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
-
-2026-12-05
-
-Källa: [Bota Sot](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVRtVmhFY3ZVUFZSLXZKa1NaRHp1U2NwSC14REY5NjRCX3lSMXpRQzUzZnpqdUJTNDZHXzR5a0Y1c1pkT2FRU1hpTTJ4V2twLWhfMlBPY3dQd2owWGpvWTAzOGdVcFRaVnA4UUZzOUtDYV9oWFZwWHhlb2ZOR2pNVEgtMm5RazRZYVBvQmdTQkhUQWoydGdEZ1Z2TDFldThOVkk5RWVzMEFzdkpqSklZZFdlUEpRZVZZbzRGZEFqNDB3bUtRWDVlM0daSVhFODlUcG81ZmJqbnV1aFVKYk1mV2JDaGdLVzNiQXVsSFBzZ2RlVk9ERm5sck5NM25YU25DbnF1Znk2NFdVTEF6REp4SGJtTnA?oc=5)
-
----
-
-### [Vinnaren av VinFuture 2026 Grand Prize varnar för "intellektuell atrofi" till följd av missbruk av AI.](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
-
-2026-12-05
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBvNzN5UFpVVEY4ZVUxR2FqRWdyaWpwY1NUREt3a1BvU1JTaEgzY01TYkdOMl9HaWx1N0R5QkpIaTk1WkQwNUlPeXgwYUNKb1ctcXZCVHI1aEluZHhUNzI4bXc1Q3BmYUg0S0tsUVcydFp1Uk01NmhjYTVWQVlNejIxcjJlNG9MS2Z1MkNhTXVsWUtnRXdMeFpMWGlQZS1QVjctSU9EQQ?oc=5)
-
----
-
-### [Lustgas förbjuds i Danmark: ”Vi har sett ett ökat missbruk” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
-
-2026-12-05
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0x0ZHM3RjZia3htTXJkLVo0b2JTZldvaF96TVJjSUthTU9GNmVWaXEzcjlQaFJtREhWRENhS25rRlJKak93bnY0NHYtNVVFakJQR1ZTT3BJbnJqYnliOGJyTUxmTEVJc3BSRHJGcDNmSHVRVjhBUHJIdE5CUG8wVldDdDdtVVBDdm9HOThGcERsM0g3WTUtd2t0UTdIWEdSTUE?oc=5)
-
----
-
-### [Stort tryck på stöd till unga med missbruk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNzMjJudjA5cC11dEhqclhsSkdqVFZvdWJma2trOUtmaUZIS0N2MXJyNmpLX1QtRG04dVJhX0NsZ3hzT2VuV0dxWlpZejJnVk9JajB3eDNHM29WNFpvOWl0aVlDWW4zZFg2eG0zZndKR0g0V2pRTjdUNURDZnBaRXdGMXRSaXYzR3c?oc=5)
-
-2026-12-05
-
-Källa: [Arbetarbladet](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHNzMjJudjA5cC11dEhqclhsSkdqVFZvdWJma2trOUtmaUZIS0N2MXJyNmpLX1QtRG04dVJhX0NsZ3hzT2VuV0dxWlpZejJnVk9JajB3eDNHM29WNFpvOWl0aVlDWW4zZFg2eG0zZndKR0g0V2pRTjdUNURDZnBaRXdGMXRSaXYzR3c?oc=5)
-
----
-
-### [Kristerssons regering blir mer beroende av utskotten - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
-
-2026-12-03
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlN3ZksyZG5MY3BldXJNeGdYZnRhREdweGh5RF9jX19JNW5uYXgwMEVrRTc2WngxRnlZU2JmcUZjUE9kY2JMRnNraVBhRDhRWV9neUVFZU90bm1ZM2NSbloyR2hiNTNHS04wWmNrVXdxQlVsNE1pU2pCSVEtbHd1dlV5QkZWUFlLYVRtUDh1azNUX0k?oc=5)
-
----
-
-### [”Vi behöver bli mindre ekonomiskt beroende av USA” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxPMTlrZU1Ia3RtemlsOU9VdHRjYWNnc09tU2FxR0s3UHRxYlYxMk5UR3EyTmJVQUctLWJsUlpWQ3Qydm1BNjhacFlNeW1oSGNVYWJuRzdsVkhkYWFUQzBqc1A4Z0l0N1JrLXlXOHFLV3pkRDlndEl3S09JRDNkZFVNYjQ4RlhoSnRVUGVYakUzNk50QUN1QUY1NENDYU5fUQ?oc=5)
-
-2026-12-03
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxPMTlrZU1Ia3RtemlsOU9VdHRjYWNnc09tU2FxR0s3UHRxYlYxMk5UR3EyTmJVQUctLWJsUlpWQ3Qydm1BNjhacFlNeW1oSGNVYWJuRzdsVkhkYWFUQzBqc1A4Z0l0N1JrLXlXOHFLV3pkRDlndEl3S09JRDNkZFVNYjQ4RlhoSnRVUGVYakUzNk50QUN1QUY1NENDYU5fUQ?oc=5)
-
----
-
-### [Eddie om sitt missbruk – så tog han sig ur det: ”Då bestämde jag mig för att sluta ljuga” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFRRU0hQWDlkTFYyd3Z5VGxFcmp2RFR5NWI2TXlGbk5RRlN5QzRZcUhBMU03NVFYRnRHZm03b21hSXI1TE5BQ0NSN25qaVVLMkVTTzVfSkZJOXFkTmZTN2ZRd09VZnRIRlNGcWthUHlJZU03QUtKMzZFbHJUZVFNUVRRSkwwci0yWnU1R0NvMFo0MkVJWG5FNURNSGlUdEtoNkJmeDFnVEZ1TGhIcUxCcld6b29FME9vcGlhaFJJYVVuVW9YUWdhUzVmTXV4Zw?oc=5)
-
-2026-12-03
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFRRU0hQWDlkTFYyd3Z5VGxFcmp2RFR5NWI2TXlGbk5RRlN5QzRZcUhBMU03NVFYRnRHZm03b21hSXI1TE5BQ0NSN25qaVVLMkVTTzVfSkZJOXFkTmZTN2ZRd09VZnRIRlNGcWthUHlJZU03QUtKMzZFbHJUZVFNUVRRSkwwci0yWnU1R0NvMFo0MkVJWG5FNURNSGlUdEtoNkJmeDFnVEZ1TGhIcUxCcld6b29FME9vcGlhaFJJYVVuVW9YUWdhUzVmTXV4Zw?oc=5)
 
 ---
 

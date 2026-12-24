@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om multipelt myelom (plasma cell myeloma)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om multipelt myelom (plasma cell myeloma). 4 artiklar, 2 relaterade läkemedel."
+description: "Hälsonyheter om multipelt myelom (plasma cell myeloma). 5 artiklar, 2 relaterade läkemedel."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om multipelt myelom (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om multipelt myelom (plasma cell myeloma)?">
-<strong>multipelt myelom (plasma cell myeloma)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 2 relaterade läkemedel.
+<strong>multipelt myelom (plasma cell myeloma)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 2 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”multipelt myelom” och l
 </ul>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Elranatamab minskade risken för sjukdomsprogression eller död med 59 procent i fas 3-studie vid multipelt myelom](https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2hCdDA4Q2ZwRVdCZjJ2bTFUM0V2aGJyaGxJVkJQTWpucmstdERCRjlJRWMxdEtwWDdSSnJRakg4NDI2bVJLUDZiWXN0dFNGc1c1MmRreHlMeWNDcUtXWHc5S0tPcTJobGxodWI0aU9XZUp5SXhCTGZGdU5GY1NIRENrYkFJbWs2RDBBeUVFa1J0RTJHcG1TaXpyUl9haDJldnV0d3dINlV1MkVCbmxsLW1ZRlN3MDA1VzRpWUZwejR0T0NuWTl3bTdTeUt1bmtOdExHWVlRVDNHdkpkVThXWjE3U25uUnRxZ3BfbzlxLVcxWHVSaXlPZzF1RWRSUTc3S2NR?oc=5)
+
+2026-12-22
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2hCdDA4Q2ZwRVdCZjJ2bTFUM0V2aGJyaGxJVkJQTWpucmstdERCRjlJRWMxdEtwWDdSSnJRakg4NDI2bVJLUDZiWXN0dFNGc1c1MmRreHlMeWNDcUtXWHc5S0tPcTJobGxodWI0aU9XZUp5SXhCTGZGdU5GY1NIRENrYkFJbWs2RDBBeUVFa1J0RTJHcG1TaXpyUl9haDJldnV0d3dINlV1MkVCbmxsLW1ZRlN3MDA1VzRpWUZwejR0T0NuWTl3bTdTeUt1bmtOdExHWVlRVDNHdkpkVThXWjE3U25uUnRxZ3BfbzlxLVcxWHVSaXlPZzF1RWRSUTc3S2NR?oc=5)
+
+---
 
 ### [Pfizers Elrexfio visar positiva resultat i fas 3-studie mot multipelt myelom](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjFXUFE3SEVZdUhzTEpucXA3SHFEMUpxZDZPV09uR0tRbkppaDlmRERvYnpjNy10Y1JnM1VFb0VsOUUxSVVyNTlIanM5VVA5T2pRdjJVTGstMUM4cndvNmxEeWJfdWFRWTNMdmZvZW9RdUtQUnczRFdBODhVZmlKVlIxaFFkd0N6ZzF2aVh6MnliRDVyNGpPN3dWLTNIVGI3Mnl1djZlQzlLZS01T0E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Naphazoline. 10 förutsagda indikationer."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Naphazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Naphazoline?">
-<strong>Naphazoline</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Naphazoline</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Naphazoline med 
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (12)
+
+### [Elektrisk kam visar lovande resultat mot håravfall](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Teknikveckan](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
+
+---
+
+### [Nektar inleder fas 3-studie med rezpegaldesleukin mot alopecia areata](https://news.google.com/rss/articles/CBMimgFBVV95cUxQc01EVVBjTkNJdldkaFRvZmZLaXZCU0xLZEhSUzZFaThZUjNOYW5JYy1rNDE4LVBkRkhZXy1KeEF6Z2NQR3ZfQ01JRDBCUmw0U1lPcW1WNkY3bXJPVnJ3QmEwZzFhbTJTY0pmd01kWnFKTkV5M0NJSGlBcEREOE8wdDNyVGpmaHBjLWhQMWF2THBfUnE1U0JBMnlB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Koppling: “alopecia” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Securities.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxQc01EVVBjTkNJdldkaFRvZmZLaXZCU0xLZEhSUzZFaThZUjNOYW5JYy1rNDE4LVBkRkhZXy1KeEF6Z2NQR3ZfQ01JRDBCUmw0U1lPcW1WNkY3bXJPVnJ3QmEwZzFhbTJTY0pmd01kWnFKTkV5M0NJSGlBcEREOE8wdDNyVGpmaHBjLWhQMWF2THBfUnE1U0JBMnlB?oc=5)
+
+---
+
+### [Orsakerna bakom manligt håravfall - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUW1nQkhBbFl0MFVYbkUxNmFCc3VjdklQUUNkdkRja0NBb29QemR3eE15S3FuR1M2MzdRalRGSWpYYVBhbS1rMEhIZWRyNWVhVE9kZ1N1cUI3dVZDc3V5Q19zTkh2NWxWZEY5SkhKZXdndVFxdC1GSEJzNTUwUmNDczAtZFlzNEFfS0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUW1nQkhBbFl0MFVYbkUxNmFCc3VjdklQUUNkdkRja0NBb29QemR3eE15S3FuR1M2MzdRalRGSWpYYVBhbS1rMEhIZWRyNWVhVE9kZ1N1cUI3dVZDc3V5Q19zTkh2NWxWZEY5SkhKZXdndVFxdC1GSEJzNTUwUmNDczAtZFlzNEFfS0E?oc=5)
+
+---
 
 ### [Håravfall vid 24 års ålder](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95aGZJSjdOcG9zQnZRR05KODluUFlhbWhnSkNvZEhPUDdRU0RfTkpkVExyd29pU3BoY25wZDE2Z0x1SmpCTDZUQ19EUGdlUTRsQnFvb0pR?oc=5)
 
