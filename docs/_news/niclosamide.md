@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (23)
+## Relaterade nyheter (24)
+
+### [Ultraprocessad mat fördubblar risken för obotlig hjärtsvikt.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTlkzXzF6N0tDdGpKdFpwaDdxb2lJMjU4aFNGNXJwWHVTem4zQU5ub0l5OVJkVUhadkhZdEJtSzM1UWJXd2pyaFBxUUxrOFItWWpfYVRNR2xEaE9JNDFFclJpeXdBVDc4OWotamRKWDh4cW1lamJELUNzcGxXM2VMdUNWTEdZdnd2VEhhSlQ4ck4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hjärtsvikt</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTlkzXzF6N0tDdGpKdFpwaDdxb2lJMjU4aFNGNXJwWHVTem4zQU5ub0l5OVJkVUhadkhZdEJtSzM1UWJXd2pyaFBxUUxrOFItWWpfYVRNR2xEaE9JNDFFclJpeXdBVDc4OWotamRKWDh4cW1lamJELUNzcGxXM2VMdUNWTEdZdnd2VEhhSlQ4ck4?oc=5)
+
+---
 
 ### [Tidig upptäckt av hjärtsvikt och kronisk njursjukdom: Patienter har fler behandlingsalternativ.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRXlwMTdQVGtDTDlwcWc1WjRQM05haDRXc2xYMDA2M09FOERYblpqb3lORkFnSnlWaExJZVYwT0pOVVdERFdHVVJ5YUZ1eERyd1RXRFBPQ3RZUVppdlUwbVFSbUlaOWtQQmZRd0xGeTg5S3liVWMycm9TaUNiRXNRQXdDcEVwb0I2bExnV0RvcUZLa2s0LUNGd2Y5aTE4MU0?oc=5)
 

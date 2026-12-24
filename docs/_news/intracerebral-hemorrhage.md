@@ -52,7 +52,7 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmJQdn
 
 ### [Småbarnspappan drabbades av svår hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkFscmZpNHN6d1VVV25KVnBlczZ5T1QtX3NBaHhBU2dobE5rSUc1SExhRWc2eGNZekd2SHE4bC05WWhsNEc2bHNCbG5mV2c3a1BHWXZxejdYYmRGZUdnbDlLbmsxRGp2cHlDWHFsNjQzdjNHNUNpLXVCZHY5bTZBcTVjaXdwV0IzVXRvZUxwZDRReWt1dnFoUHNFRQ?oc=5)
 
-2026-12-21
+2026-12-20
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkFscmZpNHN6d1VVV25KVnBlczZ5T1QtX3NBaHhBU2dobE5rSUc1SExhRWc2eGNZekd2SHE4bC05WWhsNEc2bHNCbG5mV2c3a1BHWXZxejdYYmRGZUdnbDlLbmsxRGp2cHlDWHFsNjQzdjNHNUNpLXVCZHY5bTZBcTVjaXdwV0IzVXRvZUxwZDRReWt1dnFoUHNFRQ?oc=5)
 

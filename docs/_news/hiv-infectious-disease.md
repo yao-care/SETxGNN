@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om aids (hiv infectious disease)"
+title: "Nyheter om hiv-infektion (hiv infectious disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om aids (hiv infectious disease). 20 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om hiv-infektion (hiv infectious disease). 21 artiklar, 11 relaterade läkemedel."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# Nyheter om aids (hiv infectious disease)
+# Nyheter om hiv-infektion (hiv infectious disease)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om aids (hiv infectious disease)?">
-<strong>aids (hiv infectious disease)</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om hiv-infektion (hiv infectious disease)?">
+<strong>hiv-infektion (hiv infectious disease)</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”aids” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”hiv-infektion” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”aids” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (20)
+## Relaterade nyheter (21)
+
+### [An Giang förebygger proaktivt risken för HIV-infektion.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym5RRld0VVp1X0hZNFVoSmp5a05uYjdYMzZadzJIbWJaSWFOa2EyZFVKODZTVnhxRHE0RjFoc0JqanBHWk4xZkhnVlVVMGxVazU0c1I3ODhKU1ViajFSYVJWYk15S29iZ3BmNkxyN284cFRFSlBib0VXMlprRw?oc=5)
+
+2026-12-24
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym5RRld0VVp1X0hZNFVoSmp5a05uYjdYMzZadzJIbWJaSWFOa2EyZFVKODZTVnhxRHE0RjFoc0JqanBHWk4xZkhnVlVVMGxVazU0c1I3ODhKU1ViajFSYVJWYk15S29iZ3BmNkxyN284cFRFSlBib0VXMlprRw?oc=5)
+
+---
 
 ### [Proaktiv förebyggande och kontroll av infektionssjukdomar och hiv/aids.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5)
 

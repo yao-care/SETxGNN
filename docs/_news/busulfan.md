@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Busulfan. 10 förutsagda indikationer."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Busulfan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Busulfan?">
-<strong>Busulfan</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Busulfan</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Busulfan med de 
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (20)
+## Relaterade nyheter (21)
+
+### [An Giang förebygger proaktivt risken för HIV-infektion.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym5RRld0VVp1X0hZNFVoSmp5a05uYjdYMzZadzJIbWJaSWFOa2EyZFVKODZTVnhxRHE0RjFoc0JqanBHWk4xZkhnVlVVMGxVazU0c1I3ODhKU1ViajFSYVJWYk15S29iZ3BmNkxyN284cFRFSlBib0VXMlprRw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv-infektion</span>
+
+<span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym5RRld0VVp1X0hZNFVoSmp5a05uYjdYMzZadzJIbWJaSWFOa2EyZFVKODZTVnhxRHE0RjFoc0JqanBHWk4xZkhnVlVVMGxVazU0c1I3ODhKU1ViajFSYVJWYk15S29iZ3BmNkxyN284cFRFSlBib0VXMlprRw?oc=5)
+
+---
 
 ### [Proaktiv förebyggande och kontroll av infektionssjukdomar och hiv/aids.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5)
 

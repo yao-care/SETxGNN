@@ -44,6 +44,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Bendamustine med
 
 ## Relaterade nyheter (50)
 
+### [En 11-årig pojke med svullen mage fick diagnosen cancer; hans föräldrar blev chockade när de fick veta om hans vanor.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVo2NWlrVDRyU3l0VTBCdHdWZUJnZWJoTDdud0Q4Z3FhNFF6TkMtbHJxNkxwYUJzUndLRFplSHp1bXV0ZThfRXdtb0ZBRFRnMVpyblpJenZnVGdyOHRsbnM2X3BVWmFJbGFmRmVqTi10Q3RoblM3b3dvOVptcURsYXBWVFdoVEswRC14RWVmQUNxdTR2Z2hCUlBMQTdtSTMxQkhlRkljU0lGWDBJa3ZHcDFkWUlQSDE1?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVo2NWlrVDRyU3l0VTBCdHdWZUJnZWJoTDdud0Q4Z3FhNFF6TkMtbHJxNkxwYUJzUndLRFplSHp1bXV0ZThfRXdtb0ZBRFRnMVpyblpJenZnVGdyOHRsbnM2X3BVWmFJbGFmRmVqTi10Q3RoblM3b3dvOVptcURsYXBWVFdoVEswRC14RWVmQUNxdTR2Z2hCUlBMQTdtSTMxQkhlRkljU0lGWDBJa3ZHcDFkWUlQSDE1?oc=5)
+
+---
+
 ### [Amelia Adamo fick cancer – som änka: ”Ingen famn där jag kunde gråta”](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWlubkw3SEJON3BIU3lOWmYtZnJyNkpIT0g3V1ZjQXVnVDVNOEtFYXNfb3RzMk9oY0g2YVBYbVJWMk5Ld1VEMjgwZVRlRmYwUFJ6QlNCQWtJSHR4eWRXM0hnVlJpX2F4OElsQ3JIOTBqUkdnaWhLaElBYU5qcGJlQkVhSW83akpLYUdlM3NNM0NlTFk0RG1J?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -531,16 +541,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQZXVaVm
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
 
 Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVM4ekZBb3BxVEdwNlAyTVFWZDdkUmlNM1pRajFiQUR0Y3RuSXRGVWpkT092Y0RUTm9GT2xtLWd3aEdsQ29wZ3cxNk5jVWhIR1JhZmJDUmVuVmRjT3FaY3NHSlJMY0hVUG9CTVM1RkZMSEZFOHJCWlYxcDNSdExwLVpsTkE1UHpCTzZaSl9ROS0wQ0k?oc=5)
-
----
-
-### [Agneta förlorade sin ungdomskärlek i cancer: ”Det är tomt”](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkhUSXhPRURPQlh6amFBUExpNTFNMmRRSlZ2NW1rS29uNGpaQWw4RThKLV8zZGpVemt1MWJXeXo0VHdxQXZrMHFMS09RMG5wY0tlMFZxSXhaTWVGaWZBQ1VucDhnMkdMdmlJelRUZHk0dGVld2UxZWd2dnBVMFRucjcya3d4eVFsM1Z5cUZpY3ZLZHFhb2QxNmFVT0wzLXRvQjlGc3JwWGUwV1V6ZWFFdU9rQ0RjYV9Cb2tNLU1FaDJzNkM5WHc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Mantelcellslymfom (mantle cell lymphoma)” (L1)</span>
-
-Källa: [Mölndals-Posten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkhUSXhPRURPQlh6amFBUExpNTFNMmRRSlZ2NW1rS29uNGpaQWw4RThKLV8zZGpVemt1MWJXeXo0VHdxQXZrMHFMS09RMG5wY0tlMFZxSXhaTWVGaWZBQ1VucDhnMkdMdmlJelRUZHk0dGVld2UxZWd2dnBVMFRucjcya3d4eVFsM1Z5cUZpY3ZLZHFhb2QxNmFVT0wzLXRvQjlGc3JwWGUwV1V6ZWFFdU9rQ0RjYV9Cb2tNLU1FaDJzNkM5WHc?oc=5)
 
 ---
 

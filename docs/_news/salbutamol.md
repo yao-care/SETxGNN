@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Salbutamol. 8 förutsagda indikationer."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Salbutamol?">
-<strong>Salbutamol</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Salbutamol</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Salbutamol med d
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (12)
+## Relaterade nyheter (13)
 
 ### [Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.](https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5)
 
@@ -79,6 +79,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlp
 <span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWtzYk5UcWhjVGcwY09MSWNRSEhVbFp3VEJvdkVwbE1KUUt5ZVVycnpINmFlUW1uZ1MxQk9fX3hjX1pveEtCMGUxSWJMdU9udjdfNm0ySWlkMEZueTZqdzhnbU5fSk5FUG1IQVEtdmw0MUl0T05WN0R4V0lGQmZ4SzNiYkFnQVpuWWFMWlEzczJEYkwzZHQ1dUNfUkVJNEdG?oc=5)
+
+---
+
+### [Andreas Weise om sin helvetesvecka - halsfluss och tappad ork - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDQyZVVzNC12NGRQNy1RZFhWUTh5RllwdjlEZjlHYWJMRGtnbHRQeUYzWHIwX2NVbm9pZ01lTUJ5MFE0WTJrbDN4V05BQkE5RmdBX005YU5MTFphNFlBSUpFSGNZckcwTXZCNVA0bl9YN1VnV0JqZDBCcnNtd1c3bzZrUTQwYTZPYmh4cDN0SzZDZDdZaFpDU1dKd1pwNDBUdnI1bEN5ZmxhLTBX?oc=5)
+
+2026-12-20 <span class="news-indication-tag">halsfluss</span>
+
+<span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDQyZVVzNC12NGRQNy1RZFhWUTh5RllwdjlEZjlHYWJMRGtnbHRQeUYzWHIwX2NVbm9pZ01lTUJ5MFE0WTJrbDN4V05BQkE5RmdBX005YU5MTFphNFlBSUpFSGNZckcwTXZCNVA0bl9YN1VnV0JqZDBCcnNtd1c3bzZrUTQwYTZPYmh4cDN0SzZDZDdZaFpDU1dKd1pwNDBUdnI1bEN5ZmxhLTBX?oc=5)
 
 ---
 

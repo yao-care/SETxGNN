@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Ipratropium. 9 förutsagda indikationer."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Ipratropium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Ipratropium?">
-<strong>Ipratropium</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Ipratropium</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ipratropium med 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (6)
 
 ### [Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.](https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5)
 
@@ -60,6 +60,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1
 <span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+---
+
+### [Andreas Weise om sin helvetesvecka - halsfluss och tappad ork - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDQyZVVzNC12NGRQNy1RZFhWUTh5RllwdjlEZjlHYWJMRGtnbHRQeUYzWHIwX2NVbm9pZ01lTUJ5MFE0WTJrbDN4V05BQkE5RmdBX005YU5MTFphNFlBSUpFSGNZckcwTXZCNVA0bl9YN1VnV0JqZDBCcnNtd1c3bzZrUTQwYTZPYmh4cDN0SzZDZDdZaFpDU1dKd1pwNDBUdnI1bEN5ZmxhLTBX?oc=5)
+
+2026-12-20 <span class="news-indication-tag">halsfluss</span>
+
+<span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDQyZVVzNC12NGRQNy1RZFhWUTh5RllwdjlEZjlHYWJMRGtnbHRQeUYzWHIwX2NVbm9pZ01lTUJ5MFE0WTJrbDN4V05BQkE5RmdBX005YU5MTFphNFlBSUpFSGNZckcwTXZCNVA0bl9YN1VnV0JqZDBCcnNtd1c3bzZrUTQwYTZPYmh4cDN0SzZDZDdZaFpDU1dKd1pwNDBUdnI1bEN5ZmxhLTBX?oc=5)
 
 ---
 

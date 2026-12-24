@@ -3,12 +3,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Nyheter om Acetylcysteine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pharyngitis/",
       "title": "Nyheter om halsfluss (pharyngitis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -263,24 +263,36 @@
     {
       "url": "/news/busulfan/",
       "title": "Nyheter om Busulfan",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     }
   ],
   "/drugs/cabazitaxel/": [
     {
       "url": "/news/cabazitaxel/",
       "title": "Nyheter om Cabazitaxel",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
+    }
+  ],
+  "/drugs/cabergoline/": [
+    {
+      "url": "/news/cabergoline/",
+      "title": "Nyheter om Cabergoline",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nyheter om grön starr (glaucoma)",
+      "count": 1
     }
   ],
   "/drugs/candesartan/": [
@@ -466,12 +478,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Nyheter om Cysteine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pharyngitis/",
       "title": "Nyheter om halsfluss (pharyngitis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -543,12 +555,12 @@
     {
       "url": "/news/deferasirox/",
       "title": "Nyheter om Deferasirox",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     }
   ],
   "/drugs/desogestrel/": [
@@ -758,12 +770,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Nyheter om Entecavir",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -934,12 +946,12 @@
     {
       "url": "/news/flutamide/",
       "title": "Nyheter om Flutamide",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     }
   ],
   "/drugs/fosphenytoin/": [
@@ -963,12 +975,12 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Nyheter om Fulvestrant",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     },
     {
       "url": "/news/acne/",
@@ -1021,12 +1033,12 @@
     {
       "url": "/news/hydromorphone/",
       "title": "Nyheter om Hydromorphone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pharyngitis/",
       "title": "Nyheter om halsfluss (pharyngitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/imipenem/": [
@@ -1045,7 +1057,7 @@
     {
       "url": "/news/ipratropium/",
       "title": "Nyheter om Ipratropium",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1055,7 +1067,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "Nyheter om halsfluss (pharyngitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/isoflurane/": [
@@ -1079,12 +1091,12 @@
     {
       "url": "/news/isoprenaline/",
       "title": "Nyheter om Isoprenaline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pharyngitis/",
       "title": "Nyheter om halsfluss (pharyngitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1358,12 +1370,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Nyheter om Niclosamide",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nyheter om hjärtsvikt (heart disease)",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/nitrofurantoin/": [
@@ -1478,12 +1490,12 @@
     {
       "url": "/news/pravastatin/",
       "title": "Nyheter om Pravastatin",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     }
   ],
   "/drugs/prednisolone/": [
@@ -1606,24 +1618,24 @@
     {
       "url": "/news/rifabutin/",
       "title": "Nyheter om Rifabutin",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     }
   ],
   "/drugs/rifampicin/": [
     {
       "url": "/news/rifampicin/",
       "title": "Nyheter om Rifampicin",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     },
     {
       "url": "/news/acne/",
@@ -1647,17 +1659,29 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Nyheter om Rivaroxaban",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     },
     {
       "url": "/news/gout/",
       "title": "Nyheter om Gikt (gout)",
       "count": 3
+    }
+  ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Nyheter om Rivastigmine",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nyheter om grön starr (glaucoma)",
+      "count": 1
     }
   ],
   "/drugs/rocuronium/": [
@@ -1722,7 +1746,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Nyheter om Salbutamol",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/common-cold/",
@@ -1737,7 +1761,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "Nyheter om halsfluss (pharyngitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/selegiline/": [
@@ -1778,12 +1802,12 @@
     {
       "url": "/news/simvastatin/",
       "title": "Nyheter om Simvastatin",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hiv-infectious-disease/",
-      "title": "Nyheter om aids (hiv infectious disease)",
-      "count": 20
+      "title": "Nyheter om hiv-infektion (hiv infectious disease)",
+      "count": 21
     }
   ],
   "/drugs/sulthiame/": [
@@ -1862,17 +1886,17 @@
     {
       "url": "/news/theophylline/",
       "title": "Nyheter om Theophylline",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "Nyheter om halsfluss (pharyngitis)",
+      "count": 2
     },
     {
       "url": "/news/asthma/",
       "title": "Nyheter om bronkialastma (asthma)",
       "count": 2
-    },
-    {
-      "url": "/news/pharyngitis/",
-      "title": "Nyheter om halsfluss (pharyngitis)",
-      "count": 1
     },
     {
       "url": "/news/laryngotracheitis/",

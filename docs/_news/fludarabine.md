@@ -44,6 +44,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 
 ## Relaterade nyheter (50)
 
+### [En 11-årig pojke med svullen mage fick diagnosen cancer; hans föräldrar blev chockade när de fick veta om hans vanor.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVo2NWlrVDRyU3l0VTBCdHdWZUJnZWJoTDdud0Q4Z3FhNFF6TkMtbHJxNkxwYUJzUndLRFplSHp1bXV0ZThfRXdtb0ZBRFRnMVpyblpJenZnVGdyOHRsbnM2X3BVWmFJbGFmRmVqTi10Q3RoblM3b3dvOVptcURsYXBWVFdoVEswRC14RWVmQUNxdTR2Z2hCUlBMQTdtSTMxQkhlRkljU0lGWDBJa3ZHcDFkWUlQSDE1?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVo2NWlrVDRyU3l0VTBCdHdWZUJnZWJoTDdud0Q4Z3FhNFF6TkMtbHJxNkxwYUJzUndLRFplSHp1bXV0ZThfRXdtb0ZBRFRnMVpyblpJenZnVGdyOHRsbnM2X3BVWmFJbGFmRmVqTi10Q3RoblM3b3dvOVptcURsYXBWVFdoVEswRC14RWVmQUNxdTR2Z2hCUlBMQTdtSTMxQkhlRkljU0lGWDBJa3ZHcDFkWUlQSDE1?oc=5)
+
+---
+
 ### [Amelia Adamo fick cancer – som änka: ”Ingen famn där jag kunde gråta”](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWlubkw3SEJON3BIU3lOWmYtZnJyNkpIT0g3V1ZjQXVnVDVNOEtFYXNfb3RzMk9oY0g2YVBYbVJWMk5Ld1VEMjgwZVRlRmYwUFJ6QlNCQWtJSHR4eWRXM0hnVlJpX2F4OElsQ3JIOTBqUkdnaWhLaElBYU5qcGJlQkVhSW83akpLYUdlM3NNM0NlTFk0RG1J?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -531,16 +541,6 @@ Källa: [Börsvärlden](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYk5
 <span class="news-basis">Koppling: “myelom” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Securities.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0RoNmxLZlNHczV2SkU3aW43T2h1VFJZeHNpeUJ0TEpVMUh4WkM5QkMwWGdsb0NhR3dpWnFjZ3g1eGNvdWxsZjI5REtHbHRKN0UyQXR5SDFWT0FLaFdlX3FMYVV3ZTdCbXdacjZwSGhJVlU4Ni1IUlZnMnhJZDAyYTVZTU1IUmx0QkFrM3NsZkhRQQ?oc=5)
-
----
-
-### [Att äta stora mängder av den här typen av kött ökar risken att dö av cancer.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5)
 
 ---
 

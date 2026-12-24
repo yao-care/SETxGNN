@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Hydromorphone. 6 förutsagda indikationer."
 permalink: /news/hydromorphone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Hydromorphone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Hydromorphone?">
-<strong>Hydromorphone</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 6 förutsagda indikationer.
+<strong>Hydromorphone</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 6 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Hydromorphone me
 <p><a href="{{ '/drugs/hydromorphone/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
 
 ### [Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
 
@@ -47,6 +47,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Hydromorphone me
 <span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+---
+
+### [Andreas Weise om sin helvetesvecka - halsfluss och tappad ork - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDQyZVVzNC12NGRQNy1RZFhWUTh5RllwdjlEZjlHYWJMRGtnbHRQeUYzWHIwX2NVbm9pZ01lTUJ5MFE0WTJrbDN4V05BQkE5RmdBX005YU5MTFphNFlBSUpFSGNZckcwTXZCNVA0bl9YN1VnV0JqZDBCcnNtd1c3bzZrUTQwYTZPYmh4cDN0SzZDZDdZaFpDU1dKd1pwNDBUdnI1bEN5ZmxhLTBX?oc=5)
+
+2026-12-20 <span class="news-indication-tag">halsfluss</span>
+
+<span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDQyZVVzNC12NGRQNy1RZFhWUTh5RllwdjlEZjlHYWJMRGtnbHRQeUYzWHIwX2NVbm9pZ01lTUJ5MFE0WTJrbDN4V05BQkE5RmdBX005YU5MTFphNFlBSUpFSGNZckcwTXZCNVA0bl9YN1VnV0JqZDBCcnNtd1c3bzZrUTQwYTZPYmh4cDN0SzZDZDdZaFpDU1dKd1pwNDBUdnI1bEN5ZmxhLTBX?oc=5)
 
 ---
 
