@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Midodrine. 10 förutsagda indikationer."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om Midodrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Midodrine?">
-<strong>Midodrine</strong> har för närvarande <strong>37 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Midodrine</strong> har för närvarande <strong>39 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Midodrine med de
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (37)
+## Relaterade nyheter (39)
+
+### [LEDARE: Jakten på snabba ADHD- diagnoser har gått för långt](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdGxrYWtmVFN3Z2E5QzRsNXY5NTVMY3dHdEQ2VWhrNW1fd0FNX1dyS01FZTVlU3FPQ3hYaHpQQS14TVMxZnhUanlhak9Tc0k4RVZJR2VsbVk1N0xDS0tQMDVwRUVPbjY3S3dzeXZha0swVURINzFNR0NIVDhqMnNUTlFlTzY2YUs4RVdV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Sydöstran](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdGxrYWtmVFN3Z2E5QzRsNXY5NTVMY3dHdEQ2VWhrNW1fd0FNX1dyS01FZTVlU3FPQ3hYaHpQQS14TVMxZnhUanlhak9Tc0k4RVZJR2VsbVk1N0xDS0tQMDVwRUVPbjY3S3dzeXZha0swVURINzFNR0NIVDhqMnNUTlFlTzY2YUs4RVdV?oc=5)
+
+---
+
+### [Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
+
+---
 
 ### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
 
@@ -51,6 +71,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Midodrine med de
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
+
+---
+
+### [Bara till jul-stjärnan Happy Jankell: “Jag har både autism och adhd”](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXZ5bDlkZmhOYmY3RW0tc0Q2T1lMRkFWa3llSnpBVW5ZWGRTeXVkc1lBQk1qVkhRUXlkcUFIVFRNQWxrUC11YXZWWEU0dWFoSVc2Uk9TS3NYZDBxOUVUN2x1SnU3UTZKY2FXN2ppUFk0YzhuUEdISDNKeGRBOGRPU1dwXzVxUEU0QWdQVU8wRHVJYVBzWXYwWUd5a2owa1ph?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Hänt](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXZ5bDlkZmhOYmY3RW0tc0Q2T1lMRkFWa3llSnpBVW5ZWGRTeXVkc1lBQk1qVkhRUXlkcUFIVFRNQWxrUC11YXZWWEU0dWFoSVc2Uk9TS3NYZDBxOUVUN2x1SnU3UTZKY2FXN2ppUFk0YzhuUEdISDNKeGRBOGRPU1dwXzVxUEU0QWdQVU8wRHVJYVBzWXYwWUd5a2owa1ph?oc=5)
 
 ---
 
@@ -131,16 +161,6 @@ Källa: [ETC.se](https://news.google.com/rss/articles/CBMidEFVX3lxTE03a25PTXBUTU
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Lokalpressen](https://news.google.com/rss/articles/CBMizgFBVV95cUxQX180MDVYSEQyQXVjV2VIMEZWRzdEM0lPZGtKU1E5d1FSVHpiWUI1Q1dTUWFQLUF4eTExTXhpOUFRZUJEaEh1OGdwZEFMcFQwY2luRjk4Y0VaNzVzM0NqRDJLQ0Z2UDFtYUNtdUFLb003WXI4NTRtZmxHbWoySlY2SF8ydGs3VVI4V1RSYURiYXhJWnd5QjVLdEVMZHRPWHJwZ0FMZlZLRHV6S3Z4UENDQ1lTcmJ3bzdKb05rOWY2bXJiSDUwMXh5ZTdGVUNUZw?oc=5)
-
----
-
-### [Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
 
 ---
 

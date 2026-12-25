@@ -1,213 +1,330 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T06:51:53.129454+00:00",
+  "fetched_at": "2026-12-25T15:04:41.557903+00:00",
   "count": 21,
   "queries": [
-    "Malans syndrom",
-    "Malign hypertensiv njursjukdom",
-    "Manisk bipolär sjukdom",
-    "Mantelcellslymfom",
-    "May-Thurners syndrom",
-    "Migrän med hjärnstamsaura",
-    "Miller-Diekers syndrom",
-    "Mucinöst adenokarcinom i rektum",
-    "Mönckebergs arterioskleros",
-    "Mönckebergs skleros",
-    "Nasal sjukdom",
-    "Neuroblastom",
-    "Neurotiskt tillstånd",
-    "Osteoklastisk jättecellstumör i bukspottkörteln",
-    "PAPA-syndrom",
-    "POTS",
-    "PPHN",
-    "Pagets sjukdom",
-    "Pagets sjukdom i skelettet",
-    "Pagets skelettsjukdom",
-    "Pancoasttumör",
-    "Papillär konjunktivit",
-    "Paratyfoidfeber",
-    "Perikoronit",
-    "Phelan-McDermid syndrom",
-    "Phelan-McDermids syndrom",
-    "Plasmodium falciparum-malaria",
-    "Plummer-Vinsons syndrom",
-    "Pneumocystos",
-    "Polyklonalt hyperviskositetssyndrom",
-    "Potters sekvens",
-    "Potters syndrom",
-    "Primär trombocytfrisättningsstörning",
-    "Primärt pulmonellt lymfom",
-    "Prinzmetals angina",
-    "Progeria–kort växt–pigmenterade nevi-syndrom",
-    "Punktat epitelial keratokonjunktivit",
-    "Quinckes ödem",
-    "RRMS",
-    "Rasmussens encefalit",
-    "Rasmussens subakuta encefalit",
-    "Raynauds fenomen",
-    "Raynauds sjukdom",
-    "Refraktär cytopeni hos barn",
-    "Renal hypourikemi",
-    "Restless legs-syndrom",
-    "SA-block",
-    "SCAD",
-    "Simian immunbristvirusinfektion",
-    "Småcellig lungcancer",
-    "Staphylococcus aureus-infektion",
-    "Stor affektiv sjukdom",
-    "Tay-Sachs sjukdom",
-    "Torrt öga-syndrom",
-    "Tourette",
-    "Tourettes syndrom",
-    "Trigeminusnervtumör",
-    "Trombotisk sjukdom",
-    "Tumör i cauda equina",
-    "Urinvägsinfektion"
+    "16p11.2-deletion",
+    "ACE-hämmarinducerat angioödem",
+    "ADHD",
+    "APBD",
+    "ARVC",
+    "Aarskogs syndrom",
+    "Akne",
+    "Akut pulmonell hjärtsjukdom",
+    "Akut smittsam konjunktivit",
+    "Ambras syndrom",
+    "Ambras typ av hypertrichosis universalis congenita",
+    "Anorektal striktur",
+    "BPES",
+    "Bechterews sjukdom",
+    "Benign prostatahyperplasi",
+    "Beta-ketotiolasbrist",
+    "Brennertumör",
+    "Bröstvårtscancer",
+    "CETP-brist",
+    "CPVT",
+    "Carney-komplex",
+    "Carneys komplex",
+    "Cauda equina-syndrom",
+    "Caudaequinaneoplasm",
+    "D-vitaminbrist",
+    "Diffus skleroderma",
+    "Dunbars syndrom",
+    "Duodenal obstruktion",
+    "Ewing-sarkom",
+    "Ewings sarkom",
+    "FNAIT",
+    "Familjär horisontell blickpares med progressiv skolios",
+    "Faryngit",
+    "Fibromatos i tandköttet",
+    "Fokalt stelbensyndrom",
+    "Förhöjt plasmazink",
+    "Förvärvat angioödem",
+    "GAPPS",
+    "Gastropares",
+    "Gikt",
+    "Glanzmanns trombasteni",
+    "Griscellis syndrom",
+    "HBOC",
+    "HIV-sjukdom",
+    "Hirayamas sjukdom",
+    "Hodgkins lymfom",
+    "Hodgkins sjukdom",
+    "Huvudvärkssjukdom",
+    "Hypertrikos",
+    "Hypofyscancer",
+    "Hypotrichosis simplex i hårbotten",
+    "INAD",
+    "IPMN",
+    "Infektiös mellanöreinflammation",
+    "Kallmanns syndrom",
+    "Katekolaminerg polymorf ventrikeltakykardi",
+    "Klassiskt stelmanssyndrom",
+    "Kohlschütter-Tönz syndrom",
+    "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
+    "Konjunktivit"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "ca2c5d8b8ae4",
-      "title": "1,7 miljoner kronor till barncancerforskning vid Linköpings universitet - Mynewsdesk",
-      "published": "2026-12-21T13:10:05+00:00",
-      "summary": "1,7 miljoner kronor till barncancerforskning vid Linköpings universitet&nbsp;&nbsp;Mynewsdesk",
+      "id": "e538d2e94461",
+      "title": "Amanda, 33, och dottern fick diagnos – samtidigt - Corren",
+      "published": "2026-12-25T04:00:00+00:00",
+      "summary": "Amanda, 33, och dottern fick diagnos – samtidigt&nbsp;&nbsp;Corren",
       "sources": [
         {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxORUE4azlJZ3J0ZDhvX01EdXlraVFKSGcyTmZsQnRVOEdVQk4wT3ZvdllqSENCN09VQmgyVTJkbHZPTHl2OGdSU3RiTHNuYnY0aU5OREVvS3B5QkU1OEJZUXU0OXloTjRLdnA0a2dkbENXeHBkU2hVcjk1NzIwMFFOMHFmU1FPRG9nNEFNMUN0b3h6OE1IS1ktd2pULVlTa0xFNFJtTm5HRnF5TXZoQzJDODljUFpidmNvSlVwQ3F6VGs5WmRVNU5XN1lFX2JSelhOWkFVRkZpY1ZZSG4yeTM3dHAyUFkxVkk5STQ2ZlFnRUd5R1VNSFd5OGxlSHc5U1NqV2lmUGNULUpUMnhhUUtYRDMwNERnSnFJaWhBZk5DQndLcUpDb3VzSEtncFE2UVJHejFvT0pMVXpOUQ?oc=5"
+          "name": "Corren",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUU5lTU9nLWJEc1pkV01sS1p4Y01NRnZIZzFkSjlleGJMUkxkaWhtbUgySEtocWJUR1dNRXlUMS1PUC05OXZqNkM5aEJGZjZyd3c3aDBfell1RWxnaTV1aDNSb1J5T2VtejNxTzFNUTBLc1JLRG9MMWpsX0x4TEVIOTF0QmRzMWhXejlfUHk3OFBXZEppSmNqYVNzVTNYeE9r?oc=5"
         }
       ],
-      "query": "Neuroblastom"
+      "query": "ADHD"
     },
     {
-      "id": "d6b6d0cea789",
-      "title": "1,6 miljoner kronor till barncancerforskning vid Umeå universitet - Mynewsdesk",
-      "published": "2026-12-21T13:05:06+00:00",
-      "summary": "1,6 miljoner kronor till barncancerforskning vid Umeå universitet&nbsp;&nbsp;Mynewsdesk",
+      "id": "738eee73f33a",
+      "title": "LEDARE: Jakten på snabba ADHD- diagnoser har gått för långt - Sydöstran",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "LEDARE: Jakten på snabba ADHD- diagnoser har gått för långt&nbsp;&nbsp;Sydöstran",
       "sources": [
         {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVlBwbkhQVF9CYXhUYWZlcHRxeE9lVUVFaFVyeFE2dUtjd1d3VWN5Z3FTZDRrWGo0RExVWDlUX3NLRGJyR3c1ZFBsZ05YTnA5c2hjeXJIbDlvOU1ialZWRG00MDNzN2FhX3VVVkdaMURaRmxoS09raEhsV3hxM2FjSENIb284RUQtTnRybHZtZG9ObHRIQnF5QUdDaDU1MVR2TU5jREQ0VWM3Um9neWJjeGVRYjRBamlmTTZ6ZHlKVFFvdDdvMEZwNTRPZlhONEk?oc=5"
+          "name": "Sydöstran",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdGxrYWtmVFN3Z2E5QzRsNXY5NTVMY3dHdEQ2VWhrNW1fd0FNX1dyS01FZTVlU3FPQ3hYaHpQQS14TVMxZnhUanlhak9Tc0k4RVZJR2VsbVk1N0xDS0tQMDVwRUVPbjY3S3dzeXZha0swVURINzFNR0NIVDhqMnNUTlFlTzY2YUs4RVdV?oc=5"
         }
       ],
-      "query": "Neuroblastom"
+      "query": "ADHD"
     },
     {
-      "id": "a77cb7e2b89e",
-      "title": "67,6 miljoner kronor till barncancerforskning vid Karolinska institutet och Karolinska universitetssjukhuset - Mynewsdesk",
-      "published": "2026-12-21T13:02:20+00:00",
-      "summary": "67,6 miljoner kronor till barncancerforskning vid Karolinska institutet och Karolinska universitetssjukhuset&nbsp;&nbsp;Mynewsdesk",
-      "sources": [
-        {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQU2d0dnhobEU4VE9OdWd1UU43ZGpfcVM5UGU2ZFY4T3JCLTBoUjhIY3lESEphaE1mdElDenVjZWxVdkpvVkE5ZzZBaTdmRzNac1lya0E1alowd1Q1STBTdndNQjBXRmRaZGhrMzNkTVQ3NDhKXzJSaDA3MmJ1aHRTMHZhclRrLTQ2TTAwODVlTWkxeWpsY0R3U2hLSDFWMXB2MjJLTThmNmJYUU5tdVBjTzNSRDRIemsyamFZdXhpU3F0R2tib3BVSXBkV2ludVFaeTRhRjJDYlZINmJnZDkxd0xVYVVwZDFKNkw4bGVqZWF4QksxLW9FY3BCUnFTMUdmMG1tOGdxYw?oc=5"
-        }
-      ],
-      "query": "Neuroblastom"
-    },
-    {
-      "id": "f5f3acbd2676",
-      "title": "34,7 miljoner kronor till barncancerforskning vid Lunds universitet och Skånes universitetssjukhus | Barncancerfonden - Mynewsdesk",
-      "published": "2026-12-21T13:00:49+00:00",
-      "summary": "34,7 miljoner kronor till barncancerforskning vid Lunds universitet och Skånes universitetssjukhus | Barncancerfonden&nbsp;&nbsp;Mynewsdesk",
-      "sources": [
-        {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOS1VRcTJWVUZ1SUJPZkowRWRNM2FoWW9NaEs4eVFVZ1VFeGkzZVgxMGRvMVFtSWl5WmwxZktrX2RXbXpVeFRiRTcxdTgyRWNUT1RLMlVHRkhHRkFQYVdVc0tQYi1HeGttUDBuVnJxVGxPWEpnNnllUkkwT2V1THlTak5VOG1mVVhMMGI1X1NwZEM2N3lIaUNiZ25ZVmMwclo1eldRNnlCT29qOExTMGd1VTZKTUFMQ05pdXRjVTlhYVBuZGgzZDAzNnEzOE9GOW9lckNBMkFJSG0tU0NlZllmcWkzUzh4WlUwLUwtbVFNTWdXcnF0S290ZkFlazBnYmFFOE13ME93OGtCZVZsbFRtM05Vc0RIaTA5eldxYWtybGpXMzNaQzh0OWZuNlNwbXNMU0lnWENubnpreFUwOWh6TDhVMDlQNms1OVNTTTd4eDd6MDBDQnd6NXRJbmlaQQ?oc=5"
-        }
-      ],
-      "query": "Neuroblastom"
-    },
-    {
-      "id": "2be3b627367a",
-      "title": "Covid-19 kan utlösa sjukdomen POTS: \"Finns jättestor kunskapslucka\" - TV4 Nyheterna",
-      "published": "2026-12-24T06:09:49+00:00",
-      "summary": "Covid-19 kan utlösa sjukdomen POTS: \"Finns jättestor kunskapslucka\"&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "ac7561d1d7e4",
+      "title": "Charlotte om sambandet mellan kost och autism - TV4 Nyheterna",
+      "published": "2026-12-22T21:59:59+00:00",
+      "summary": "Charlotte om sambandet mellan kost och autism&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTh1YlBPcWtpeUVOZ1pUS3llU0R1VUNnWjB5RVFqNE51cGpRSWE3QjJBZjFiRXBVTlZNbXZGMDhYelU0UzIyYWpBTnlPZkhDazBFdEJjQ2xlWjE3S1BZTUU3X0YwSkxyaVNxU1NuTi1PVFlrTEFCZHBuSnRUQnRUc1hnNzZDSXVTLW1jS3RMRWFuamVYR00wTkFqMEhVUQ?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "ADHD"
     },
     {
-      "id": "3f678602db8b",
-      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel” - Expressen",
-      "published": "2026-12-21T12:35:06+00:00",
-      "summary": "Freja, 22, har POTS: ”Väntar på ett mirakel”&nbsp;&nbsp;Expressen",
+      "id": "9d013a5cbdc9",
+      "title": "Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna",
+      "published": "2026-12-22T17:32:01+00:00",
+      "summary": "Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD.&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
-          "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "ADHD"
     },
     {
-      "id": "5d76112d7f95",
-      "title": "Händer som blir lila i kallt väder bör väcka misstanke om Raynauds syndrom, vilket kan orsaka nekros. - Vietnam.vn",
-      "published": "2026-12-25T01:53:56+00:00",
-      "summary": "Händer som blir lila i kallt väder bör väcka misstanke om Raynauds syndrom, vilket kan orsaka nekros.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7f0c8d7b546b",
+      "title": "Stora brister i skolan för barn med NPF-diagnoser - TV4 Nyheterna",
+      "published": "2026-12-22T16:28:15+00:00",
+      "summary": "Stora brister i skolan för barn med NPF-diagnoser&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXdKMVRWa3VxREhfQ19TRERnUHp6cFVGUUt5N2JCMW5LanMybjBLejY5NzNOeUdCMXNEamtoS1AzdDUzWHlEZTQ5amZqcEs3R3hQM3J2Ry1XdlhjeDN4b1BONjdqYnQ0OUE3TklSTnZDUy1QLVo0elVMbzdVUHZSVFF5ajdFU0N5Ri1vMTRaZ1NTbTI3aGRWcjgtS0tHcXJ6VUE?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "564a936e419d",
+      "title": "Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna",
+      "published": "2026-12-22T12:38:15+00:00",
+      "summary": "Så klarar du relationen när ena partner har ADHD och bipolär sjukdom&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "1bdc42831b79",
+      "title": "Bara till jul-stjärnan Happy Jankell: “Jag har både autism och adhd” - Hänt",
+      "published": "2026-12-22T09:06:39+00:00",
+      "summary": "Bara till jul-stjärnan Happy Jankell: “Jag har både autism och adhd”&nbsp;&nbsp;Hänt",
+      "sources": [
+        {
+          "name": "Hänt",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXZ5bDlkZmhOYmY3RW0tc0Q2T1lMRkFWa3llSnpBVW5ZWGRTeXVkc1lBQk1qVkhRUXlkcUFIVFRNQWxrUC11YXZWWEU0dWFoSVc2Uk9TS3NYZDBxOUVUN2x1SnU3UTZKY2FXN2ppUFk0YzhuUEdISDNKeGRBOGRPU1dwXzVxUEU0QWdQVU8wRHVJYVBzWXYwWUd5a2owa1ph?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "3cfe1fd3e81e",
+      "title": "Sanningen om påståendet att IVF-barn är mer benägna att få autism: Titta inte bara på hur barnet blev till. - Vietnam.vn",
+      "published": "2026-12-22T05:02:28+00:00",
+      "summary": "Sanningen om påståendet att IVF-barn är mer benägna att få autism: Titta inte bara på hur barnet blev till.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUTRkai1Ocmd1ajAzVnE3UXBaUzJBRmhRWnFRbTRhLVg0RktRUXVZeklmamZLLWs1dWlUQVIzWnBIV055bEQ5a21qMjE0RVZQYXdDczFRMVRYMWZzMzJmTzQ0cUNRa2JSZmpZUVpnNUFHOG1iUzNjc3RmZW95bnBCb0Y3WHBKWnpvMV8zWHd5TFdSQ05PYWhkYjVFQnFURjJ1?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON2RDR0VFTlVWWXhJRkZjQldtSHpyamZIN2NFNHpNTUx0UjZFYnRtVEpYR1N6bG5ZNnpsUjZWQXpKeklscWJvZzJ3V0VYbHNScWhQVlZFRWJMdGhYWG0zT1hNWEU3RGtfTWQ1a01IQUl4dmxRQk5Mb0laSzNURWd2b2FFMHE2OUFGejlpb01PTF80ZFVSSEdCWkNxZFRhaWdfOEI3ZXJCLVE?oc=5"
         }
       ],
-      "query": "Raynauds fenomen"
+      "query": "ADHD"
     },
     {
-      "id": "8e68668c9fa0",
-      "title": "Var uppmärksam på autoimmuna sjukdomar och kroniska allergier under intensivt kallt väder. - Vietnam.vn",
-      "published": "2026-12-24T00:49:10+00:00",
-      "summary": "Var uppmärksam på autoimmuna sjukdomar och kroniska allergier under intensivt kallt väder.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b05bc40f208b",
+      "title": "Dottern får maxdoser efter diagnos av skandalpsykolog - Blekinge Läns Tidning",
+      "published": "2026-12-22T03:00:00+00:00",
+      "summary": "Dottern får maxdoser efter diagnos av skandalpsykolog&nbsp;&nbsp;Blekinge Läns Tidning",
+      "sources": [
+        {
+          "name": "Blekinge Läns Tidning",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcDQ1c2p2V3hfVGtQYWpzOWhFTU1ONnN1SndwaWdTRnlPVUFPQ1lxcEt1T3dlTWppVjRaWWFabXNTdFFTOHFWS3A4Vk9ZNl8weEcxMkJjOEFKa2JaSVVWTEM2VGRxYzN6TEVGa1pSQk1zZzdGNnp5OXJtWkRnQm5NSGRLYWFNeVN1?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "d3a7232c0534",
+      "title": "Efter BLT:s granskning: Bup backar – gör total genomgång av barnens mediciner - Blekinge Läns Tidning",
+      "published": "2026-12-21T17:55:26+00:00",
+      "summary": "Efter BLT:s granskning: Bup backar – gör total genomgång av barnens mediciner&nbsp;&nbsp;Blekinge Läns Tidning",
+      "sources": [
+        {
+          "name": "Blekinge Läns Tidning",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUpiLXpPOGZEd2twNEpIcGo0eWo1TFNrb09wUkpwZ3VCbWwtQTRqTks2cnhNUTFvTnZGMGU2RmdnY3E5eWR2QzdDZUpERl80X19iZ3ZEbVIyMzRlNldpMFZZcmpqaGtCUl9jck1OVHQ3V01QTE5nWk5kZTNPdWtCbU50cGZmR0Zkb1JPOFYxUHZVQS1pR2NXc0s1OVZQQUNBMlBBSw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "358291ee46bc",
+      "title": "Vem drabbas av akne? Hudläkaren reder ut - TV4 Nyheterna",
+      "published": "2026-12-19T15:49:21+00:00",
+      "summary": "Vem drabbas av akne? Hudläkaren reder ut&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnpCUTZUYjN0Y3NwNmtlNUNaLUtVbXZVQ1ZLRURNb2hJY01rRmNRZVBUb1ZwRUhTRzJGSUVyUkpyRkp2NjZlcnVSTGd3cWZFZzZHNTE5eXpFZm5WZERZYzlPc1hoRUlucjN3UXAtX3lrbUs3b1J4UEZuWU1UaEhqTXkyeXlXbERIV0hERjdHZ29oUQ?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "a0527b41e3ea",
+      "title": "Hur är D-vitamin relaterat till överlevnaden för cancerpatienter? - Vietnam.vn",
+      "published": "2026-12-24T11:22:02+00:00",
+      "summary": "Hur är D-vitamin relaterat till överlevnaden för cancerpatienter?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQlAtbVptYTFuZ0k5aEcwXzV0M2xhbmN1MjdPakQ1WW00YmNYd21RNVdaNGd3ak9NamNkU0FPaFhCVjdFbTFlaW43WUxSQVZYQkNFLTZLVzdyUlk4VEFHRmpiaWJrNXZybXV6RzhFTDZQc0RlN1pVeXE0Szk5eGg2eVljcXE5Z1BM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVTk1aTNFVHV6bXMybUhMVTFGZFM0STh0R1dsajVDWFFPZm1Qc1ptYmNHSDFfQXJ2eXViOHQ3MXZNLTBId2RHS1l5TXllM2pjU2RBSi00ZzFWNV9rdWxDakZmbEt3X3JZaTVqbTdLOW5KaDN2OWlTUHhOUGMtZl92WUdCbUhLMXFyVmRpUEV4dko2a0VLYmc?oc=5"
         }
       ],
-      "query": "Raynauds fenomen"
+      "query": "D-vitaminbrist"
     },
     {
-      "id": "9ad61b8f4ad5",
-      "title": "Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar. - Vietnam.vn",
-      "published": "2026-12-23T13:22:02+00:00",
-      "summary": "Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.&nbsp;&nbsp;Vietnam.vn",
+      "id": "14c8c358a7c0",
+      "title": "7 enkla sätt att hantera ledvärk på vintern - Vietnam.vn",
+      "published": "2026-12-21T00:05:32+00:00",
+      "summary": "7 enkla sätt att hantera ledvärk på vintern&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlVkw3cUc4dS02anpQZ2RmTVZfNktmQUdlQ2hEQm9qMW9STmgxME1QMmc2cEFJLXJNQnBfVW5KbDl4ekxTUDN4NnBMZzE3Q2ZrRWotTFRFaVF3eWtBUTI5bGxablBPcWxMTndTNW55dU5wWmdpeHc?oc=5"
         }
       ],
-      "query": "Raynauds fenomen"
+      "query": "D-vitaminbrist"
     },
     {
-      "id": "7bf3cb9aa400",
-      "title": "Cai Doi Vam, en by med torkad fisk, under Tet-säsongen. - Vietnam.vn",
-      "published": "2026-12-23T05:43:33+00:00",
-      "summary": "Cai Doi Vam, en by med torkad fisk, under Tet-säsongen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "10a162478f67",
+      "title": "Allvarliga konsekvenser av D-vitaminbrist - så mycket behöver du äta - TV4 Nyheterna",
+      "published": "2026-12-19T19:21:18+00:00",
+      "summary": "Allvarliga konsekvenser av D-vitaminbrist - så mycket behöver du äta&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHVadFF4by1hZmxVRUZ5eVVETFA2TTQxblV1U2w0aUI0QUdhOXdxMVc1d204dmJOUFUtM0N5TDVETHYwb3daNlU4YnJjYkozeWE5NzRvWE45SlBWUl90WVZHSHlFUFFkOENqYVJLc0pBSm1UYlV1R1h0R0Roc3VVNEFwSGdReGdfbk56NU9ISWMxMkxwdXpFZ3dlQUtjRVAydXR6X19JeWYtTHJBQnFDZkZaTXNoQQ?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "1e3d33da0c4a",
+      "title": "Sällsynt kluster av skelettcancerfall hos barn upptäckt i USA. - Vietnam.vn",
+      "published": "2026-12-21T06:01:30+00:00",
+      "summary": "Sällsynt kluster av skelettcancerfall hos barn upptäckt i USA.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wY0JacFZXbWlCM2Fub2NreGd5Z1QxdG8xekdnbi0tLVA1RXdKTWlMVkF2eC0wQVNkWXh6LVg4SHFKbTdwVy1WYlpCS3FRZGItcFRCWUdmM0VqWjNnOTgxRlpwckR0Wlhh?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVUh4QjdOekxlRkQwNVJJellsOU1DU0VMLVZDVE9tbGtYMk1CM0ZZSkVVQlhBenlhT3RhWV9HaFg0VHlqdW1ZUWFETEJNNzl1czhnVDZ2Rl9QNDVmZF9teUJyQk5IU0F6NG1pWlhzNDM4Mll4TldYVXdVdE5HVVJ1ZVJxWmhmUQ?oc=5"
         }
       ],
-      "query": "SCAD"
+      "query": "Ewings sarkom"
     },
     {
-      "id": "458b93bc8c9b",
-      "title": "CStone rapporterar att sugemalimab omfattas av ersättning i åtta länder - Securities.io",
-      "published": "2026-12-23T13:09:11+00:00",
-      "summary": "CStone rapporterar att sugemalimab omfattas av ersättning i åtta länder&nbsp;&nbsp;Securities.io",
+      "id": "95919e80268c",
+      "title": "Två poliser i kommunen donerar blod för att rädda en kritiskt sjuk patient. - Vietnam.vn",
+      "published": "2026-12-23T09:44:45+00:00",
+      "summary": "Två poliser i kommunen donerar blod för att rädda en kritiskt sjuk patient.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMFQ1LU9rdWFScm81VlE2ZkVsSWwtWmc3Zkt2UzFHd0JVWkZ5VjhLWEc1T0VTTnRNWnlrTHkyQnF1MlJQVUxmLTVmWWVlTUFmM0JTVlFkR0tBazV3bk1vRlNCcmZ6d0lqcjBaUHJZbV9jM0xha3NyZ1pZNm9TQk1aMWZfMGFSc0JrRlhhTTl4aTBIdw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSW1BOVExTldVYzRZcFVmQk15Tjh2TndiN2RmcGVVWlg2b3lpc1ZnUWpfY3pvdzNxMG1sWDQyYXljalpUMW1pRWNvLXJKWWtzbXRBRXJtUWRzX2oyS3A3c3V3QmVqeWswU1JGUmNIbDhDYzgwS3lubGNkZk03M3JDQUhUaktvM28?oc=5"
         }
       ],
-      "query": "Småcellig lungcancer"
+      "query": "Gikt"
+    },
+    {
+      "id": "4b9765c84378",
+      "title": "Två poliser från Si Ma Cai kommun donerade genast blod för att rädda en kritiskt sjuk patient. - Vietnam.vn",
+      "published": "2026-12-23T09:36:49+00:00",
+      "summary": "Två poliser från Si Ma Cai kommun donerade genast blod för att rädda en kritiskt sjuk patient.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMklnUktONmNMWmtoWDVEZXJ2eUJPNFpZTmFRUHV0NE9FcUVxZ3NQNHpzWUFTX2dvMlZ5TTUzXzBWX3pESk5BTjlsYzNFYzBqaE9uWGRldnhabFUtUzNyQWZabnloUWpPVmQ4UG9LSE03ZjhsU3FJMndwZHlIa0kyaU9VS1lyV2M3ZmFLcjBQRkxNcmdkeTZFX013T3JEd0pi?oc=5"
+        }
+      ],
+      "query": "Gikt"
+    },
+    {
+      "id": "22c29d815386",
+      "title": "Lova var rädd att Olle skulle dö – nu jagar de lyckan i vardagen - NSD",
+      "published": "2026-12-23T23:01:00+00:00",
+      "summary": "Lova var rädd att Olle skulle dö – nu jagar de lyckan i vardagen&nbsp;&nbsp;NSD",
+      "sources": [
+        {
+          "name": "NSD",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNVVZdWo0NDBXQU0tbEFHWVQ4Z1JxMGFEZTZMLUo3dVVWU18zMEtSaFlRZmdBakkxV25NMFNISF9ZWjdFVXRrYTN3bFJhUEpkNTRPUzNXUHMxTWl0TDNpTlc4ZnlubEc3Vzdmd0tUVzhIQ0RjNzhROFpadUVwNXdpRFR3UjIzWmQyNjhZX3dPZDFWQnVlS3U2dzZuRmtLYk5rbHNSeFp2MGRKclZWR1E?oc=5"
+        }
+      ],
+      "query": "Hodgkins lymfom"
+    },
+    {
+      "id": "ac5ebff59347",
+      "title": "Tom Blyth, skådespelaren från Hungerspelen som valde risk före ryktbarhet - Martin Cid Magazine",
+      "published": "2026-12-23T13:02:31+00:00",
+      "summary": "Tom Blyth, skådespelaren från Hungerspelen som valde risk före ryktbarhet&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnE3aFZ1enNXV09pVUMxcUg4LWtBd2xVQWZ1M1FCUHNWMmhxTk1oWDFHSDZFOXZwYWViNkE3U3JYNkI4QlFGcFlLaUZBcHlSbWRWNU1nam9qbmt2N3BfMjF0b1BXLTRvQ0QtTDI5VkliNklXWDQ3bGZDOHpuWnNSQlk5dXZmQ1RSN2tVYjdpeWRSRDVaY0RVS3RjTEp0S2tGVE5NRm1WenQ?oc=5"
+        }
+      ],
+      "query": "Hodgkins lymfom"
+    },
+    {
+      "id": "9a12d29e9a21",
+      "title": "Den unge mannen fick diagnosen leukemi vid 24 års ålder och är nu frisk efter 12 år. - Vietnam.vn",
+      "published": "2026-12-23T04:15:45+00:00",
+      "summary": "Den unge mannen fick diagnosen leukemi vid 24 års ålder och är nu frisk efter 12 år.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcG4wNHBzOVlpdFBJTHZKOTR2MWxpX2dtd0pWV012VmxNQ3NTSXVleVYtUldUWHNkTzhHM0pZazlXT0ozUW1Ic1ExaDdlQjlJajU4UEZKWXBSRXJWbUQ4NWtONjBXc0JGMDNqc2RhaDFuODFVVXN2My02MkYwLTMwaktCX1NjZ3FTcnVKc1F3?oc=5"
+        }
+      ],
+      "query": "Hodgkins lymfom"
     },
     {
       "id": "43e639babc99",
@@ -220,124 +337,7 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQktPd05NUGwwZ3QwVnN1WGt4bXQ0Yms3cC1qMWtMblQxaU5sNnI3YjdDMnVNVHZaNmpmT1dyYUNwSkdZX1MyYXJIUjBveG5JVGNqNzRhTjZ2TjlzaEwzUWtsM3hIYXl6VU9zOWxEN2ZaWVVMVW53R2tVMmdNYmNVSWVSVHd3WEtnNGZxVnBwSmM3aWl2aXhONzFiYzc?oc=5"
         }
       ],
-      "query": "Småcellig lungcancer"
-    },
-    {
-      "id": "1cd84389bdf5",
-      "title": "Quang Tris \"söner\" bidrar i tysthet med värde till samhället. - Vietnam.vn",
-      "published": "2026-12-23T09:28:46+00:00",
-      "summary": "Quang Tris \"söner\" bidrar i tysthet med värde till samhället.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWFnM1hDTF9ZSU9yaFlBcl9rQlRYanlacDB0SG9BcDJUcmdZRHR1UXYtSGsyTGFUQWFmM0pLb1JzMWlPTDlweUdad2x1RXFQLWdrLVlvVmd0UVJnc3RFNTN1S0JZY01aVF94eGhYaEdlRWJVbklfLWJhT1ZodlYxamR2MmpRemFNQ2x4Q2V5NkQxVmFZVjBJcA?oc=5"
-        }
-      ],
-      "query": "Tourettes syndrom"
-    },
-    {
-      "id": "88db1bc4760b",
-      "title": "Åtta filmer du inte får missa från 2026 - Fryksdalsbygden",
-      "published": "2026-12-22T18:34:00+00:00",
-      "summary": "Åtta filmer du inte får missa från 2026&nbsp;&nbsp;Fryksdalsbygden",
-      "sources": [
-        {
-          "name": "Fryksdalsbygden",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNREN6N2oyTERKYW0wd0pOQlB6ZUlLYkhBM2RodUJmYTV6MGxCQVUxR0NreWxhNnhxaTQ2bi1GMlZpT2h4Tm1IbkJzbEw0UGFQeWN0SWZ2LXIzZGtZV3lHTEdYZWk1UGJ3SWQyX1BfZFhnM3lFSjN6NGtfclZiaXB4WlJDVQ?oc=5"
-        }
-      ],
-      "query": "Tourettes syndrom"
-    },
-    {
-      "id": "d39e23e3cf74",
-      "title": "Föreningen prisas för arbete med npf-frågor - Lokalt i",
-      "published": "2026-12-22T06:05:15+00:00",
-      "summary": "Föreningen prisas för arbete med npf-frågor&nbsp;&nbsp;Lokalt i",
-      "sources": [
-        {
-          "name": "Lokalt i",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmVfQU1NYzhLOEZrRkFybGVQOGZNRkJuQ0V2QTVvYm12cm5yUEZCbVhxdWJPQmFVajIzbk4yOHZkWllVQmFNakNEYUV5Z2g5cmNEQ0VRMVRhZVJEcVR6dWZxOWx3TW5MOUt0U1Z2R1NhYTlXQVdzTVl1aWs1TFMwcA?oc=5"
-        }
-      ],
-      "query": "Tourettes syndrom"
-    },
-    {
-      "id": "1fe592460d2c",
-      "title": "Malou efter tio 6 november - TV4 Nyheterna",
-      "published": "2026-12-22T03:37:40+00:00",
-      "summary": "Malou efter tio 6 november&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmxXdG9VYnllRTBCRk45UlVTTHNwUm85RjN0eko3Z3JxdzVkbFgtWVgxNFpmczU2RnhyeGpMOV9VNmlFM1EycldwWlZPc0RWblVvMU5lOXcweFJ4bjNick0yWF8ybmdnWFYydU5OdkpIY2RiQ2htNDVrUU1YYnhDOGMxaHg?oc=5"
-        }
-      ],
-      "query": "Tourettes syndrom"
-    },
-    {
-      "id": "b33ca559940e",
-      "title": "Hälsenebristning orsakad av läkemedelskombination - Skillingaryd.nu",
-      "published": "2026-12-25T06:17:40+00:00",
-      "summary": "Hälsenebristning orsakad av läkemedelskombination&nbsp;&nbsp;Skillingaryd.nu",
-      "sources": [
-        {
-          "name": "Skillingaryd.nu",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS09ES3ozeFpUOFlJWHhwOEktVHUxVkhic00zaTlWbTdVbExqUDM1ME9ITWpfZlhMcE1FNG9Md3JIMW5DaW0zZ0RybXNDMDd6cWstdm9yNXV3OXg5VFNLMmZqa3JfZDhNMkFtb0pLTWhvUVR4eFhJLWlLWW9ldGxpWDZYa0Nmd1NVdC1YUnZxaFkyRmctNFZPWlRWbw?oc=5"
-        }
-      ],
-      "query": "Urinvägsinfektion"
-    },
-    {
-      "id": "c17632d04dba",
-      "title": "Jag har fyrahundra procent längre urinrör | Hjärta och hjärna - UR - Sveriges Radio",
-      "published": "2026-12-25T04:57:10+00:00",
-      "summary": "Jag har fyrahundra procent längre urinrör | Hjärta och hjärna - UR&nbsp;&nbsp;Sveriges Radio",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oYzFnMWJpSTg4RFBSc3FTcXBaUEl5em1ITmY3U2hIQy1Ud1VQU0ZSMXVqTmtnSURCekU1WkRDR0kyanJ3VFFRN0ZuOFFRZzVtUDh3cUpaOUFSbzRaUnlmcUFqdTQxdHR2a2NQSUZkMmE4QQ?oc=5"
-        }
-      ],
-      "query": "Urinvägsinfektion"
-    },
-    {
-      "id": "62696979c11e",
-      "title": "Här sågar han medicinering av dementa i Katrineholm - Katrineholms-Kuriren",
-      "published": "2026-12-23T08:00:00+00:00",
-      "summary": "Här sågar han medicinering av dementa i Katrineholm&nbsp;&nbsp;Katrineholms-Kuriren",
-      "sources": [
-        {
-          "name": "Katrineholms-Kuriren",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0VjX1pod282Q3c4ZEdLSEhOWnJqRWRDSHB6MjEwa04wVG5qSC1xREhvdE5CQ2w2dHJHLXpzcDV0WlhhZG5vQnBROXZsX0xGeDJIWkt0Z2xKX2RnUC1OeTl4bW0tcTBxdDRNb0liMmFwRWlOOEJiT0txaC1teXBvRWg3elZKdXh0OXlhN3Y4ZVlXbExybEk2ZHJOdDNaZklLQWgtbWVKWnhCU2JURWRTaFRod1cwc2c?oc=5"
-        }
-      ],
-      "query": "Urinvägsinfektion"
-    },
-    {
-      "id": "b43f5f8638ec",
-      "title": "Doktorn om Urinvägsinfektion: \"Undvik kraftiga antibiotikum, där är resistensrisken störst\" - TV4 Nyheterna",
-      "published": "2026-12-23T01:42:59+00:00",
-      "summary": "Doktorn om Urinvägsinfektion: \"Undvik kraftiga antibiotikum, där är resistensrisken störst\"&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2doTDI0MjR3ckVTNVBHY1h5alY2dFBvbEdTTkZmcXJiYm5XYjh5UzJHUnoxTnMydlZFNWNlWUtyR0didkVTS3dZbjlSNy1mNURFLXc3cTYwZWlYdW9TN28tck9zVElaN0xDNkVBZ3pxX2xYZ2N5ckJTTjlOZHE5dFBuZW5CR3FjaXNVdEVPeWpvaFQtRkxFS1NpSHM0TzRzTVgyOU1JLTctanc5bFlUdXhkWjB4WkRHU2hZMHNsa3gxaWY5ai12QzlqZEdyY0RBWmc?oc=5"
-        }
-      ],
-      "query": "Urinvägsinfektion"
-    },
-    {
-      "id": "e1e2df88998b",
-      "title": "Dödligt sjuk patient skickades hem med penicillin - Smålänningen",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "Dödligt sjuk patient skickades hem med penicillin&nbsp;&nbsp;Smålänningen",
-      "sources": [
-        {
-          "name": "Smålänningen",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0p5aFdDcVUtY3Q3SGdKU1Y1VjdldTRoUWtqaFQ5TENKblpkUmN1enRnV3RZV1MwMWNfRF9ab1dGYW93MDZrU3dFQzBQM0NoVE1BenQyWlFrWC1TWUJLX3BQWVJtQTRpUUtlMVJhVU1uZXpoR1lTS1U1aS1mVmEycXFJOWVCS0FsbHc1T1Z5Zw?oc=5"
-        }
-      ],
-      "query": "Urinvägsinfektion"
+      "query": "Hodgkins lymfom"
     }
   ]
 }
