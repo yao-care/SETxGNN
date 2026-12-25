@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om Urinvägsinfektion (urinary tract infection)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om Urinvägsinfektion (urinary tract infection). 4 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om Urinvägsinfektion (urinary tract infection). 5 artiklar, 1 relaterade läkemedel."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om Urinvägsinfektion (urinary tract infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Urinvägsinfektion (urinary tract infection)?">
-<strong>Urinvägsinfektion (urinary tract infection)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>Urinvägsinfektion (urinary tract infection)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”Urinvägsinfektion” och
 </ul>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Doktorn om Urinvägsinfektion: "Undvik kraftiga antibiotikum, där är resistensrisken störst" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2doTDI0MjR3ckVTNVBHY1h5alY2dFBvbEdTTkZmcXJiYm5XYjh5UzJHUnoxTnMydlZFNWNlWUtyR0didkVTS3dZbjlSNy1mNURFLXc3cTYwZWlYdW9TN28tck9zVElaN0xDNkVBZ3pxX2xYZ2N5ckJTTjlOZHE5dFBuZW5CR3FjaXNVdEVPeWpvaFQtRkxFS1NpSHM0TzRzTVgyOU1JLTctanc5bFlUdXhkWjB4WkRHU2hZMHNsa3gxaWY5ai12QzlqZEdyY0RBWmc?oc=5)
+
+2026-12-23
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2doTDI0MjR3ckVTNVBHY1h5alY2dFBvbEdTTkZmcXJiYm5XYjh5UzJHUnoxTnMydlZFNWNlWUtyR0didkVTS3dZbjlSNy1mNURFLXc3cTYwZWlYdW9TN28tck9zVElaN0xDNkVBZ3pxX2xYZ2N5ckJTTjlOZHE5dFBuZW5CR3FjaXNVdEVPeWpvaFQtRkxFS1NpSHM0TzRzTVgyOU1JLTctanc5bFlUdXhkWjB4WkRHU2hZMHNsa3gxaWY5ai12QzlqZEdyY0RBWmc?oc=5)
+
+---
 
 ### [Finns två sorters urinvägsinfektion: ”Kan i värsta fall drabbas av blodförgiftning” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlIzSGNQZzhZLW0wM0cxbWszdnZ1dGVZMkVaMzFQVjN2dXdwWWFZZEdoOXFiczFTR09vUkphUmoySUlBRUpBNG9tY0JIbHZ3S29lUmM0bFZtYlh0SUdzOU9ZcHNyR2xYaFFleldVMF94SUppRGswWFZId2VPMU5QMUhrdUxzODk0UUdubzZSSHUyU25hTW5Nd0l3cl9tNHJFRktFdGpHdnRGZmVycjVQaUtfd05fXzFpVmlCU1VZdFgwQ1c1SEVxRQ?oc=5)
 
