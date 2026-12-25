@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (24)
+## Relaterade nyheter (26)
+
+### [Blodgrupper med lägre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMicEFVX3lxTE1pd2k1a18wV2FOcTVrdGxZcXVFTDRuM2Ftd0E1cUdPU2g1bUV4OWdkd0t4Snc1aXF5MFRod1R4YzhkUldkV3pHZ25BZlQxdDJDc2NsVXQwZXdOdTlWSWp6ZndyM0k4d3hwOWNBSEdLZWs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hjärt-kärlsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärt-kärlsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTE1pd2k1a18wV2FOcTVrdGxZcXVFTDRuM2Ftd0E1cUdPU2g1bUV4OWdkd0t4Snc1aXF5MFRod1R4YzhkUldkV3pHZ25BZlQxdDJDc2NsVXQwZXdOdTlWSWp6ZndyM0k4d3hwOWNBSEdLZWs?oc=5)
+
+---
+
+### [Studie: Postcovid ökar risk för hjärtsjukdomar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hjärtsjukdomar</span> <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdomar” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
+
+---
 
 ### [Ultraprocessad mat fördubblar risken för obotlig hjärtsvikt.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTlkzXzF6N0tDdGpKdFpwaDdxb2lJMjU4aFNGNXJwWHVTem4zQU5ub0l5OVJkVUhadkhZdEJtSzM1UWJXd2pyaFBxUUxrOFItWWpfYVRNR2xEaE9JNDFFclJpeXdBVDc4OWotamRKWDh4cW1lamJELUNzcGxXM2VMdUNWTEdZdnd2VEhhSlQ4ck4?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Imipenem. 9 förutsagda indikationer."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Imipenem?">
-<strong>Imipenem</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Imipenem</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Imipenem med de 
 <li>diffus sklerodermi (diffuse scleroderma)</li>
 <li>paratyfoidfeber (paratyphoid fever)</li>
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella</span></li>
-<li>sinusitis</li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 bihåleinflammation</span></li>
 <li>chronic rhinosinusitis</li>
 <li>typhoid fever</li>
 <li>chronic ethmoidal sinusitis</li>
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Imipenem med de 
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (12)
+
+### [Ihållande bihåleinflammation som inte svarar på behandling: När är kirurgi nödvändig?](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdzlXUzB5Nk92bjVJcTRnT2lFLVBCUGRQczV2TGh3SGJtSUQ1Q3MtalF2cUxsMzM3ODV5RVJ0UmJpXy1RQ2JxR2xSTGVLM1FyTFo2aFJwYm9uMFZfM3oycHllOVpRR25JYlRtUVVMWGRSQ0tfZ2dlQ2ZrajkySE94OWEyZUpIRG0zN0trT2t0MjZkQjA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">bihåleinflammation</span>
+
+<span class="news-basis">Koppling: “bihåleinflammation” → förutsagd indikation ”sinusitis” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdzlXUzB5Nk92bjVJcTRnT2lFLVBCUGRQczV2TGh3SGJtSUQ1Q3MtalF2cUxsMzM3ODV5RVJ0UmJpXy1RQ2JxR2xSTGVLM1FyTFo2aFJwYm9uMFZfM3oycHllOVpRR25JYlRtUVVMWGRSQ0tfZ2dlQ2ZrajkySE94OWEyZUpIRG0zN0trT2t0MjZkQjA?oc=5)
+
+---
 
 ### [Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
 

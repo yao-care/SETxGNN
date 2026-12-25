@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hjärtsvikt (heart disease)"
+title: "Nyheter om hjärt-kärlsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärtsvikt (heart disease). 24 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 26 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# Nyheter om hjärtsvikt (heart disease)
+# Nyheter om hjärt-kärlsjukdom (heart disease)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om hjärtsvikt (heart disease)?">
-<strong>hjärtsvikt (heart disease)</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om hjärt-kärlsjukdom (heart disease)?">
+<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”hjärtsvikt” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”hjärt-kärlsjukdom” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärtsvikt” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (24)
+## Relaterade nyheter (26)
+
+### [Blodgrupper med lägre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMicEFVX3lxTE1pd2k1a18wV2FOcTVrdGxZcXVFTDRuM2Ftd0E1cUdPU2g1bUV4OWdkd0t4Snc1aXF5MFRod1R4YzhkUldkV3pHZ25BZlQxdDJDc2NsVXQwZXdOdTlWSWp6ZndyM0k4d3hwOWNBSEdLZWs?oc=5)
+
+2026-12-25
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTE1pd2k1a18wV2FOcTVrdGxZcXVFTDRuM2Ftd0E1cUdPU2g1bUV4OWdkd0t4Snc1aXF5MFRod1R4YzhkUldkV3pHZ25BZlQxdDJDc2NsVXQwZXdOdTlWSWp6ZndyM0k4d3hwOWNBSEdLZWs?oc=5)
+
+---
+
+### [Studie: Postcovid ökar risk för hjärtsjukdomar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
+
+2026-12-24
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
+
+---
 
 ### [Ultraprocessad mat fördubblar risken för obotlig hjärtsvikt.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTlkzXzF6N0tDdGpKdFpwaDdxb2lJMjU4aFNGNXJwWHVTem4zQU5ub0l5OVJkVUhadkhZdEJtSzM1UWJXd2pyaFBxUUxrOFItWWpfYVRNR2xEaE9JNDFFclJpeXdBVDc4OWotamRKWDh4cW1lamJELUNzcGxXM2VMdUNWTEdZdnd2VEhhSlQ4ck4?oc=5)
 

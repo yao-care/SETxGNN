@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjärnblödning (intracerebral hemorrhage)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärnblödning (intracerebral hemorrhage). 17 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om hjärnblödning (intracerebral hemorrhage). 19 artiklar, 3 relaterade läkemedel."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om hjärnblödning (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärnblödning (intracerebral hemorrhage)?">
-<strong>hjärnblödning (intracerebral hemorrhage)</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>hjärnblödning (intracerebral hemorrhage)</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,11 +32,27 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärnblödning” och li
 </ul>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (19)
+
+### [Åtalas efter brutal misshandel – kvinna fick fraktur och hjärnblödning](https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2o1MnhhU3hVRDg3TENqS0dBSlRfTGdXLThxM1U0OW80LTluZjFYVElYUDBzMHRreUdaTUNiTVlaZW40bUxMbWduUEt0d1FZSkZ6NHkza3FyeEc1VUVEdHNCNHVKeFdpMURHM285NEVkSEJBdFZPbUQ4YUVCclQ3dktMQzEwbEtiOFV4T3ROSnJVTjl5VXBJYkRDeERBRVJMTjdR?oc=5)
+
+2026-12-25
+
+Källa: [Ljusnan](https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2o1MnhhU3hVRDg3TENqS0dBSlRfTGdXLThxM1U0OW80LTluZjFYVElYUDBzMHRreUdaTUNiTVlaZW40bUxMbWduUEt0d1FZSkZ6NHkza3FyeEc1VUVEdHNCNHVKeFdpMURHM285NEVkSEJBdFZPbUQ4YUVCclQ3dktMQzEwbEtiOFV4T3ROSnJVTjl5VXBJYkRDeERBRVJMTjdR?oc=5)
+
+---
+
+### [Mobil polis donerar blodplättar för att rädda patient i kritiskt tillstånd med hjärnblödning.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFE4RjN4WHVmOE9kRzBoUEowRm1OS3p6V3VNcS1sakdUbWdOVnQ3YzNrUXp3VFgtT0VKLVpqSm1QeGFOYmU0ODZYUnJoQi1WbTRJN0pMMWxLWS1tSGxJN2xmTk1CdmZuVDZmUm9SaW1CNks5Smw0RlZLZTZ3VVByQ252N2xRV1JRMXd6MVdSLVR5Yi1vNmJRa1ZxNUZIVEdUWjNtOTcxUEFPUmZC?oc=5)
+
+2026-12-25
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFE4RjN4WHVmOE9kRzBoUEowRm1OS3p6V3VNcS1sakdUbWdOVnQ3YzNrUXp3VFgtT0VKLVpqSm1QeGFOYmU0ODZYUnJoQi1WbTRJN0pMMWxLWS1tSGxJN2xmTk1CdmZuVDZmUm9SaW1CNks5Smw0RlZLZTZ3VVByQ252N2xRV1JRMXd6MVdSLVR5Yi1vNmJRa1ZxNUZIVEdUWjNtOTcxUEFPUmZC?oc=5)
+
+---
 
 ### [Hans Wiklund har drabbats av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
 
-2026-12-22
+2026-12-24
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
 

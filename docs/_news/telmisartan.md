@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Telmisartan. 9 förutsagda indikationer."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Telmisartan?">
-<strong>Telmisartan</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Telmisartan</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,31 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Telmisartan med 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (19)
+
+### [Åtalas efter brutal misshandel – kvinna fick fraktur och hjärnblödning](https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2o1MnhhU3hVRDg3TENqS0dBSlRfTGdXLThxM1U0OW80LTluZjFYVElYUDBzMHRreUdaTUNiTVlaZW40bUxMbWduUEt0d1FZSkZ6NHkza3FyeEc1VUVEdHNCNHVKeFdpMURHM285NEVkSEJBdFZPbUQ4YUVCclQ3dktMQzEwbEtiOFV4T3ROSnJVTjl5VXBJYkRDeERBRVJMTjdR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Ljusnan](https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2o1MnhhU3hVRDg3TENqS0dBSlRfTGdXLThxM1U0OW80LTluZjFYVElYUDBzMHRreUdaTUNiTVlaZW40bUxMbWduUEt0d1FZSkZ6NHkza3FyeEc1VUVEdHNCNHVKeFdpMURHM285NEVkSEJBdFZPbUQ4YUVCclQ3dktMQzEwbEtiOFV4T3ROSnJVTjl5VXBJYkRDeERBRVJMTjdR?oc=5)
+
+---
+
+### [Mobil polis donerar blodplättar för att rädda patient i kritiskt tillstånd med hjärnblödning.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFE4RjN4WHVmOE9kRzBoUEowRm1OS3p6V3VNcS1sakdUbWdOVnQ3YzNrUXp3VFgtT0VKLVpqSm1QeGFOYmU0ODZYUnJoQi1WbTRJN0pMMWxLWS1tSGxJN2xmTk1CdmZuVDZmUm9SaW1CNks5Smw0RlZLZTZ3VVByQ252N2xRV1JRMXd6MVdSLVR5Yi1vNmJRa1ZxNUZIVEdUWjNtOTcxUEFPUmZC?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFE4RjN4WHVmOE9kRzBoUEowRm1OS3p6V3VNcS1sakdUbWdOVnQ3YzNrUXp3VFgtT0VKLVpqSm1QeGFOYmU0ODZYUnJoQi1WbTRJN0pMMWxLWS1tSGxJN2xmTk1CdmZuVDZmUm9SaW1CNks5Smw0RlZLZTZ3VVByQ252N2xRV1JRMXd6MVdSLVR5Yi1vNmJRa1ZxNUZIVEdUWjNtOTcxUEFPUmZC?oc=5)
+
+---
 
 ### [Hans Wiklund har drabbats av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
 
-2026-12-22 <span class="news-indication-tag">hjärnblödning</span>
+2026-12-24 <span class="news-indication-tag">hjärnblödning</span>
 
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 

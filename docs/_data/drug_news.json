@@ -85,12 +85,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nyheter om Amlodipine",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nyheter om hjärnblödning (intracerebral hemorrhage)",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/amsacrine/": [
@@ -340,12 +340,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheter om Cilastatin",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
       "count": 11
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Nyheter om bihåleinflammation (sinusitis)",
+      "count": 1
     }
   ],
   "/drugs/cisatracurium/": [
@@ -864,7 +869,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nyheter om Famciclovir",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/chickenpox/",
@@ -874,7 +879,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nyheter om postcovid (sequela of covid-19)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/famotidine/": [
@@ -1045,12 +1050,17 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheter om Imipenem",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
       "count": 11
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Nyheter om bihåleinflammation (sinusitis)",
+      "count": 1
     }
   ],
   "/drugs/ipratropium/": [
@@ -1370,12 +1380,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Nyheter om Niclosamide",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nyheter om hjärtsvikt (heart disease)",
-      "count": 24
+      "title": "Nyheter om hjärt-kärlsjukdom (heart disease)",
+      "count": 26
     }
   ],
   "/drugs/nitrofurantoin/": [
@@ -1606,12 +1616,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Nyheter om Ramipril",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nyheter om hjärnblödning (intracerebral hemorrhage)",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/rifabutin/": [
@@ -1862,12 +1872,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Nyheter om Telmisartan",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nyheter om hjärnblödning (intracerebral hemorrhage)",
-      "count": 17
+      "count": 19
     }
   ],
   "/drugs/tenoxicam/": [
