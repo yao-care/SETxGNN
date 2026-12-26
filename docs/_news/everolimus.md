@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Everolimus. 8 förutsagda indikationer."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Everolimus
@@ -41,6 +41,76 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Everolimus med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Forskaren: Individanpassad immunterapi kan bota cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2JaZmhZc0gyclVyckUzbW5JNXZrMnlydEc0T2xPcUJib1k5ZlFQUEhFSmo1czMwWGZtTzYwYXk5blhBN2h1YjdGY2s3T1pZWFVpSWU0UHU2eU1nZFUtLXlBNmxpMng0bUxLQU1vbGhDbGw4X0k2UXRFMWFLRTIyNmhsLUVsVWdxUUhLOE1WYnZQTHV1LUJiWV8zSGNmWTV6QjJYbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2JaZmhZc0gyclVyckUzbW5JNXZrMnlydEc0T2xPcUJib1k5ZlFQUEhFSmo1czMwWGZtTzYwYXk5blhBN2h1YjdGY2s3T1pZWFVpSWU0UHU2eU1nZFUtLXlBNmxpMng0bUxLQU1vbGhDbGw4X0k2UXRFMWFLRTIyNmhsLUVsVWdxUUhLOE1WYnZQTHV1LUJiWV8zSGNmWTV6QjJYbw?oc=5)
+
+---
+
+### [Agneta förlorade sin ungdomskärlek i cancer: ”Det blev en tystnad”](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkhUSXhPRURPQlh6amFBUExpNTFNMmRRSlZ2NW1rS29uNGpaQWw4RThKLV8zZGpVemt1MWJXeXo0VHdxQXZrMHFMS09RMG5wY0tlMFZxSXhaTWVGaWZBQ1VucDhnMkdMdmlJelRUZHk0dGVld2UxZWd2dnBVMFRucjcya3d4eVFsM1Z5cUZpY3ZLZHFhb2QxNmFVT0wzLXRvQjlGc3JwWGUwV1V6ZWFFdU9rQ0RjYV9Cb2tNLU1FaDJzNkM5WHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
+
+Källa: [Mölndals-Posten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkhUSXhPRURPQlh6amFBUExpNTFNMmRRSlZ2NW1rS29uNGpaQWw4RThKLV8zZGpVemt1MWJXeXo0VHdxQXZrMHFMS09RMG5wY0tlMFZxSXhaTWVGaWZBQ1VucDhnMkdMdmlJelRUZHk0dGVld2UxZWd2dnBVMFRucjcya3d4eVFsM1Z5cUZpY3ZLZHFhb2QxNmFVT0wzLXRvQjlGc3JwWGUwV1V6ZWFFdU9rQ0RjYV9Cb2tNLU1FaDJzNkM5WHc?oc=5)
+
+---
+
+### [Flera framsteg i kampen mot cancer under året – ger hopp för sjuka](https://news.google.com/rss/articles/CBMimAFBVV95cUxNYk1EVnl5eDltZkI5aDQwMWZpMDJNU2hDQk5kVm1QcGtHa0xpRzJYSTdLbWk0emoyVUZPQ191allqakZkb1Bnd1RaS1BwQWlwM2VOVHE4Ym5VOWFpcmkwOHlkRTRwdldxS25mUkN1RVpKUzJIMTBfeTJQd1BiZ2s0Z3FTcDNJTVRrMnlzelB6QTA1clI2MHpXdA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
+
+Källa: [News55](https://news.google.com/rss/articles/CBMimAFBVV95cUxNYk1EVnl5eDltZkI5aDQwMWZpMDJNU2hDQk5kVm1QcGtHa0xpRzJYSTdLbWk0emoyVUZPQ191allqakZkb1Bnd1RaS1BwQWlwM2VOVHE4Ym5VOWFpcmkwOHlkRTRwdldxS25mUkN1RVpKUzJIMTBfeTJQd1BiZ2s0Z3FTcDNJTVRrMnlzelB6QTA1clI2MHpXdA?oc=5)
+
+---
+
+### [Ny medicin kan bromsa dödlig cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ncWlzZmM3WG5TS2NXclliUjdHR3k5T01hV3ptN25uX1NUcjB0S3R0UlpXb19GSGJZc05WbkdQSzc0TmhPOUY1NEFjUFhueDBHVk1zUEhUWWxlZmtIRGRmMEhaT0RwU1dsTjF6dlFxeFprUzRtbU9RT0wyZ2I?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ncWlzZmM3WG5TS2NXclliUjdHR3k5T01hV3ptN25uX1NUcjB0S3R0UlpXb19GSGJZc05WbkdQSzc0TmhPOUY1NEFjUFhueDBHVk1zUEhUWWxlZmtIRGRmMEhaT0RwU1dsTjF6dlFxeFprUzRtbU9RT0wyZ2I?oc=5)
+
+---
+
+### [Vänta inte till medelåldern med att oroa dig för kolorektal cancer, varnar läkare baserat på fallet med en 17-årig patient.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQemtOenU5MW5lTDR0b0lGcDlvbzlpOXhyLUxVamdkaEV3SUVXUnpCVmdnSUhEVmFCRFdjNlFuNm9VcE9sSWlwTjByV2M0MWw2UllwLWVRUDBaMnotYUJKTlhQNm1MeWpfVEEtemlmYnpNRHlnUlRFLXJPM05URTVDa1cwYTliV2U5VDg0ZTYwdk5odk9IMXhTSm1OaWpoLU4zUHpNcFJPRV9ZZWNXZlNR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQemtOenU5MW5lTDR0b0lGcDlvbzlpOXhyLUxVamdkaEV3SUVXUnpCVmdnSUhEVmFCRFdjNlFuNm9VcE9sSWlwTjByV2M0MWw2UllwLWVRUDBaMnotYUJKTlhQNm1MeWpfVEEtemlmYnpNRHlnUlRFLXJPM05URTVDa1cwYTliV2U5VDg0ZTYwdk5odk9IMXhTSm1OaWpoLU4zUHpNcFJPRV9ZZWNXZlNR?oc=5)
+
+---
+
+### [Vaccin mot cancer kan komma ut på marknaden snart - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRERPMFljY0xxUE1yOUl3eV9DY1FtNjFNQ1RvU1F5MHluRG84NW41Zi03U3JSVnh3MDZxSDlOTy1GMkJQMlByMDRnS3FyMV9FSXd6eTVzWkRsVExKWG0wWXA4VTZNMXVFZTZlcDNPU21mb0lHeXBFS3dBaS1ra01TU212dUhfT0xlbTd5UnFZYw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRERPMFljY0xxUE1yOUl3eV9DY1FtNjFNQ1RvU1F5MHluRG84NW41Zi03U3JSVnh3MDZxSDlOTy1GMkJQMlByMDRnS3FyMV9FSXd6eTVzWkRsVExKWG0wWXA4VTZNMXVFZTZlcDNPU21mb0lHeXBFS3dBaS1ra01TU212dUhfT0xlbTd5UnFZYw?oc=5)
+
+---
+
+### [Frida fick cancer – två gånger: ”Var jätterädd för att dö” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkhieVVrODVSSXZzYXRqVzFld0tIa19uTVZaTjF6LU5BdEFwV2FGbE9QT3g3WUpOZ3Q0MEszN0hudi1rcHk0Yk5Ndl9fU3YzR3JWempzd1YtaURkU1V3MzY3UDdQTUNnTUd6UW0yejVsajU5ZlBwQzZmdzI2MlpYOVpscVdhX0ZFbGYwcmxRb1ZIQ04zQkczMWF1QkllcnJCSDJwVA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkhieVVrODVSSXZzYXRqVzFld0tIa19uTVZaTjF6LU5BdEFwV2FGbE9QT3g3WUpOZ3Q0MEszN0hudi1rcHk0Yk5Ndl9fU3YzR3JWempzd1YtaURkU1V3MzY3UDdQTUNnTUd6UW0yejVsajU5ZlBwQzZmdzI2MlpYOVpscVdhX0ZFbGYwcmxRb1ZIQ04zQkczMWF1QkllcnJCSDJwVA?oc=5)
+
+---
 
 ### [En 11-årig pojke med svullen mage fick diagnosen cancer; hans föräldrar blev chockade när de fick veta om hans vanor.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVo2NWlrVDRyU3l0VTBCdHdWZUJnZWJoTDdud0Q4Z3FhNFF6TkMtbHJxNkxwYUJzUndLRFplSHp1bXV0ZThfRXdtb0ZBRFRnMVpyblpJenZnVGdyOHRsbnM2X3BVWmFJbGFmRmVqTi10Q3RoblM3b3dvOVptcURsYXBWVFdoVEswRC14RWVmQUNxdTR2Z2hCUlBMQTdtSTMxQkhlRkljU0lGWDBJa3ZHcDFkWUlQSDE1?oc=5)
 
@@ -239,16 +309,6 @@ Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMigAFBVV95cUxOW
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVFKN09vcEp3LWdMWWxRYnIzS0l3N2hsTmFzXzhVTTZpQXRkMkJ6cG9qVWZPbjl3TTltV3JSR19yV1B0OFVmZnhzam9lcE50QVE2QUZ1QWwxQl93Ujhxbmx4b1NzZW84Y0NweDhqX3dfOFpNYlRMcFlFYjBLRkQyVzVWVzlicGhjS3czRmNMM2I?oc=5)
-
----
-
-### [Ny medicin kan bromsa dödlig cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ncWlzZmM3WG5TS2NXclliUjdHR3k5T01hV3ptN25uX1NUcjB0S3R0UlpXb19GSGJZc05WbkdQSzc0TmhPOUY1NEFjUFhueDBHVk1zUEhUWWxlZmtIRGRmMEhaT0RwU1dsTjF6dlFxeFprUzRtbU9RT0wyZ2I?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ncWlzZmM3WG5TS2NXclliUjdHR3k5T01hV3ptN25uX1NUcjB0S3R0UlpXb19GSGJZc05WbkdQSzc0TmhPOUY1NEFjUFhueDBHVk1zUEhUWWxlZmtIRGRmMEhaT0RwU1dsTjF6dlFxeFprUzRtbU9RT0wyZ2I?oc=5)
 
 ---
 
@@ -479,66 +539,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGV
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
 
 Källa: [Metro Mode](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0FJdUFTTENoMjlDNnZLc24zcGVFSUpoLVRVM2VKbFI2VVE3UUt2R1JXd2lCLWNVWjc1UHdBcGdBTU9NcndMZXlQRDhOU0dzeU0xVFVUUnhPZ2RuQ3VVdWxBd3Q5OWJseGF1RW1OYWY3M2NfN2hZRTE0UEF5dmtQaDU1VXBaS1RvYVNwSDhnS29lY0NJVDM3QjNSSktvempwMUxkcWdoOEk4YUxZNFE?oc=5)
-
----
-
-### [Livsviktiga ord faller bort i journalsystem: ”inga tecken på tumör”](https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdDbWJQbGRaVGc4eUtUT2daRV9xd3FJVU1fQk51UXhvYjkxQUZpOGRXNENsYTJUQjIxaDVUU0VRNnM0M1loZHlMUWhPNXpSQk9sOFF4RC1odlRqWXZtWUxwU2pMeDNuRUVHQTc3TDNFVEFiekgxY1RONkJINy1fVFY4cmVaWXZWWjNrQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
-
-Källa: [Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdDbWJQbGRaVGc4eUtUT2daRV9xd3FJVU1fQk51UXhvYjkxQUZpOGRXNENsYTJUQjIxaDVUU0VRNnM0M1loZHlMUWhPNXpSQk9sOFF4RC1odlRqWXZtWUxwU2pMeDNuRUVHQTc3TDNFVEFiekgxY1RONkJINy1fVFY4cmVaWXZWWjNrQQ?oc=5)
-
----
-
-### [Att äta stora mängder av den här typen av kött ökar risken att dö av cancer.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTZKa1pibUg5S0RlYkViN19Wc3BpWmdBVWs1LUdhamp4NXBsUW5OdEs4OGhseUEzU0VyWkduLUpiRGstdEZSWnpnUzFHR0RpTzlPMTNoUFAtN2lQOWh1N1dhWXRoWWdtWXpacFo3MTV4Y19PZ1R6S1A0NEZKNjdqRHdUUjl1ZzFVUUVV?oc=5)
-
----
-
-### [AI upptäcker njurtumörer som läkare förbiser, vilket öppnar upp möjligheter till tidig upptäckt av cancer.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcTFKN2VsNDNBb2l4aUt2M2RFdVczdUJIcUV2NkpNU3cxTDdZR3g0UnltNlJFZEhzcS1oUVY2cTNRcE4xT0xmUDVSVmZQQTZGT0VoRXRtSnl2QmVkVVBHaFlpeklObmxZdEdQNVJkSWlkcmNqLWJnOVVzMW9lNEx1eFB4VUpoaDVyWjhYWEpOUzQwai1jRGxraGVpNzJ5Ty01b0stTTNRZTdhTDBRZ1E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcTFKN2VsNDNBb2l4aUt2M2RFdVczdUJIcUV2NkpNU3cxTDdZR3g0UnltNlJFZEhzcS1oUVY2cTNRcE4xT0xmUDVSVmZQQTZGT0VoRXRtSnl2QmVkVVBHaFlpeklObmxZdEdQNVJkSWlkcmNqLWJnOVVzMW9lNEx1eFB4VUpoaDVyWjhYWEpOUzQwai1jRGxraGVpNzJ5Ty01b0stTTNRZTdhTDBRZ1E?oc=5)
-
----
-
-### [En 18-årig flicka hade en tumör nära ögat; läkare från två sjukhus samarbetade vid operationen.](https://news.google.com/rss/articles/CBMingFBVV95cUxQZXVaVm1leFRaNE9KdTJLNlJ6WFVoVGlDWkI2NmZTbkdNYktaX29NOUdDQkc1Zk9oWm1lcHVsbUJpQUl6OWtMMjBLRDdyRWp1b1hoT09TQzJMbExyRTlLanNrQ3Q3bkRaOFQ1bEx1Q2VLZ2hGeUE3V0tiQmFLSDBpeVVWNzhmamlwNE13WWV3VkZWTkh0bE43X0doMzlxQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQZXVaVm1leFRaNE9KdTJLNlJ6WFVoVGlDWkI2NmZTbkdNYktaX29NOUdDQkc1Zk9oWm1lcHVsbUJpQUl6OWtMMjBLRDdyRWp1b1hoT09TQzJMbExyRTlLanNrQ3Q3bkRaOFQ1bEx1Q2VLZ2hGeUE3V0tiQmFLSDBpeVVWNzhmamlwNE13WWV3VkZWTkh0bE43X0doMzlxQQ?oc=5)
-
----
-
-### [Kvinnas ryggsmärta togs inte på allvar – dog i cancer - Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVM4ekZBb3BxVEdwNlAyTVFWZDdkUmlNM1pRajFiQUR0Y3RuSXRGVWpkT092Y0RUTm9GT2xtLWd3aEdsQ29wZ3cxNk5jVWhIR1JhZmJDUmVuVmRjT3FaY3NHSlJMY0hVUG9CTVM1RkZMSEZFOHJCWlYxcDNSdExwLVpsTkE1UHpCTzZaSl9ROS0wQ0k?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVM4ekZBb3BxVEdwNlAyTVFWZDdkUmlNM1pRajFiQUR0Y3RuSXRGVWpkT092Y0RUTm9GT2xtLWd3aEdsQ29wZ3cxNk5jVWhIR1JhZmJDUmVuVmRjT3FaY3NHSlJMY0hVUG9CTVM1RkZMSEZFOHJCWlYxcDNSdExwLVpsTkE1UHpCTzZaSl9ROS0wQ0k?oc=5)
-
----
-
-### [Agneta förlorade sin ungdomskärlek i cancer: ”Det är tomt”](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkhUSXhPRURPQlh6amFBUExpNTFNMmRRSlZ2NW1rS29uNGpaQWw4RThKLV8zZGpVemt1MWJXeXo0VHdxQXZrMHFMS09RMG5wY0tlMFZxSXhaTWVGaWZBQ1VucDhnMkdMdmlJelRUZHk0dGVld2UxZWd2dnBVMFRucjcya3d4eVFsM1Z5cUZpY3ZLZHFhb2QxNmFVT0wzLXRvQjlGc3JwWGUwV1V6ZWFFdU9rQ0RjYV9Cb2tNLU1FaDJzNkM5WHc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L3)</span>
-
-Källa: [Mölndals-Posten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkhUSXhPRURPQlh6amFBUExpNTFNMmRRSlZ2NW1rS29uNGpaQWw4RThKLV8zZGpVemt1MWJXeXo0VHdxQXZrMHFMS09RMG5wY0tlMFZxSXhaTWVGaWZBQ1VucDhnMkdMdmlJelRUZHk0dGVld2UxZWd2dnBVMFRucjcya3d4eVFsM1Z5cUZpY3ZLZHFhb2QxNmFVT0wzLXRvQjlGc3JwWGUwV1V6ZWFFdU9rQ0RjYV9Cb2tNLU1FaDJzNkM5WHc?oc=5)
 
 ---
 

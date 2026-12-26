@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Desogestrel. 10 förutsagda indikationer."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Desogestrel?">
-<strong>Desogestrel</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Desogestrel</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Desogestrel med 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (7)
+
+### [Dr Mikael: Choklad ger inte finnar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0tnSTJDaWhCZEIwQ0tSektZUWN4UXBXaXdlWkd2WFV0YnlnREZ6MURlT3JTQWNYckZRX2pBbzFDdTQ5MDBlMU1HUU01bVR2cWdSTnVFN1ZfRDJ1bGVNMDR2LXNnNmU0X2FUcDlTQ1BqUEJkXzRpVlI4OGF6cDFZSDQxTDQ3bExNbWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">finnar</span>
+
+<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0tnSTJDaWhCZEIwQ0tSektZUWN4UXBXaXdlWkd2WFV0YnlnREZ6MURlT3JTQWNYckZRX2pBbzFDdTQ5MDBlMU1HUU01bVR2cWdSTnVFN1ZfRDJ1bGVNMDR2LXNnNmU0X2FUcDlTQ1BqUEJkXzRpVlI4OGF6cDFZSDQxTDQ3bExNbWc?oc=5)
+
+---
 
 ### [Vem drabbas av akne? Hudläkaren reder ut - TV4 Nyheterna](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnpCUTZUYjN0Y3NwNmtlNUNaLUtVbXZVQ1ZLRURNb2hJY01rRmNRZVBUb1ZwRUhTRzJGSUVyUkpyRkp2NjZlcnVSTGd3cWZFZzZHNTE5eXpFZm5WZERZYzlPc1hoRUlucjN3UXAtX3lrbUs3b1J4UEZuWU1UaEhqTXkyeXlXbERIV0hERjdHZ29oUQ?oc=5)
 

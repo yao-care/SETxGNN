@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om stroke"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om stroke. 27 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om stroke. 28 artiklar, 1 relaterade läkemedel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om stroke
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om stroke?">
-<strong>stroke</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>stroke</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (27)
+## Relaterade nyheter (28)
+
+### [Vetenskaplig workshop "De blommande stenarnas land" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5)
+
+2026-12-26
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5)
+
+---
 
 ### [Kaffe och te är två drycker som personer med diabetes och stroke "fruktar", men hur ska de konsumeras?](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWlxbWZ4T0UwZnBucGs4UEVobDFTNHFnT2lNUVJOQjlQUXlYVGlkOTRzWjJVQVd0RVdqeDE0NUVwUlphM0VmdzRZR2tZOG51Wmtja1phbDZUdVI0ZFlDQ3Q3VjYwRDZEMkZmVE1QZUxMN0ZKV3VJLUNyeTNDNDNEVUZmbVhnTFNZS0dfdjVGX1lNNk5yb01WNkRZWXNOYjNLTVZ2eUJ5TQ?oc=5)
 

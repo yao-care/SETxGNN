@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 18 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 16 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om vattkoppor (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (18)
+## Relaterade nyheter (16)
 
 ### [Från 2027 ingår vaccin mot vattkoppor i det nationella vaccinationsprogrammet för barn - Region Blekinge](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNmI0dHRrM3oyT0tvN0Q3VDFYYTNEaWtyYVh0WXItbUpVY1V0aE5iR0czUUVNUFAxMjYweGVGLWRfdGd1czkxcVBGSjZOU0pDT0l5Q2FWODd2UHdvVTRaNjc2YmZleFc1eG14eGhIOUpCSjNQWTVXNWh6dzhZNTdwbTNab3IwNkdKZ0JfUXhRUVlwenZCNUxWU3FXNGYzc0VBVlZDdUJBWE5vb2NoVDRhSFlsaEUtSnRVTFRmU0RUQ2FIVG5JNTRPUVFJNmRBQzlJWVlmc0ZUYjZKRHM2U1J1TFgzOGFTVlpvM1RabkNXOVNnZV9saFExMC1waGhBM0c1azl0ZVk5QVgxZFU?oc=5)
 
@@ -157,22 +157,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aH
 2026-11-27
 
 Källa: [Göteborgs-Posten](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVW9ibFctODV5eWJfOC1KUWN4S0dUT3V5UFdGLU41TFJQZC1UZ1dLajI5X2FyS1pXTjhnT2l4Z3pBdkY3VVRPTER3OFIzOXJMQTN4cVZ0cGJLYlB3WXRnWWxhVTBickNabWhEMzJkQWxvZWhMcXNJRFo0ZnNZMHkyeks4YVhSZTYyNVhYSjRXWHVRN2JoUVU2R3JKTXdET3lXWFdMckUzUlFDdmhZR3dNcUdmM29hMjJ5b3ZGYVhoa1dtbEstRnBpMEhCNA?oc=5)
-
----
-
-### [Beslutet: Barn och unga får gratis vaccin mot vattkoppor - Sveriges Radio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkUtREFURmRtTlpVZU51dlZsYjE0WlFSVHNQb0cwS1V2Tmc1TmVIdjA4M2lxMXJYenlRVXE0TE1iNzQ5V2tGd3UxRUZDM09iXzZXT24wYzNBUDVHTjhDWXpKTnlvSnFsYWNXeEFlZl9QMzMyS3RQYXNDZVlSUUtLelZqTjJhLWdQdWlZ?oc=5)
-
-2026-11-26
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkUtREFURmRtTlpVZU51dlZsYjE0WlFSVHNQb0cwS1V2Tmc1TmVIdjA4M2lxMXJYenlRVXE0TE1iNzQ5V2tGd3UxRUZDM09iXzZXT24wYzNBUDVHTjhDWXpKTnlvSnFsYWNXeEFlZl9QMzMyS3RQYXNDZVlSUUtLelZqTjJhLWdQdWlZ?oc=5)
-
----
-
-### [Beslutet: Gratis vaccin mot vattkoppor åt barn och unga - Sveriges Radio](https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1NkdnVKdjloZnR2RU1ibThRWFJKWFI0bmRGN1JnWExCNlZ3c0N3Sms0VmhVYm5ZOVNyVFQ2SDQ2aVUtQXBLWUxaQXpNYkxITXNsdXk1d3ZXMEJRV04tdmNFa1hXOUphY3RZNVJMMzZHVFVKMld1TFZ0Nk5VT2JkYmJzLWZhT0dYX0F0MnRFLVZMMHJUU2c?oc=5)
-
-2026-11-26
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1NkdnVKdjloZnR2RU1ibThRWFJKWFI0bmRGN1JnWExCNlZ3c0N3Sms0VmhVYm5ZOVNyVFQ2SDQ2aVUtQXBLWUxaQXpNYkxITXNsdXk1d3ZXMEJRV04tdmNFa1hXOUphY3RZNVJMMzZHVFVKMld1TFZ0Nk5VT2JkYmJzLWZhT0dYX0F0MnRFLVZMMHJUU2c?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om Akne (acne)"
+title: "Nyheter om finnar (acne)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om Akne (acne). 5 artiklar, 10 relaterade läkemedel."
+description: "Hälsonyheter om finnar (acne). 6 artiklar, 10 relaterade läkemedel."
 permalink: /news/acne/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
-# Nyheter om Akne (acne)
+# Nyheter om finnar (acne)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om Akne (acne)?">
-<strong>Akne (acne)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om finnar (acne)?">
+<strong>finnar (acne)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”Akne” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”finnar” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”Akne” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (6)
+
+### [Dr Mikael: Choklad ger inte finnar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0tnSTJDaWhCZEIwQ0tSektZUWN4UXBXaXdlWkd2WFV0YnlnREZ6MURlT3JTQWNYckZRX2pBbzFDdTQ5MDBlMU1HUU01bVR2cWdSTnVFN1ZfRDJ1bGVNMDR2LXNnNmU0X2FUcDlTQ1BqUEJkXzRpVlI4OGF6cDFZSDQxTDQ3bExNbWc?oc=5)
+
+2026-12-23
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0tnSTJDaWhCZEIwQ0tSektZUWN4UXBXaXdlWkd2WFV0YnlnREZ6MURlT3JTQWNYckZRX2pBbzFDdTQ5MDBlMU1HUU01bVR2cWdSTnVFN1ZfRDJ1bGVNMDR2LXNnNmU0X2FUcDlTQ1BqUEJkXzRpVlI4OGF6cDFZSDQxTDQ3bExNbWc?oc=5)
+
+---
 
 ### [Vem drabbas av akne? Hudläkaren reder ut - TV4 Nyheterna](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnpCUTZUYjN0Y3NwNmtlNUNaLUtVbXZVQ1ZLRURNb2hJY01rRmNRZVBUb1ZwRUhTRzJGSUVyUkpyRkp2NjZlcnVSTGd3cWZFZzZHNTE5eXpFZm5WZERZYzlPc1hoRUlucjN3UXAtX3lrbUs3b1J4UEZuWU1UaEhqTXkyeXlXbERIV0hERjdHZ29oUQ?oc=5)
 

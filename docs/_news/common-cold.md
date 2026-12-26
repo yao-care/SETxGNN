@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om förkylning (common cold)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om förkylning (common cold). 7 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om förkylning (common cold). 9 artiklar, 3 relaterade läkemedel."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om förkylning (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om förkylning (common cold)?">
-<strong>förkylning (common cold)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>förkylning (common cold)</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”förkylning” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (9)
+
+### [Tidig upptäckt av akut rinosinusit är avgörande för att undvika att förväxla den med förkylning.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQamc5NEJVT1gxNmxsTWxDRTVwV2d1TmdPMXk5V1BFX1hpdVhrS2tNS0tKbnhMZzlCdTRweWpBSjBkN1VwTWlFYkVjYXU2NHNmSGV6Y0dqZkJ2bDRPa01zVkpwcVlCQ3VNZ3lzWkNDY1pmUjg0Y0l1X05UY3N2VGxLVHBkWTlKbDZld085ZWFGVk1OOHo5SGRrZE1Bcw?oc=5)
+
+2026-12-25
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQamc5NEJVT1gxNmxsTWxDRTVwV2d1TmdPMXk5V1BFX1hpdVhrS2tNS0tKbnhMZzlCdTRweWpBSjBkN1VwTWlFYkVjYXU2NHNmSGV6Y0dqZkJ2bDRPa01zVkpwcVlCQ3VNZ3lzWkNDY1pmUjg0Y0l1X05UY3N2VGxLVHBkWTlKbDZld085ZWFGVk1OOHo5SGRrZE1Bcw?oc=5)
+
+---
+
+### [Doktor Mikael: ”Skillnad på förkylning och förkylning” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0pQRnNjdElCVkRZRlpJdHlrUmdlVHhvdkxhd1ZfUV9TaFFtSlR1aXlOSGxTYnl1VVI4QVlrVDRTZ1g4cHJVRkxpYlA3ZE9aZzEwUFplWkwtZ19IQjBCaUd0YTB6TmVzaUs3cGZ4UDVRQ1NDLWJKRU1jQjc2TVRiNzZ1WEFwVklEbndFekYxWkxXVnM2M2d1S0RMbWV2UnJGQVE?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0pQRnNjdElCVkRZRlpJdHlrUmdlVHhvdkxhd1ZfUV9TaFFtSlR1aXlOSGxTYnl1VVI4QVlrVDRTZ1g4cHJVRkxpYlA3ZE9aZzEwUFplWkwtZ19IQjBCaUd0YTB6TmVzaUs3cGZ4UDVRQ1NDLWJKRU1jQjc2TVRiNzZ1WEFwVklEbndFekYxWkxXVnM2M2d1S0RMbWV2UnJGQVE?oc=5)
+
+---
 
 ### [Mildra förkylning - Metro Mode](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zSU5FSFh0eGUwRXpYT0lMd3NFZU1XWG5aNk1mcVN5R2pReW9xSEpYZU1rUzRMS1QzNW9pd3U5UFBicV9Sc3hLLTVQZlJjekZLdUJjRmpTbnZkUQ?oc=5)
 

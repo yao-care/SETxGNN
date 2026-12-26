@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (25)
+## Relaterade nyheter (23)
 
 ### [Studie: Postcovid ökar risk för hjärtsjukdomar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
 
@@ -270,26 +270,6 @@ Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 
 Källa: [Göteborgs-Posten](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVW9ibFctODV5eWJfOC1KUWN4S0dUT3V5UFdGLU41TFJQZC1UZ1dLajI5X2FyS1pXTjhnT2l4Z3pBdkY3VVRPTER3OFIzOXJMQTN4cVZ0cGJLYlB3WXRnWWxhVTBickNabWhEMzJkQWxvZWhMcXNJRFo0ZnNZMHkyeks4YVhSZTYyNVhYSjRXWHVRN2JoUVU2R3JKTXdET3lXWFdMckUzUlFDdmhZR3dNcUdmM29hMjJ5b3ZGYVhoa1dtbEstRnBpMEhCNA?oc=5)
-
----
-
-### [Beslutet: Barn och unga får gratis vaccin mot vattkoppor - Sveriges Radio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkUtREFURmRtTlpVZU51dlZsYjE0WlFSVHNQb0cwS1V2Tmc1TmVIdjA4M2lxMXJYenlRVXE0TE1iNzQ5V2tGd3UxRUZDM09iXzZXT24wYzNBUDVHTjhDWXpKTnlvSnFsYWNXeEFlZl9QMzMyS3RQYXNDZVlSUUtLelZqTjJhLWdQdWlZ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">vattkoppor</span>
-
-<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkUtREFURmRtTlpVZU51dlZsYjE0WlFSVHNQb0cwS1V2Tmc1TmVIdjA4M2lxMXJYenlRVXE0TE1iNzQ5V2tGd3UxRUZDM09iXzZXT24wYzNBUDVHTjhDWXpKTnlvSnFsYWNXeEFlZl9QMzMyS3RQYXNDZVlSUUtLelZqTjJhLWdQdWlZ?oc=5)
-
----
-
-### [Beslutet: Gratis vaccin mot vattkoppor åt barn och unga - Sveriges Radio](https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1NkdnVKdjloZnR2RU1ibThRWFJKWFI0bmRGN1JnWExCNlZ3c0N3Sms0VmhVYm5ZOVNyVFQ2SDQ2aVUtQXBLWUxaQXpNYkxITXNsdXk1d3ZXMEJRV04tdmNFa1hXOUphY3RZNVJMMzZHVFVKMld1TFZ0Nk5VT2JkYmJzLWZhT0dYX0F0MnRFLVZMMHJUU2c?oc=5)
-
-2026-11-26 <span class="news-indication-tag">vattkoppor</span>
-
-<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1NkdnVKdjloZnR2RU1ibThRWFJKWFI0bmRGN1JnWExCNlZ3c0N3Sms0VmhVYm5ZOVNyVFQ2SDQ2aVUtQXBLWUxaQXpNYkxITXNsdXk1d3ZXMEJRV04tdmNFa1hXOUphY3RZNVJMMzZHVFVKMld1TFZ0Nk5VT2JkYmJzLWZhT0dYX0F0MnRFLVZMMHJUU2c?oc=5)
 
 ---
 

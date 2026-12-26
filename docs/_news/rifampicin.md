@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rifampicin. 10 förutsagda indikationer."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rifampicin?">
-<strong>Rifampicin</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Rifampicin</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rifampicin med d
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (26)
+## Relaterade nyheter (27)
 
 ### [An Giang förebygger proaktivt risken för HIV-infektion.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym5RRld0VVp1X0hZNFVoSmp5a05uYjdYMzZadzJIbWJaSWFOa2EyZFVKODZTVnhxRHE0RjFoc0JqanBHWk4xZkhnVlVVMGxVazU0c1I3ODhKU1ViajFSYVJWYk15S29iZ3BmNkxyN284cFRFSlBib0VXMlprRw?oc=5)
 
@@ -51,6 +51,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rifampicin med d
 <span class="news-basis">Koppling: “hiv-infektion” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym5RRld0VVp1X0hZNFVoSmp5a05uYjdYMzZadzJIbWJaSWFOa2EyZFVKODZTVnhxRHE0RjFoc0JqanBHWk4xZkhnVlVVMGxVazU0c1I3ODhKU1ViajFSYVJWYk15S29iZ3BmNkxyN284cFRFSlBib0VXMlprRw?oc=5)
+
+---
+
+### [Dr Mikael: Choklad ger inte finnar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0tnSTJDaWhCZEIwQ0tSektZUWN4UXBXaXdlWkd2WFV0YnlnREZ6MURlT3JTQWNYckZRX2pBbzFDdTQ5MDBlMU1HUU01bVR2cWdSTnVFN1ZfRDJ1bGVNMDR2LXNnNmU0X2FUcDlTQ1BqUEJkXzRpVlI4OGF6cDFZSDQxTDQ3bExNbWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">finnar</span>
+
+<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0tnSTJDaWhCZEIwQ0tSektZUWN4UXBXaXdlWkd2WFV0YnlnREZ6MURlT3JTQWNYckZRX2pBbzFDdTQ5MDBlMU1HUU01bVR2cWdSTnVFN1ZfRDJ1bGVNMDR2LXNnNmU0X2FUcDlTQ1BqUEJkXzRpVlI4OGF6cDFZSDQxTDQ3bExNbWc?oc=5)
 
 ---
 

@@ -88,6 +88,14 @@ Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMikgFBVV95c
 
 ---
 
+### [Polisen i Bac Binh kommun genomför informationskampanjer och utrustar eleverna med färdigheter för att förebygga och bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkxoSHQyVU9lYVJyb20wS2l6WHQyODZld1VxMGlXbVlpLVZWYkdTLWFPTFh5UFREX1RVV0JmNWVkLUZXeUdTTnZ0aWhMYVd1SlJEUWc4QVJISkZ1NEItNW4tZzZHU1JkbG9WWEZjR2U3TDRUZnhoQkRDY1dpb1hiNF9mWE5LcldtQjZJU0c2LXp5NVZBVHRmN2ROZGpNdjkxZVY3X0NZYm1mNTA?oc=5)
+
+2026-12-21
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkxoSHQyVU9lYVJyb20wS2l6WHQyODZld1VxMGlXbVlpLVZWYkdTLWFPTFh5UFREX1RVV0JmNWVkLUZXeUdTTnZ0aWhMYVd1SlJEUWc4QVJISkZ1NEItNW4tZzZHU1JkbG9WWEZjR2U3TDRUZnhoQkRDY1dpb1hiNF9mWE5LcldtQjZJU0c2LXp5NVZBVHRmN2ROZGpNdjkxZVY3X0NZYm1mNTA?oc=5)
+
+---
+
 ### [Dömd pappa beroende av läkemedel - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RwVlFaZGsxa21zclFFVjVPb3hVNW1sU2k0R2x1aFQtVjc5VmJTUG5sanlKdGxXS19BTE1vY25UNHp6Zy1FdE5xTUNWRUF3dWRydkRHUk1Qa09OMHBESU95aUJmbTJDVUxSS3M2WUstdmM3azRMZkdHY205ZEdvOTFxZGgzbGRv?oc=5)
 
 2026-12-21
@@ -421,14 +429,6 @@ Källa: [DI](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUD
 2026-12-06
 
 Källa: [Ekuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZUlZsUzV4aFJrTEQ0Q01yVXBTRU8xODF1SDdoSzhwOW9JYzNHOWgtN3lmOUNIT3lOLUczcWY2cXE0TU5DRHZqQUFkbFhVWk9jZ1JiNENQV0JoMy1FR0Z3eW0zck9NaU93YUlkWUJYeE41eU01TExHRjF3V2xFTFNIYXZUUGpBN21JdjFUWk93cUVkRHRCSW9ZamczMnlYZXpJU3pFWE5zVUxITEtn?oc=5)
-
----
-
-### [Energidryck ökar risken för missbruk - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
-
-2026-12-06
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTFOeEJraDRocW5UQTRNd01VSnBvUDhNM2VSb1dtTFBYUEJQc3VyZ2Y4eGR5VVNGMUs1cFJMemNBcHNnNkp6M21mV1VKbndwb3BYMmd1OWdZMEN1UWc3c2JGc3NsQWt1MkFHd2RtZGNPVXlld3BidnNwRUQ4MDdoRm9rbXE3cXNNRUlvdzd3?oc=5)
 
 ---
 

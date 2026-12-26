@@ -132,6 +132,16 @@ Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMikgFBVV95c
 
 ---
 
+### [Polisen i Bac Binh kommun genomför informationskampanjer och utrustar eleverna med färdigheter för att förebygga och bekämpa drogmissbruk.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkxoSHQyVU9lYVJyb20wS2l6WHQyODZld1VxMGlXbVlpLVZWYkdTLWFPTFh5UFREX1RVV0JmNWVkLUZXeUdTTnZ0aWhMYVd1SlJEUWc4QVJISkZ1NEItNW4tZzZHU1JkbG9WWEZjR2U3TDRUZnhoQkRDY1dpb1hiNF9mWE5LcldtQjZJU0c2LXp5NVZBVHRmN2ROZGpNdjkxZVY3X0NZYm1mNTA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkxoSHQyVU9lYVJyb20wS2l6WHQyODZld1VxMGlXbVlpLVZWYkdTLWFPTFh5UFREX1RVV0JmNWVkLUZXeUdTTnZ0aWhMYVd1SlJEUWc4QVJISkZ1NEItNW4tZzZHU1JkbG9WWEZjR2U3TDRUZnhoQkRDY1dpb1hiNF9mWE5LcldtQjZJU0c2LXp5NVZBVHRmN2ROZGpNdjkxZVY3X0NZYm1mNTA?oc=5)
+
+---
+
 ### [Dömd pappa beroende av läkemedel - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0RwVlFaZGsxa21zclFFVjVPb3hVNW1sU2k0R2x1aFQtVjc5VmJTUG5sanlKdGxXS19BTE1vY25UNHp6Zy1FdE5xTUNWRUF3dWRydkRHUk1Qa09OMHBESU95aUJmbTJDVUxSS3M2WUstdmM3azRMZkdHY205ZEdvOTFxZGgzbGRv?oc=5)
 
 2026-12-21 <span class="news-indication-tag">beroende</span>
@@ -529,16 +539,6 @@ Källa: [Kuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXd
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
-
----
-
-### [Tillväxtmarknader – Balanserat, trots stort IT-beroende](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">beroende</span>
-
-<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Aktiellt](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5)
 
 ---
 
