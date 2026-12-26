@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om salmonella (salmonellosis)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om salmonella (salmonellosis). 11 artiklar, 4 relaterade läkemedel."
+description: "Hälsonyheter om salmonella (salmonellosis). 12 artiklar, 4 relaterade läkemedel."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 4 relaterade läkemedel.
+<strong>salmonella (salmonellosis)</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 4 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ Den här sidan samlar de senaste hälsonyheterna om ”salmonella” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (12)
 
 ### [Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
 
-2026-12-21
+2026-12-26
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
+
+---
+
+### [Rekordmånga katter smittade av salmonella i norra Sverige - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0c1Q0NGMkFxODJZWUkzRF9Id3hHc1RRaGlEbXd5Y2dxNXk1NWc0MFhUMGdBOWN6UGNJX3RhYlBieFlLUGxiQ09YREVHY09ieHBBbnBnbjRqajhhWkdtdURfREZWbnZ4c3ZYcWZfb25VS1IxODdpdTdwUkpxV3E2ZHRLLV9XeFppZEhHYU9DTXlyTlppNXpRaGR2TmRmdFcwVm9xQW1NNDJSZw?oc=5)
+
+2026-12-24
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0c1Q0NGMkFxODJZWUkzRF9Id3hHc1RRaGlEbXd5Y2dxNXk1NWc0MFhUMGdBOWN6UGNJX3RhYlBieFlLUGxiQ09YREVHY09ieHBBbnBnbjRqajhhWkdtdURfREZWbnZ4c3ZYcWZfb25VS1IxODdpdTdwUkpxV3E2ZHRLLV9XeFppZEhHYU9DTXlyTlppNXpRaGR2TmRmdFcwVm9xQW1NNDJSZw?oc=5)
 
 ---
 

@@ -45,6 +45,18 @@
       "count": 6
     }
   ],
+  "/drugs/alprazolam/": [
+    {
+      "url": "/news/alprazolam/",
+      "title": "Nyheter om Alprazolam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
+      "count": 1
+    }
+  ],
   "/drugs/alprostadil/": [
     {
       "url": "/news/alprostadil/",
@@ -61,12 +73,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheter om Amikacin",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/amiodarone/": [
@@ -340,12 +352,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheter om Cilastatin",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/sinusitis/",
@@ -396,6 +408,18 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nyheter om Ångestsyndrom (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/clonazepam/": [
+    {
+      "url": "/news/clonazepam/",
+      "title": "Nyheter om Clonazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
       "count": 1
     }
   ],
@@ -618,12 +642,17 @@
     {
       "url": "/news/diazepam/",
       "title": "Nyheter om Diazepam",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
       "count": 40
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/dienogest/": [
@@ -712,12 +741,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om stroke",
-      "count": 28
+      "count": 31
     }
   ],
   "/drugs/droperidol/": [
@@ -1050,12 +1079,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheter om Imipenem",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/sinusitis/",
@@ -1125,7 +1154,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nyheter om Lacosamide",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1136,6 +1165,11 @@
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "Nyheter om tvångssyndrom (obsessive-compulsive disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1219,12 +1253,17 @@
     {
       "url": "/news/lynestrenol/",
       "title": "Nyheter om Lynestrenol",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 13
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/mebendazol/": [
@@ -1316,6 +1355,18 @@
       "count": 5
     }
   ],
+  "/drugs/midazolam/": [
+    {
+      "url": "/news/midazolam/",
+      "title": "Nyheter om Midazolam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
+      "count": 1
+    }
+  ],
   "/drugs/midodrine/": [
     {
       "url": "/news/midodrine/",
@@ -1343,6 +1394,18 @@
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
       "count": 12
+    }
+  ],
+  "/drugs/modafinil/": [
+    {
+      "url": "/news/modafinil/",
+      "title": "Nyheter om Modafinil",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/montelukast/": [
@@ -1434,6 +1497,18 @@
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
       "count": 50
+    }
+  ],
+  "/drugs/oxazepam/": [
+    {
+      "url": "/news/oxazepam/",
+      "title": "Nyheter om Oxazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
+      "count": 1
     }
   ],
   "/drugs/oxybutynin/": [
@@ -1710,7 +1785,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nyheter om Ropinirole",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1720,7 +1795,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/ropivacaine/": [
@@ -1739,7 +1814,7 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1749,7 +1824,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/salbutamol/": [
@@ -1778,12 +1853,12 @@
     {
       "url": "/news/selegiline/",
       "title": "Nyheter om Selegiline",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/sevoflurane/": [
@@ -1936,6 +2011,18 @@
       "count": 1
     }
   ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Nyheter om Tryptophan",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nyheter om sömnbesvär (insomnia)",
+      "count": 1
+    }
+  ],
   "/drugs/tyrosine/": [
     {
       "url": "/news/tyrosine/",
@@ -1969,12 +2056,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nyheter om Vancomycin",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/vinblastine/": [

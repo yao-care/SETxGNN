@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Selegiline. 4 förutsagda indikationer."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Selegiline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Selegiline?">
-<strong>Selegiline</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 4 förutsagda indikationer.
+<strong>Selegiline</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 4 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Selegiline med d
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Ny studie: Speciell neandertalargen skyddar oss mot schizofreni - Världens Historia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW95cnlyZThzODdHdWFTM0tRZ0h5LS11Mk5zcWo0ckgtZ2ZIQU9Yb0NwM2dXUldzSk01MG1ObXhMcjZFTVdiNF9KWE02NG41b3k1S1JENURCbEJIZmJrSy1qTEFxSzFRQ3V2c0Y3cVYtQlFHd0ZSN2ljRUhVaFJBUUlQNHFOTWpETzVnc1ladTEwTnp5Smo0d0xnWTk2RVdtcTc0?oc=5)
+
+2026-12-25 <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Koppling: “schizofreni” → förutsagd indikation ”schizophrenia” (L5)</span>
+
+Källa: [Världens Historia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW95cnlyZThzODdHdWFTM0tRZ0h5LS11Mk5zcWo0ckgtZ2ZIQU9Yb0NwM2dXUldzSk01MG1ObXhMcjZFTVdiNF9KWE02NG41b3k1S1JENURCbEJIZmJrSy1qTEFxSzFRQ3V2c0Y3cVYtQlFHd0ZSN2ljRUhVaFJBUUlQNHFOTWpETzVnc1ladTEwTnp5Smo0d0xnWTk2RVdtcTc0?oc=5)
+
+---
 
 ### [Forskare kan ha hittat orsaken till schizofreni - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa09mMEhpWk5ZU01iT3RJaGNrOGpFODFsYnI5WkR0SXFxNHg0THBWUlA2Wk50dFJ6MktONTdHaTgyU1RYWF9pWV80NHJRRTg3N192QkF4WUdRT1VSdC1GaGdMS1k0LUd4STlNUGNGdU96YmNmMmg4SXlkR0VHV2lOT2U3UG5UYTRINFJzS0xNQmlrQlR6eUZVc0hsLVQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dronedarone?">
-<strong>Dronedarone</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Dronedarone</strong> har för närvarande <strong>31 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dronedarone med 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (31)
 
 ### [Vetenskaplig workshop "De blommande stenarnas land" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5)
 
@@ -50,6 +50,36 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dronedarone med 
 <span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5)
+
+---
+
+### [Hanna, 30, fick stroke efter tuffa träningspasset: ”Ålade in i badrummet”](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkdNVGpueFlETG9qanRndVpLVEFNNDZPNXRqUllKSGNpa2NyUURkNDh5NmJldldqbThMSWUyNzJRN09lZXRZdjlXcG82ZTZjaVRMdWxKTHkwaV9NQi0zMFdUekl3R3M4TTRjS1BCNHF5N25wdjQxZnc5dzVUcEFDVGVyOE0wWkdUb1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Expressen](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkdNVGpueFlETG9qanRndVpLVEFNNDZPNXRqUllKSGNpa2NyUURkNDh5NmJldldqbThMSWUyNzJRN09lZXRZdjlXcG82ZTZjaVRMdWxKTHkwaV9NQi0zMFdUekl3R3M4TTRjS1BCNHF5N25wdjQxZnc5dzVUcEFDVGVyOE0wWkdUb1E?oc=5)
+
+---
+
+### [Ansiktsförlamning i kallt väder: Var försiktig med risken för stroke.](https://news.google.com/rss/articles/CBMihAFBVV95cUxONWxVdTY3MV8zUm9KV1BnTzFJelpfWmRqNVJBaGFZZGZoc0dpS1VtZFo0YVZUdkdtaFJETE1ISEdRVlozajhpTGNMemhNaWl0Q0U1WlhkQ0I3djVSMUNhU052bE1oWmo0aXpCa2ozTTM4SnBDT0VyczVET1VKS2NLb1Jra2U?oc=5)
+
+2026-12-25 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxONWxVdTY3MV8zUm9KV1BnTzFJelpfWmRqNVJBaGFZZGZoc0dpS1VtZFo0YVZUdkdtaFJETE1ISEdRVlozajhpTGNMemhNaWl0Q0U1WlhkQ0I3djVSMUNhU052bE1oWmo0aXpCa2ozTTM4SnBDT0VyczVET1VKS2NLb1Jra2U?oc=5)
+
+---
+
+### [Ansiktsförlamning i kallt väder: Ett symptom som lätt förväxlas med stroke.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1BrbmctLVc0LUstWjlmNGVEQnEwQXpMNUk2X19oVWx3ZnZobF9hWDd5ZlBsM25DZWNpR19oUWY0clRFME9tZU9uNkFvcE9xVkhwcmtPSm9Jb01lUGVrN3YzVmxHR0R3VVlyaDIzOThJZS1BZXRaeG16VDlPWHZoU2tZWWRsQmFk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Koppling: “stroke” → förutsagd indikation ”Stroke (stroke disorder)” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1BrbmctLVc0LUstWjlmNGVEQnEwQXpMNUk2X19oVWx3ZnZobF9hWDd5ZlBsM25DZWNpR19oUWY0clRFME9tZU9uNkFvcE9xVkhwcmtPSm9Jb01lUGVrN3YzVmxHR0R3VVlyaDIzOThJZS1BZXRaeG16VDlPWHZoU2tZWWRsQmFk?oc=5)
 
 ---
 

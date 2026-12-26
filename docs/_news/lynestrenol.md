@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lynestrenol?">
-<strong>Lynestrenol</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 4 förutsagda indikationer.
+<strong>Lynestrenol</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 4 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lynestrenol med 
 <p><a href="{{ '/drugs/lynestrenol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (13)
+## Relaterade nyheter (14)
 
 ### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
@@ -65,6 +65,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaGF
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1ZOdGRsNUtUS0QwaHpSem9BejZYWDBrSTVJTmk0WUtQVFd0OWo4OGdCX1FZR0wtWXpkTTlvU25VR2R6ZFR4RXZZWlBVdE5BLWhCR2ozMVk1bENPZU9vZVBac3liTFhibkxkM2JoNXlMNDJmQ2RVS3pjNzl2c2dEeWk2TDQtak05Y2hNQk0ybDZrTnRNTWc?oc=5)
+
+---
+
+### [Allt fler svenskar har fått sömnbesvär de senaste tio åren - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGZZLWFlTVlFR3FqbVpMSjRHN2FGS09IUW5tM2VFUHo1MEZsa0V2c0tkc0NjVXBlZjZrS2RwdEFRYThHQ3RVTUtFWFdmVnB1Znk4YTFCWU5zVVl6VDRGQkJYS2FTaXgyNTUydDNFNW1KVnlpX0FLSHpVczVuVVhCVWUxVXdwSHVuWFYtUjVHZTExU0pJMktBNDBpYUlYUGs1Y0Z5MktKRU1oZFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">sömnbesvär</span>
+
+<span class="news-basis">Koppling: “sömnbesvär” → förutsagd indikation ”Sömnlöshet (insomnia (disease))” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGZZLWFlTVlFR3FqbVpMSjRHN2FGS09IUW5tM2VFUHo1MEZsa0V2c0tkc0NjVXBlZjZrS2RwdEFRYThHQ3RVTUtFWFdmVnB1Znk4YTFCWU5zVVl6VDRGQkJYS2FTaXgyNTUydDNFNW1KVnlpX0FLSHpVczVuVVhCVWUxVXdwSHVuWFYtUjVHZTExU0pJMktBNDBpYUlYUGs1Y0Z5MktKRU1oZFE?oc=5)
 
 ---
 

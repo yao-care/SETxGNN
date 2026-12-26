@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Diazepam?">
-<strong>Diazepam</strong> har för närvarande <strong>40 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Diazepam</strong> har för närvarande <strong>41 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Diazepam med de 
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (40)
+## Relaterade nyheter (41)
 
 ### [Allt fler svenskar får ADHD-medicin - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFl4WVQxR2I5NkVoVk9RdkZQYVcwcUtSaVRfSlVfSkV6Q24xRjR2RU42UG90Y1ZBVFZBUlBWY0lfSnVXVlNvaUNMWGp3ZWZPSU9oN3d0UmNlVGN0Zmlua25KNmtxNUYtT1VCRlNDbnZlblVwUHhYbmh4ZE1xNFdra0l5YUxPa3hfWmVGQw?oc=5)
 
@@ -91,6 +91,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Hänt](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXZ5bDlkZmhOYmY3RW0tc0Q2T1lMRkFWa3llSnpBVW5ZWGRTeXVkc1lBQk1qVkhRUXlkcUFIVFRNQWxrUC11YXZWWEU0dWFoSVc2Uk9TS3NYZDBxOUVUN2x1SnU3UTZKY2FXN2ppUFk0YzhuUEdISDNKeGRBOGRPU1dwXzVxUEU0QWdQVU8wRHVJYVBzWXYwWUd5a2owa1ph?oc=5)
+
+---
+
+### [Allt fler svenskar har fått sömnbesvär de senaste tio åren - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGZZLWFlTVlFR3FqbVpMSjRHN2FGS09IUW5tM2VFUHo1MEZsa0V2c0tkc0NjVXBlZjZrS2RwdEFRYThHQ3RVTUtFWFdmVnB1Znk4YTFCWU5zVVl6VDRGQkJYS2FTaXgyNTUydDNFNW1KVnlpX0FLSHpVczVuVVhCVWUxVXdwSHVuWFYtUjVHZTExU0pJMktBNDBpYUlYUGs1Y0Z5MktKRU1oZFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">sömnbesvär</span>
+
+<span class="news-basis">Koppling: “sömnbesvär” → förutsagd indikation ”Insomni (insomnia (disease))” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGZZLWFlTVlFR3FqbVpMSjRHN2FGS09IUW5tM2VFUHo1MEZsa0V2c0tkc0NjVXBlZjZrS2RwdEFRYThHQ3RVTUtFWFdmVnB1Znk4YTFCWU5zVVl6VDRGQkJYS2FTaXgyNTUydDNFNW1KVnlpX0FLSHpVczVuVVhCVWUxVXdwSHVuWFYtUjVHZTExU0pJMktBNDBpYUlYUGs1Y0Z5MktKRU1oZFE?oc=5)
 
 ---
 
