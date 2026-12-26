@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Candesartan. 9 förutsagda indikationer."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Candesartan
@@ -42,6 +42,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 </div>
 
 ## Relaterade nyheter (25)
+
+### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+---
 
 ### [Elektrisk kam visar lovande resultat mot håravfall](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
 
@@ -280,16 +290,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVV
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
 
 Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
-
----
-
-### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
 ---
 

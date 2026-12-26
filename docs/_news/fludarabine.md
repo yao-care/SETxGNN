@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fludarabine. 10 förutsagda indikationer."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Fludarabine
@@ -27,7 +27,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 <ul>
 <li><strong>Evidensnivå</strong>: L2</li>
 <li><strong>Förutsagda indikationer (10)</strong>:<ul>
-<li class="indication-matched">plasma cell myeloma<span class="indication-tag">📰 myelom</span></li>
+<li class="indication-matched">plasma cell myeloma<span class="indication-tag">📰 multipelt myelom</span></li>
 <li>hypertyreos (hyperthyroidism)</li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>indolent plasma cell myeloma</li>
@@ -111,6 +111,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxOdTE1WUxTR0lrV01rR016Rzh0TTFGRDlEN0ctU3ZEMWxjSklGT1ZuVlNkUWM1Mm8zMmVEYmQtZ1VkMXdKQldoamRVM0gxN2szV1RZQ3ViVVppVGZId2FvdWJ0azloVEJDVlZta2VKaWI3Z215U0hLb18tYlVQOWdYbURqQk9qVHI3RUFDM3RKem14Qk50bUZRMEhfMWNhNTAyeTFmdXNTcmxqQ3NWTlM5UVNKcnBBb19PU0ZZaA?oc=5)
+
+---
+
+### [Elranatamab minskade risken för sjukdomsprogression eller död med 59 procent i fas 3-studie vid multipelt myelom](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPazM5SlFDSjAzQlVWWWQ0TDMwUDRaTy0waExoWDVMOUtCaXBDcVdXbG1sejF5dC11Mk5IY3VmeWk0SHpVRmRudTNKbUt5N2lPcUljb181by1DLUgzczZnem9iSS1UQjNVY1RHRjdISWlLVVA5eGlaeDR0Zzk3TVVtY25kc0xJUnJBWW5JTUtRSWd1aWI5VERKdnc0NlZiN2pib1BlTmtxMjNKVjBGOU9kM0lSUF9IcHJfQUtic0lMZTJKUUdjMjQtSWdRbDlfUEd3NEVqLXJWT1pPaV9BVmlxUkdEa3Z3SHB1VTk5WnBYQUhINy1NMVFYT2ZhWXBJYWUtNXJpb0cwUWNJVVBNQ3MxZFZxRDZfcGtlN0t5LTVRWjdIRG5RU2wtczBVSUxLczlBVkFKR285SXVXLUprdzc1TFJxeXZ0UzBqRHpaQ1JJaWVYZlNkWEhpdjVjcGpLVTYyRHdkNzBB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multipelt myelom</span>
+
+<span class="news-basis">Koppling: “multipelt myelom” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPazM5SlFDSjAzQlVWWWQ0TDMwUDRaTy0waExoWDVMOUtCaXBDcVdXbG1sejF5dC11Mk5IY3VmeWk0SHpVRmRudTNKbUt5N2lPcUljb181by1DLUgzczZnem9iSS1UQjNVY1RHRjdISWlLVVA5eGlaeDR0Zzk3TVVtY25kc0xJUnJBWW5JTUtRSWd1aWI5VERKdnc0NlZiN2pib1BlTmtxMjNKVjBGOU9kM0lSUF9IcHJfQUtic0lMZTJKUUdjMjQtSWdRbDlfUEd3NEVqLXJWT1pPaV9BVmlxUkdEa3Z3SHB1VTk5WnBYQUhINy1NMVFYT2ZhWXBJYWUtNXJpb0cwUWNJVVBNQ3MxZFZxRDZfcGtlN0t5LTVRWjdIRG5RU2wtczBVSUxLczlBVkFKR285SXVXLUprdzc1TFJxeXZ0UzBqRHpaQ1JJaWVYZlNkWEhpdjVjcGpLVTYyRHdkNzBB?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Källa: [Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdDbWJQ
 <span class="news-basis">Koppling: “multipelt myelom” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Börsvärlden](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYk5BRGFOOEtGMmxqMUdnbDJPNEpleVFieDdPT1pUZ29NZk1TYXRkUkpqTXphR3M4UjMzcnZUZnpjanI5a09NV3pMMXJaSS00SFBQTFpkZ1I1ek9RMzBxdUpQcFpsNkEzcDhOZ28xZnp4ZjUtaExNaDhBSWlVWHdnS2JpNXNQSHJpNkhqUFdfeWF3V1dlY2hwTFhMTQ?oc=5)
-
----
-
-### [FDA godkänner TALVEY-kombinationer vid myelom i andra linjen](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0RoNmxLZlNHczV2SkU3aW43T2h1VFJZeHNpeUJ0TEpVMUh4WkM5QkMwWGdsb0NhR3dpWnFjZ3g1eGNvdWxsZjI5REtHbHRKN0UyQXR5SDFWT0FLaFdlX3FMYVV3ZTdCbXdacjZwSGhJVlU4Ni1IUlZnMnhJZDAyYTVZTU1IUmx0QkFrM3NsZkhRQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">myelom</span>
-
-<span class="news-basis">Koppling: “myelom” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Securities.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0RoNmxLZlNHczV2SkU3aW43T2h1VFJZeHNpeUJ0TEpVMUh4WkM5QkMwWGdsb0NhR3dpWnFjZ3g1eGNvdWxsZjI5REtHbHRKN0UyQXR5SDFWT0FLaFdlX3FMYVV3ZTdCbXdacjZwSGhJVlU4Ni1IUlZnMnhJZDAyYTVZTU1IUmx0QkFrM3NsZkhRQQ?oc=5)
 
 ---
 

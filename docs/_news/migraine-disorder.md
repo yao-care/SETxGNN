@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om migrän (migraine disorder). 13 artiklar, 32 relaterade läkemedel."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om migrän (migraine disorder)
@@ -62,6 +62,14 @@ Den här sidan samlar de senaste hälsonyheterna om ”migrän” och listar sep
 </div>
 
 ## Relaterade nyheter (13)
+
+### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+2026-12-25
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+---
 
 ### [Rekordmånga unga lider av migrän - "Debuterar tidigt i livet" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaGFtbkhCeHdjbzctckRjLWh3cUZWb21kX24xTFNlY2NOWVdXbmJLSUpYazJ1VEVWUTN1eWxVVS1kZDZERkgtMDhjamowYlIyMWdPMHJZaFN4NVpNZ0lLbWNYX2RBMFlFbmZPdkl3bDA1cC14TG12QnJqaGxfV3AyYklhTkxpdzZfN09vTTlDYnR6aTRWUkNFWUdzbmdpNXdEX1lsZmhDMmhBQQ?oc=5)
 
@@ -156,14 +164,6 @@ Källa: [Biostock](https://news.google.com/rss/articles/CBMie0FVX3lxTFBVWHRqYTVx
 2026-12-01
 
 Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
-
----
-
-### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
-
-2026-12-01
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
 ---
 

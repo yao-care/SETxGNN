@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lisdexamfetamine. 9 förutsagda indikationer."
 permalink: /news/lisdexamfetamine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Lisdexamfetamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lisdexamfetamine?">
-<strong>Lisdexamfetamine</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Lisdexamfetamine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lisdexamfetamine
 <p><a href="{{ '/drugs/lisdexamfetamine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (6)
+
+### [Fler får ersättning för narkolepsi efter vaccin - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWE0RFJlU0VPNTR3RlBzUDJSRy03ZnVfOGpTbjl2TDFrdnlWanoxVks3NWpkczNLbWF3NjZ4VXM1YUctOUpLY254bXlCdjYycDIxRnBCODBxX3RQU1pEVG9RYUJiTnBUTl94R2luZmJINWdRQXZuR2xtaC1sS25oTW1TMXpuUW82eTVfUE1uS09YMWhLcWpROWYtVFY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">narkolepsi</span>
+
+<span class="news-basis">Koppling: “narkolepsi” → förutsagd indikation ”narcolepsy” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWE0RFJlU0VPNTR3RlBzUDJSRy03ZnVfOGpTbjl2TDFrdnlWanoxVks3NWpkczNLbWF3NjZ4VXM1YUctOUpLY254bXlCdjYycDIxRnBCODBxX3RQU1pEVG9RYUJiTnBUTl94R2luZmJINWdRQXZuR2xtaC1sS25oTW1TMXpuUW82eTVfUE1uS09YMWhLcWpROWYtVFY?oc=5)
+
+---
 
 ### [Sarah lider fortfarande av narkolepsi – 10 år efter vaccinet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3V1NEZsMXRDMTZFa1VXQWZiZW9WWU5HcG1HNkI5T0lya0ZRVTZ3U2RGWk0wa1E4VTBkWWh5eXJlN1NxNDBpa1M0VzBaYU9mMUJSNk5MbV9RcXZWWHdTTTF4ZnR2Vnp4N0tQS2Z2d1NRM2NxcW5pY0J3X05LQXBDbXlCYVJaUHZqNjFmT0lHSEd3RUxHMmNIcnEzMm1vOW8tZ01DQUtRZlhremc?oc=5)
 

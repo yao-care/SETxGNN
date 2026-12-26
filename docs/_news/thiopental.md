@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Thiopental
@@ -33,7 +33,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <li>Tourette syndrome</li>
 <li>Migrän med hjärnstamsaura (migraine with brainstem aura)</li>
 <li>obsolet grenblock (obsolete bundle branch block)</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 missbruk</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 beroende</span></li>
 <li>Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
@@ -41,6 +41,26 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">missbruk</span>
+
+<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
+
+---
+
+### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migrän</span>
+
+<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+---
 
 ### [Barn under 16 år genomgår regelbundna hälsokontroller beroende på sin ålder.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTRTb2JTX0gyQ2ViaDNYRDFrcjdWZndRUW9EUVFtbjhxOEtvU1lpQXNhTjhQR1loZWFoZE9aVVlOVFRsQTJpQjgyTmNFcWZ5VXBzanVCZlhGc1ZyRmdXTkkxV2lHRk92ZXhYODhrS21Ec01mVGRDb3ZYNUt5WHkzUjZTTjR3LVgzQmFWdjdB?oc=5)
 
@@ -89,16 +109,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxObmh0MW
 <span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU4xZnZ1S1NzcGpoLVlueHFsbHN4cGw2cUlGN3hzbTRBeWNVZ0JlTkNQdFdsWU50bW0zT1NBVG5kNHdReUhDT3M5VHJBMWc5Njh1M0tjaFB3VWl3UUg1cVUwaEFwRlZWXzdMM09RQnBsX0czUm5xTFN4N3ZsTXRYSmxmbkIzV0ZsajhZVDNCQ2loNmJUYWY0ZGlWUlRsMXlrWFE?oc=5)
-
----
-
-### [Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95c
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Aktiellt](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGFIMWw5UHRQaWdTOVVUaFJDU3VlR2FHTVNqVVlGLVJoYWhaU3g4UEVhTzVtRHY1TlpfQUtta3Y0R0ZqSjhCQzlVVlg4WFIzaWpYTW1fWEgyX2kzLThqOGRtaS1vbUdTcDBUdnNXWGJycmtVQUdUOEtjQmp3VE5FZkNLRGdoVXFqSElIV3Jpc2RJSUFrNGRpY29Pa3p6eDllS2hKQVVn?oc=5)
-
----
-
-### [Finansierar missbruk med brott - får stanna i Sverige](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vMTZORkEtalU3b1d3ZUhmdk80NE5BQWRZQXp3NU9uVGNKdGZtaTJva29Bc1Y4NDRNNTJrbXozSEZKUGlfeUV2eHJwekpmZnJWS0dCbU5CWVRRVTRDS3NJRjc5czczdTJkenZoUHBsRnB0ajNIODVPd1JCVQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">missbruk</span>
-
-<span class="news-basis">Koppling: “missbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Bulletin](https://news.google.com/rss/articles/CBMie0FVX3lxTE9vMTZORkEtalU3b1d3ZUhmdk80NE5BQWRZQXp3NU9uVGNKdGZtaTJva29Bc1Y4NDRNNTJrbXozSEZKUGlfeUV2eHJwekpmZnJWS0dCbU5CWVRRVTRDS3NJRjc5czczdTJkenZoUHBsRnB0ajNIODVPd1JCVQ?oc=5)
 
 ---
 

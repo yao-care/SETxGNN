@@ -1,7 +1,512 @@
 {
-  "generated": "2026-12-26T01:36:22.270786+00:00",
-  "count": 471,
+  "generated": "2026-12-26T08:59:29.098246+00:00",
+  "count": 474,
   "news": [
+    {
+      "id": "61ad940e402d",
+      "title": "Övervikt och obesitas i Sverige 2026 – stora skillnader mellan regionerna",
+      "published": "2026-12-26T07:25:49+00:00",
+      "sources": [
+        {
+          "name": "HurBra.se",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOY0kwS2lDcmxRNnkydVVIRE5xNXVEdHR5UW5VWWZ3SFl6S0lFTmRWTTlEa2Q2RHdvZ0RHNkZXbzRTZUdaVnBrYmstNlFsZ3F2VURIamE2RHVBcmd2U1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9076a48dbfdb",
+      "title": "Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna",
+      "published": "2026-12-25T10:11:58+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "missbruk",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fd11cd51839",
+      "title": "Så vet du om din huvudvärk är migrän - TV4 Nyheterna",
+      "published": "2026-12-25T06:45:45+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migrän",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorzoxazone",
+              "name": "Chlorzoxazone",
+              "url": "/drugs/chlorzoxazone/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "Cisatracurium",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "ethanol",
+              "name": "Ethanol",
+              "url": "/drugs/ethanol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "lynestrenol",
+              "name": "Lynestrenol",
+              "url": "/drugs/lynestrenol/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "mexiletine",
+              "name": "Mexiletine",
+              "url": "/drugs/mexiletine/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "rocuronium",
+              "name": "Rocuronium",
+              "url": "/drugs/rocuronium/"
+            },
+            {
+              "slug": "ropivacaine",
+              "name": "Ropivacaine",
+              "url": "/drugs/ropivacaine/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1839548779a5",
+      "title": "Fler får ersättning för narkolepsi efter vaccin - TV4 Nyheterna",
+      "published": "2026-12-24T20:28:26+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWE0RFJlU0VPNTR3RlBzUDJSRy03ZnVfOGpTbjl2TDFrdnlWanoxVks3NWpkczNLbWF3NjZ4VXM1YUctOUpLY254bXlCdjYycDIxRnBCODBxX3RQU1pEVG9RYUJiTnBUTl94R2luZmJINWdRQXZuR2xtaC1sS25oTW1TMXpuUW82eTVfUE1uS09YMWhLcWpROWYtVFY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "narkolepsi",
+          "related_drugs": [
+            {
+              "slug": "lisdexamfetamine",
+              "name": "Lisdexamfetamine",
+              "url": "/drugs/lisdexamfetamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "872f35e01eee",
+      "title": "Rekordmånga barn samt kvinnor med tidigare ätstörning får obesitas­läkemedel - Svensk Farmaci",
+      "published": "2026-12-22T09:06:56+00:00",
+      "sources": [
+        {
+          "name": "Svensk Farmaci",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekdEUFVMYjZONVhIOGE1T05GUWh6NmtCN3hKQnhLOFJOaGdKU3F0ZEtSVFFmVUdXTmV0QVpKREFEYXhPdzc5c2Job0NrYTBNaEFNYk9HaEZFMGd4LWttNmNTa3dYc0p4R0FHYWpXM3VtVm5tc3F1NjhoUEs1RmM1ZzNYVkV6ckdIZ0JRU3o1cGNETkVPaHBuYUZJZnpDNVVBdWd0d0tjQnhERzZyN3BsQlZGYkRCYTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aedd7805a085",
+      "title": "Elranatamab minskade risken för sjukdomsprogression eller död med 59 procent i fas 3-studie vid multipelt myelom",
+      "published": "2026-12-22T05:30:00+00:00",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPazM5SlFDSjAzQlVWWWQ0TDMwUDRaTy0waExoWDVMOUtCaXBDcVdXbG1sejF5dC11Mk5IY3VmeWk0SHpVRmRudTNKbUt5N2lPcUljb181by1DLUgzczZnem9iSS1UQjNVY1RHRjdISWlLVVA5eGlaeDR0Zzk3TVVtY25kc0xJUnJBWW5JTUtRSWd1aWI5VERKdnc0NlZiN2pib1BlTmtxMjNKVjBGOU9kM0lSUF9IcHJfQUtic0lMZTJKUUdjMjQtSWdRbDlfUEd3NEVqLXJWT1pPaV9BVmlxUkdEa3Z3SHB1VTk5WnBYQUhINy1NMVFYT2ZhWXBJYWUtNXJpb0cwUWNJVVBNQ3MxZFZxRDZfcGtlN0t5LTVRWjdIRG5RU2wtczBVSUxLczlBVkFKR285SXVXLUprdzc1TFJxeXZ0UzBqRHpaQ1JJaWVYZlNkWEhpdjVjcGpLVTYyRHdkNzBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multipelt myelom",
+          "related_drugs": [
+            {
+              "slug": "amsacrine",
+              "name": "Amsacrine",
+              "url": "/drugs/amsacrine/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "130f83b4420c",
+      "title": "Fler barn i Gävleborg behandlas med läkemedel mot obesitas - Sveriges Radio",
+      "published": "2026-12-22T05:07:28+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFlfc0VuUGFPV0NsVmxUb3RlRTFSNXk2MzJ2T21jLXZoa3ktMWtzX2M4QzFQRGtDYk1yYnhiejcwQkZ1YnAxM0NmeTB2ckQxWmNJZjgzNTZBMkZNRUtxNWlZTHAybkhIOHQtcXpabnNIRG5DdC1SVTVvN182TGJ1WlM1T2ZOV2NNWlZvbEk2YmsxQ29zeDctbWp4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e7ef65b787e",
+      "title": "Fortsatt övertag för Eli Lilly inom obesitas - Svenska Epoch Times",
+      "published": "2026-12-22T03:28:26+00:00",
+      "sources": [
+        {
+          "name": "Svenska Epoch Times",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Hb2tOVVZoejFqdFJ0OWZrX1JNcUhLU1NiYTV5V0p4VGc2Q2x0Qml0aTdVVmo1ajZtdEtrSHNaRTZrTVNLUWt1WUQtWnF4bkxZblU3R0RkQUswQi10QlVVSzl3VW5KbHZNa2pJdnBjRG1fZkNCajZ1RVdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a0bc487ec60",
+      "title": "Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt” - SVT Nyheter",
+      "published": "2026-12-21T17:57:44+00:00",
+      "sources": [
+        {
+          "name": "SVT Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVkzaXpfa3VYLUkxZUo3NGR0QVpCaWViT1EtYUpSZnM3Xzl6ckw0ZGFITkNvUUZvNDVxSTQyMzVRc2ZVV0Y0UnNnUTR3dVMyNVNEVU1vTDhvb3RHMVFXVlJWcEFDRXo5QVhBQUpvQUd6aXdCNmZkTEdMV19XVENwSXd4WE44ZDFQSnV3d2ZYaTkzX050VDNpRWg5ZURYZXBmbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "194141fe0a5f",
+      "title": "Anvisningar och ytterligare information för personer som drabbats av cancer",
+      "published": "2026-12-21T08:45:45+00:00",
+      "sources": [
+        {
+          "name": "www.hus.fi",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDhZaGl4TDBhNUc4ZERPM2VBNmpWUnBhZHNuU2FyUlJBQzRaS1dlcWZJa1o5ZWRydFZwbkdha3BCZDJfQWpNM1dlSG9lVGwydVpqeHp0dlhaeDdYSFJZUTVNTkRyakdPWFFXc2JaaW9laDcxNDM3TmRkRmdFQmJHalVIM3I5NkJQOG8xeEJkTVlvb2xPNG1NSlhqQkVQNG8zLTVsZV9fU1FNelBkRktReVlPb3pzSmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "90d86a375c74",
       "title": "Allt fler svenskar får ADHD-medicin - TV4 Nyheterna",
@@ -384,31 +889,6 @@
               "slug": "rotigotine",
               "name": "Rotigotine",
               "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
             }
           ]
         }
@@ -1407,31 +1887,6 @@
       ]
     },
     {
-      "id": "7a0bc487ec60",
-      "title": "Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt” - SVT Nyheter",
-      "published": "2026-12-21T17:57:44+00:00",
-      "sources": [
-        {
-          "name": "SVT Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVkzaXpfa3VYLUkxZUo3NGR0QVpCaWViT1EtYUpSZnM3Xzl6ckw0ZGFITkNvUUZvNDVxSTQyMzVRc2ZVV0Y0UnNnUTR3dVMyNVNEVU1vTDhvb3RHMVFXVlJWcEFDRXo5QVhBQUpvQUd6aXdCNmZkTEdMV19XVENwSXd4WE44ZDFQSnV3d2ZYaTkzX050VDNpRWg5ZURYZXBmbXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3f678602db8b",
       "title": "Freja, 22, har POTS: ”Väntar på ett mirakel”",
       "published": "2026-12-21T12:35:06+00:00",
@@ -2322,31 +2777,6 @@
       ]
     },
     {
-      "id": "9076a48dbfdb",
-      "title": "Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna",
-      "published": "2026-12-22T15:03:14+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "missbruk",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4d00d53364dc",
       "title": "Nektar inleder fas 3-studie med rezpegaldesleukin mot alopecia areata",
       "published": "2026-12-22T13:27:05+00:00",
@@ -2944,101 +3374,6 @@
       ]
     },
     {
-      "id": "194141fe0a5f",
-      "title": "Anvisningar och ytterligare information för personer som drabbats av cancer",
-      "published": "2026-12-21T08:45:45+00:00",
-      "sources": [
-        {
-          "name": "www.hus.fi",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDhZaGl4TDBhNUc4ZERPM2VBNmpWUnBhZHNuU2FyUlJBQzRaS1dlcWZJa1o5ZWRydFZwbkdha3BCZDJfQWpNM1dlSG9lVGwydVpqeHp0dlhaeDdYSFJZUTVNTkRyakdPWFFXc2JaaW9laDcxNDM3TmRkRmdFQmJHalVIM3I5NkJQOG8xeEJkTVlvb2xPNG1NSlhqQkVQNG8zLTVsZV9fU1FNelBkRktReVlPb3pzSmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "abd6e53dec18",
       "title": "Abort-attack och migrant-migrän",
       "published": "2026-12-17T14:50:36+00:00",
@@ -3579,81 +3914,6 @@
         {
           "name": "TV4 Nyheterna",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVklLcXNhODFZaVhaZ0RzVlJORm85SU0xb19WZGVpNmtHV2FqWnlUNkpLUjdwdFZadERZZ24zV19admlueG5pWklTYlBHZ1c4azJsRFp0SDc4Zk94RXZVZ3dVUTlVb2pvelRsNmFSRHZ6LThBZXFpbUhBRlNEcE1McHRoMUY1ZVh5QmVVOTllZkQ3WFRDN3g0ejJBS3liMElwODBOWFd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "872f35e01eee",
-      "title": "Rekordmånga barn samt kvinnor med tidigare ätstörning får obesitas­läkemedel - Svensk Farmaci",
-      "published": "2026-12-22T09:06:56+00:00",
-      "sources": [
-        {
-          "name": "Svensk Farmaci",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekdEUFVMYjZONVhIOGE1T05GUWh6NmtCN3hKQnhLOFJOaGdKU3F0ZEtSVFFmVUdXTmV0QVpKREFEYXhPdzc5c2Job0NrYTBNaEFNYk9HaEZFMGd4LWttNmNTa3dYc0p4R0FHYWpXM3VtVm5tc3F1NjhoUEs1RmM1ZzNYVkV6ckdIZ0JRU3o1cGNETkVPaHBuYUZJZnpDNVVBdWd0d0tjQnhERzZyN3BsQlZGYkRCYTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "130f83b4420c",
-      "title": "Fler barn i Gävleborg behandlas med läkemedel mot obesitas - Sveriges Radio",
-      "published": "2026-12-22T05:01:28+00:00",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFlfc0VuUGFPV0NsVmxUb3RlRTFSNXk2MzJ2T21jLXZoa3ktMWtzX2M4QzFQRGtDYk1yYnhiejcwQkZ1YnAxM0NmeTB2ckQxWmNJZjgzNTZBMkZNRUtxNWlZTHAybkhIOHQtcXpabnNIRG5DdC1SVTVvN182TGJ1WlM1T2ZOV2NNWlZvbEk2YmsxQ29zeDctbWp4Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4e7ef65b787e",
-      "title": "Fortsatt övertag för Eli Lilly inom obesitas - Svenska Epoch Times",
-      "published": "2026-12-22T03:28:26+00:00",
-      "sources": [
-        {
-          "name": "Svenska Epoch Times",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Hb2tOVVZoejFqdFJ0OWZrX1JNcUhLU1NiYTV5V0p4VGc2Q2x0Qml0aTdVVmo1ajZtdEtrSHNaRTZrTVNLUWt1WUQtWnF4bkxZblU3R0RkQUswQi10QlVVSzl3VW5KbHZNa2pJdnBjRG1fZkNCajZ1RVdB?oc=5"
         }
       ],
       "keywords": [
@@ -22136,186 +22396,6 @@
         {
           "name": "Securities.io",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrän",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "ethanol",
-              "name": "Ethanol",
-              "url": "/drugs/ethanol/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lynestrenol",
-              "name": "Lynestrenol",
-              "url": "/drugs/lynestrenol/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "mexiletine",
-              "name": "Mexiletine",
-              "url": "/drugs/mexiletine/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "rocuronium",
-              "name": "Rocuronium",
-              "url": "/drugs/rocuronium/"
-            },
-            {
-              "slug": "ropivacaine",
-              "name": "Ropivacaine",
-              "url": "/drugs/ropivacaine/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fd11cd51839",
-      "title": "Så vet du om din huvudvärk är migrän - TV4 Nyheterna",
-      "published": "2026-12-01T12:14:31+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5"
         }
       ],
       "keywords": [

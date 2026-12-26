@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om multipelt myelom (plasma cell myeloma)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om multipelt myelom (plasma cell myeloma). 5 artiklar, 2 relaterade läkemedel."
+description: "Hälsonyheter om multipelt myelom (plasma cell myeloma). 6 artiklar, 2 relaterade läkemedel."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om multipelt myelom (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om multipelt myelom (plasma cell myeloma)?">
-<strong>multipelt myelom (plasma cell myeloma)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 2 relaterade läkemedel.
+<strong>multipelt myelom (plasma cell myeloma)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 2 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”multipelt myelom” och l
 </ul>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (6)
+
+### [Elranatamab minskade risken för sjukdomsprogression eller död med 59 procent i fas 3-studie vid multipelt myelom](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPazM5SlFDSjAzQlVWWWQ0TDMwUDRaTy0waExoWDVMOUtCaXBDcVdXbG1sejF5dC11Mk5IY3VmeWk0SHpVRmRudTNKbUt5N2lPcUljb181by1DLUgzczZnem9iSS1UQjNVY1RHRjdISWlLVVA5eGlaeDR0Zzk3TVVtY25kc0xJUnJBWW5JTUtRSWd1aWI5VERKdnc0NlZiN2pib1BlTmtxMjNKVjBGOU9kM0lSUF9IcHJfQUtic0lMZTJKUUdjMjQtSWdRbDlfUEd3NEVqLXJWT1pPaV9BVmlxUkdEa3Z3SHB1VTk5WnBYQUhINy1NMVFYT2ZhWXBJYWUtNXJpb0cwUWNJVVBNQ3MxZFZxRDZfcGtlN0t5LTVRWjdIRG5RU2wtczBVSUxLczlBVkFKR285SXVXLUprdzc1TFJxeXZ0UzBqRHpaQ1JJaWVYZlNkWEhpdjVjcGpLVTYyRHdkNzBB?oc=5)
+
+2026-12-22
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPazM5SlFDSjAzQlVWWWQ0TDMwUDRaTy0waExoWDVMOUtCaXBDcVdXbG1sejF5dC11Mk5IY3VmeWk0SHpVRmRudTNKbUt5N2lPcUljb181by1DLUgzczZnem9iSS1UQjNVY1RHRjdISWlLVVA5eGlaeDR0Zzk3TVVtY25kc0xJUnJBWW5JTUtRSWd1aWI5VERKdnc0NlZiN2pib1BlTmtxMjNKVjBGOU9kM0lSUF9IcHJfQUtic0lMZTJKUUdjMjQtSWdRbDlfUEd3NEVqLXJWT1pPaV9BVmlxUkdEa3Z3SHB1VTk5WnBYQUhINy1NMVFYT2ZhWXBJYWUtNXJpb0cwUWNJVVBNQ3MxZFZxRDZfcGtlN0t5LTVRWjdIRG5RU2wtczBVSUxLczlBVkFKR285SXVXLUprdzc1TFJxeXZ0UzBqRHpaQ1JJaWVYZlNkWEhpdjVjcGpLVTYyRHdkNzBB?oc=5)
+
+---
 
 ### [Elranatamab minskade risken för sjukdomsprogression eller död med 59 procent i fas 3-studie vid multipelt myelom](https://news.google.com/rss/articles/CBMigwJBVV95cUxQN2hCdDA4Q2ZwRVdCZjJ2bTFUM0V2aGJyaGxJVkJQTWpucmstdERCRjlJRWMxdEtwWDdSSnJRakg4NDI2bVJLUDZiWXN0dFNGc1c1MmRreHlMeWNDcUtXWHc5S0tPcTJobGxodWI0aU9XZUp5SXhCTGZGdU5GY1NIRENrYkFJbWs2RDBBeUVFa1J0RTJHcG1TaXpyUl9haDJldnV0d3dINlV1MkVCbmxsLW1ZRlN3MDA1VzRpWUZwejR0T0NuWTl3bTdTeUt1bmtOdExHWVlRVDNHdkpkVThXWjE3U25uUnRxZ3BfbzlxLVcxWHVSaXlPZzF1RWRSUTc3S2NR?oc=5)
 
