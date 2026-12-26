@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T20:47:48.555066+00:00",
+  "fetched_at": "2026-12-26T01:34:54.594998+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -17,7 +17,7 @@
       "id": "f9e5aa1faa7e",
       "title": "Cancerläkemedel ger nytt hopp – men prislappen kan sätta stopp - News55",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMy1ocllDNTYzZUp4SUw4bGhQZTB1Sk5vRG5FbjhINFA4dldGRTBDdVdLNDIzeEdxX1NwZ0lZenVOWlBlVnJQdkRFUHVsQ0hvT2tmV3Rtd0VsTXNmU0lSSl9vVjBpemhtQnhlS3lqeThvXzJ5R1luaGdWQTFGb0Q5UHgyTExTYk5QMzY1cmlndUNHejA?oc=5",
-      "published": "2026-12-25T18:02:42+00:00",
+      "published": "2026-12-25T18:02:48+00:00",
       "source": {
         "name": "News55",
         "url": "https://www.news55.se"
@@ -84,16 +84,6 @@
       }
     },
     {
-      "id": "c5d041329408",
-      "title": "DÅ kan du få bidrag för din fetmamedicin - Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUU84TG84Y0MwQld5ajlTMElkcjRaZHVJNkw5UTMyby1JbkY5VzZRSXFtRm00MWYzSnduUEJVclZPbHREcFZnanp2ejJZRmJCWWxHT05FdnVaNnFJUG9CQWJYMmZrUzhMSXg2Nm5QdzJXSmFnQlBYb21TYjk5dzFTTXZZT3dNdTBNcHdGSlVuN042M0tSTHZDbmV3UWo?oc=5",
-      "published": "2026-12-20T14:06:23+00:00",
-      "source": {
-        "name": "Aftonbladet",
-        "url": "https://www.aftonbladet.se"
-      }
-    },
-    {
       "id": "37ffb7085892",
       "title": "Under sommar och semester: Viktiga råd om vård, läkemedel och hälsa - Region Stockholm",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc29wZVpvNUticDZRcDlfcHdNU2NnNmpZSXpyMWZ6Yy0tdTBxWElvRGNLM010cTZha1J4YnRlUTZKX0dWY0VFaFNsN1dxUUZrZmZ2SFNwWi1NR3Y5WndsamlPalFpTFU4WEthbmQzVHNjWU5ISWhyRU5nOHhHVndoMWJfZl9WTGJvQUJJc2xpb1c1OGhHc09LMUF1N1pwckNNZjhVbm02OHlKNjNzR3lmVlAzMA?oc=5",
@@ -114,6 +104,16 @@
       }
     },
     {
+      "id": "c5d041329408",
+      "title": "DÅ kan du få bidrag för din fetmamedicin - Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUU84TG84Y0MwQld5ajlTMElkcjRaZHVJNkw5UTMyby1JbkY5VzZRSXFtRm00MWYzSnduUEJVclZPbHREcFZnanp2ejJZRmJCWWxHT05FdnVaNnFJUG9CQWJYMmZrUzhMSXg2Nm5QdzJXSmFnQlBYb21TYjk5dzFTTXZZT3dNdTBNcHdGSlVuN042M0tSTHZDbmV3UWo?oc=5",
+      "published": "2026-12-20T14:06:23+00:00",
+      "source": {
+        "name": "Aftonbladet",
+        "url": "https://www.aftonbladet.se"
+      }
+    },
+    {
       "id": "87e68394c6a8",
       "title": "Prissättning av läkemedel – så sätts läkemedelspriser i Sverige - Lif – de forskande läkemedelsföretagen",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzN5QjZZdDhGb0Rzc1dNV0hjX0VDNHRKMS1iNFk4QWVCVnBnUHZlVUl3bHpYWTg3WTVuQlQ5SE43RXRtcUxOeGhyU1g4UFNIa21veWZyakpxQXpWa0x2R05RU01qTEFHdEFnUjZid3YxLWl1Z2FmX1lWUW5MRnppV3NiSTF1MHU4OHRtQjhqdmZtYnVaRXAtclVDclk5ZjRkMkt3?oc=5",
@@ -121,16 +121,6 @@
       "source": {
         "name": "Lif – de forskande läkemedelsföretagen",
         "url": "https://www.lif.se"
-      }
-    },
-    {
-      "id": "f4bb7fe05f52",
-      "title": "Här är de flesta sexmissbrukare över 70 år – läkemedel ofta boven - e55.se",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlRwSk02SmVLclpVcmkzRFhQR08teTZNem5CeWlBYk1GVDdsTEJXRmQ3M19PVFVzUWNiSGFiU2JkbXA0VHBieDhUTUdqa1FzMUtzT2ZYb1dOajZWcU5tSDRhbDRUUTNMSV9DRGFCY1BmMFBRZjM3U3pZR2w2eUk3UUFUMzdqdms5eUU3MzdQNmE?oc=5",
-      "published": "2026-12-20T11:05:24+00:00",
-      "source": {
-        "name": "e55.se",
-        "url": "https://www.e55.se"
       }
     },
     {
@@ -144,13 +134,33 @@
       }
     },
     {
-      "id": "a6ef93f8c52f",
-      "title": "Rekordmånga barn får obesitasläkemedel - TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG91RURKQXhHZ29SbG4yaHNBLVhHZWM3VUttbVpvRTRXQlpwaHlIM2pBT2lMcEZheUR5dVl5cG1jX2VuNDlLbkZwUzhMNk5iWjVuN2tjbGRaekh2NXZ0OURoUW5NMm1kSGRHc0NlX1dRRGJwb2VBY3BVUVdmbXlVdE5kOWFNekFRVE5lSkRhaWl4UDlTaFhn?oc=5",
-      "published": "2026-12-23T21:19:57+00:00",
+      "id": "af0f2d39b273",
+      "title": "Om oegentlig förskrivning i årsberättelsen om läkemedel - Janusinfo.se",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVlRaFM1RWVrejd0SkhPVmJBYVk0UmRDUWZpRTFkX3BWeEFKTjAyc3NUNURnd2MwNWM3Sm1QMGM4dUozVkU1NTVBb2ROYTBIcFZUOWt0ODgyNVkxWmNRVjZnZ0FmMi1hTks4TTRBZEJqZngwQldoRjFVemNScDRZOXBxZnZvTXJnRWhsSzlPaTcyWnN4MVBXNlBOakgzNGRRWjNDQ2dhQUp3c3Y3VW1iOEFDLTJObF9lZU5kaG53?oc=5",
+      "published": "2026-04-28T07:00:00+00:00",
       "source": {
-        "name": "TV4 Nyheterna",
-        "url": "https://www.tv4.se"
+        "name": "Janusinfo.se",
+        "url": "https://janusinfo.se"
+      }
+    },
+    {
+      "id": "f4bb7fe05f52",
+      "title": "Här är de flesta sexmissbrukare över 70 år – läkemedel ofta boven - e55.se",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlRwSk02SmVLclpVcmkzRFhQR08teTZNem5CeWlBYk1GVDdsTEJXRmQ3M19PVFVzUWNiSGFiU2JkbXA0VHBieDhUTUdqa1FzMUtzT2ZYb1dOajZWcU5tSDRhbDRUUTNMSV9DRGFCY1BmMFBRZjM3U3pZR2w2eUk3UUFUMzdqdms5eUU3MzdQNmE?oc=5",
+      "published": "2026-12-20T11:05:24+00:00",
+      "source": {
+        "name": "e55.se",
+        "url": "https://www.e55.se"
+      }
+    },
+    {
+      "id": "0f9aafea0a18",
+      "title": "Pappor med högre föräldraersättning har bättre psykisk hälsa - Forskning.se",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTFGOGk5MEdYN29yRHQtTVpDS1JXUXhFN1NwY2JkWUJNaFZmM2RIWFAxeXRPWTE3NGRnN0EtQjJrNlVmZkFpNnhwd0ZFWlhpdndNVFdsMlFaYXFBbzdVdTVSZDd6bWhCTDU0ZmdZRURDOVpkLS10eTc5QWJQaW91cVdzcGVGTW9HcHRVc1Brd0pyaGhaV2VaeQ?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "source": {
+        "name": "Forskning.se",
+        "url": "https://forskning.se"
       }
     },
     {
@@ -164,16 +174,6 @@
       }
     },
     {
-      "id": "5f33513765e5",
-      "title": "Obesitas får nytt kunskapsstöd om läkemedelsbehandling - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEtNVFRjWVZmbk5veV9RNm00MFMwVFdiaGNNcjc3MGM4NDBUa0N5dWdNeDNLTjh6WEpoSDRidWdsRjZxMVhBMlBDTE9XbEZKeFNQQUxxdC1VU250VHlNSGhNWU16Q08xSkdsU0p6RlBJbUQxc0lEN1hLSVE2cTlMSGlSOEFOWnlvQ1lLTmdjU3dqLWc3UVFOeE40Ty1KYTNwbkdmUlVtUHZ1NnM?oc=5",
-      "published": "2026-12-14T20:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
       "id": "db8e360dce15",
       "title": "Fyra av tio med hypotyreos mår inte bra trots medicin – nu slår patienterna larm - Metro Mode",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzc0aWFLQWMxZDRKalVyOTFfUzFRSHdSUUVHZTFlMThMZHNRdHI3ekdzdWVRVWlaZmxrREljWHRRS3ZMRnIybU1PSHBvMmZVU2NkLVh1TVFKWmxmOGRfeU0yOGlFdDFoSmFMZUZUck5MNEJHT0tRbk1qMjF0OThjYUl6LW9keVdhQVBqcHBRbkhpVHQ3bkJIeHdKWUlGYUU5dVFzMlRLc3UxQQ?oc=5",
@@ -181,16 +181,6 @@
       "source": {
         "name": "Metro Mode",
         "url": "https://metromode.se"
-      }
-    },
-    {
-      "id": "58ef2d5a16db",
-      "title": "Så mycket hälsa som möjligt för pengarna - Svensk Farmaci",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFhKX1VtS2lyWEtpd1V1YVpoODlBWUdWSTdXNUl6VFlXZnNVbURZNERXTjY0ZGpSWUdDNG52RmY5ZWtkeS1MZ3lHeUstRXg2T0ppdlVPVWxCbS1sSTJ3M1dvSGFvb3BTYi1qQ2VJaFlZY2FyNUVBMUVoQW1tcnQ5SXY0dzRYZHJE?oc=5",
-      "published": "2026-10-15T07:00:00+00:00",
-      "source": {
-        "name": "Svensk Farmaci",
-        "url": "https://www.svenskfarmaci.se"
       }
     },
     {
@@ -204,23 +194,13 @@
       }
     },
     {
-      "id": "af0f2d39b273",
-      "title": "Om oegentlig förskrivning i årsberättelsen om läkemedel - Janusinfo.se",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVlRaFM1RWVrejd0SkhPVmJBYVk0UmRDUWZpRTFkX3BWeEFKTjAyc3NUNURnd2MwNWM3Sm1QMGM4dUozVkU1NTVBb2ROYTBIcFZUOWt0ODgyNVkxWmNRVjZnZ0FmMi1hTks4TTRBZEJqZngwQldoRjFVemNScDRZOXBxZnZvTXJnRWhsSzlPaTcyWnN4MVBXNlBOakgzNGRRWjNDQ2dhQUp3c3Y3VW1iOEFDLTJObF9lZU5kaG53?oc=5",
-      "published": "2026-04-28T07:00:00+00:00",
+      "id": "58ef2d5a16db",
+      "title": "Så mycket hälsa som möjligt för pengarna - Svensk Farmaci",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFhKX1VtS2lyWEtpd1V1YVpoODlBWUdWSTdXNUl6VFlXZnNVbURZNERXTjY0ZGpSWUdDNG52RmY5ZWtkeS1MZ3lHeUstRXg2T0ppdlVPVWxCbS1sSTJ3M1dvSGFvb3BTYi1qQ2VJaFlZY2FyNUVBMUVoQW1tcnQ5SXY0dzRYZHJE?oc=5",
+      "published": "2026-10-15T07:00:00+00:00",
       "source": {
-        "name": "Janusinfo.se",
-        "url": "https://janusinfo.se"
-      }
-    },
-    {
-      "id": "0f9aafea0a18",
-      "title": "Pappor med högre föräldraersättning har bättre psykisk hälsa - Forskning.se",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTFGOGk5MEdYN29yRHQtTVpDS1JXUXhFN1NwY2JkWUJNaFZmM2RIWFAxeXRPWTE3NGRnN0EtQjJrNlVmZkFpNnhwd0ZFWlhpdndNVFdsMlFaYXFBbzdVdTVSZDd6bWhCTDU0ZmdZRURDOVpkLS10eTc5QWJQaW91cVdzcGVGTW9HcHRVc1Brd0pyaGhaV2VaeQ?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "source": {
-        "name": "Forskning.se",
-        "url": "https://forskning.se"
+        "name": "Svensk Farmaci",
+        "url": "https://www.svenskfarmaci.se"
       }
     },
     {
@@ -294,16 +274,6 @@
       }
     },
     {
-      "id": "7df04b3acc50",
-      "title": "Sverige kan behöva betala mer för läkemedel - Svenska Dagbladet",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43QlVuNjJqREhCdm8wSXJHeEhVclJXNHVLekxvSkVJaUQ2SUlaaVdCYVRrR3JZQ19PMWdkNFFSbnpMX0NWNV9yM0FsVEV6S3ZEN0VsdW10c25VLThwYTBQaGR6TWhFTEZfc0pyekUzbHdkeDF2d1ZqNWxWMA?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "source": {
-        "name": "Svenska Dagbladet",
-        "url": "https://www.svd.se"
-      }
-    },
-    {
       "id": "685fae0d99d8",
       "title": "”Hälsolitteracitet handlar lika mycket om vår egen förmåga att göra oss begripliga för patienterna.” - Janusinfo.se",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVXV1VXRUZ1N0cWJIVmdnNHNBb3hpdUQ2dm9YaUkwbkFPS0wtZ1E2YVZjUHh0UFBaWXc3ejlfRkNFTUgtOFJqWHFjc1ZTaXpUZy1tM2pjT2t4S3hZUEthcmlWRzdQS1M2cmFpenZEaFZyRGZ6MTVJeDdVMjVXalNJdUxxam1DR2VYZF9oNVprVVdSZEM5ZjdJYkJWYjZ0M3ZJcXpfU18tdVE3NlR1LXNoazdnVXlvNlBRbUt1TXRIRFpHaG54cG1vSlpwMmpWeWNZaW02eHNiWlU1RFZRV3k1WmtBTjdzWVh3NG5lU1JaSHI2X2c5Wk50M3k0VTlQNjVvR3F0TlNycHhsTmRyQ3J5N0tMNDJ4VWp2?oc=5",
@@ -311,6 +281,16 @@
       "source": {
         "name": "Janusinfo.se",
         "url": "https://janusinfo.se"
+      }
+    },
+    {
+      "id": "7df04b3acc50",
+      "title": "Sverige kan behöva betala mer för läkemedel - Svenska Dagbladet",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43QlVuNjJqREhCdm8wSXJHeEhVclJXNHVLekxvSkVJaUQ2SUlaaVdCYVRrR3JZQ19PMWdkNFFSbnpMX0NWNV9yM0FsVEV6S3ZEN0VsdW10c25VLThwYTBQaGR6TWhFTEZfc0pyekUzbHdkeDF2d1ZqNWxWMA?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": {
+        "name": "Svenska Dagbladet",
+        "url": "https://www.svd.se"
       }
     },
     {
@@ -351,16 +331,6 @@
       "source": {
         "name": "Forskning.se",
         "url": "https://forskning.se"
-      }
-    },
-    {
-      "id": "2ae6e84d46fc",
-      "title": "De tar helhetsgrepp kring sjukdomar med koppling till psykisk hälsa och hud - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkxZMzhQMGx3aVhPVU92ZmFCcWxYZTROOHp5YmJYNS1WaEtKMWVXSEVoZ2pVWkVOTmczRlJWcThVcm04WTJyT0hWOU1heV9WaDVaejlWTExIQUlzalhPU2pFRWlkcXNQSmNWYU8tTnBHMl8zNWhhcTVlejEtTS1LcHRZbnFpVWtfMDNZLTRfMmFtQWZpd2lTQXZOTndwLUV0MURSbXBoY1FsWm5GY3lWbWdlUzUxSS1qSEYyb01pNGR3SFdrTmc?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -414,6 +384,16 @@
       }
     },
     {
+      "id": "2ae6e84d46fc",
+      "title": "De tar helhetsgrepp kring sjukdomar med koppling till psykisk hälsa och hud - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkxZMzhQMGx3aVhPVU92ZmFCcWxYZTROOHp5YmJYNS1WaEtKMWVXSEVoZ2pVWkVOTmczRlJWcThVcm04WTJyT0hWOU1heV9WaDVaejlWTExIQUlzalhPU2pFRWlkcXNQSmNWYU8tTnBHMl8zNWhhcTVlejEtTS1LcHRZbnFpVWtfMDNZLTRfMmFtQWZpd2lTQXZOTndwLUV0MURSbXBoY1FsWm5GY3lWbWdlUzUxSS1qSEYyb01pNGR3SFdrTmc?oc=5",
+      "published": "2026-11-26T08:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
       "id": "f7c739f82d41",
       "title": "Medlet bromsar dödliga cancern – godkänt i EU - Aftonbladet",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFZNUU1YY3JZYU1INUxfOW5jQnFiZ1kxejVscnZFRTl2azBGQUJMS3habVd0Zk03bUlVdHdUckxIbkhTbnZHSTVEdk5FZllVZWduWW1BRC1DMXJKeE9pZE9FcFVxU3BHREF1c1NNOXU4cmR0ellBc1JQdThHRFJ0MVA1Q0t6M242dXVLRXNsal8yUFdBQnBsVQ?oc=5",
@@ -454,16 +434,6 @@
       }
     },
     {
-      "id": "6f75b884ade9",
-      "title": "Här är riskerna med 7 receptfria läkemedel: ”Finns risk för reboundeffekt” - Expressen",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEx6M1hpX1V5My05cmJkanc0aEVsWVhLTFBRLS1nX2hQTGpBUVVRY3lTTzktLTNJRWFqY3Z4TjM4WnhaME1pQk9DdzhqaXo2WmI2SHMtYWtTM2U0eGQ2bmRtbXRDaDVTYS00VktWRGNRdmFEc3p1RTM4WTBrN0lSYlk2X3ZjSVlBaWktTTBB?oc=5",
-      "published": "2026-12-18T16:00:06+00:00",
-      "source": {
-        "name": "Expressen",
-        "url": "https://www.expressen.se"
-      }
-    },
-    {
       "id": "4fe0e8c5a111",
       "title": "”Hållbar vård skapas i mötet mellan patient och behandlare” - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVpsTmZDRm1xbzNrQVVmNnBxNHNhRGx4RU94cmNrXzMwZEFSdjRLU3NrbDU4Y1VKYVNUQTNuSzc1aWhYd1FkcHR6YldFaGVTRkNObjR0TV9GdTBIWnc2b3pPLWFjNEdLcHJFS1dFQWlfajJqXzJvRmZ5TG0tX0g4VkF4ajQxYUI5a1BqaUR3eUxKQ3dpSHFaRE91enF2dGVJRVR5UQ?oc=5",
@@ -471,6 +441,16 @@
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "6f75b884ade9",
+      "title": "Här är riskerna med 7 receptfria läkemedel: ”Finns risk för reboundeffekt” - Expressen",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEx6M1hpX1V5My05cmJkanc0aEVsWVhLTFBRLS1nX2hQTGpBUVVRY3lTTzktLTNJRWFqY3Z4TjM4WnhaME1pQk9DdzhqaXo2WmI2SHMtYWtTM2U0eGQ2bmRtbXRDaDVTYS00VktWRGNRdmFEc3p1RTM4WTBrN0lSYlk2X3ZjSVlBaWktTTBB?oc=5",
+      "published": "2026-12-18T16:00:06+00:00",
+      "source": {
+        "name": "Expressen",
+        "url": "https://www.expressen.se"
       }
     },
     {
@@ -504,16 +484,6 @@
       }
     },
     {
-      "id": "941ac293d6da",
-      "title": "Panel: Hur diskuterar du de nya alzheimerläkemedlen med dina patienter? - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHBtLTZGVXFLeG1YNkJpRWdweUozZ0xrTmJDSEMxYXZxSXgxc25pNVRjTEF2WGJ0bGFENUpyUVBhQ0xfblBRMTIzV0ZBNll2d2RkOTlSV0VZTXUzV2RjdHBOVlltQjRXazZkYUdFMHgtQmxybVU3NEZBS0RXWmU3ZDlFS1JURTBBeDdFNUpMUFVZMkpsMEdtMmE0X0ZYSnpHMVRwUWIydExKeXlEX3V2WXc0UUtZdnlRVlRZZG42cGg5OFhtYUE?oc=5",
-      "published": "2026-12-17T08:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
-      }
-    },
-    {
       "id": "cd568aefa328",
       "title": "Region Värmland söker ordinarie sjukvårdsdirektör - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmp3NWhsbUZZMW5QQ21OUVJxdzlkcXJJaDRNeVBoZlB6YlYtUlRWdUFtRllqWW1BcURVRHBQZjZvSzlCcXNpa3VudzZQbmhGenhHVC13V0p4Ti14eHBaY0pkcDlRdWZ4MEFSZWYyTldnanNCWU4yLWZDVE0xcWE4U2lzcjFPYjE4UTZYR3VOQWNaZkNUcnF3NFg3NFZrdC1l?oc=5",
@@ -524,13 +494,13 @@
       }
     },
     {
-      "id": "06c105905eb9",
-      "title": "Östrogenmarschen - MittSkifte",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNjJCVHZCUEl2N3lGLXdNLTVqZ1VwMEpFdUZFUWNwcFRGTDg2U25qYnh5dDFYWVFqNzZ1SE04Zk9GUmlZYUVISnJucnZscTZyU2tvdHVjUVdydHgzUHc?oc=5",
-      "published": "2026-12-18T03:45:24+00:00",
+      "id": "941ac293d6da",
+      "title": "Panel: Hur diskuterar du de nya alzheimerläkemedlen med dina patienter? - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHBtLTZGVXFLeG1YNkJpRWdweUozZ0xrTmJDSEMxYXZxSXgxc25pNVRjTEF2WGJ0bGFENUpyUVBhQ0xfblBRMTIzV0ZBNll2d2RkOTlSV0VZTXUzV2RjdHBOVlltQjRXazZkYUdFMHgtQmxybVU3NEZBS0RXWmU3ZDlFS1JURTBBeDdFNUpMUFVZMkpsMEdtMmE0X0ZYSnpHMVRwUWIydExKeXlEX3V2WXc0UUtZdnlRVlRZZG42cGg5OFhtYUE?oc=5",
+      "published": "2026-12-17T08:00:00+00:00",
       "source": {
-        "name": "MittSkifte",
-        "url": "https://mittskifte.org"
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -544,13 +514,13 @@
       }
     },
     {
-      "id": "daadadd3b97d",
-      "title": "Kommun polisanmäler manipulering av läkemedel - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRng0eDlYWmtiMjZ4RURUVWR1SFJXUGdFRGJ3YS1iTU9mMFluMFQyVVNBNnVOdWdxZV9CdkFJTHNubzR5V0xXMDdpcmVzbzNUakh4UG5PeXI5WjVFaXV5N19mRVNaeEFvamIyX1hQcHRCZTBDS1ZYT1I1UVRFQ0xNVWpKdWtSSXhSY2VoV01POF9TSDlwYUdhbkJKREFmcmcxR3ByYTZ3?oc=5",
-      "published": "2026-09-02T07:00:00+00:00",
+      "id": "06c105905eb9",
+      "title": "Östrogenmarschen - MittSkifte",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNjJCVHZCUEl2N3lGLXdNLTVqZ1VwMEpFdUZFUWNwcFRGTDg2U25qYnh5dDFYWVFqNzZ1SE04Zk9GUmlZYUVISnJucnZscTZyU2tvdHVjUVdydHgzUHc?oc=5",
+      "published": "2026-12-18T03:45:24+00:00",
       "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
+        "name": "MittSkifte",
+        "url": "https://mittskifte.org"
       }
     },
     {
@@ -634,16 +604,6 @@
       }
     },
     {
-      "id": "9c550ad51c5a",
-      "title": "Vårdförbundet välkomnar KD-förslag om inkomstbaserat högkostnadsskydd - Via TT",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWXl4VUlhNGtyMExveDJtWnE0V2o4aUtmLXJkdkgxOFRNeVB3RWd3c2FvczRJS1B2WjVPRlhzSzhGamxaLXhWWk9Td01YYnZ6R0p3NnljeEE3OEpid0gzMHlmSHYzOGRvRExHOFRLaG9XZWxRVmlraGhscHIwVm82aEpTcXlsZnNvWWlTUUpuQXFIZl8yTUVlRG9EeW8wangzMTh5SDBjQU5xbVBWZGZ1TGtkUmVycHN1eXdUZi1hU0lmNzVnbE9nZThTbE43YXNlZHk5N013?oc=5",
-      "published": "2026-08-21T07:00:00+00:00",
-      "source": {
-        "name": "Via TT",
-        "url": "https://via.tt.se"
-      }
-    },
-    {
       "id": "c18b0ee2da8d",
       "title": "Medicintipsen som kan göra dig sjuk - Aftonbladet",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmRfNHNJVUVJcEsySG1LRmpsNWZpb3NOVUVMZUNXbGh3N1dyQkVPNGRnS2toUWxteWJXRDh2XzZXV3NabGVsUTNVNVNxd2YyWFVpeVZFejFPenMzMlZRY1Q4dXUtZnZDaFhwd3dUNjdfY18zNm16eVRmTHlsQ21jd2M4Z0tSUXd2RVBURA?oc=5",
@@ -651,6 +611,16 @@
       "source": {
         "name": "Aftonbladet",
         "url": "https://www.aftonbladet.se"
+      }
+    },
+    {
+      "id": "9c550ad51c5a",
+      "title": "Vårdförbundet välkomnar KD-förslag om inkomstbaserat högkostnadsskydd - Via TT",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWXl4VUlhNGtyMExveDJtWnE0V2o4aUtmLXJkdkgxOFRNeVB3RWd3c2FvczRJS1B2WjVPRlhzSzhGamxaLXhWWk9Td01YYnZ6R0p3NnljeEE3OEpid0gzMHlmSHYzOGRvRExHOFRLaG9XZWxRVmlraGhscHIwVm82aEpTcXlsZnNvWWlTUUpuQXFIZl8yTUVlRG9EeW8wangzMTh5SDBjQU5xbVBWZGZ1TGtkUmVycHN1eXdUZi1hU0lmNzVnbE9nZThTbE43YXNlZHk5N013?oc=5",
+      "published": "2026-08-21T07:00:00+00:00",
+      "source": {
+        "name": "Via TT",
+        "url": "https://via.tt.se"
       }
     },
     {
@@ -714,6 +684,16 @@
       }
     },
     {
+      "id": "f7a841aefd38",
+      "title": "Högkostnadsskyddet höjdes med 30 procent - News55",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGVqamdrR2lRVzM5OUszU1BvTDNaRHQyVmpSVUV1QnpHRzcyRU5kNmliQjMzRENNOTZjT0lZWTEtQk5uZDR6MUExaHJPSzJrYVRJZkVkMDNLYVlUYjdiT2tkRndyTVpyU1phSTlsRFJuTGVMNW1kSEhzRkZ3RXVNLXlqU0d6TlRmbFh0N1ZreTR6bTExOTh2eEF6UFR4cXM?oc=5",
+      "published": "2026-12-19T09:37:47+00:00",
+      "source": {
+        "name": "News55",
+        "url": "https://www.news55.se"
+      }
+    },
+    {
       "id": "beeee011521b",
       "title": "INSÄNDARE: Högkostnadsskyddet för läkemedel måste återställas - Barometern-OT",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0hLbldra0NNX1UtS1R3SnNoLUhzSkF6eWFWVmI3VDRKdlU4SHdMS1p6RElQZTYzRUtDYURzcnllNmN2bDBtS2Y4OHUxSXBqd1Rra21BdGllRW5PQk9SQ0NBak5OVlNhejl2NG1TTzU0eWxONlJHYk9naEdnU2VwTTE3c1dzY2w2ZTdwQk5ILWM?oc=5",
@@ -734,6 +714,16 @@
       }
     },
     {
+      "id": "daadadd3b97d",
+      "title": "Kommun polisanmäler manipulering av läkemedel - Dagens Medicin",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRng0eDlYWmtiMjZ4RURUVWR1SFJXUGdFRGJ3YS1iTU9mMFluMFQyVVNBNnVOdWdxZV9CdkFJTHNubzR5V0xXMDdpcmVzbzNUakh4UG5PeXI5WjVFaXV5N19mRVNaeEFvamIyX1hQcHRCZTBDS1ZYT1I1UVRFQ0xNVWpKdWtSSXhSY2VoV01POF9TSDlwYUdhbkJKREFmcmcxR3ByYTZ3?oc=5",
+      "published": "2026-09-02T07:00:00+00:00",
+      "source": {
+        "name": "Dagens Medicin",
+        "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
       "id": "c6238d8e2f42",
       "title": "Ny studie: Så kan antidepressiva påverka vikt och hälsa - Aftonbladet",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzRzLVZobFNsZGtFQ2xLbi1JN1lQYkhGTmxXQ2p4WldRbGxJQ2pqcXpZMUpJdlhadzlaZDdsajhLb1FIX3N1emdGMTB0QzJxaTNZQjU0aUNZTGZYTTJaTV9XQ0NjbmVkcHZqM2FiekwtRHJRZ1YxRm4wRDJqNjNFRm1FUk5TWFdxWHNMSnJyYw?oc=5",
@@ -751,16 +741,6 @@
       "source": {
         "name": "Metro Mode",
         "url": "https://metromode.se"
-      }
-    },
-    {
-      "id": "cb721b659d7e",
-      "title": "Lista: De slåss om toppjobbet i Värmland - Dagens Medicin",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb21TYWEwaHMza2NXM3V6WWYyemdpdVZjSGlZTHVwNGh4dlAtckx4TkFlM01ELTNSek5aX3V3Ry1aN0ZfRGtuazdVZ0UydGVPeTdwUlBTdmpvLU4xOHJzZE9OdTVPRW8takJNWHRoakdZSzJyellZd0kzeUUtVHpzX2FLejNTdkJBRWl2YUdqZUs4VzA?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "source": {
-        "name": "Dagens Medicin",
-        "url": "https://www.dagensmedicin.se"
       }
     },
     {
@@ -794,16 +774,6 @@
       }
     },
     {
-      "id": "47c1af386ee9",
-      "title": "Nya regler på apoteket – det här behöver du veta inför 2027 - News55",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0VQN3U5NkhrNWlDVWEzWENUNjdnVG9WQVFtLWFYb1BCRk42WkI0RVhyMjVkMlFhTFYwY2J1TzdGYUEzTENySGowQWpSTmxNRjhLZjJJZDUxMThnVFNBSWNxeml2bjhHMldCMVdxREl3WjdjVE9tbnVtcGUwX3JCb1JtUzd4MTZsa2Z1ZlNDTQ?oc=5",
-      "published": "2026-11-28T08:00:00+00:00",
-      "source": {
-        "name": "News55",
-        "url": "https://www.news55.se"
-      }
-    },
-    {
       "id": "6414b195b921",
       "title": "Antidepressiva kan minska BPSD - Dagens Medicin",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORklvREhtQXh4MU04WVRDbUZrYXVDcWxlQjlPSEVTT3Yxd2hWNkt5c1pUcEl4TEkwZmVJMS11XzE3bmhZNnQyaUgycGtJUnpEb1VlSkVTREhRbkFvaTdZMk9Sako1V2xMbnRlaXFuQk9NUDNyOTBMMjN5X3FUOWREWURNR3RZd3gxNWxINXVib3Fmdw?oc=5",
@@ -811,6 +781,16 @@
       "source": {
         "name": "Dagens Medicin",
         "url": "https://www.dagensmedicin.se"
+      }
+    },
+    {
+      "id": "47c1af386ee9",
+      "title": "Nya regler på apoteket – det här behöver du veta inför 2027 - News55",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0VQN3U5NkhrNWlDVWEzWENUNjdnVG9WQVFtLWFYb1BCRk42WkI0RVhyMjVkMlFhTFYwY2J1TzdGYUEzTENySGowQWpSTmxNRjhLZjJJZDUxMThnVFNBSWNxeml2bjhHMldCMVdxREl3WjdjVE9tbnVtcGUwX3JCb1JtUzd4MTZsa2Z1ZlNDTQ?oc=5",
+      "published": "2026-11-28T08:00:00+00:00",
+      "source": {
+        "name": "News55",
+        "url": "https://www.news55.se"
       }
     },
     {
@@ -984,6 +964,16 @@
       }
     },
     {
+      "id": "f634c81d83c5",
+      "title": "Mesta möjliga hälsa för skattepengarna – statens subventionering av läkemedel - Riksrevisionen",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaTAzVVFEbDd4TXMxSjBmdm1qVFpqdkN4bUVGX0E3NnA0R1VvU3IyaEJZemVIOTFtRUNFbEVKZ1R0YkRMMFB4T01ncTJjcEVWYU1VdGg3ZlRpTzlZWUw5aF95VmtpZjU2NF82SUdRT3QwcEtNaG0xNkQ1SDhTb2J5MFJydVpVWUlhWFgxMWpBZVdFX1A2dmduQnB3cGVqR2g4TWFNUnhSOWZLcDdhbGk1ekstTC1OYWdFYnVMMmJlNl9QYTFETGl3bGdqRmJJbU9mdndBalNpWlI4dUdGbW9ETFVXZ3cxQQ?oc=5",
+      "published": "2021-05-06T07:00:00+00:00",
+      "source": {
+        "name": "Riksrevisionen",
+        "url": "https://www.riksrevisionen.se"
+      }
+    },
+    {
       "id": "f1e4ba8c4b23",
       "title": "Rätt läkemedel förbättrar hälsa och sänker kostnader - Svensk Farmaci",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTduS3JKQmtCdk9Fa1hrbWx4V2xQRmdyZ01rRzZtZkc3cWt6Z3VBdlo1OUNpcXpOZERaMTctc1ctSzVPSldJQjB2QlhOT2MteFZTTS1uUE9MX3lfcDJ6bUtZYUpDUTFybHZnTE92c0E4eUo5YUQ3U2hsZktxSHJtNEM5QnJXX0VCRFBkMzNBRkFnd3Nnc1prdg?oc=5",
@@ -994,13 +984,23 @@
       }
     },
     {
-      "id": "f634c81d83c5",
-      "title": "Mesta möjliga hälsa för skattepengarna – statens subventionering av läkemedel - Riksrevisionen",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaTAzVVFEbDd4TXMxSjBmdm1qVFpqdkN4bUVGX0E3NnA0R1VvU3IyaEJZemVIOTFtRUNFbEVKZ1R0YkRMMFB4T01ncTJjcEVWYU1VdGg3ZlRpTzlZWUw5aF95VmtpZjU2NF82SUdRT3QwcEtNaG0xNkQ1SDhTb2J5MFJydVpVWUlhWFgxMWpBZVdFX1A2dmduQnB3cGVqR2g4TWFNUnhSOWZLcDdhbGk1ekstTC1OYWdFYnVMMmJlNl9QYTFETGl3bGdqRmJJbU9mdndBalNpWlI4dUdGbW9ETFVXZ3cxQQ?oc=5",
-      "published": "2021-05-06T07:00:00+00:00",
+      "id": "38bfd34e1b68",
+      "title": "Regeringsuppdrag: Ändring av uppdraget att öka kunskapen om användningen av adhd-läkemedel med fokus på att främja en jämlik, säker och ändamålsenlig användning - Altinget.se",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wdjgtb0g3UV9YSllXSGJfTjlqdzhia0pPM04xMHNwUENsXzh5SmVaSm1Bb2ZEdmxXbUtIZV85c3Q0RFlWdDdlQlNiQ3kzSlFMR0RKY3Fn?oc=5",
+      "published": "2026-09-05T23:05:40+00:00",
       "source": {
-        "name": "Riksrevisionen",
-        "url": "https://www.riksrevisionen.se"
+        "name": "Altinget.se",
+        "url": "https://www.altinget.se"
+      }
+    },
+    {
+      "id": "7d420bd903cc",
+      "title": "LISTA: Läkemedlen som kan göra dig sjuk - Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRFN4eVYwNFY1UU9ucEhRU2dmWGtFSzRUTHZsSUtibzlSanJZRHR1dVdHaGhFdG5yZE1ObDJRUWlXZy1uOXVpNkphMlZ0S21QaFpzTlBCQ1Q1M2J0Y0hqSXNiNW5fbzYtM0lwakJ3dlRQTG5DUWo5c2Y2VG5QU096YlMxTmQxejVyNFlv?oc=5",
+      "published": "2026-04-08T07:00:00+00:00",
+      "source": {
+        "name": "Aftonbladet",
+        "url": "https://www.aftonbladet.se"
       }
     }
   ]

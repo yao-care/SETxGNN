@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clozapine. 9 förutsagda indikationer."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clozapine?">
-<strong>Clozapine</strong> har för närvarande <strong>43 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Clozapine</strong> har för närvarande <strong>44 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clozapine med de
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (43)
+## Relaterade nyheter (44)
+
+### [Allt fler svenskar får ADHD-medicin - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFl4WVQxR2I5NkVoVk9RdkZQYVcwcUtSaVRfSlVfSkV6Q24xRjR2RU42UG90Y1ZBVFZBUlBWY0lfSnVXVlNvaUNMWGp3ZWZPSU9oN3d0UmNlVGN0Zmlua25KNmtxNUYtT1VCRlNDbnZlblVwUHhYbmh4ZE1xNFdra0l5YUxPa3hfWmVGQw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFl4WVQxR2I5NkVoVk9RdkZQYVcwcUtSaVRfSlVfSkV6Q24xRjR2RU42UG90Y1ZBVFZBUlBWY0lfSnVXVlNvaUNMWGp3ZWZPSU9oN3d0UmNlVGN0Zmlua25KNmtxNUYtT1VCRlNDbnZlblVwUHhYbmh4ZE1xNFdra0l5YUxPa3hfWmVGQw?oc=5)
+
+---
+
+### [Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
+
+---
 
 ### [LEDARE: Jakten på snabba ADHD- diagnoser har gått för långt](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdGxrYWtmVFN3Z2E5QzRsNXY5NTVMY3dHdEQ2VWhrNW1fd0FNX1dyS01FZTVlU3FPQ3hYaHpQQS14TVMxZnhUanlhak9Tc0k4RVZJR2VsbVk1N0xDS0tQMDVwRUVPbjY3S3dzeXZha0swVURINzFNR0NIVDhqMnNUTlFlTzY2YUs4RVdV?oc=5)
 
@@ -50,16 +70,6 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clozapine med de
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Sydöstran](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdGxrYWtmVFN3Z2E5QzRsNXY5NTVMY3dHdEQ2VWhrNW1fd0FNX1dyS01FZTVlU3FPQ3hYaHpQQS14TVMxZnhUanlhak9Tc0k4RVZJR2VsbVk1N0xDS0tQMDVwRUVPbjY3S3dzeXZha0swVURINzFNR0NIVDhqMnNUTlFlTzY2YUs4RVdV?oc=5)
-
----
-
-### [Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
 
 ---
 
