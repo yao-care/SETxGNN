@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fosphenytoin. 7 förutsagda indikationer."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Fosphenytoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Fosphenytoin?">
-<strong>Fosphenytoin</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Fosphenytoin</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fosphenytoin med
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Läkaren misstagit det för vanlig konjunktivit och varnade för risken för hornhinnesår.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Konjunktivit</span>
+
+<span class="news-basis">Koppling: “Konjunktivit” → förutsagd indikation ”konjunktivit (conjunctivitis)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5)
+
+---
 
 ### [Professorn: Så fungerar sjukdomen fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
 

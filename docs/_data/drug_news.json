@@ -105,6 +105,18 @@
       "count": 20
     }
   ],
+  "/drugs/ampicillin/": [
+    {
+      "url": "/news/ampicillin/",
+      "title": "Nyheter om Ampicillin",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
+      "count": 1
+    }
+  ],
   "/drugs/amsacrine/": [
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -127,6 +139,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 13
+    }
+  ],
+  "/drugs/artemeter/": [
+    {
+      "url": "/news/artemeter/",
+      "title": "Nyheter om Artemeter",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
+      "count": 1
     }
   ],
   "/drugs/articaine/": [
@@ -1002,12 +1026,17 @@
     {
       "url": "/news/fosphenytoin/",
       "title": "Nyheter om Fosphenytoin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nyheter om fibromyalgi (fibromyalgia)",
       "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1036,7 +1065,12 @@
     {
       "url": "/news/granisetron/",
       "title": "Nyheter om Granisetron",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1133,6 +1167,18 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nyheter om Tourettes syndrom (tourette syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/isoniazid/": [
+    {
+      "url": "/news/isoniazid/",
+      "title": "Nyheter om Isoniazid",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
       "count": 1
     }
   ],
@@ -1257,6 +1303,18 @@
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
       "count": 50
+    }
+  ],
+  "/drugs/loperamide/": [
+    {
+      "url": "/news/loperamide/",
+      "title": "Nyheter om Loperamide",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
+      "count": 1
     }
   ],
   "/drugs/lynestrenol/": [
@@ -1730,19 +1788,24 @@
     {
       "url": "/news/rifabutin/",
       "title": "Nyheter om Rifabutin",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nyheter om hiv-infektion (hiv infectious disease)",
       "count": 21
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
+      "count": 1
     }
   ],
   "/drugs/rifampicin/": [
     {
       "url": "/news/rifampicin/",
       "title": "Nyheter om Rifampicin",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1753,6 +1816,11 @@
       "url": "/news/acne/",
       "title": "Nyheter om finnar (acne)",
       "count": 6
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
+      "count": 1
     }
   ],
   "/drugs/rifaximin/": [
@@ -2141,12 +2209,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Nyheter om Zonisamide",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nyheter om fibromyalgi (fibromyalgia)",
       "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nyheter om Konjunktivit (conjunctivitis)",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",

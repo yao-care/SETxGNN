@@ -1,7 +1,147 @@
 {
-  "generated": "2026-12-27T13:54:32.022260+00:00",
-  "count": 491,
+  "generated": "2026-12-27T19:05:08.707861+00:00",
+  "count": 492,
   "news": [
+    {
+      "id": "39ad6ecdef1f",
+      "title": "Läkaren misstagit det för vanlig konjunktivit och varnade för risken för hornhinnesår.",
+      "published": "2026-12-27T01:36:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Konjunktivit",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "artemeter",
+              "name": "Artemeter",
+              "url": "/drugs/artemeter/"
+            },
+            {
+              "slug": "fosphenytoin",
+              "name": "Fosphenytoin",
+              "url": "/drugs/fosphenytoin/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f678602db8b",
+      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel”",
+      "published": "2026-12-21T12:35:06+00:00",
+      "sources": [
+        {
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
     {
       "id": "9933180ba184",
       "title": "AstraZeneca skrotar omfattande miljardsatsning mot cancer",
@@ -810,51 +950,6 @@
       ]
     },
     {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
-        }
-      ]
-    },
-    {
       "id": "8b1dca6e1278",
       "title": "Vetenskaplig workshop \"De blommande stenarnas land\" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.",
       "published": "2026-12-26T12:45:30+00:00",
@@ -1179,36 +1274,6 @@
               "slug": "micafungin",
               "name": "Micafungin",
               "url": "/drugs/micafungin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3f678602db8b",
-      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel”",
-      "published": "2026-12-21T12:35:06+00:00",
-      "sources": [
-        {
-          "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
             }
           ]
         }

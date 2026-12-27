@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rifampicin. 10 förutsagda indikationer."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rifampicin?">
-<strong>Rifampicin</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Rifampicin</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rifampicin med d
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (27)
+## Relaterade nyheter (28)
+
+### [Läkaren misstagit det för vanlig konjunktivit och varnade för risken för hornhinnesår.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Konjunktivit</span>
+
+<span class="news-basis">Koppling: “Konjunktivit” → förutsagd indikation ”konjunktivit (conjunctivitis)” (L3)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5)
+
+---
 
 ### [An Giang förebygger proaktivt risken för HIV-infektion.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym5RRld0VVp1X0hZNFVoSmp5a05uYjdYMzZadzJIbWJaSWFOa2EyZFVKODZTVnhxRHE0RjFoc0JqanBHWk4xZkhnVlVVMGxVazU0c1I3ODhKU1ViajFSYVJWYk15S29iZ3BmNkxyN284cFRFSlBib0VXMlprRw?oc=5)
 

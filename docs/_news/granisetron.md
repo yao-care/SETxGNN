@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Granisetron. 10 förutsagda indikationer."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Granisetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Granisetron?">
-<strong>Granisetron</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Granisetron</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Granisetron med 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Läkaren misstagit det för vanlig konjunktivit och varnade för risken för hornhinnesår.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Konjunktivit</span>
+
+<span class="news-basis">Koppling: “Konjunktivit” → förutsagd indikation ”konjunktivit (conjunctivitis)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5)
+
+---
 
 ### [Pelle Sandstrak berättar hur det är att leva med tourettes syndrom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
 
