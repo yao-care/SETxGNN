@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om stroke"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om stroke. 31 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om stroke. 32 artiklar, 1 relaterade läkemedel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om stroke
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om stroke?">
-<strong>stroke</strong> har för närvarande <strong>31 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>stroke</strong> har för närvarande <strong>32 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (31)
+## Relaterade nyheter (32)
 
 ### [Vetenskaplig workshop "De blommande stenarnas land" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5)
 
@@ -85,6 +85,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3g5SE
 2026-12-23
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPT3RjanI1M1NBZ1dUbEN0anROcklfN19haG9XWmhKOHN2X2xZT3pfWDBLSG9NekZzTHhUanotRG8yUnZkOGRsRkxucF9HZFZ6aWp5czNLYmVFa01yM25BZ2wyNXhaV1U1ZDRFelF1bXNPbzdETW5nV3NSc01iNW4xVFkzSWU?oc=5)
+
+---
+
+### [Varning: Ökad risk för stroke när vädret blir kallt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhtUUQ2d1YzRzZPeWlfMHJUVEFva3FYeVJaTFJVZHFwUWNHcmxnWS1NMXFLdmlpcTJpTDhEa213OEowcFI5MENaSzRZeDB5VkJhSTNqTVNPMXhsRy1OS1huQ0lSZGVHVjhiN1YtQlVaYS1NQlJaZGtCdnE0UGFjbUNwYnBBTXc?oc=5)
+
+2026-12-23
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNczhtUUQ2d1YzRzZPeWlfMHJUVEFva3FYeVJaTFJVZHFwUWNHcmxnWS1NMXFLdmlpcTJpTDhEa213OEowcFI5MENaSzRZeDB5VkJhSTNqTVNPMXhsRy1OS1huQ0lSZGVHVjhiN1YtQlVaYS1NQlJaZGtCdnE0UGFjbUNwYnBBTXc?oc=5)
 
 ---
 

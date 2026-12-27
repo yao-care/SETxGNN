@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 16 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 15 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om vattkoppor (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (16)
+## Relaterade nyheter (15)
 
 ### [Från 2027 ingår vaccin mot vattkoppor i det nationella vaccinationsprogrammet för barn - Region Blekinge](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNmI0dHRrM3oyT0tvN0Q3VDFYYTNEaWtyYVh0WXItbUpVY1V0aE5iR0czUUVNUFAxMjYweGVGLWRfdGd1czkxcVBGSjZOU0pDT0l5Q2FWODd2UHdvVTRaNjc2YmZleFc1eG14eGhIOUpCSjNQWTVXNWh6dzhZNTdwbTNab3IwNkdKZ0JfUXhRUVlwenZCNUxWU3FXNGYzc0VBVlZDdUJBWE5vb2NoVDRhSFlsaEUtSnRVTFRmU0RUQ2FIVG5JNTRPUVFJNmRBQzlJWVlmc0ZUYjZKRHM2U1J1TFgzOGFTVlpvM1RabkNXOVNnZV9saFExMC1waGhBM0c1azl0ZVk5QVgxZFU?oc=5)
 
@@ -149,14 +149,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2
 2026-11-30
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5)
-
----
-
-### [Vaccin mot vattkoppor blir gratis – men inte för alla barn](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVW9ibFctODV5eWJfOC1KUWN4S0dUT3V5UFdGLU41TFJQZC1UZ1dLajI5X2FyS1pXTjhnT2l4Z3pBdkY3VVRPTER3OFIzOXJMQTN4cVZ0cGJLYlB3WXRnWWxhVTBickNabWhEMzJkQWxvZWhMcXNJRFo0ZnNZMHkyeks4YVhSZTYyNVhYSjRXWHVRN2JoUVU2R3JKTXdET3lXWFdMckUzUlFDdmhZR3dNcUdmM29hMjJ5b3ZGYVhoa1dtbEstRnBpMEhCNA?oc=5)
-
-2026-11-27
-
-Källa: [Göteborgs-Posten](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVW9ibFctODV5eWJfOC1KUWN4S0dUT3V5UFdGLU41TFJQZC1UZ1dLajI5X2FyS1pXTjhnT2l4Z3pBdkY3VVRPTER3OFIzOXJMQTN4cVZ0cGJLYlB3WXRnWWxhVTBickNabWhEMzJkQWxvZWhMcXNJRFo0ZnNZMHkyeks4YVhSZTYyNVhYSjRXWHVRN2JoUVU2R3JKTXdET3lXWFdMckUzUlFDdmhZR3dNcUdmM29hMjJ5b3ZGYVhoa1dtbEstRnBpMEhCNA?oc=5)
 
 ---
 

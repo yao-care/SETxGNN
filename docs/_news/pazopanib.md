@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Pazopanib. 6 förutsagda indikationer."
 permalink: /news/pazopanib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Pazopanib
@@ -39,6 +39,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Pazopanib med de
 </div>
 
 ## Relaterade nyheter (50)
+
+### [AstraZeneca skrotar omfattande miljardsatsning mot cancer](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXIwTThoVkptX1FfR0QtOFNTSm9qUS0tLUlXWVVocTEwbWxBbnl4STBPZW54b0RKczZJNnJtZG1KdlFPa0VROTlQYzZlc0NHRlc1T1ZRRHQwTkY0ektTNE12OFZROFhZbFEta2Qxd1FKajl3Z1I3WU9aWW0wMTBHb2VRZEdsQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
+
+Källa: [Telgenytt](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXIwTThoVkptX1FfR0QtOFNTSm9qUS0tLUlXWVVocTEwbWxBbnl4STBPZW54b0RKczZJNnJtZG1KdlFPa0VROTlQYzZlc0NHRlc1T1ZRRHQwTkY0ektTNE12OFZROFhZbFEta2Qxd1FKajl3Z1I3WU9aWW0wMTBHb2VRZEdsQQ?oc=5)
+
+---
 
 ### [Forskaren: Individanpassad immunterapi kan bota cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2JaZmhZc0gyclVyckUzbW5JNXZrMnlydEc0T2xPcUJib1k5ZlFQUEhFSmo1czMwWGZtTzYwYXk5blhBN2h1YjdGY2s3T1pZWFVpSWU0UHU2eU1nZFUtLXlBNmxpMng0bUxLQU1vbGhDbGw4X0k2UXRFMWFLRTIyNmhsLUVsVWdxUUhLOE1WYnZQTHV1LUJiWV8zSGNmWTV6QjJYbw?oc=5)
 
@@ -527,16 +537,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRk1Cbl
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGVJdXlVdHVNcXJCaGJzd1had3k4MGdCNC1LSl9FX1FtZ0p0QTRudXAxczNEWUZfbFJLbGFGM1RvTlhvc0wtTWVaajNqUDdIRTJ5UGRmSW9Kc3NoLV9Dd2pXSEY3LURwYW1OaFhMLXhkZzMwWDRBQWxDUzJMbUdwelpVY0wxUkM3RE1iS19pZ2ZrbHZBQlZNMzcxZ0VKOG5wMjFtU1JQVUZHWXdlS05MQnowSE9sLXFj?oc=5)
-
----
-
-### [TV4 och Cancerfonden samlar Sverige i Tillsammans mot cancer den 11 januari - Metro Mode](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0FJdUFTTENoMjlDNnZLc24zcGVFSUpoLVRVM2VKbFI2VVE3UUt2R1JXd2lCLWNVWjc1UHdBcGdBTU9NcndMZXlQRDhOU0dzeU0xVFVUUnhPZ2RuQ3VVdWxBd3Q5OWJseGF1RW1OYWY3M2NfN2hZRTE0UEF5dmtQaDU1VXBaS1RvYVNwSDhnS29lY0NJVDM3QjNSSktvempwMUxkcWdoOEk4YUxZNFE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”liposarkom (liposarcoma)” (L2)</span>
-
-Källa: [Metro Mode](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0FJdUFTTENoMjlDNnZLc24zcGVFSUpoLVRVM2VKbFI2VVE3UUt2R1JXd2lCLWNVWjc1UHdBcGdBTU9NcndMZXlQRDhOU0dzeU0xVFVUUnhPZ2RuQ3VVdWxBd3Q5OWJseGF1RW1OYWY3M2NfN2hZRTE0UEF5dmtQaDU1VXBaS1RvYVNwSDhnS29lY0NJVDM3QjNSSktvempwMUxkcWdoOEk4YUxZNFE?oc=5)
 
 ---
 

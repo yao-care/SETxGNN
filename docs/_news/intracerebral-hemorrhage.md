@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjärnblödning (intracerebral hemorrhage)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärnblödning (intracerebral hemorrhage). 19 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om hjärnblödning (intracerebral hemorrhage). 20 artiklar, 3 relaterade läkemedel."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om hjärnblödning (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärnblödning (intracerebral hemorrhage)?">
-<strong>hjärnblödning (intracerebral hemorrhage)</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>hjärnblödning (intracerebral hemorrhage)</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärnblödning” och li
 </ul>
 </div>
 
-## Relaterade nyheter (19)
+## Relaterade nyheter (20)
+
+### [Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
+
+2026-12-26
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
+
+---
 
 ### [Åtalas efter brutal misshandel – kvinna fick fraktur och hjärnblödning](https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2o1MnhhU3hVRDg3TENqS0dBSlRfTGdXLThxM1U0OW80LTluZjFYVElYUDBzMHRreUdaTUNiTVlaZW40bUxMbWduUEt0d1FZSkZ6NHkza3FyeEc1VUVEdHNCNHVKeFdpMURHM285NEVkSEJBdFZPbUQ4YUVCclQ3dktMQzEwbEtiOFV4T3ROSnJVTjl5VXBJYkRDeERBRVJMTjdR?oc=5)
 
 2026-12-25
 
 Källa: [Ljusnan](https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2o1MnhhU3hVRDg3TENqS0dBSlRfTGdXLThxM1U0OW80LTluZjFYVElYUDBzMHRreUdaTUNiTVlaZW40bUxMbWduUEt0d1FZSkZ6NHkza3FyeEc1VUVEdHNCNHVKeFdpMURHM285NEVkSEJBdFZPbUQ4YUVCclQ3dktMQzEwbEtiOFV4T3ROSnJVTjl5VXBJYkRDeERBRVJMTjdR?oc=5)
+
+---
+
+### [24-åriga elitgymnasten fick hjärnblödning – helt utan förvarning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmJfdVYxWHFHZ3BsVTRhcXpMQWs4ZWRGTm1rUTh2YkFaandEYTVXakc4ZjhrbDRheW9xblJ3VC1STklBaTYtdkE2ZjF2RDdTanc3Q1dja2x6SG5TN2ZoVk14RkVnOUlDYUhhUGFzR2VDRVdWUVZETlM3VVpDcWZTZVRVNkM0cF8tZ2RDUktiUDhQLVZtMEtWREZPYXU4UWsxaUl2eXVsTkNvRHVQeEM2Vg?oc=5)
+
+2026-12-25
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmJfdVYxWHFHZ3BsVTRhcXpMQWs4ZWRGTm1rUTh2YkFaandEYTVXakc4ZjhrbDRheW9xblJ3VC1STklBaTYtdkE2ZjF2RDdTanc3Q1dja2x6SG5TN2ZoVk14RkVnOUlDYUhhUGFzR2VDRVdWUVZETlM3VVpDcWZTZVRVNkM0cF8tZ2RDUktiUDhQLVZtMEtWREZPYXU4UWsxaUl2eXVsTkNvRHVQeEM2Vg?oc=5)
 
 ---
 
@@ -79,14 +95,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkF
 2026-12-20
 
 Källa: [Smålandsposten](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzVqYWpTN1dsZ2N4aXRKZDNBRFcxUXA3UDl0d21LWUtOSDk2bzlVZjMtdml4S00tMFA4OXJzR3dHR1pLM0xHYm9ITnJSYmYxUThxVnRrMUpscjh2S2dMNGUzZWFtQ3J4T0YxS0V1MXh5SGo3aEZ6Y1NvSlQzaFl2YlhYWVEyQ2E1OVg1YWgteVFGUHhwV0lfcQ?oc=5)
-
----
-
-### [Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
-
-2026-12-19
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
 
 ---
 
