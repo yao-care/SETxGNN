@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Salbutamol. 8 förutsagda indikationer."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Salbutamol
@@ -62,6 +62,16 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1
 
 ---
 
+### [Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">halsfluss</span>
+
+<span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
+
+---
+
 ### [Doktor Mikael: ”Skillnad på förkylning och förkylning” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0pQRnNjdElCVkRZRlpJdHlrUmdlVHhvdkxhd1ZfUV9TaFFtSlR1aXlOSGxTYnl1VVI4QVlrVDRTZ1g4cHJVRkxpYlA3ZE9aZzEwUFplWkwtZ19IQjBCaUd0YTB6TmVzaUs3cGZ4UDVRQ1NDLWJKRU1jQjc2TVRiNzZ1WEFwVklEbndFekYxWkxXVnM2M2d1S0RMbWV2UnJGQVE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">förkylning</span>
@@ -79,16 +89,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0p
 <span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
 
 Källa: [Metro Mode](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zSU5FSFh0eGUwRXpYT0lMd3NFZU1XWG5aNk1mcVN5R2pReW9xSEpYZU1rUzRMS1QzNW9pd3U5UFBicV9Sc3hLLTVQZlJjekZLdUJjRmpTbnZkUQ?oc=5)
-
----
-
-### [Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">halsfluss</span>
-
-<span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Acetylcysteine. 10 förutsagda indikationer."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Acetylcysteine
@@ -46,7 +46,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Acetylcysteine m
 
 ### [Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
 
-2026-12-21 <span class="news-indication-tag">halsfluss</span>
+2026-12-22 <span class="news-indication-tag">halsfluss</span>
 
 <span class="news-basis">Koppling: “halsfluss” → förutsagd indikation ”Faryngit (pharyngitis)” (L5)</span>
 

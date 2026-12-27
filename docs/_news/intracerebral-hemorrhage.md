@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om hjärnblödning (intracerebral hemorrhage)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärnblödning (intracerebral hemorrhage). 20 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om hjärnblödning (intracerebral hemorrhage). 21 artiklar, 3 relaterade läkemedel."
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärnblödning (intracerebral hemorrhage)?">
-<strong>hjärnblödning (intracerebral hemorrhage)</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>hjärnblödning (intracerebral hemorrhage)</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärnblödning” och li
 </ul>
 </div>
 
-## Relaterade nyheter (20)
+## Relaterade nyheter (21)
 
 ### [Medina-stjärnan drabbad av hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0pxYWJiTWF6WXZWOWpub0ZqX0VXYXZuNWZFZGxTSHdtdFlzT280OVhRSmw1cEtmSmtoTTNDQjVsTkFieWtVWXpWQ3Q3NWdEMVE5NDF0bUNEaUM2RFNmaU1HeHN0Y3dVc0E3N2k5WEdUYTc3cWQ5TGRCMVR3X18xX1RWb2hwZ2F3eWk4d0VWRENRdWtLWENxbUg1Z3YyU196?oc=5)
 
@@ -71,6 +71,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFE4Rj
 2026-12-24
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJDRDlIWkVCYmN1ZWdOZ1Z4OUhMaUNoRkZVVEZ2N2Q0MDFBVWZCTjlrdzhZdHhiQ3pIOVVOejFoYmpjQW96QWN1aG5ZUXB1VHVHUDV2NDNSNGJZUE11cmJUUklYcm9GYkdkMXdPQW5WcUlIUVRhQlpQdzlpaVpHZVlYaHo2NmtUSVg1Y2ZQM0RtRF85b0VuWjBn?oc=5)
+
+---
+
+### [Fick hjärnblödning vid 26 – nu har Josefin skrivit en kärleksroman om minnets betydelse - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOUlieEdjU2lzNkVhUWFUbVdJSzJWaGdaX3JNUVAyMXRsaTBHM05xaGNqa0ZvQ0tIQnRwSmRHcGRsTEF5elN0UUJlN1plSi0yR2xmbDRHV0NELVRWeU5DQXdHTEl0dWZKcTlTbzhSYngzdVdzZEJpaFVnbDVod2lmcDd0bWVxLU9vQUtCa2p4MnBTcUJDQmVGbkhmTG0wSnEzOFl5bkxtQl91cFVKWWV4dEN6MkpFeGNsTnhYMTFhNU9Gd3Z5Z0hVaDE3U3BiOEk?oc=5)
+
+2026-12-21
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOUlieEdjU2lzNkVhUWFUbVdJSzJWaGdaX3JNUVAyMXRsaTBHM05xaGNqa0ZvQ0tIQnRwSmRHcGRsTEF5elN0UUJlN1plSi0yR2xmbDRHV0NELVRWeU5DQXdHTEl0dWZKcTlTbzhSYngzdVdzZEJpaFVnbDVod2lmcDd0bWVxLU9vQUtCa2p4MnBTcUJDQmVGbkhmTG0wSnEzOFl5bkxtQl91cFVKWWV4dEN6MkpFeGNsTnhYMTFhNU9Gd3Z5Z0hVaDE3U3BiOEk?oc=5)
 
 ---
 
