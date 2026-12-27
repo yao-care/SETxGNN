@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Atomoxetine. 10 förutsagda indikationer."
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Atomoxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Atomoxetine?">
-<strong>Atomoxetine</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Atomoxetine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Atomoxetine med 
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Koppling: “restless legs” → förutsagd indikation ”Restless legs-syndrom (restless legs syndrome)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
+
+---
 
 ### [Pelle Sandstrak berättar hur det är att leva med tourettes syndrom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
 

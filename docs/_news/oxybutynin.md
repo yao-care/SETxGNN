@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Oxybutynin. 3 förutsagda indikationer."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Oxybutynin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Oxybutynin?">
-<strong>Oxybutynin</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+<strong>Oxybutynin</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 3 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Oxybutynin med d
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Koppling: “restless legs” → förutsagd indikation ”Restless legs-syndrom (restless legs syndrome)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
+
+---
 
 ### [(+) Magsår, livrädsla och vemod – så mår Bajenkändisarna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnpkQ2llTHNHMmpma3I4ZEpFTUpqcGk3MEZhbTJRYzgwYVNoUE1ibE1GMFdDajV6VV9hSDVJaHFPcUtkaThMWXdYQWlvTGdRNHdybG1faUVwMW5OQlZVUTcyLUZBbVpvaEtzRzZOakRNMjdaczdsWjJrRHlER2FBZTduazM4Ym1MS2xDNkNEdVJYNmdQS0RmXzAwSXlNUmdPYWRoTmJzaWY?oc=5)
 

@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-26T23:58:06.039007+00:00",
-  "total_count": 528,
-  "matched_count": 488,
+  "last_updated": "2026-12-27T06:24:51.801886+00:00",
+  "total_count": 523,
+  "matched_count": 489,
   "news": [
+    {
+      "id": "1db989b0b67e",
+      "title": "Var uppmärksam på öron-, näs- och halssjukdomar under den kalla årstiden.",
+      "published": "2026-12-27T02:27:38+00:00",
+      "summary": "Var uppmärksam på öron-, näs- och halssjukdomar under den kalla årstiden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KUWVERDN6b2lZa2RIT3NDbTJFVzZvUndlNzRvRFlQZWZTLV91cDZwaGc5MEgyQU9tZnJSQ19VX2RNa3RaMlhDRXpFaFBFa2hrc3lvblJtcng3b256azZGS3BjQ0ZlYjdXVlg1ZXB0TU9wV2JzaG1EUE93?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2ec0675d60f0",
+      "title": "Vilka frågor bör äldre personer ställa sin läkare när de tar flera läkemedel?",
+      "published": "2026-12-27T01:36:30+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM09FOVNEQTlpWF8zQXpBd0s3anl0MURkRFpaeG1lZW9ldHZ0MjNleHpyMlJnYUxkcUNkNGNFVjFNQkx5bkROSzhYMFRpcy12T182SlJ2Q0I3S2QzMXhlU2VPREpVU3lYbjVBdklTb0dIUDRwc2dpRHY5TEZGNkotbUhSd1lKR1U?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "255a255369ec",
       "title": "”Ozempicbröst” – tre av fyra kirurger ser förändringen - Metro Mode",
@@ -17,27 +43,78 @@
       "matched_keywords": []
     },
     {
-      "id": "1290a113de60",
-      "title": "Att föra tillbaka fallna soldater till sina hemstäder efter nästan 50 år sedan deras uppoffring.",
-      "published": "2026-12-26T18:33:59+00:00",
-      "summary": "Att föra tillbaka fallna soldater till sina hemstäder efter nästan 50 år sedan deras uppoffring.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8b1dca6e1278",
+      "title": "Vetenskaplig workshop \"De blommande stenarnas land\" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.",
+      "published": "2026-12-26T12:45:30+00:00",
+      "summary": "Vetenskaplig workshop \"De blommande stenarnas land\" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SdE8yR1d5MjV5c25oYUdtX19zY2RRQkpOaUZWSjE3YVZ4RkZ0R1BiUnFuZHNZQU1OczZuSHZtMHV1ZzVXWkc3Z1ROcVY3SDN1ZDRkcTZEMkJMemlWanJoamVxS08wd29jZXlMXzNrZUJVeDdPc3c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke"
+        }
+      ]
+    },
+    {
+      "id": "a213a4e4bda7",
+      "title": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna",
+      "published": "2026-12-26T10:23:27+00:00",
+      "summary": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts.&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "52cff08dbac7",
+      "title": "Observera att vissa grupper av sjukdomar löper ökad risk under perioder med hårt kallt väder.",
+      "published": "2026-12-26T08:51:28+00:00",
+      "summary": "Observera att vissa grupper av sjukdomar löper ökad risk under perioder med hårt kallt väder.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE1TaTA1SjFFUGFHVGd1Z1VWMTVFRFNLOVFEbENNQnhpb0RpRlA5LTNHdktlRXlKRVZnY0pCM0p5NWhYYUdxZF9Cenh5SE9kXzYtLTlmTVVmZU8wc1d4X0hnVjNna0pub1F1Ujc1alVieEJ0S3BkZkdxd19EdW9SbDVsVEJ1SnZUMHk2N1hEQTUzUGpjUWgxSkV4dVNwWEx6QnFOSEF3?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "dc401e98378f",
-      "title": "Filmredaktören listar – årets elva bästa filmer - SVT Nyheter",
-      "published": "2026-12-26T04:30:04+00:00",
-      "summary": "Filmredaktören listar – årets elva bästa filmer&nbsp;&nbsp;SVT Nyheter",
+      "id": "4d1754695063",
+      "title": "Kapplöpning mot tiden vid neurologiska nödsituationer",
+      "published": "2026-12-26T04:31:38+00:00",
+      "summary": "Kapplöpning mot tiden vid neurologiska nödsituationer&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "SVT Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50ckF6OXBzSktfc2RGQjdLTzctYVBabklpT00xT2hoN20xOWJtV0hNaE1WSHpyb1g1b1NSeWZQWUR3bU1KQ2pBOF95TUR0ZFl0bXpHcXY5X01fV2ozNTh5YzUyMVlEa0tGY3Jmdk9lcEFmc3VLUHhGWFgzOA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ySGJDUWtoakJXaEcyUlZjbllqY25UcVNoZ2pubi0wblI1M3JadmhMYUYxY1ExWXJ3bUtuckwzOXEzbzNvWDQyMno5MGNldF9rMXl1RUVNeFpnakVrSnh1QVdyN0t2emthbFFsUUNQcEhSTlY1M0k5cWJtbVo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f6e81451e737",
+      "title": "Proaktiva åtgärder för att förebygga sjukdom hos barn under säsongsväxlingar.",
+      "published": "2026-12-26T03:25:22+00:00",
+      "summary": "Proaktiva åtgärder för att förebygga sjukdom hos barn under säsongsväxlingar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUMFJEWk5UcC1ub0p6UEwtWUgzNDZqN09jb0s3NHkxYjcxcWkxVzNETjJlWWFrYUNuY1J6d0R3VmVtVXJXSmpDeUFXbDBmRm14cTlsb1AtLVlWMlVtM3VjVEQtb1ZXbEg4cmoyQTZSUHRaTGdp?oc=5"
         }
       ],
       "matched_keywords": []
@@ -56,30 +133,74 @@
       "matched_keywords": []
     },
     {
-      "id": "f9e5aa1faa7e",
-      "title": "Cancerläkemedel ger nytt hopp – men prislappen kan sätta stopp",
-      "published": "2026-12-25T18:02:48+00:00",
-      "summary": "",
+      "id": "b31198a71b24",
+      "title": "Ny studie: Speciell neandertalargen skyddar oss mot schizofreni - Världens Historia",
+      "published": "2026-12-25T19:30:00+00:00",
+      "summary": "Ny studie: Speciell neandertalargen skyddar oss mot schizofreni&nbsp;&nbsp;Världens Historia",
       "sources": [
         {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMy1ocllDNTYzZUp4SUw4bGhQZTB1Sk5vRG5FbjhINFA4dldGRTBDdVdLNDIzeEdxX1NwZ0lZenVOWlBlVnJQdkRFUHVsQ0hvT2tmV3Rtd0VsTXNmU0lSSl9vVjBpemhtQnhlS3lqeThvXzJ5R1luaGdWQTFGb0Q5UHgyTExTYk5QMzY1cmlndUNHejA?oc=5"
+          "name": "Världens Historia",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW95cnlyZThzODdHdWFTM0tRZ0h5LS11Mk5zcWo0ckgtZ2ZIQU9Yb0NwM2dXUldzSk01MG1ObXhMcjZFTVdiNF9KWE02NG41b3k1S1JENURCbEJIZmJrSy1qTEFxSzFRQ3V2c0Y3cVYtQlFHd0ZSN2ljRUhVaFJBUUlQNHFOTWpETzVnc1ladTEwTnp5Smo0d0xnWTk2RVdtcTc0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni"
+        }
+      ]
+    },
+    {
+      "id": "3f82f68d0043",
+      "title": "Hanna, 30, fick stroke efter tuffa träningspasset: ”Ålade in i badrummet”",
+      "published": "2026-12-25T16:00:21+00:00",
+      "summary": "Hanna, 30, fick stroke efter tuffa träningspasset: ”Ålade in i badrummet”&nbsp;&nbsp;Expressen",
+      "sources": [
+        {
+          "name": "Expressen",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkdNVGpueFlETG9qanRndVpLVEFNNDZPNXRqUllKSGNpa2NyUURkNDh5NmJldldqbThMSWUyNzJRN09lZXRZdjlXcG82ZTZjaVRMdWxKTHkwaV9NQi0zMFdUekl3R3M4TTRjS1BCNHF5N25wdjQxZnc5dzVUcEFDVGVyOE0wWkdUb1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke"
+        }
+      ]
+    },
+    {
+      "id": "0124fb3a08f5",
+      "title": "Chau Phu Medical Center tar i bruk en 32-skivors datortomografisk skanner.",
+      "published": "2026-12-25T13:49:32+00:00",
+      "summary": "Chau Phu Medical Center tar i bruk en 32-skivors datortomografisk skanner.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY280a2NGQjNFbWFtYlBxdGVtVXhWeDdvZDB0VTlvV09sTG9VTWFoSk9Xd0JyTjBaNTg0RFRtYjBIcEw5NURrODBxdVdWem1vLWZxOEF1OHlVd0hjNW10VURGMEpfQ09LUmlkakwzVEk2YXZhQlJMMVlBU0twa0dzSDRmTkZxYlZOOVc4?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "62a92d35f14e",
-      "title": "Nyheter: Cashmas Countdown: CoinPokers julfinal med 15 miljoner dollar",
-      "published": "2026-12-25T15:08:48+00:00",
-      "summary": "Nyheter: Cashmas Countdown: CoinPokers julfinal med 15 miljoner dollar&nbsp;&nbsp;PokerStrategy.com",
+      "id": "a3f06b89621a",
+      "title": "Ansiktsförlamning i kallt väder: Var försiktig med risken för stroke.",
+      "published": "2026-12-25T11:58:34+00:00",
+      "summary": "Ansiktsförlamning i kallt väder: Var försiktig med risken för stroke.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "PokerStrategy.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGE0NXMyX1RoTFJMYXl6SHN3OGhOZmhoclJGWEEtc1RENHVQR2xnSVZ0c0lMakQ1OHNvd2tVSEV4M3FMVkVEMTRVR29ISlV2Y2RTTGNXdW5QS2ZydGZTQlRYOHdQbGNUbjdLSnhFdThtT1d4TVVsb3E2QlZQNVNVREhOeFg0a2tsa01WNGNWWFExSEhST2E3R1ZDSzltMFNSdDF6RERBMUp3bkRsSnI0VEpwMA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONWxVdTY3MV8zUm9KV1BnTzFJelpfWmRqNVJBaGFZZGZoc0dpS1VtZFo0YVZUdkdtaFJETE1ISEdRVlozajhpTGNMemhNaWl0Q0U1WlhkQ0I3djVSMUNhU052bE1oWmo0aXpCa2ozTTM4SnBDT0VyczVET1VKS2NLb1Jra2U?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke"
+        }
+      ]
     },
     {
       "id": "354643fbaf9c",
@@ -95,195 +216,155 @@
       "matched_keywords": []
     },
     {
-      "id": "b33ca559940e",
-      "title": "Hälsenebristning orsakad av läkemedelskombination",
-      "published": "2026-12-25T06:17:40+00:00",
-      "summary": "Hälsenebristning orsakad av läkemedelskombination&nbsp;&nbsp;Skillingaryd.nu",
-      "sources": [
-        {
-          "name": "Skillingaryd.nu",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS09ES3ozeFpUOFlJWHhwOEktVHUxVkhic00zaTlWbTdVbExqUDM1ME9ITWpfZlhMcE1FNG9Md3JIMW5DaW0zZ0RybXNDMDd6cWstdm9yNXV3OXg5VFNLMmZqa3JfZDhNMkFtb0pLTWhvUVR4eFhJLWlLWW9ldGxpWDZYa0Nmd1NVdC1YUnZxaFkyRmctNFZPWlRWbw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c17632d04dba",
-      "title": "Jag har fyrahundra procent längre urinrör | Hjärta och hjärna - UR - Sveriges Radio",
-      "published": "2026-12-25T04:57:10+00:00",
-      "summary": "Jag har fyrahundra procent längre urinrör | Hjärta och hjärna - UR&nbsp;&nbsp;Sveriges Radio",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oYzFnMWJpSTg4RFBSc3FTcXBaUEl5em1ITmY3U2hIQy1Ud1VQU0ZSMXVqTmtnSURCekU1WkRDR0kyanJ3VFFRN0ZuOFFRZzVtUDh3cUpaOUFSbzRaUnlmcUFqdTQxdHR2a2NQSUZkMmE4QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "959c5e0b5631",
-      "title": "Medicinsk nyhetsuppdatering 25 december: Tidig upptäckt av lungcancer minskar sjukdomsbördan och behandlingskostnaderna.",
-      "published": "2026-12-25T04:10:28+00:00",
-      "summary": "Medicinsk nyhetsuppdatering 25 december: Tidig upptäckt av lungcancer minskar sjukdomsbördan och behandlingskostnaderna.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9e5db95c7607",
+      "title": "Tien Lang Medical Center tillhandahöll omedelbart akutvård före sjukhusvistelse till strokepatienter.",
+      "published": "2026-12-25T09:44:45+00:00",
+      "summary": "Tien Lang Medical Center tillhandahöll omedelbart akutvård före sjukhusvistelse till strokepatienter.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSEdJNUJHVFFhUWZCQ0VKanpGWktPTlc2OFk0d1RVeHFLUTVoeHpuUWRoeHJ1VHNIVEs3c2JfUi0tRWtfMFpNaWJRWlN4cXA2aUZubGI4c3YzYmpqOGIyNXc1bE9tTUszblk0RUVTbTJHblpJSWNBQi1KcmVSWTdYWXRhZlgxdGVGdWNrclFtTHlzZlpUbUNVUXNzZUluWUNxWlFIdlVWVERGck1fS2RDYjlQTEI1aHlYV1pvVw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMG1QRlc2ajhGVnEzcHB1cVA1Q2N2dzRFcEktb0lzRHBGbVBkRGNDdFhNaHlIMGp6VnJ4dU1Uc0pMeUZkM3JTZVIyVmQyemRVb3ozZVhqczRPWGI1a1RKRlQwdHhxN25DUmd6Mk5UMzc2NjJVY051VDRiZTk3U0lxQUhDcjV2ZFVJSU9Na1dzQlBRX09MczZYUF9FSUU?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "5d76112d7f95",
-      "title": "Händer som blir lila i kallt väder bör väcka misstanke om Raynauds syndrom, vilket kan orsaka nekros.",
-      "published": "2026-12-25T01:53:56+00:00",
-      "summary": "Händer som blir lila i kallt väder bör väcka misstanke om Raynauds syndrom, vilket kan orsaka nekros.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUTRkai1Ocmd1ajAzVnE3UXBaUzJBRmhRWnFRbTRhLVg0RktRUXVZeklmamZLLWs1dWlUQVIzWnBIV055bEQ5a21qMjE0RVZQYXdDczFRMVRYMWZzMzJmTzQ0cUNRa2JSZmpZUVpnNUFHOG1iUzNjc3RmZW95bnBCb0Y3WHBKWnpvMV8zWHd5TFdSQ05PYWhkYjVFQnFURjJ1?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d3df1f445dd9",
-      "title": "Ny lag i New York avskaffar skattelättnader på försäljning för stora datacenter",
-      "published": "2026-12-24T20:11:02+00:00",
-      "summary": "Ny lag i New York avskaffar skattelättnader på försäljning för stora datacenter&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGZLVkllYzkxdUk1b2R3cEowQjJFNFB5bXpQZ3QzMlJMUjdweE1mWXdJc3BJenUzSGJsTkVfQUl5VFU5aTh4Y0hoY0I0aFRFN2tNNmNrQURXUzZXYTVEOGpKUWlwUDVOenZRX1plT2k2QUNZMGxnWHRQTVJwSkxFS3lXR0RCR3B0M012YW1iNE0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "68075b90823d",
-      "title": "Nederländsk domstol beordrar Meta-enhet att stoppa försäljningen av smarta glasögon i Nederländerna",
-      "published": "2026-12-24T12:39:03+00:00",
-      "summary": "Nederländsk domstol beordrar Meta-enhet att stoppa försäljningen av smarta glasögon i Nederländerna&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjFWdVFjTzNIQTdYVVd5NDZqQ0hrMmhrLTlZVlJnSC1STTk1QnRER3I2YzZHM2lRSnFHYVN2SDJRdGtSZTZiU0NFR3NmNHhVZGxMZlllSFYyRk5LOGNSN28tR1VNRHN3MTFlSTdqZ3Q2NFFSRHd0NGRpUHNXdWh1V2lqUW5yTkFHSTdsS1dwc1MwM2ZUMXNqVEF6TzdXTHJWbnRIOXAtd0U?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1fe592460d2c",
-      "title": "Malou efter tio 6 november - TV4 Nyheterna",
-      "published": "2026-12-24T07:36:22+00:00",
-      "summary": "Malou efter tio 6 november&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "c1f9f352d815",
+      "title": "Celine Dion intar Hyde Park - TV4 Nyheterna",
+      "published": "2026-12-25T07:43:07+00:00",
+      "summary": "Celine Dion intar Hyde Park&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmxXdG9VYnllRTBCRk45UlVTTHNwUm85RjN0eko3Z3JxdzVkbFgtWVgxNFpmczU2RnhyeGpMOV9VNmlFM1EycldwWlZPc0RWblVvMU5lOXcweFJ4bjNick0yWF8ybmdnWFYydU5OdkpIY2RiQ2htNDVrUU1YYnhDOGMxaHg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnlHN2pvNU5TNF9IbWNyeVgtaW00R1I0ZWFmZGR2S0JWd2ZXMWFNYm42Z0w3TXFzbVgyaXFRbktpQXYxVXZDREJ6U2ZraThmSWlOb3FxdkdyWE5HS1dzT2xzRWJ6d0hJR0hpTnJBY2RlWnFpaUV2M21pQnVvb0NoaVVmR0FuLWdwZFdfWGd6NDA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8e68668c9fa0",
-      "title": "Var uppmärksam på autoimmuna sjukdomar och kroniska allergier under intensivt kallt väder.",
-      "published": "2026-12-24T00:49:10+00:00",
-      "summary": "Var uppmärksam på autoimmuna sjukdomar och kroniska allergier under intensivt kallt väder.&nbsp;&nbsp;Vietnam.vn",
+      "id": "85990043b5f1",
+      "title": "Ansiktsförlamning i kallt väder: Ett symptom som lätt förväxlas med stroke.",
+      "published": "2026-12-25T05:47:59+00:00",
+      "summary": "Ansiktsförlamning i kallt väder: Ett symptom som lätt förväxlas med stroke.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQlAtbVptYTFuZ0k5aEcwXzV0M2xhbmN1MjdPakQ1WW00YmNYd21RNVdaNGd3ak9NamNkU0FPaFhCVjdFbTFlaW43WUxSQVZYQkNFLTZLVzdyUlk4VEFHRmpiaWJrNXZybXV6RzhFTDZQc0RlN1pVeXE0Szk5eGg2eVljcXE5Z1BM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9ad61b8f4ad5",
-      "title": "Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.",
-      "published": "2026-12-23T13:22:02+00:00",
-      "summary": "Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1BrbmctLVc0LUstWjlmNGVEQnEwQXpMNUk2X19oVWx3ZnZobF9hWDd5ZlBsM25DZWNpR19oUWY0clRFME9tZU9uNkFvcE9xVkhwcmtPSm9Jb01lUGVrN3YzVmxHR0R3VVlyaDIzOThJZS1BZXRaeG16VDlPWHZoU2tZWWRsQmFk?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk chock"
+          "name": "stroke",
+          "keyword": "stroke"
         }
       ]
     },
     {
-      "id": "1cd84389bdf5",
-      "title": "Quang Tris \"söner\" bidrar i tysthet med värde till samhället.",
-      "published": "2026-12-23T09:28:46+00:00",
-      "summary": "Quang Tris \"söner\" bidrar i tysthet med värde till samhället.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5a3f9186e5f4",
+      "title": "Bakterier som orsakar matförgiftning upptäcktes i bröd på Phu Quy-bageriet i Duc Minh-kommunen.",
+      "published": "2026-12-25T05:29:45+00:00",
+      "summary": "Bakterier som orsakar matförgiftning upptäcktes i bröd på Phu Quy-bageriet i Duc Minh-kommunen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWFnM1hDTF9ZSU9yaFlBcl9rQlRYanlacDB0SG9BcDJUcmdZRHR1UXYtSGsyTGFUQWFmM0pLb1JzMWlPTDlweUdad2x1RXFQLWdrLVlvVmd0UVJnc3RFNTN1S0JZY01aVF94eGhYaEdlRWJVbklfLWJhT1ZodlYxamR2MmpRemFNQ2x4Q2V5NkQxVmFZVjBJcA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGgwZnhKT1c2NTU0cnlrWjFLZzNXME9TdzN3alB3aFkzVVNvTW9nQVlGSnNVTFlpTDFPSUJOc2lfMXdkbWVjempQb1M3YlAwSXJyUUFWbXpHcEhKY2FQOVpqYVR3LUhJYk1RVXM0aFY0RkZ5Nmx2SVdwY2dLQWdzeHlWaWlEZjlaRUZmMEdtRTFNeWEzRFVFVllVeWF1U28xS1VJ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "62696979c11e",
-      "title": "Här sågar han medicinering av dementa i Katrineholm",
-      "published": "2026-12-23T08:00:00+00:00",
-      "summary": "Här sågar han medicinering av dementa i Katrineholm&nbsp;&nbsp;Katrineholms-Kuriren",
+      "id": "317a7f7b233b",
+      "title": "Håll dig varm och hantera underliggande sjukdomar före en långvarig köldperiod.",
+      "published": "2026-12-25T05:15:01+00:00",
+      "summary": "Håll dig varm och hantera underliggande sjukdomar före en långvarig köldperiod.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Katrineholms-Kuriren",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0VjX1pod282Q3c4ZEdLSEhOWnJqRWRDSHB6MjEwa04wVG5qSC1xREhvdE5CQ2w2dHJHLXpzcDV0WlhhZG5vQnBROXZsX0xGeDJIWkt0Z2xKX2RnUC1OeTl4bW0tcTBxdDRNb0liMmFwRWlOOEJiT0txaC1teXBvRWg3elZKdXh0OXlhN3Y4ZVlXbExybEk2ZHJOdDNaZklLQWgtbWVKWnhCU2JURWRTaFRod1cwc2c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRWQxN2dvWXJCQWFzb1NQTkx6a2V2SXdvd09RZ0VHemtwWjFyVFJHZTlBeWNfd0ppR0ZWM2t0NS1iZktFQ0c1dFRzNWdyS1M2ZVVlWE4zbFRIZW50Uk8zMVdyV1RYOEdhdGFOZXEyT3hLVlJncmlBY1FXdkVvMUdoeWRQQ2RKZGM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "88db1bc4760b",
-      "title": "Åtta filmer du inte får missa från 2026",
-      "published": "2026-12-22T18:34:00+00:00",
-      "summary": "Åtta filmer du inte får missa från 2026&nbsp;&nbsp;Fryksdalsbygden",
-      "sources": [
-        {
-          "name": "Fryksdalsbygden",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNREN6N2oyTERKYW0wd0pOQlB6ZUlLYkhBM2RodUJmYTV6MGxCQVUxR0NreWxhNnhxaTQ2bi1GMlZpT2h4Tm1IbkJzbEw0UGFQeWN0SWZ2LXIzZGtZV3lHTEdYZWk1UGJ3SWQyX1BfZFhnM3lFSjN6NGtfclZiaXB4WlJDVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1c51d96a1b58",
-      "title": "Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna",
-      "published": "2026-12-22T12:44:26+00:00",
-      "summary": "Doktorn om urinvägsinfektion – Då ska du söka vård&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "35f68c604437",
+      "title": "Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna",
+      "published": "2026-12-24T14:46:53+00:00",
+      "summary": "Doktor Mikael svarar på frågor: Har min trettonåring restless legs?&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "Urinvägsinfektion"
+          "name": "restless legs syndrome",
+          "keyword": "restless legs"
         }
       ]
     },
     {
-      "id": "d39e23e3cf74",
-      "title": "Föreningen prisas för arbete med npf-frågor - Lokalt i",
-      "published": "2026-12-22T06:05:15+00:00",
-      "summary": "Föreningen prisas för arbete med npf-frågor&nbsp;&nbsp;Lokalt i",
+      "id": "6df0d4f9d991",
+      "title": "Jubel och kärlek när Celine Dion gjorde comeback - TV4 Nyheterna",
+      "published": "2026-12-24T13:10:58+00:00",
+      "summary": "Jubel och kärlek när Celine Dion gjorde comeback&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
-          "name": "Lokalt i",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmVfQU1NYzhLOEZrRkFybGVQOGZNRkJuQ0V2QTVvYm12cm5yUEZCbVhxdWJPQmFVajIzbk4yOHZkWllVQmFNakNEYUV5Z2g5cmNEQ0VRMVRhZVJEcVR6dWZxOWx3TW5MOUt0U1Z2R1NhYTlXQVdzTVl1aWs1TFMwcA?oc=5"
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0I3c0MxNUdlWU9YMzNFOW9SYTBFNkJXVVBhYThvZ09UbV8xYk5RVkpTOEo2N00xeXBfTlV6X2FlVTlfcUM4TnlBdEtNakhfNnpXYV9pbnRCbkJiNGs5Tk5BYjF2cGU0elNMbzNlV2w3WXJTLW5ac3dIbGRZQUlHVS1YellwbVo4b0dyblBnaEtrUWE0STlDOG1CNjlBM2lKUktqMWZNS0JRZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "31993ca120b8",
+      "title": "Rekordmånga katter smittade av salmonella i norra Sverige - TV4 Nyheterna",
+      "published": "2026-12-24T08:37:38+00:00",
+      "summary": "Rekordmånga katter smittade av salmonella i norra Sverige&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0c1Q0NGMkFxODJZWUkzRF9Id3hHc1RRaGlEbXd5Y2dxNXk1NWc0MFhUMGdBOWN6UGNJX3RhYlBieFlLUGxiQ09YREVHY09ieHBBbnBnbjRqajhhWkdtdURfREZWbnZ4c3ZYcWZfb25VS1IxODdpdTdwUkpxV3E2ZHRLLV9XeFppZEhHYU9DTXlyTlppNXpRaGR2TmRmdFcwVm9xQW1NNDJSZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "12f1b419deec",
+      "title": "Kaffe och te är två drycker som personer med diabetes och stroke \"fruktar\", men hur ska de konsumeras?",
+      "published": "2026-12-23T15:32:45+00:00",
+      "summary": "Kaffe och te är två drycker som personer med diabetes och stroke \"fruktar\", men hur ska de konsumeras?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWlxbWZ4T0UwZnBucGs4UEVobDFTNHFnT2lNUVJOQjlQUXlYVGlkOTRzWjJVQVd0RVdqeDE0NUVwUlphM0VmdzRZR2tZOG51Wmtja1phbDZUdVI0ZFlDQ3Q3VjYwRDZEMkZmVE1QZUxMN0ZKV3VJLUNyeTNDNDNEVUZmbVhnTFNZS0dfdjVGX1lNNk5yb01WNkRZWXNOYjNLTVZ2eUJ5TQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke"
+        }
+      ]
+    },
+    {
+      "id": "dc544cb718b5",
+      "title": "Ho Chi Minh-staden upplever svala morgnar och varma eftermiddagar: Hur undviker man att bli sjuk?",
+      "published": "2026-12-23T02:48:31+00:00",
+      "summary": "Ho Chi Minh-staden upplever svala morgnar och varma eftermiddagar: Hur undviker man att bli sjuk?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlNGLTl6UGZvTjlyelVjNWxsbVhodUpETlRNWFhKMnNoQnN5Mm1ZcDA4d0dDYldGSWoyTV9ieXpraHhTd3Z4OGpPRHlYX2lVcG1OVjdQWXI2dDhRdUoyMExDY1ZJekliUzJTaFFWT2hQN0phZmdBeXNud3I0Yl9RQll6MXpyLW1FM09WNEJ3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -292,7 +373,7 @@
       "id": "43e639babc99",
       "title": "NT-rådet säger nej till två cancerläkemedel - Dagens Medicin",
       "published": "2026-12-21T23:48:00+00:00",
-      "summary": "NT-rådet säger nej till två cancerläkemedel&nbsp;&nbsp;Dagens Medicin",
+      "summary": "",
       "sources": [
         {
           "name": "Dagens Medicin",
@@ -302,62 +383,30 @@
       "matched_keywords": []
     },
     {
-      "id": "d6b6d0cea789",
-      "title": "1,6 miljoner kronor till barncancerforskning vid Umeå universitet",
-      "published": "2026-12-21T13:05:06+00:00",
-      "summary": "1,6 miljoner kronor till barncancerforskning vid Umeå universitet&nbsp;&nbsp;Mynewsdesk",
+      "id": "dbadf24c9f3f",
+      "title": "Ny salmonellaskadefond inom svinsektorn",
+      "published": "2026-12-21T14:04:00+00:00",
+      "summary": "Ny salmonellaskadefond inom svinsektorn&nbsp;&nbsp;Valtioneuvosto",
       "sources": [
         {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVlBwbkhQVF9CYXhUYWZlcHRxeE9lVUVFaFVyeFE2dUtjd1d3VWN5Z3FTZDRrWGo0RExVWDlUX3NLRGJyR3c1ZFBsZ05YTnA5c2hjeXJIbDlvOU1ialZWRG00MDNzN2FhX3VVVkdaMURaRmxoS09raEhsV3hxM2FjSENIb284RUQtTnRybHZtZG9ObHRIQnF5QUdDaDU1MVR2TU5jREQ0VWM3Um9neWJjeGVRYjRBamlmTTZ6ZHlKVFFvdDdvMEZwNTRPZlhONEk?oc=5"
+          "name": "Valtioneuvosto",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVo0ZHFVWThhaEFpRE5kdFppTXk5OUZEbzhQVDhKT2g0YkxmUEpqeGwyMHdRX1BaT1NKeWxQcUgwdVp5cGNRT0tmYnRyYUhmV3RJTmFHcng3WV9jaUNYZmw3VjMwWmdtMHZJeTM3TUI1eHlKaV9BZHZlTFlsUE1TQ0xwY2U?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a77cb7e2b89e",
-      "title": "67,6 miljoner kronor till barncancerforskning vid Karolinska institutet och Karolinska universitetssjukhuset",
-      "published": "2026-12-21T13:02:20+00:00",
-      "summary": "67,6 miljoner kronor till barncancerforskning vid Karolinska institutet och Karolinska universitetssjukhuset&nbsp;&nbsp;Mynewsdesk",
+      "id": "afbcbfa4f3da",
+      "title": "DIREKT: Knapp förlust för Juniorkronorna i genrepet",
+      "published": "2026-12-21T13:44:45+00:00",
+      "summary": "DIREKT: Knapp förlust för Juniorkronorna i genrepet&nbsp;&nbsp;Sydsvenskan",
       "sources": [
         {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQU2d0dnhobEU4VE9OdWd1UU43ZGpfcVM5UGU2ZFY4T3JCLTBoUjhIY3lESEphaE1mdElDenVjZWxVdkpvVkE5ZzZBaTdmRzNac1lya0E1alowd1Q1STBTdndNQjBXRmRaZGhrMzNkTVQ3NDhKXzJSaDA3MmJ1aHRTMHZhclRrLTQ2TTAwODVlTWkxeWpsY0R3U2hLSDFWMXB2MjJLTThmNmJYUU5tdVBjTzNSRDRIemsyamFZdXhpU3F0R2tib3BVSXBkV2ludVFaeTRhRjJDYlZINmJnZDkxd0xVYVVwZDFKNkw4bGVqZWF4QksxLW9FY3BCUnFTMUdmMG1tOGdxYw?oc=5"
+          "name": "Sydsvenskan",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOMEotWXV2NG9WWTE4WFZocmhfdWx4bVRuRWJHRU9abWNTdngxVXdEZDZRc0ZZMHg0bGpsQ1hIQjg0YU9ycXU5OTZLNXdkaFRVUTVDR2tQc1RydzYyVWVNLUU2QzZmdjZnNWgtMjF4SjZUUktFTGFnTWhnZWJoZjBYN1plRHc4RHNvWFZMOU9vTzhRaHpOOFNBTjRvMHEzQlBTcWFrOTk1d2VhZkJIV0JoaXJRd1pLZVY4eTc5Rm5VWFJ2RDh6VzVPNFNvSkRuVVR4YTI1bXJTVWNULUp0QU81cFY5ZzFRbm1kX3ZJempXS3BxbjJTWDhrQThVUm1BNlBCVjNTU1BzaHBGcGhFOEV6SjVXd2F0WkZXOW5uMDMzME5TanNwbWliRVhiSVFvQk1BdlF6bE9iMW9VU0dYUEttbG45TWhGdw?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "f5f3acbd2676",
-      "title": "34,7 miljoner kronor till barncancerforskning vid Lunds universitet och Skånes universitetssjukhus | Barncancerfonden",
-      "published": "2026-12-21T13:00:49+00:00",
-      "summary": "34,7 miljoner kronor till barncancerforskning vid Lunds universitet och Skånes universitetssjukhus | Barncancerfonden&nbsp;&nbsp;Mynewsdesk",
-      "sources": [
-        {
-          "name": "Mynewsdesk",
-          "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOS1VRcTJWVUZ1SUJPZkowRWRNM2FoWW9NaEs4eVFVZ1VFeGkzZVgxMGRvMVFtSWl5WmwxZktrX2RXbXpVeFRiRTcxdTgyRWNUT1RLMlVHRkhHRkFQYVdVc0tQYi1HeGttUDBuVnJxVGxPWEpnNnllUkkwT2V1THlTak5VOG1mVVhMMGI1X1NwZEM2N3lIaUNiZ25ZVmMwclo1eldRNnlCT29qOExTMGd1VTZKTUFMQ05pdXRjVTlhYVBuZGgzZDAzNnEzOE9GOW9lckNBMkFJSG0tU0NlZllmcWkzUzh4WlUwLUwtbVFNTWdXcnF0S290ZkFlazBnYmFFOE13ME93OGtCZVZsbFRtM05Vc0RIaTA5eldxYWtybGpXMzNaQzh0OWZuNlNwbXNMU0lnWENubnpreFUwOWh6TDhVMDlQNms1OVNTTTd4eDd6MDBDQnd6NXRJbmlaQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f678602db8b",
-      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel”",
-      "published": "2026-12-21T12:35:06+00:00",
-      "summary": "Freja, 22, har POTS: ”Väntar på ett mirakel”&nbsp;&nbsp;Expressen",
-      "sources": [
-        {
-          "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS"
-        }
-      ]
     },
     {
       "id": "db8e360dce15",
@@ -405,19 +454,6 @@
       ]
     },
     {
-      "id": "f01a50cc6394",
-      "title": "Fler barn får läkemedel mot övervikt",
-      "published": "2026-12-21T06:32:20+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Västerbottens-Kuriren",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZdGJ2ZU9hVmNyeWUzcGdvVVVEbU4tcExsWGxRbklhb0pRbGZFeTZUc0J0SXdyU3lobXczeWVGd0NaQnd4RkdtbHNoNmU2bUEzMk9BMWE4R1ZNVHh2dnhHN0tFbkNPM0dyeEJJdElMMV9fcTBsOWY4VTJNbw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "9dd21700b9e2",
       "title": "Rekordmånga barn får obesitasläkemedel - Dagens Nyheter",
       "published": "2026-12-21T05:00:15+00:00",
@@ -429,25 +465,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "02a49ad26aea",
-      "title": "Så är livet med POTS: ”Väldigt begränsad i min vardag” - TV4 Nyheterna",
-      "published": "2026-12-20T18:46:08+00:00",
-      "summary": "Så är livet med POTS: ”Väldigt begränsad i min vardag”&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWdzNjZSZkxkeFAxZDlxSURmSjRNUGhyRzM2bFM3VHlLNmZ1em0yM2Q0UDJINXdSb3d0bE9nX0xXUDRXby15aHdsUXE5ajBUWmFtMklSelExdWhYYjlsYTlEbUdBdHMzVUJMZ1g3SnQyOER2QllLYUo0RGJTRkw4czZkVDdDay1xc2JNYnpwb1NFekRvZE1kaG9WNVJ4SF91SUE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS"
-        }
-      ]
     },
     {
       "id": "c5d041329408",
@@ -463,14 +480,14 @@
       "matched_keywords": []
     },
     {
-      "id": "e1e2df88998b",
-      "title": "Dödligt sjuk patient skickades hem med penicillin",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "Dödligt sjuk patient skickades hem med penicillin&nbsp;&nbsp;Smålänningen",
+      "id": "6858fa755044",
+      "title": "Här är de flesta sexmissbrukare över 70 år",
+      "published": "2026-12-20T11:05:24+00:00",
+      "summary": "Här är de flesta sexmissbrukare över 70 år&nbsp;&nbsp;e55.se",
       "sources": [
         {
-          "name": "Smålänningen",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0p5aFdDcVUtY3Q3SGdKU1Y1VjdldTRoUWtqaFQ5TENKblpkUmN1enRnV3RZV1MwMWNfRF9ab1dGYW93MDZrU3dFQzBQM0NoVE1BenQyWlFrWC1TWUJLX3BQWVJtQTRpUUtlMVJhVU1uZXpoR1lTS1U1aS1mVmEycXFJOWVCS0FsbHc1T1Z5Zw?oc=5"
+          "name": "e55.se",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlRwSk02SmVLclpVcmkzRFhQR08teTZNem5CeWlBYk1GVDdsTEJXRmQ3M19PVFVzUWNiSGFiU2JkbXA0VHBieDhUTUdqa1FzMUtzT2ZYb1dOajZWcU5tSDRhbDRUUTNMSV9DRGFCY1BmMFBRZjM3U3pZR2w2eUk3UUFUMzdqdms5eUU3MzdQNmE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -640,135 +657,78 @@
       "matched_keywords": []
     },
     {
-      "id": "8b1dca6e1278",
-      "title": "Vetenskaplig workshop \"De blommande stenarnas land\" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.",
-      "published": "2026-12-26T12:45:30+00:00",
-      "summary": "Vetenskaplig workshop \"De blommande stenarnas land\" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9ad61b8f4ad5",
+      "title": "Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.",
+      "published": "2026-12-23T13:22:02+00:00",
+      "summary": "Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke"
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk chock"
         }
       ]
     },
     {
-      "id": "a213a4e4bda7",
-      "title": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna",
-      "published": "2026-12-26T10:23:27+00:00",
-      "summary": "Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts.&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "1c51d96a1b58",
+      "title": "Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna",
+      "published": "2026-12-22T12:44:26+00:00",
+      "summary": "Doktorn om urinvägsinfektion – Då ska du söka vård&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
+          "name": "urinary tract infection",
+          "keyword": "Urinvägsinfektion"
         }
       ]
     },
     {
-      "id": "b31198a71b24",
-      "title": "Ny studie: Speciell neandertalargen skyddar oss mot schizofreni - Världens Historia",
-      "published": "2026-12-25T19:30:00+00:00",
-      "summary": "Ny studie: Speciell neandertalargen skyddar oss mot schizofreni&nbsp;&nbsp;Världens Historia",
-      "sources": [
-        {
-          "name": "Världens Historia",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW95cnlyZThzODdHdWFTM0tRZ0h5LS11Mk5zcWo0ckgtZ2ZIQU9Yb0NwM2dXUldzSk01MG1ObXhMcjZFTVdiNF9KWE02NG41b3k1S1JENURCbEJIZmJrSy1qTEFxSzFRQ3V2c0Y3cVYtQlFHd0ZSN2ljRUhVaFJBUUlQNHFOTWpETzVnc1ladTEwTnp5Smo0d0xnWTk2RVdtcTc0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofreni"
-        }
-      ]
-    },
-    {
-      "id": "3f82f68d0043",
-      "title": "Hanna, 30, fick stroke efter tuffa träningspasset: ”Ålade in i badrummet”",
-      "published": "2026-12-25T16:00:21+00:00",
-      "summary": "Hanna, 30, fick stroke efter tuffa träningspasset: ”Ålade in i badrummet”&nbsp;&nbsp;Expressen",
+      "id": "3f678602db8b",
+      "title": "Freja, 22, har POTS: ”Väntar på ett mirakel”",
+      "published": "2026-12-21T12:35:06+00:00",
+      "summary": "Freja, 22, har POTS: ”Väntar på ett mirakel”&nbsp;&nbsp;Expressen",
       "sources": [
         {
           "name": "Expressen",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkdNVGpueFlETG9qanRndVpLVEFNNDZPNXRqUllKSGNpa2NyUURkNDh5NmJldldqbThMSWUyNzJRN09lZXRZdjlXcG82ZTZjaVRMdWxKTHkwaV9NQi0zMFdUekl3R3M4TTRjS1BCNHF5N25wdjQxZnc5dzVUcEFDVGVyOE0wWkdUb1E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkpsZkVYNGhONXBHRElUSDhWVURvLWdxRnFSNHVDTzhSOUJlOHJWUEhaZl9jZ3R3ZkMxY2ZDWXo5MzF3NnFJd21TOHJIRWpJVlVQQzI5YWxXTDM1RDR4ZC1qcENoZVRtemVxTThqTUE4NXdaUGw5RWpuSFZFTjZ3RHJwTU40V1lwekM3V0hhc2dYQQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke"
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS"
         }
       ]
     },
     {
-      "id": "a3f06b89621a",
-      "title": "Ansiktsförlamning i kallt väder: Var försiktig med risken för stroke.",
-      "published": "2026-12-25T11:58:34+00:00",
-      "summary": "Ansiktsförlamning i kallt väder: Var försiktig med risken för stroke.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONWxVdTY3MV8zUm9KV1BnTzFJelpfWmRqNVJBaGFZZGZoc0dpS1VtZFo0YVZUdkdtaFJETE1ISEdRVlozajhpTGNMemhNaWl0Q0U1WlhkQ0I3djVSMUNhU052bE1oWmo0aXpCa2ozTTM4SnBDT0VyczVET1VKS2NLb1Jra2U?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke"
-        }
-      ]
-    },
-    {
-      "id": "85990043b5f1",
-      "title": "Ansiktsförlamning i kallt väder: Ett symptom som lätt förväxlas med stroke.",
-      "published": "2026-12-25T05:47:59+00:00",
-      "summary": "Ansiktsförlamning i kallt väder: Ett symptom som lätt förväxlas med stroke.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1BrbmctLVc0LUstWjlmNGVEQnEwQXpMNUk2X19oVWx3ZnZobF9hWDd5ZlBsM25DZWNpR19oUWY0clRFME9tZU9uNkFvcE9xVkhwcmtPSm9Jb01lUGVrN3YzVmxHR0R3VVlyaDIzOThJZS1BZXRaeG16VDlPWHZoU2tZWWRsQmFk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke"
-        }
-      ]
-    },
-    {
-      "id": "31993ca120b8",
-      "title": "Rekordmånga katter smittade av salmonella i norra Sverige - TV4 Nyheterna",
-      "published": "2026-12-24T08:37:38+00:00",
-      "summary": "Rekordmånga katter smittade av salmonella i norra Sverige&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "02a49ad26aea",
+      "title": "Så är livet med POTS: ”Väldigt begränsad i min vardag” - TV4 Nyheterna",
+      "published": "2026-12-20T18:46:08+00:00",
+      "summary": "Så är livet med POTS: ”Väldigt begränsad i min vardag”&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0c1Q0NGMkFxODJZWUkzRF9Id3hHc1RRaGlEbXd5Y2dxNXk1NWc0MFhUMGdBOWN6UGNJX3RhYlBieFlLUGxiQ09YREVHY09ieHBBbnBnbjRqajhhWkdtdURfREZWbnZ4c3ZYcWZfb25VS1IxODdpdTdwUkpxV3E2ZHRLLV9XeFppZEhHYU9DTXlyTlppNXpRaGR2TmRmdFcwVm9xQW1NNDJSZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWdzNjZSZkxkeFAxZDlxSURmSjRNUGhyRzM2bFM3VHlLNmZ1em0yM2Q0UDJINXdSb3d0bE9nX0xXUDRXby15aHdsUXE5ajBUWmFtMklSelExdWhYYjlsYTlEbUdBdHMzVUJMZ1g3SnQyOER2QllLYUo0RGJTRkw4czZkVDdDay1xc2JNYnpwb1NFekRvZE1kaG9WNVJ4SF91SUE?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS"
         }
       ]
     },
@@ -1577,25 +1537,6 @@
           "type": "indication",
           "name": "hepatitis c virus infection",
           "keyword": "hepatit C"
-        }
-      ]
-    },
-    {
-      "id": "12f1b419deec",
-      "title": "Kaffe och te är två drycker som personer med diabetes och stroke \"fruktar\", men hur ska de konsumeras?",
-      "published": "2026-12-23T15:32:45+00:00",
-      "summary": "Kaffe och te är två drycker som personer med diabetes och stroke \"fruktar\", men hur ska de konsumeras?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWlxbWZ4T0UwZnBucGs4UEVobDFTNHFnT2lNUVJOQjlQUXlYVGlkOTRzWjJVQVd0RVdqeDE0NUVwUlphM0VmdzRZR2tZOG51Wmtja1phbDZUdVI0ZFlDQ3Q3VjYwRDZEMkZmVE1QZUxMN0ZKV3VJLUNyeTNDNDNEVUZmbVhnTFNZS0dfdjVGX1lNNk5yb01WNkRZWXNOYjNLTVZ2eUJ5TQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke"
         }
       ]
     },

@@ -145,6 +145,11 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Nyheter om Atomoxetine",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nyheter om restless legs (restless legs syndrome)",
       "count": 1
     },
     {
@@ -415,6 +420,11 @@
     {
       "url": "/news/clonazepam/",
       "title": "Nyheter om Clonazepam",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nyheter om restless legs (restless legs syndrome)",
       "count": 1
     },
     {
@@ -1511,10 +1521,27 @@
       "count": 1
     }
   ],
+  "/drugs/oxcarbazepine/": [
+    {
+      "url": "/news/oxcarbazepine/",
+      "title": "Nyheter om Oxcarbazepine",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nyheter om restless legs (restless legs syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/oxybutynin/": [
     {
       "url": "/news/oxybutynin/",
       "title": "Nyheter om Oxybutynin",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nyheter om restless legs (restless legs syndrome)",
       "count": 1
     },
     {
@@ -2015,6 +2042,11 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nyheter om Tryptophan",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nyheter om restless legs (restless legs syndrome)",
       "count": 1
     },
     {
@@ -2039,7 +2071,7 @@
     {
       "url": "/news/urofollitropin/",
       "title": "Nyheter om Urofollitropin",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2050,6 +2082,11 @@
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Nyheter om POTS (postural orthostatic tachycardia syndrome)",
       "count": 7
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nyheter om restless legs (restless legs syndrome)",
+      "count": 1
     }
   ],
   "/drugs/vancomycin/": [
