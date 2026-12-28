@@ -1,7 +1,152 @@
 {
-  "generated": "2026-12-28T03:12:27.068057+00:00",
-  "count": 497,
+  "generated": "2026-12-28T12:19:24.380479+00:00",
+  "count": 498,
   "news": [
+    {
+      "id": "fc3fadaac97c",
+      "title": "Postcovid kan göra dig sängbunden – nu slår läkare larm",
+      "published": "2026-12-28T10:01:38+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35f68c604437",
+      "title": "Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna",
+      "published": "2026-12-24T14:46:53+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "63ae91dcb773",
+      "title": "Stor studie om barn med postcovid: ”Behöver bedöma varje barn individuellt” - TV4 Nyheterna",
+      "published": "2026-12-22T12:44:26+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFc2ZFRSNDhaM0xBekxaT0sxWTN0ZlN6cmgtZENHYkMzN0xqZXFkZTBLb3YtTV94SzBxUFQtSnVqbl9OVUE4TkxFN2dnd29kbjBEOEdtZzhlZ01QZWl4dnZta0RHRE1LMENJdGV2RXBnTEgyeXpQeUNKb24tSkNCcFdqSnhua1FTVFFqM1JONDV3bVFHeUMtdWdzcDc3Nl82OUlxUjJsQ05lY2tUMWx6VE52SlN4eGR2N2dlcWN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
     {
       "id": "bcaef47c4722",
       "title": "Ovanliga symtom kvarstod i tre månader, vilket ledde till att mannen upptäckte att han hade cancer.",
@@ -489,51 +634,6 @@
               "url": "/drugs/lacosamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
         }
       ]
     },
@@ -1654,56 +1754,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "35f68c604437",
-      "title": "Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna",
-      "published": "2026-12-24T14:46:53+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "restless legs",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "oxcarbazepine",
-              "name": "Oxcarbazepine",
-              "url": "/drugs/oxcarbazepine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
             }
           ]
         }
@@ -9120,81 +9170,6 @@
               "slug": "fludarabine",
               "name": "Fludarabine",
               "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54bbcbd60582",
-      "title": "Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver",
-      "published": "2026-11-28T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om postcovid (sequela of covid-19)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om postcovid (sequela of covid-19). 7 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om postcovid (sequela of covid-19). 9 artiklar, 1 relaterade läkemedel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om postcovid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om postcovid (sequela of covid-19)?">
-<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Den här sidan samlar de senaste hälsonyheterna om ”postcovid” och listar s
 </ul>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (9)
+
+### [Postcovid kan göra dig sängbunden – nu slår läkare larm](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
+
+2026-12-28
+
+Källa: [News55](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
+
+---
 
 ### [Studie: Postcovid ökar risk för hjärtsjukdomar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
 
 2026-12-24
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
+
+---
+
+### [Stor studie om barn med postcovid: ”Behöver bedöma varje barn individuellt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFc2ZFRSNDhaM0xBekxaT0sxWTN0ZlN6cmgtZENHYkMzN0xqZXFkZTBLb3YtTV94SzBxUFQtSnVqbl9OVUE4TkxFN2dnd29kbjBEOEdtZzhlZ01QZWl4dnZta0RHRE1LMENJdGV2RXBnTEgyeXpQeUNKb24tSkNCcFdqSnhua1FTVFFqM1JONDV3bVFHeUMtdWdzcDc3Nl82OUlxUjJsQ05lY2tUMWx6VE52SlN4eGR2N2dlcWN3?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFc2ZFRSNDhaM0xBekxaT0sxWTN0ZlN6cmgtZENHYkMzN0xqZXFkZTBLb3YtTV94SzBxUFQtSnVqbl9OVUE4TkxFN2dnd29kbjBEOEdtZzhlZ01QZWl4dnZta0RHRE1LMENJdGV2RXBnTEgyeXpQeUNKb24tSkNCcFdqSnhua1FTVFFqM1JONDV3bVFHeUMtdWdzcDc3Nl82OUlxUjJsQ05lY2tUMWx6VE52SlN4eGR2N2dlcWN3?oc=5)
 
 ---
 

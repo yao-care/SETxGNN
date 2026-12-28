@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (22)
+## Relaterade nyheter (24)
+
+### [Postcovid kan göra dig sängbunden – nu slår läkare larm](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [News55](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
+
+---
 
 ### [Studie: Postcovid ökar risk för hjärtsjukdomar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
 
@@ -50,6 +60,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
+
+---
+
+### [Stor studie om barn med postcovid: ”Behöver bedöma varje barn individuellt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFc2ZFRSNDhaM0xBekxaT0sxWTN0ZlN6cmgtZENHYkMzN0xqZXFkZTBLb3YtTV94SzBxUFQtSnVqbl9OVUE4TkxFN2dnd29kbjBEOEdtZzhlZ01QZWl4dnZta0RHRE1LMENJdGV2RXBnTEgyeXpQeUNKb24tSkNCcFdqSnhua1FTVFFqM1JONDV3bVFHeUMtdWdzcDc3Nl82OUlxUjJsQ05lY2tUMWx6VE52SlN4eGR2N2dlcWN3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFc2ZFRSNDhaM0xBekxaT0sxWTN0ZlN6cmgtZENHYkMzN0xqZXFkZTBLb3YtTV94SzBxUFQtSnVqbl9OVUE4TkxFN2dnd29kbjBEOEdtZzhlZ01QZWl4dnZta0RHRE1LMENJdGV2RXBnTEgyeXpQeUNKb24tSkNCcFdqSnhua1FTVFFqM1JONDV3bVFHeUMtdWdzcDc3Nl82OUlxUjJsQ05lY2tUMWx6VE52SlN4eGR2N2dlcWN3?oc=5)
 
 ---
 

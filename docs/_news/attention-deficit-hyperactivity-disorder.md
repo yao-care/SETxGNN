@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 40 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 39 artiklar, 11 relaterade läkemedel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>40 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>39 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”ADHD” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (40)
+## Relaterade nyheter (39)
 
 ### [Allt fler svenskar får ADHD-medicin - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFl4WVQxR2I5NkVoVk9RdkZQYVcwcUtSaVRfSlVfSkV6Q24xRjR2RU42UG90Y1ZBVFZBUlBWY0lfSnVXVlNvaUNMWGp3ZWZPSU9oN3d0UmNlVGN0Zmlua25KNmtxNUYtT1VCRlNDbnZlblVwUHhYbmh4ZE1xNFdra0l5YUxPa3hfWmVGQw?oc=5)
 
@@ -351,14 +351,6 @@ Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 2026-11-30
 
 Källa: [8 Sidor](https://news.google.com/rss/articles/CBMia0FVX3lxTE45WDJMb3ptTGxRWXQ2SlprYm5vSElja0tvLW1OOERtNzVTRHdwSDREUEs0MnlZSXF0b0x0M2djSmRqdXU0OXd1cG9iS3VDSllQdWY5TmZXZXM5bk1vdHJKRVhiaDFXX1lTOV9Z?oc=5)
-
----
-
-### [Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5)
-
-2026-11-28
-
-Källa: [News55](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Ropinirole. 10 förutsagda indikationer."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Ropinirole?">
-<strong>Ropinirole</strong> har för närvarande <strong>45 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Ropinirole</strong> har för närvarande <strong>44 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ropinirole med d
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (45)
+## Relaterade nyheter (44)
 
 ### [Ny studie: Speciell neandertalargen skyddar oss mot schizofreni - Världens Historia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW95cnlyZThzODdHdWFTM0tRZ0h5LS11Mk5zcWo0ckgtZ2ZIQU9Yb0NwM2dXUldzSk01MG1ObXhMcjZFTVdiNF9KWE02NG41b3k1S1JENURCbEJIZmJrSy1qTEFxSzFRQ3V2c0Y3cVYtQlFHd0ZSN2ljRUhVaFJBUUlQNHFOTWpETzVnc1ladTEwTnp5Smo0d0xnWTk2RVdtcTc0?oc=5)
 
@@ -481,16 +481,6 @@ Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L3)</span>
 
 Källa: [8 Sidor](https://news.google.com/rss/articles/CBMia0FVX3lxTE45WDJMb3ptTGxRWXQ2SlprYm5vSElja0tvLW1OOERtNzVTRHdwSDREUEs0MnlZSXF0b0x0M2djSmRqdXU0OXd1cG9iS3VDSllQdWY5TmZXZXM5bk1vdHJKRVhiaDFXX1lTOV9Z?oc=5)
-
----
-
-### [Psykologen varnar: Tiotusentals får adhd-medicin de inte behöver](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L3)</span>
-
-Källa: [News55](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGJhYXVOQlotWHVsQjRmaDVvV3NZZDNicjFyMGpIbHpCcE13dU9HdVV5aE4yQ1dJUmVJaXh3bDltVEtaMENxampfbWd5dE9DbVRYS3VTekpRaFhhVmpiWndWdmc3djRfa0hrdWJDdzQ1bVpzakc0bmZGeDRiTzAwdHpVdE9jUnJUQmpPZ1BWQWJKLUxaOFlJ?oc=5)
 
 ---
 
