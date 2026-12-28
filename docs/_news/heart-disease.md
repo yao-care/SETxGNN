@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjärt-kärlsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 26 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 27 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om hjärt-kärlsjukdom (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärt-kärlsjukdom (heart disease)?">
-<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärt-kärlsjukdom” oc
 </ul>
 </div>
 
-## Relaterade nyheter (26)
+## Relaterade nyheter (27)
+
+### [Kultur och släktträffar kopplas till lägre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOU9ra20xVFZqRHlSUDNjdmNDWmlkTmJfc0JlMHVSUWhRc1Jvd01IeWFzdzBsd0hlVER3WE5MOWs5bW5lUEFESllxZGJ5UmpZS2tfNlJ1R0pjMEcwWnk4VmdpTnNzX3FmY0E2X0hnU28yZUQ3M2dhbXZvWGlVTUQ1eXVuMTVaQWNRTUsyS2t0WmVvMkh6WVBkUXFVZEtfMUtOVm1xYnc1a0JDRmdVeF9Ba1pvZTF3NzJyM1E2TEVuZVBZdWkxTUlRQlBHM1B3V2tpV3ZBbWxQRTMxTkZT?oc=5)
+
+2026-12-28
+
+Källa: [Mynewsdesk](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOU9ra20xVFZqRHlSUDNjdmNDWmlkTmJfc0JlMHVSUWhRc1Jvd01IeWFzdzBsd0hlVER3WE5MOWs5bW5lUEFESllxZGJ5UmpZS2tfNlJ1R0pjMEcwWnk4VmdpTnNzX3FmY0E2X0hnU28yZUQ3M2dhbXZvWGlVTUQ1eXVuMTVaQWNRTUsyS2t0WmVvMkh6WVBkUXFVZEtfMUtOVm1xYnc1a0JDRmdVeF9Ba1pvZTF3NzJyM1E2TEVuZVBZdWkxTUlRQlBHM1B3V2tpV3ZBbWxQRTMxTkZT?oc=5)
+
+---
 
 ### [Blodgrupper med lägre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMicEFVX3lxTE1pd2k1a18wV2FOcTVrdGxZcXVFTDRuM2Ftd0E1cUdPU2g1bUV4OWdkd0t4Snc1aXF5MFRod1R4YzhkUldkV3pHZ25BZlQxdDJDc2NsVXQwZXdOdTlWSWp6ZndyM0k4d3hwOWNBSEdLZWs?oc=5)
 

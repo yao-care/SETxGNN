@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om förkylning (common cold)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om förkylning (common cold). 9 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om förkylning (common cold). 10 artiklar, 3 relaterade läkemedel."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om förkylning (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om förkylning (common cold)?">
-<strong>förkylning (common cold)</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>förkylning (common cold)</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”förkylning” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (10)
 
 ### [Tidig upptäckt av akut rinosinusit är avgörande för att undvika att förväxla den med förkylning.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQamc5NEJVT1gxNmxsTWxDRTVwV2d1TmdPMXk5V1BFX1hpdVhrS2tNS0tKbnhMZzlCdTRweWpBSjBkN1VwTWlFYkVjYXU2NHNmSGV6Y0dqZkJ2bDRPa01zVkpwcVlCQ3VNZ3lzWkNDY1pmUjg0Y0l1X05UY3N2VGxLVHBkWTlKbDZld085ZWFGVk1OOHo5SGRrZE1Bcw?oc=5)
 
@@ -47,6 +47,14 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQamc5NE
 2026-12-22
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0pQRnNjdElCVkRZRlpJdHlrUmdlVHhvdkxhd1ZfUV9TaFFtSlR1aXlOSGxTYnl1VVI4QVlrVDRTZ1g4cHJVRkxpYlA3ZE9aZzEwUFplWkwtZ19IQjBCaUd0YTB6TmVzaUs3cGZ4UDVRQ1NDLWJKRU1jQjc2TVRiNzZ1WEFwVklEbndFekYxWkxXVnM2M2d1S0RMbWV2UnJGQVE?oc=5)
+
+---
+
+### [Doktorerna svarar på frågor om förkylning, självmordstankar och skärmtid - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmgzbUpCbTUzN1FObW41eXQ4NzhxbTdkOXBsWXpYZnZVXzBjdDE0R2g4OE05QVpaMmNyTU1jQTBLcW1uamZvNHZiNnhtU3FvT0JpaC1aZ0VFV1RWVE5EdTlfUzgtZ3ZCWlVpR0dxLXBack0tTDRUMV84ZmN3MUNiYjFhM3lBWmVCVzY4d2JydGtvRVBEU0ViSlNXaURzN3M3NHJfNnE3c2YwZFpvUW5iVmxkc2RtTHI2UF9wTQ?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmgzbUpCbTUzN1FObW41eXQ4NzhxbTdkOXBsWXpYZnZVXzBjdDE0R2g4OE05QVpaMmNyTU1jQTBLcW1uamZvNHZiNnhtU3FvT0JpaC1aZ0VFV1RWVE5EdTlfUzgtZ3ZCWlVpR0dxLXBack0tTDRUMV84ZmN3MUNiYjFhM3lBWmVCVzY4d2JydGtvRVBEU0ViSlNXaURzN3M3NHJfNnE3c2YwZFpvUW5iVmxkc2RtTHI2UF9wTQ?oc=5)
 
 ---
 

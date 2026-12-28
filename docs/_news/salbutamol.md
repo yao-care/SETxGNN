@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Salbutamol. 8 förutsagda indikationer."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Salbutamol?">
-<strong>Salbutamol</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Salbutamol</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Salbutamol med d
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (16)
 
 ### [Tidig upptäckt av akut rinosinusit är avgörande för att undvika att förväxla den med förkylning.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQamc5NEJVT1gxNmxsTWxDRTVwV2d1TmdPMXk5V1BFX1hpdVhrS2tNS0tKbnhMZzlCdTRweWpBSjBkN1VwTWlFYkVjYXU2NHNmSGV6Y0dqZkJ2bDRPa01zVkpwcVlCQ3VNZ3lzWkNDY1pmUjg0Y0l1X05UY3N2VGxLVHBkWTlKbDZld085ZWFGVk1OOHo5SGRrZE1Bcw?oc=5)
 
@@ -79,6 +79,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlp
 <span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0pQRnNjdElCVkRZRlpJdHlrUmdlVHhvdkxhd1ZfUV9TaFFtSlR1aXlOSGxTYnl1VVI4QVlrVDRTZ1g4cHJVRkxpYlA3ZE9aZzEwUFplWkwtZ19IQjBCaUd0YTB6TmVzaUs3cGZ4UDVRQ1NDLWJKRU1jQjc2TVRiNzZ1WEFwVklEbndFekYxWkxXVnM2M2d1S0RMbWV2UnJGQVE?oc=5)
+
+---
+
+### [Doktorerna svarar på frågor om förkylning, självmordstankar och skärmtid - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmgzbUpCbTUzN1FObW41eXQ4NzhxbTdkOXBsWXpYZnZVXzBjdDE0R2g4OE05QVpaMmNyTU1jQTBLcW1uamZvNHZiNnhtU3FvT0JpaC1aZ0VFV1RWVE5EdTlfUzgtZ3ZCWlVpR0dxLXBack0tTDRUMV84ZmN3MUNiYjFhM3lBWmVCVzY4d2JydGtvRVBEU0ViSlNXaURzN3M3NHJfNnE3c2YwZFpvUW5iVmxkc2RtTHI2UF9wTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">förkylning</span>
+
+<span class="news-basis">Koppling: “förkylning” → förutsagd indikation ”common cold” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmgzbUpCbTUzN1FObW41eXQ4NzhxbTdkOXBsWXpYZnZVXzBjdDE0R2g4OE05QVpaMmNyTU1jQTBLcW1uamZvNHZiNnhtU3FvT0JpaC1aZ0VFV1RWVE5EdTlfUzgtZ3ZCWlVpR0dxLXBack0tTDRUMV84ZmN3MUNiYjFhM3lBWmVCVzY4d2JydGtvRVBEU0ViSlNXaURzN3M3NHJfNnE3c2YwZFpvUW5iVmxkc2RtTHI2UF9wTQ?oc=5)
 
 ---
 

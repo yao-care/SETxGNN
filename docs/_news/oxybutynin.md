@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Oxybutynin. 3 förutsagda indikationer."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Oxybutynin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Oxybutynin?">
-<strong>Oxybutynin</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+<strong>Oxybutynin</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 3 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,13 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Oxybutynin med d
 <li><strong>Förutsagda indikationer (3)</strong>:<ul>
 <li>Restless legs-syndrom (restless legs syndrome)</li>
 <li>gastroduodenitis</li>
-<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 magsår</span></li>
+<li>peptic ulcer disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (1)
 
 ### [Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
 
@@ -44,16 +44,6 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Oxybutynin med d
 <span class="news-basis">Koppling: “restless legs” → förutsagd indikation ”Restless legs-syndrom (restless legs syndrome)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
-
----
-
-### [(+) Magsår, livrädsla och vemod – så mår Bajenkändisarna](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnpkQ2llTHNHMmpma3I4ZEpFTUpqcGk3MEZhbTJRYzgwYVNoUE1ibE1GMFdDajV6VV9hSDVJaHFPcUtkaThMWXdYQWlvTGdRNHdybG1faUVwMW5OQlZVUTcyLUZBbVpvaEtzRzZOakRNMjdaczdsWjJrRHlER2FBZTduazM4Ym1MS2xDNkNEdVJYNmdQS0RmXzAwSXlNUmdPYWRoTmJzaWY?oc=5)
-
-2026-11-28 <span class="news-indication-tag">magsår</span>
-
-<span class="news-basis">Koppling: “magsår” → förutsagd indikation ”peptic ulcer disease” (L5)</span>
-
-Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnpkQ2llTHNHMmpma3I4ZEpFTUpqcGk3MEZhbTJRYzgwYVNoUE1ibE1GMFdDajV6VV9hSDVJaHFPcUtkaThMWXdYQWlvTGdRNHdybG1faUVwMW5OQlZVUTcyLUZBbVpvaEtzRzZOakRNMjdaczdsWjJrRHlER2FBZTduazM4Ym1MS2xDNkNEdVJYNmdQS0RmXzAwSXlNUmdPYWRoTmJzaWY?oc=5)
 
 ---
 
