@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 197
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-28
 monitor_inn: "finasteride"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly"]
-description: "Finasteride: predikterad ny indikation Ambras type hypertrichosis universalis congenita (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 17)"
+description: "Finasteride: predikterad ny indikation Ambras type hypertrichosis universalis congenita (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 17 (giltiga: 16)"
 ---
 
 # Finasteride
@@ -54,8 +54,8 @@ Finasterid är en 5-alfa-reduktashämmare som ursprungligen användes vid behand
 | Förutsagd ny indikation | Ambras type hypertrichosis universalis congenita |
 | TxGNN-förutsägelsepoäng | 0.9999 |
 | Evidensnivå | L5 |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 17 av 17) |
-| Antal godkännanden | 17 (giltiga: 17) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 16 av 17) |
+| Antal godkännanden | 17 (giltiga: 16) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -97,7 +97,7 @@ Indikationstext finns inte angiven i de sammanställda uppgifterna. Fem av godk�
 
 | Godkännandenummer | Produktnamn | Beredningsform | Innehavare | Status |
 |------|------|------|------|------|
-| 23052 | Finpros | Filmdragerad tablett | Krka d.d., Novo mesto | Godkänd |
+| 23052 | Finpros | Filmdragerad tablett | Krka d.d., Novo mesto | Avregistrerad |
 | 13483 | Propecia | Filmdragerad tablett | Organon N.V | Godkänd |
 | 21113 | Finasterid STADA | Filmdragerad tablett | STADA Arzneimittel AG | Godkänd |
 | 43933 | Finasteride Accord | Filmdragerad tablett | Accord Healthcare B.V. | Godkänd |

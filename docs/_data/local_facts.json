@@ -17,8 +17,8 @@
   "drugs_none_current": 2,
   "drugs_without_data": 105,
   "drugs_partial": 0,
-  "items_total": 2379,
-  "items_current": 2340
+  "items_total": 2384,
+  "items_current": 2344
  },
  "reviews": {
   "records": 800,
@@ -51,6 +51,15 @@
    "lv": 20,
    "r": 2,
    "i": "duodenal obstruction"
+  },
+  {
+   "t": "Prednisolone",
+   "u": "/drugs/prednisolone/",
+   "l": "L2",
+   "lt": 20,
+   "lv": 20,
+   "r": 2,
+   "i": "alopecia areata"
   },
   {
    "t": "Carbamazepine",
@@ -96,15 +105,6 @@
    "lv": 18,
    "r": 0,
    "i": "Polyklonalt hyperviskositetssyndrom"
-  },
-  {
-   "t": "Bimatoprost",
-   "u": "/drugs/bimatoprost/",
-   "l": "L5",
-   "lt": 18,
-   "lv": 18,
-   "r": 0,
-   "i": "malformation syndrome with odontal and/or periodontal component"
   }
  ],
  "no_current": [

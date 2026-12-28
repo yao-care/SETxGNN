@@ -5,10 +5,10 @@ parent: Endast modellprediktion (L5)
 nav_order: 326
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-28
 monitor_inn: "olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
-description: "Olopatadine: predikterad ny indikation Rosacea conjunctivitis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 11 (giltiga: 11)"
+description: "Olopatadine: predikterad ny indikation Rosacea conjunctivitis (evidensnivå L5). I Sverige, godkännanden (Läkemedelsverket): 12 (giltiga: 12)"
 ---
 
 # Olopatadine
@@ -52,8 +52,8 @@ Olopatadin är en antihistamin som ursprungligen används mot allergisk rinit, v
 | Förutsägd ny indikation | Rosacea conjunctivitis |
 | TxGNN-förutsägelsepoäng | 0.9941 |
 | Evidensnivå | L5 (endast modellförutsägelse) |
-| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 11 av 11) |
-| Antal godkännanden | 11 (giltiga: 11) |
+| Marknadsstatus i Sverige | Marknadsförd (giltiga godkännanden: 12 av 12) |
+| Antal godkännanden | 12 (giltiga: 12) |
 | Rekommenderat beslut | Avvakta |
 
 ---
@@ -81,7 +81,7 @@ Det är viktigt att poängen på 0,9941 är en beräkningsbaserad förutsägelse
 | 60226 | Ryaltris | Nässpray, suspension | Glenmark Pharmaceuticals s.r.o. | Godkänd |
 | EMEA/H/C/000407 | Opatanol | – | Novartis Europharm Limited | Godkänd (centralt EU-godkännande, EMA) |
 
-Tabellen visar 6 av 11 godkännanden i uppgifterna.
+Tabellen visar 6 av 12 godkännanden i uppgifterna.
 
 Källa: Läkemedelsverket (nationella godkännanden: godkännandenummer, läkemedelsnamn, läkemedelsform, innehavare och registreringsstatus) och EMA:s läkemedelsrapport (centrala EU-godkännanden med EMEA/H/C-nummer, som gäller även i Sverige; status enligt EMA).
 
