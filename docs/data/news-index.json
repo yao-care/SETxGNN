@@ -1,7 +1,272 @@
 {
-  "generated": "2026-12-28T19:27:33.483825+00:00",
-  "count": 500,
+  "generated": "2026-12-28T22:55:57.274701+00:00",
+  "count": 501,
   "news": [
+    {
+      "id": "fc3fadaac97c",
+      "title": "Postcovid kan göra dig sängbunden – nu slår läkare larm",
+      "published": "2026-12-28T18:12:35+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcaef47c4722",
+      "title": "Ovanliga symtom kvarstod i tre månader, vilket ledde till att mannen upptäckte att han hade cancer.",
+      "published": "2026-12-28T00:15:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUVlYVNJSC0zcmx2emwxZlRIakRrUVRrYlVEajRRdUZUZGNmTVNKOE5na19Tb29BeXJ3MUZONDlPWDBid3dEOElHY3JjSC1leVpwQkpLa2JXb3BTb0dpWHpwOWloVlNERDlLcHhSWWVienRNNy1wbGZ3ckFVaUdrYzl0UlYtNExuaXhya2MtaS0xOGJjVlJNcy1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1b3e3e546b2",
+      "title": "50 miljoner kronor till postcovid-forskning - TV4 Nyheterna",
+      "published": "2026-12-27T01:21:16+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg4MVNZaEZISWFPdGd1bHhucDlGSUlrRDR3TjdVbVdkTW9kTngwblVLVjlHQ0Nza1VkUXhCLWQwTWZRRW54VHNSZTZoWGVLeXE5aWY2MlluaEU2WER2bmk1RUNkdjc4Nm1TdlRXX241R3plTGtZbkNuVGR3a0ZlZWxFM28ta0ZvUERDY3VOaXdwT2FvY3Rv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9442bfdc284",
+      "title": "Övervikt och obesitas i Sverige 2026 – regionala skillnader",
+      "published": "2026-12-26T07:25:49+00:00",
+      "sources": [
+        {
+          "name": "HurBra.se",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOY0kwS2lDcmxRNnkydVVIRE5xNXVEdHR5UW5VWWZ3SFl6S0lFTmRWTTlEa2Q2RHdvZ0RHNkZXbzRTZUdaVnBrYmstNlFsZ3F2VURIamE2RHVBcmd2U1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "872f35e01eee",
+      "title": "Rekordmånga barn samt kvinnor med tidigare ätstörning får obesitas­läkemedel - Svensk Farmaci",
+      "published": "2026-12-22T09:06:56+00:00",
+      "sources": [
+        {
+          "name": "Svensk Farmaci",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekdEUFVMYjZONVhIOGE1T05GUWh6NmtCN3hKQnhLOFJOaGdKU3F0ZEtSVFFmVUdXTmV0QVpKREFEYXhPdzc5c2Job0NrYTBNaEFNYk9HaEZFMGd4LWttNmNTa3dYc0p4R0FHYWpXM3VtVm5tc3F1NjhoUEs1RmM1ZzNYVkV6ckdIZ0JRU3o1cGNETkVPaHBuYUZJZnpDNVVBdWd0d0tjQnhERzZyN3BsQlZGYkRCYTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "130f83b4420c",
+      "title": "Fler barn i Gävleborg behandlas med läkemedel mot obesitas - Sveriges Radio",
+      "published": "2026-12-22T05:07:28+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFlfc0VuUGFPV0NsVmxUb3RlRTFSNXk2MzJ2T21jLXZoa3ktMWtzX2M4QzFQRGtDYk1yYnhiejcwQkZ1YnAxM0NmeTB2ckQxWmNJZjgzNTZBMkZNRUtxNWlZTHAybkhIOHQtcXpabnNIRG5DdC1SVTVvN182TGJ1WlM1T2ZOV2NNWlZvbEk2YmsxQ29zeDctbWp4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
     {
       "id": "ad6c044ebc9e",
       "title": "Liftvajer lossnade i Härjedalen – man till sjukhus med hjärnblödning - SVT Nyheter",
@@ -738,76 +1003,6 @@
       ]
     },
     {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
-        }
-      ]
-    },
-    {
-      "id": "fc3fadaac97c",
-      "title": "Postcovid kan göra dig sängbunden – nu slår läkare larm",
-      "published": "2026-12-28T10:01:38+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "postcovid",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "35f68c604437",
       "title": "Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna",
       "published": "2026-12-24T14:46:53+00:00",
@@ -877,101 +1072,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bcaef47c4722",
-      "title": "Ovanliga symtom kvarstod i tre månader, vilket ledde till att mannen upptäckte att han hade cancer.",
-      "published": "2026-12-28T00:15:57+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUVlYVNJSC0zcmx2emwxZlRIakRrUVRrYlVEajRRdUZUZGNmTVNKOE5na19Tb29BeXJ3MUZONDlPWDBid3dEOElHY3JjSC1leVpwQkpLa2JXb3BTb0dpWHpwOWloVlNERDlLcHhSWWVienRNNy1wbGZ3ckFVaUdrYzl0UlYtNExuaXhya2MtaS0xOGJjVlJNcy1R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lomustine",
-              "name": "Lomustine",
-              "url": "/drugs/lomustine/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -2970,31 +3070,6 @@
       ]
     },
     {
-      "id": "61ad940e402d",
-      "title": "Övervikt och obesitas i Sverige 2026 – stora skillnader mellan regionerna",
-      "published": "2026-12-26T07:25:49+00:00",
-      "sources": [
-        {
-          "name": "HurBra.se",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOY0kwS2lDcmxRNnkydVVIRE5xNXVEdHR5UW5VWWZ3SFl6S0lFTmRWTTlEa2Q2RHdvZ0RHNkZXbzRTZUdaVnBrYmstNlFsZ3F2VURIamE2RHVBcmd2U1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9076a48dbfdb",
       "title": "Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna",
       "published": "2026-12-25T10:11:58+00:00",
@@ -3225,31 +3300,6 @@
       ]
     },
     {
-      "id": "872f35e01eee",
-      "title": "Rekordmånga barn samt kvinnor med tidigare ätstörning får obesitas­läkemedel - Svensk Farmaci",
-      "published": "2026-12-22T09:06:56+00:00",
-      "sources": [
-        {
-          "name": "Svensk Farmaci",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekdEUFVMYjZONVhIOGE1T05GUWh6NmtCN3hKQnhLOFJOaGdKU3F0ZEtSVFFmVUdXTmV0QVpKREFEYXhPdzc5c2Job0NrYTBNaEFNYk9HaEZFMGd4LWttNmNTa3dYc0p4R0FHYWpXM3VtVm5tc3F1NjhoUEs1RmM1ZzNYVkV6ckdIZ0JRU3o1cGNETkVPaHBuYUZJZnpDNVVBdWd0d0tjQnhERzZyN3BsQlZGYkRCYTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "aedd7805a085",
       "title": "Elranatamab minskade risken för sjukdomsprogression eller död med 59 procent i fas 3-studie vid multipelt myelom",
       "published": "2026-12-22T05:30:00+00:00",
@@ -3274,31 +3324,6 @@
               "slug": "fludarabine",
               "name": "Fludarabine",
               "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "130f83b4420c",
-      "title": "Fler barn i Gävleborg behandlas med läkemedel mot obesitas - Sveriges Radio",
-      "published": "2026-12-22T05:07:28+00:00",
-      "sources": [
-        {
-          "name": "Sveriges Radio",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFlfc0VuUGFPV0NsVmxUb3RlRTFSNXk2MzJ2T21jLXZoa3ktMWtzX2M4QzFQRGtDYk1yYnhiejcwQkZ1YnAxM0NmeTB2ckQxWmNJZjgzNTZBMkZNRUtxNWlZTHAybkhIOHQtcXpabnNIRG5DdC1SVTVvN182TGJ1WlM1T2ZOV2NNWlZvbEk2YmsxQ29zeDctbWp4Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
             }
           ]
         }

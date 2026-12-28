@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonidine. 10 förutsagda indikationer."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Clonidine
@@ -44,7 +44,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 
 ## Relaterade nyheter (36)
 
-### [Övervikt och obesitas i Sverige 2026 – stora skillnader mellan regionerna](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOY0kwS2lDcmxRNnkydVVIRE5xNXVEdHR5UW5VWWZ3SFl6S0lFTmRWTTlEa2Q2RHdvZ0RHNkZXbzRTZUdaVnBrYmstNlFsZ3F2VURIamE2RHVBcmd2U1E?oc=5)
+### [Övervikt och obesitas i Sverige 2026 – regionala skillnader](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOY0kwS2lDcmxRNnkydVVIRE5xNXVEdHR5UW5VWWZ3SFl6S0lFTmRWTTlEa2Q2RHdvZ0RHNkZXbzRTZUdaVnBrYmstNlFsZ3F2VURIamE2RHVBcmd2U1E?oc=5)
 
 2026-12-26 <span class="news-indication-tag">obesitas</span>
 

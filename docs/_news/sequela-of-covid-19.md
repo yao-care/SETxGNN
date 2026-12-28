@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om postcovid (sequela of covid-19)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om postcovid (sequela of covid-19). 9 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om postcovid (sequela of covid-19). 10 artiklar, 1 relaterade läkemedel."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om postcovid (sequela of covid-19)?">
-<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Den här sidan samlar de senaste hälsonyheterna om ”postcovid” och listar s
 </ul>
 </div>
 
-## Relaterade nyheter (9)
+## Relaterade nyheter (10)
 
 ### [Postcovid kan göra dig sängbunden – nu slår läkare larm](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
 
 2026-12-28
 
 Källa: [News55](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
+
+---
+
+### [50 miljoner kronor till postcovid-forskning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg4MVNZaEZISWFPdGd1bHhucDlGSUlrRDR3TjdVbVdkTW9kTngwblVLVjlHQ0Nza1VkUXhCLWQwTWZRRW54VHNSZTZoWGVLeXE5aWY2MlluaEU2WER2bmk1RUNkdjc4Nm1TdlRXX241R3plTGtZbkNuVGR3a0ZlZWxFM28ta0ZvUERDY3VOaXdwT2FvY3Rv?oc=5)
+
+2026-12-27
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg4MVNZaEZISWFPdGd1bHhucDlGSUlrRDR3TjdVbVdkTW9kTngwblVLVjlHQ0Nza1VkUXhCLWQwTWZRRW54VHNSZTZoWGVLeXE5aWY2MlluaEU2WER2bmk1RUNkdjc4Nm1TdlRXX241R3plTGtZbkNuVGR3a0ZlZWxFM28ta0ZvUERDY3VOaXdwT2FvY3Rv?oc=5)
 
 ---
 

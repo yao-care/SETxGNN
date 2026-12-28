@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (24)
+## Relaterade nyheter (25)
 
 ### [Postcovid kan göra dig sängbunden – nu slår läkare larm](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
 
@@ -50,6 +50,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
 
 Källa: [News55](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
+
+---
+
+### [50 miljoner kronor till postcovid-forskning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg4MVNZaEZISWFPdGd1bHhucDlGSUlrRDR3TjdVbVdkTW9kTngwblVLVjlHQ0Nza1VkUXhCLWQwTWZRRW54VHNSZTZoWGVLeXE5aWY2MlluaEU2WER2bmk1RUNkdjc4Nm1TdlRXX241R3plTGtZbkNuVGR3a0ZlZWxFM28ta0ZvUERDY3VOaXdwT2FvY3Rv?oc=5)
+
+2026-12-27 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg4MVNZaEZISWFPdGd1bHhucDlGSUlrRDR3TjdVbVdkTW9kTngwblVLVjlHQ0Nza1VkUXhCLWQwTWZRRW54VHNSZTZoWGVLeXE5aWY2MlluaEU2WER2bmk1RUNkdjc4Nm1TdlRXX241R3plTGtZbkNuVGR3a0ZlZWxFM28ta0ZvUERDY3VOaXdwT2FvY3Rv?oc=5)
 
 ---
 
