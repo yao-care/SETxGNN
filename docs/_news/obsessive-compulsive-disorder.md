@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om tvångssyndrom (obsessive-compulsive disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om tvångssyndrom (obsessive-compulsive disorder). 2 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om tvångssyndrom (obsessive-compulsive disorder). 3 artiklar, 3 relaterade läkemedel."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om tvångssyndrom (obsessive-compulsive disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om tvångssyndrom (obsessive-compulsive disorder)?">
-<strong>tvångssyndrom (obsessive-compulsive disorder)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>tvångssyndrom (obsessive-compulsive disorder)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”tvångssyndrom” och lis
 </ul>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Tvångssyndrom vanligare än man tror - så får du hjälp - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGktaDJJdmlMWWdFZW1jVlV4dmpTUGpJeDVfcThDYnpjYlh6bHVwOHRWSEFPOWRESzR6aUgxUjhtOG5hY0lWOTY2OGhSbVp6UzUtcHAzLVA2VWRTbmVqRS0yRDdINnUwckJWaUVIZmw4Y09YUlFmVGpFa2s0VjhiZC1mM0FPdThnb21HMlEwbS1haFk0MlpXenpsWEFUc0R0Q1E?oc=5)
+
+2026-12-22
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGktaDJJdmlMWWdFZW1jVlV4dmpTUGpJeDVfcThDYnpjYlh6bHVwOHRWSEFPOWRESzR6aUgxUjhtOG5hY0lWOTY2OGhSbVp6UzUtcHAzLVA2VWRTbmVqRS0yRDdINnUwckJWaUVIZmw4Y09YUlFmVGpFa2s0VjhiZC1mM0FPdThnb21HMlEwbS1haFk0MlpXenpsWEFUc0R0Q1E?oc=5)
+
+---
 
 ### [Kitok om att leva med tvångssyndrom: ”En mardröm” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnUtNlpvVUdyR2Y2N2tVd3VHazBOeWpWT01NVTB6bV9LYl84dU12c0V5RFBlSGpxU2I2TTJsSGhXNHhXWjdPY2RVX0ZTOEx6b0pNNTRUYUxrUW1KQjFxTjE3REJDeEFWLW1JRFlfTkk4Z0pZSmxzckZWa3kwOFhxdkt6QUtYNU43ck5mNmVDVnJ0bkVCeUpqZ1I2RQ?oc=5)
 

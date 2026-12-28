@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lacosamide. 10 förutsagda indikationer."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lacosamide?">
-<strong>Lacosamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Lacosamide</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lacosamide med d
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (18)
 
 ### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
@@ -51,6 +51,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lacosamide med d
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
+
+---
+
+### [Tvångssyndrom vanligare än man tror - så får du hjälp - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGktaDJJdmlMWWdFZW1jVlV4dmpTUGpJeDVfcThDYnpjYlh6bHVwOHRWSEFPOWRESzR6aUgxUjhtOG5hY0lWOTY2OGhSbVp6UzUtcHAzLVA2VWRTbmVqRS0yRDdINnUwckJWaUVIZmw4Y09YUlFmVGpFa2s0VjhiZC1mM0FPdThnb21HMlEwbS1haFk0MlpXenpsWEFUc0R0Q1E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tvångssyndrom</span>
+
+<span class="news-basis">Koppling: “tvångssyndrom” → förutsagd indikation ”tvångssyndrom (obsessive-compulsive disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGktaDJJdmlMWWdFZW1jVlV4dmpTUGpJeDVfcThDYnpjYlh6bHVwOHRWSEFPOWRESzR6aUgxUjhtOG5hY0lWOTY2OGhSbVp6UzUtcHAzLVA2VWRTbmVqRS0yRDdINnUwckJWaUVIZmw4Y09YUlFmVGpFa2s0VjhiZC1mM0FPdThnb21HMlEwbS1haFk0MlpXenpsWEFUc0R0Q1E?oc=5)
 
 ---
 

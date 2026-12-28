@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fludarabine. 10 förutsagda indikationer."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Fludarabine
@@ -27,7 +27,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 <ul>
 <li><strong>Evidensnivå</strong>: L2</li>
 <li><strong>Förutsagda indikationer (10)</strong>:<ul>
-<li class="indication-matched">plasma cell myeloma<span class="indication-tag">📰 myelom</span></li>
+<li class="indication-matched">plasma cell myeloma<span class="indication-tag">📰 multipelt myelom</span></li>
 <li>hypertyreos (hyperthyroidism)</li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>indolent plasma cell myeloma</li>
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fludarabine med 
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Ovanliga symtom kvarstod i tre månader, vilket ledde till att mannen upptäckte att han hade cancer.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUVlYVNJSC0zcmx2emwxZlRIakRrUVRrYlVEajRRdUZUZGNmTVNKOE5na19Tb29BeXJ3MUZONDlPWDBid3dEOElHY3JjSC1leVpwQkpLa2JXb3BTb0dpWHpwOWloVlNERDlLcHhSWWVienRNNy1wbGZ3ckFVaUdrYzl0UlYtNExuaXhya2MtaS0xOGJjVlJNcy1R?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUVlYVNJSC0zcmx2emwxZlRIakRrUVRrYlVEajRRdUZUZGNmTVNKOE5na19Tb29BeXJ3MUZONDlPWDBid3dEOElHY3JjSC1leVpwQkpLa2JXb3BTb0dpWHpwOWloVlNERDlLcHhSWWVienRNNy1wbGZ3ckFVaUdrYzl0UlYtNExuaXhya2MtaS0xOGJjVlJNcy1R?oc=5)
+
+---
 
 ### [AstraZeneca skrotar omfattande miljardsatsning mot cancer](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXIwTThoVkptX1FfR0QtOFNTSm9qUS0tLUlXWVVocTEwbWxBbnl4STBPZW54b0RKczZJNnJtZG1KdlFPa0VROTlQYzZlc0NHRlc1T1ZRRHQwTkY0ektTNE12OFZROFhZbFEta2Qxd1FKajl3Z1I3WU9aWW0wMTBHb2VRZEdsQQ?oc=5)
 
@@ -124,6 +134,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkh
 
 ---
 
+### [En elvaårig pojke drabbades av kramper i tre månader, och läkarna upptäckte en stor tumör i hans hjärna.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3N5NTYwMW8xblgzRmRZbjVSRFJQZTExN2RxdXpXcHdPUzlfMzkxVjFDRFpsRFdWZDFuQTJXRnFHODhYakE3Qmo3aUZ0bGd5X0J1aVhPd1NmNTVOczVuSzRhQjBLeldNWnNkVXQ3eEdUcnI3SXBnem5OTW9WMGM5YmZwTEIyTWgySmtMWTlRdk5vVG1EcHo5allUdzFaUzN2MFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3N5NTYwMW8xblgzRmRZbjVSRFJQZTExN2RxdXpXcHdPUzlfMzkxVjFDRFpsRFdWZDFuQTJXRnFHODhYakE3Qmo3aUZ0bGd5X0J1aVhPd1NmNTVOczVuSzRhQjBLeldNWnNkVXQ3eEdUcnI3SXBnem5OTW9WMGM5YmZwTEIyTWgySmtMWTlRdk5vVG1EcHo5allUdzFaUzN2MFE?oc=5)
+
+---
+
 ### [En 11-årig pojke med svullen mage fick diagnosen cancer; hans föräldrar blev chockade när de fick veta om hans vanor.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVo2NWlrVDRyU3l0VTBCdHdWZUJnZWJoTDdud0Q4Z3FhNFF6TkMtbHJxNkxwYUJzUndLRFplSHp1bXV0ZThfRXdtb0ZBRFRnMVpyblpJenZnVGdyOHRsbnM2X3BVWmFJbGFmRmVqTi10Q3RoblM3b3dvOVptcURsYXBWVFdoVEswRC14RWVmQUNxdTR2Z2hCUlBMQTdtSTMxQkhlRkljU0lGWDBJa3ZHcDFkWUlQSDE1?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -181,6 +201,16 @@ Källa: [Nu.se](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOS1oclpYN3J
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
+
+---
+
+### [Var uppmärksam på tinnitus och hörselnedsättning, eftersom dessa kan vara tecken på en tumör på den åttonde kranialnerven.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOFc5WTZuWnQ3M01OemRLTzhSZ0o2Q1UwR3FCNFhBOEV5d2QtZ1AwVlVYOWRnZExjUHNBODNodmlqeW9yS1B1U0Jud2w5c0htLV9VQjk5TGJHSDU3SUtoOGcwR1RmU0x0SC1oYXN5OUc4Vmw3OHFKQXh4UG1WVzM5Z1RILThhS3ROWW1YTDh0cHRHcmQ4OGphWW10SUo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOFc5WTZuWnQ3M01OemRLTzhSZ0o2Q1UwR3FCNFhBOEV5d2QtZ1AwVlVYOWRnZExjUHNBODNodmlqeW9yS1B1U0Jud2w5c0htLV9VQjk5TGJHSDU3SUtoOGcwR1RmU0x0SC1oYXN5OUc4Vmw3OHFKQXh4UG1WVzM5Z1RILThhS3ROWW1YTDh0cHRHcmQ4OGphWW10SUo?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Källa: [femina.se](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnJJVGc
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoYnljbi12cGwzUjVpTzhOV0w5WUo2RVhSYW10cVhBTmo4TXZEYnBYNGwyakhEdlBVMi1hNVAzRFpnSWRzaWlaeWxvWEFRVUhMb09YNFk0aW1sSHB5LS0wOVgtNmZBMHM5dEJHSDNaVVN6bXJE?oc=5)
-
----
-
-### [Ensam antikropp övertygar i tidigare linje vid myelom - Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">myelom</span>
-
-<span class="news-basis">Koppling: “myelom” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1l5dmJhRmpfRmFmcE1NdEVWMnNySDFvY2JVOVhqenJZZEtpZ2RCdDhIU0RPYmQxUV9sa0YtZUJRNzFDX2Q3Y09MY2hWWWsxcklXMWI1QjZvTU1ZUWR2VDJmajdMRnVfS2JaYjExVEExQlBVaDFTaXpJMmF5Y3dIUTBaMS1xdTJ5UjdicDZjcHNxVGIwV2hYMGo4UlFuX2RhakJTY25EOEpaaFA0?oc=5)
-
----
-
-### [Hälsocentral missade cancer – kvinna dog kort efter diagnosen](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGhjdEZrdVYwVDkzRXQzNDNLd29Dc1hlZzVwMFBkbWh3RDRPeVByM3UyV1A0Z2RHX1k3Qk1CWUVXMklNOXlGQU1STnhvcDY3ZmlQXzdKVzdFVTdUYVlvLUJiUGtiMEJYZGI5ajVBSkZsckh5Mk5HdUROLWxJeUFvZk1TNmxPTTh3RmZQTEFHYy1DM2Z6U3dXUmJ3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Ölandsbladet](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGhjdEZrdVYwVDkzRXQzNDNLd29Dc1hlZzVwMFBkbWh3RDRPeVByM3UyV1A0Z2RHX1k3Qk1CWUVXMklNOXlGQU1STnhvcDY3ZmlQXzdKVzdFVTdUYVlvLUJiUGtiMEJYZGI5ajVBSkZsckh5Mk5HdUROLWxJeUFvZk1TNmxPTTh3RmZQTEFHYy1DM2Z6U3dXUmJ3?oc=5)
-
----
-
-### [Anders har cancer – för tredje gången](https://news.google.com/rss/articles/CBMif0FVX3lxTE11QUJObE9LU2ZLZ2hIamVxT2U4R3hlNFZBcEFEelhfdTNJV3V4TmVnOXVKUlowdjdhckVsN2J4czFST3NjUFhFT1BvYmg2cFBQSTUtbFVqcWF2cnBrcGtfWVJZTTdtT2xsZUlpVjlvd0ZfanRucmlDWGptaExQR2s?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”plasma cell myeloma” (L2)</span>
-
-Källa: [Allehanda.se](https://news.google.com/rss/articles/CBMif0FVX3lxTE11QUJObE9LU2ZLZ2hIamVxT2U4R3hlNFZBcEFEelhfdTNJV3V4TmVnOXVKUlowdjdhckVsN2J4czFST3NjUFhFT1BvYmg2cFBQSTUtbFVqcWF2cnBrcGtfWVJZTTdtT2xsZUlpVjlvd0ZfanRucmlDWGptaExQR2s?oc=5)
 
 ---
 

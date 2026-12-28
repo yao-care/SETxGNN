@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Doxorubicin. 8 förutsagda indikationer."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Doxorubicin
@@ -41,6 +41,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Doxorubicin med 
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Ovanliga symtom kvarstod i tre månader, vilket ledde till att mannen upptäckte att han hade cancer.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUVlYVNJSC0zcmx2emwxZlRIakRrUVRrYlVEajRRdUZUZGNmTVNKOE5na19Tb29BeXJ3MUZONDlPWDBid3dEOElHY3JjSC1leVpwQkpLa2JXb3BTb0dpWHpwOWloVlNERDlLcHhSWWVienRNNy1wbGZ3ckFVaUdrYzl0UlYtNExuaXhya2MtaS0xOGJjVlJNcy1R?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUVlYVNJSC0zcmx2emwxZlRIakRrUVRrYlVEajRRdUZUZGNmTVNKOE5na19Tb29BeXJ3MUZONDlPWDBid3dEOElHY3JjSC1leVpwQkpLa2JXb3BTb0dpWHpwOWloVlNERDlLcHhSWWVienRNNy1wbGZ3ckFVaUdrYzl0UlYtNExuaXhya2MtaS0xOGJjVlJNcy1R?oc=5)
+
+---
 
 ### [AstraZeneca skrotar omfattande miljardsatsning mot cancer](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXIwTThoVkptX1FfR0QtOFNTSm9qUS0tLUlXWVVocTEwbWxBbnl4STBPZW54b0RKczZJNnJtZG1KdlFPa0VROTlQYzZlc0NHRlc1T1ZRRHQwTkY0ektTNE12OFZROFhZbFEta2Qxd1FKajl3Z1I3WU9aWW0wMTBHb2VRZEdsQQ?oc=5)
 
@@ -122,6 +132,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkh
 
 ---
 
+### [En elvaårig pojke drabbades av kramper i tre månader, och läkarna upptäckte en stor tumör i hans hjärna.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3N5NTYwMW8xblgzRmRZbjVSRFJQZTExN2RxdXpXcHdPUzlfMzkxVjFDRFpsRFdWZDFuQTJXRnFHODhYakE3Qmo3aUZ0bGd5X0J1aVhPd1NmNTVOczVuSzRhQjBLeldNWnNkVXQ3eEdUcnI3SXBnem5OTW9WMGM5YmZwTEIyTWgySmtMWTlRdk5vVG1EcHo5allUdzFaUzN2MFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3N5NTYwMW8xblgzRmRZbjVSRFJQZTExN2RxdXpXcHdPUzlfMzkxVjFDRFpsRFdWZDFuQTJXRnFHODhYakE3Qmo3aUZ0bGd5X0J1aVhPd1NmNTVOczVuSzRhQjBLeldNWnNkVXQ3eEdUcnI3SXBnem5OTW9WMGM5YmZwTEIyTWgySmtMWTlRdk5vVG1EcHo5allUdzFaUzN2MFE?oc=5)
+
+---
+
 ### [En 11-årig pojke med svullen mage fick diagnosen cancer; hans föräldrar blev chockade när de fick veta om hans vanor.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVo2NWlrVDRyU3l0VTBCdHdWZUJnZWJoTDdud0Q4Z3FhNFF6TkMtbHJxNkxwYUJzUndLRFplSHp1bXV0ZThfRXdtb0ZBRFRnMVpyblpJenZnVGdyOHRsbnM2X3BVWmFJbGFmRmVqTi10Q3RoblM3b3dvOVptcURsYXBWVFdoVEswRC14RWVmQUNxdTR2Z2hCUlBMQTdtSTMxQkhlRkljU0lGWDBJa3ZHcDFkWUlQSDE1?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -179,6 +199,16 @@ Källa: [Nu.se](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOS1oclpYN3J
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjY1M1N6RlZmYnJJZnNLRmZGWVk3RF9URTEwM08tZWlwTVJiR0xGQzhuM3ktS0pQZVlIVjA3aU9uRktVNEplbUtuMkhRdHZLNkF4R3RvRHBBeS1PZGlvRUpxU2JvOXJYYkFFUjVnTU5EemVQWXR6OG11OGFTRk1MVU82aDBzSVB6MndlTGprTmVET2VIRXFSUFAxWHh6dWhpZ2lBclJqcmdPNThBQkEzZ3dBOWRNY1RwRTh4dFVnQ193c2ZHR1lJ?oc=5)
+
+---
+
+### [Var uppmärksam på tinnitus och hörselnedsättning, eftersom dessa kan vara tecken på en tumör på den åttonde kranialnerven.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOFc5WTZuWnQ3M01OemRLTzhSZ0o2Q1UwR3FCNFhBOEV5d2QtZ1AwVlVYOWRnZExjUHNBODNodmlqeW9yS1B1U0Jud2w5c0htLV9VQjk5TGJHSDU3SUtoOGcwR1RmU0x0SC1oYXN5OUc4Vmw3OHFKQXh4UG1WVzM5Z1RILThhS3ROWW1YTDh0cHRHcmQ4OGphWW10SUo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOFc5WTZuWnQ3M01OemRLTzhSZ0o2Q1UwR3FCNFhBOEV5d2QtZ1AwVlVYOWRnZExjUHNBODNodmlqeW9yS1B1U0Jud2w5c0htLV9VQjk5TGJHSDU3SUtoOGcwR1RmU0x0SC1oYXN5OUc4Vmw3OHFKQXh4UG1WVzM5Z1RILThhS3ROWW1YTDh0cHRHcmQ4OGphWW10SUo?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Källa: [Allehanda.se](https://news.google.com/rss/articles/CBMif0FVX3lxTE11QUJO
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
 
 Källa: [Norran](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWtyYzhnNkhhdW5BSmNGQU1tVG04Vnk1YXZsLVpyNlpVSmQ3MmVQUHVCMmtWM1kteWZLMTFtaHd1UjRrRkpwYm4tOC16UTB6MktLcUNtN0hUWTBkQmpud2hIcTBPbXBZSVZzVWdxT3pjV0VaR0dTbERyaE4zenBkVnZFeHkzYUYydjRuZHptZE44bDVwYVJrVzhIWVFybzdLaFA5MkZXY1FzUFU?oc=5)
-
----
-
-### [Tillsammans mot cancer 2027: Sofia Wistam leder galan – och här är artisterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWEzQ1VWT0hzQUJMaUY2anZXZ3Y5NFVNYWU1THRvNlVfeXhmX0t0ek5nZ1ZpRUJRdzA1N1BNLVNLMWJ0RlE4ZUFKRnRpZGVUQUVZYTlFZ0tDaEZZTlAwUEplV2RyRE9xVmVqd2F3eGdUQkpfVlNVQUszVUt5WUdGZkdkbmp2Z3ZGVUhBMGtWR1V0UXhydFVnaGtpR09NWG9pTWJBU3BOU0Q2WFdxNEtVTmNIcmJjZw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [Realitytopp](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWEzQ1VWT0hzQUJMaUY2anZXZ3Y5NFVNYWU1THRvNlVfeXhmX0t0ek5nZ1ZpRUJRdzA1N1BNLVNLMWJ0RlE4ZUFKRnRpZGVUQUVZYTlFZ0tDaEZZTlAwUEplV2RyRE9xVmVqd2F3eGdUQkpfVlNVQUszVUt5WUdGZkdkbmp2Z3ZGVUhBMGtWR1V0UXhydFVnaGtpR09NWG9pTWJBU3BOU0Q2WFdxNEtVTmNIcmJjZw?oc=5)
-
----
-
-### ["Den vackraste kvinnan" kämpade en gång mot cancer: Vid 52 års ålder är hon fortfarande ungdomlig och vacker, och hennes nuvarande liv väcker uppmärksamhet.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRk1CbloyZmczY1FWQm9iWlE3TkFkbzhQYVhfMHpnTHo0Vl82ZS11TlZyWVNsTnV6WjEyZElpZzJNLVBMeFVxdGlEaEthdE5Ec0xab2dVN252VHFGNlhuMjZvb3pldlRZb3hiSnZNVkFMNmVPZTZvM1ZNYjVKcDNLdTdVZ2tqYkVzVWdyei1yNmVZUEk1ck9Na0J2ZjhGYXRNSjB1OUxn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRk1CbloyZmczY1FWQm9iWlE3TkFkbzhQYVhfMHpnTHo0Vl82ZS11TlZyWVNsTnV6WjEyZElpZzJNLVBMeFVxdGlEaEthdE5Ec0xab2dVN252VHFGNlhuMjZvb3pldlRZb3hiSnZNVkFMNmVPZTZvM1ZNYjVKcDNLdTdVZ2tqYkVzVWdyei1yNmVZUEk1ck9Na0J2ZjhGYXRNSjB1OUxn?oc=5)
-
----
-
-### [Pokémonödlan kan inte få cancer – så kan den hjälpa medicinforskningen - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGVJdXlVdHVNcXJCaGJzd1had3k4MGdCNC1LSl9FX1FtZ0p0QTRudXAxczNEWUZfbFJLbGFGM1RvTlhvc0wtTWVaajNqUDdIRTJ5UGRmSW9Kc3NoLV9Dd2pXSEY3LURwYW1OaFhMLXhkZzMwWDRBQWxDUzJMbUdwelpVY0wxUkM3RE1iS19pZ2ZrbHZBQlZNMzcxZ0VKOG5wMjFtU1JQVUZHWXdlS05MQnowSE9sLXFj?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”Ewing sarcoma” (L1)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGVJdXlVdHVNcXJCaGJzd1had3k4MGdCNC1LSl9FX1FtZ0p0QTRudXAxczNEWUZfbFJLbGFGM1RvTlhvc0wtTWVaajNqUDdIRTJ5UGRmSW9Kc3NoLV9Dd2pXSEY3LURwYW1OaFhMLXhkZzMwWDRBQWxDUzJMbUdwelpVY0wxUkM3RE1iS19pZ2ZrbHZBQlZNMzcxZ0VKOG5wMjFtU1JQVUZHWXdlS05MQnowSE9sLXFj?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Duloxetine. 10 förutsagda indikationer."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Duloxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Duloxetine?">
-<strong>Duloxetine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Duloxetine</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Duloxetine med d
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Tvångssyndrom vanligare än man tror - så får du hjälp - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGktaDJJdmlMWWdFZW1jVlV4dmpTUGpJeDVfcThDYnpjYlh6bHVwOHRWSEFPOWRESzR6aUgxUjhtOG5hY0lWOTY2OGhSbVp6UzUtcHAzLVA2VWRTbmVqRS0yRDdINnUwckJWaUVIZmw4Y09YUlFmVGpFa2s0VjhiZC1mM0FPdThnb21HMlEwbS1haFk0MlpXenpsWEFUc0R0Q1E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tvångssyndrom</span>
+
+<span class="news-basis">Koppling: “tvångssyndrom” → förutsagd indikation ”tvångssyndrom (obsessive-compulsive disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGktaDJJdmlMWWdFZW1jVlV4dmpTUGpJeDVfcThDYnpjYlh6bHVwOHRWSEFPOWRESzR6aUgxUjhtOG5hY0lWOTY2OGhSbVp6UzUtcHAzLVA2VWRTbmVqRS0yRDdINnUwckJWaUVIZmw4Y09YUlFmVGpFa2s0VjhiZC1mM0FPdThnb21HMlEwbS1haFk0MlpXenpsWEFUc0R0Q1E?oc=5)
+
+---
 
 ### [Kitok om att leva med tvångssyndrom: ”En mardröm” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnUtNlpvVUdyR2Y2N2tVd3VHazBOeWpWT01NVTB6bV9LYl84dU12c0V5RFBlSGpxU2I2TTJsSGhXNHhXWjdPY2RVX0ZTOEx6b0pNNTRUYUxrUW1KQjFxTjE3REJDeEFWLW1JRFlfTkk4Z0pZSmxzckZWa3kwOFhxdkt6QUtYNU43ck5mNmVDVnJ0bkVCeUpqZ1I2RQ?oc=5)
 
