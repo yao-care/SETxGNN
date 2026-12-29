@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Vinblastine. 10 förutsagda indikationer."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Vinblastine
@@ -43,6 +43,36 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Vinblastine med 
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Kolorektal cancer drabbar yngre människor; läkare varnar för lätt förbisedda tecken.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHMtc1NNUk9VdlhkdDVPNnlBa28wV3lnM1JRR29PZlVuUjI3eWRHTXhwaDNzTUNZU2JVREk5ZFMwcVBWcGJQWlFYWUl4VE45VnQ5dWJ2Y29ROUFyTWNhMUltNElzTm9LajVJeUhvajg2WTdIYklLUnhDdlhJSEZpb0ZkYWVQQTAzTEdFbUUxZmw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”rabdomyosarkom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHMtc1NNUk9VdlhkdDVPNnlBa28wV3lnM1JRR29PZlVuUjI3eWRHTXhwaDNzTUNZU2JVREk5ZFMwcVBWcGJQWlFYWUl4VE45VnQ5dWJ2Y29ROUFyTWNhMUltNElzTm9LajVJeUhvajg2WTdIYklLUnhDdlhJSEZpb0ZkYWVQQTAzTEdFbUUxZmw?oc=5)
+
+---
+
+### [Stötta insamlingen Gustavsbergs Bandy mot cancer!](https://news.google.com/rss/articles/CBMieEFVX3lxTFBQREdzTk13U1U1OGZySnYwa1gydW4xb0YySUFxU0F4UndJM1FWYUw1Z0hqc2J6ZEtvVG9NTURfbzJLZ3ZqVWhjUGFnTFJLZ1RIQ0c5djFWVkFaLTlGNmdjVy04MlNKQnlZQ2hxcnRfMzRvY19pTllTTw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”rabdomyosarkom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Källa: [Cancerfonden](https://news.google.com/rss/articles/CBMieEFVX3lxTFBQREdzTk13U1U1OGZySnYwa1gydW4xb0YySUFxU0F4UndJM1FWYUw1Z0hqc2J6ZEtvVG9NTURfbzJLZ3ZqVWhjUGFnTFJLZ1RIQ0c5djFWVkFaLTlGNmdjVy04MlNKQnlZQ2hxcnRfMzRvY19pTllTTw?oc=5)
+
+---
+
+### [Sepsis – lika vanligt som cancer och lika dödligt som hjärtinfarkt - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTJGblJmN1R6WDRhQzI0cFFUSVZlVlZrUWloSkNkbnI0ZmN3U3d6MmlTXzVfOXhUTGJuRGdyaEIzRDdEN0ROMnJCTm9IZXVwT0VIU2VMY2ZkZHZ0czBKZXZISkZ1TnBkb1EzWnIzeHhmM19fZjRFamV3WXFzWmZQdFh5a1JCMklBbTdzQ0poMkdtQjdOSzZzakxaYkdjNXdzaHR0Z2s3eEgyT1NNMVlBN1RoMA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”rabdomyosarkom (rhabdomyosarcoma (disease))” (L4)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTJGblJmN1R6WDRhQzI0cFFUSVZlVlZrUWloSkNkbnI0ZmN3U3d6MmlTXzVfOXhUTGJuRGdyaEIzRDdEN0ROMnJCTm9IZXVwT0VIU2VMY2ZkZHZ0czBKZXZISkZ1TnBkb1EzWnIzeHhmM19fZjRFamV3WXFzWmZQdFh5a1JCMklBbTdzQ0poMkdtQjdOSzZzakxaYkdjNXdzaHR0Z2s3eEgyT1NNMVlBN1RoMA?oc=5)
+
+---
 
 ### [Ovanliga symtom kvarstod i tre månader, vilket ledde till att mannen upptäckte att han hade cancer.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUVlYVNJSC0zcmx2emwxZlRIakRrUVRrYlVEajRRdUZUZGNmTVNKOE5na19Tb29BeXJ3MUZONDlPWDBid3dEOElHY3JjSC1leVpwQkpLa2JXb3BTb0dpWHpwOWloVlNERDlLcHhSWWVienRNNy1wbGZ3ckFVaUdrYzl0UlYtNExuaXhya2MtaS0xOGJjVlJNcy1R?oc=5)
 
@@ -511,36 +541,6 @@ Källa: [femina.se](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnJJVGc
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”rabdomyosarkom (rhabdomyosarcoma (disease))” (L4)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoYnljbi12cGwzUjVpTzhOV0w5WUo2RVhSYW10cVhBTmo4TXZEYnBYNGwyakhEdlBVMi1hNVAzRFpnSWRzaWlaeWxvWEFRVUhMb09YNFk0aW1sSHB5LS0wOVgtNmZBMHM5dEJHSDNaVVN6bXJE?oc=5)
-
----
-
-### [Hälsocentral missade cancer – kvinna dog kort efter diagnosen](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGhjdEZrdVYwVDkzRXQzNDNLd29Dc1hlZzVwMFBkbWh3RDRPeVByM3UyV1A0Z2RHX1k3Qk1CWUVXMklNOXlGQU1STnhvcDY3ZmlQXzdKVzdFVTdUYVlvLUJiUGtiMEJYZGI5ajVBSkZsckh5Mk5HdUROLWxJeUFvZk1TNmxPTTh3RmZQTEFHYy1DM2Z6U3dXUmJ3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”rabdomyosarkom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Källa: [Ölandsbladet](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGhjdEZrdVYwVDkzRXQzNDNLd29Dc1hlZzVwMFBkbWh3RDRPeVByM3UyV1A0Z2RHX1k3Qk1CWUVXMklNOXlGQU1STnhvcDY3ZmlQXzdKVzdFVTdUYVlvLUJiUGtiMEJYZGI5ajVBSkZsckh5Mk5HdUROLWxJeUFvZk1TNmxPTTh3RmZQTEFHYy1DM2Z6U3dXUmJ3?oc=5)
-
----
-
-### [Anders har cancer – för tredje gången](https://news.google.com/rss/articles/CBMif0FVX3lxTE11QUJObE9LU2ZLZ2hIamVxT2U4R3hlNFZBcEFEelhfdTNJV3V4TmVnOXVKUlowdjdhckVsN2J4czFST3NjUFhFT1BvYmg2cFBQSTUtbFVqcWF2cnBrcGtfWVJZTTdtT2xsZUlpVjlvd0ZfanRucmlDWGptaExQR2s?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”rabdomyosarkom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Källa: [Allehanda.se](https://news.google.com/rss/articles/CBMif0FVX3lxTE11QUJObE9LU2ZLZ2hIamVxT2U4R3hlNFZBcEFEelhfdTNJV3V4TmVnOXVKUlowdjdhckVsN2J4czFST3NjUFhFT1BvYmg2cFBQSTUtbFVqcWF2cnBrcGtfWVJZTTdtT2xsZUlpVjlvd0ZfanRucmlDWGptaExQR2s?oc=5)
-
----
-
-### [Milja, 11, har cancer – går i skola på sjukhuset](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWtyYzhnNkhhdW5BSmNGQU1tVG04Vnk1YXZsLVpyNlpVSmQ3MmVQUHVCMmtWM1kteWZLMTFtaHd1UjRrRkpwYm4tOC16UTB6MktLcUNtN0hUWTBkQmpud2hIcTBPbXBZSVZzVWdxT3pjV0VaR0dTbERyaE4zenBkVnZFeHkzYUYydjRuZHptZE44bDVwYVJrVzhIWVFybzdLaFA5MkZXY1FzUFU?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”rabdomyosarkom (rhabdomyosarcoma (disease))” (L4)</span>
-
-Källa: [Norran](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWtyYzhnNkhhdW5BSmNGQU1tVG04Vnk1YXZsLVpyNlpVSmQ3MmVQUHVCMmtWM1kteWZLMTFtaHd1UjRrRkpwYm4tOC16UTB6MktLcUNtN0hUWTBkQmpud2hIcTBPbXBZSVZzVWdxT3pjV0VaR0dTbERyaE4zenBkVnZFeHkzYUYydjRuZHptZE44bDVwYVJrVzhIWVFybzdLaFA5MkZXY1FzUFU?oc=5)
 
 ---
 

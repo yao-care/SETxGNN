@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om borrelia (lyme disease). 7 artiklar, 1 relaterade läkemedel."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om borrelia (lyme disease)
@@ -34,7 +34,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”borrelia” och listar se
 
 ### [Så skyddar du dig mot Borrelia - TV4 Nyheterna](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBZ3hmTG84c1hBaDQ3RWI0YUN2azFSU0JzYnpidF9hRFFhTXhOWlhTQl9MMC1zaDRpMW04YjBLQWl5VzBacHB1ZUMwd1JpbDNxTGlwaGM5dXpKQ2NpOUtwd0Q0LWROaUN1OXc2QThwaTNOM3N3ZkZLWjhWWm9BUDRnalpsZw?oc=5)
 
-2026-12-22
+2026-12-24
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBZ3hmTG84c1hBaDQ3RWI0YUN2azFSU0JzYnpidF9hRFFhTXhOWlhTQl9MMC1zaDRpMW04YjBLQWl5VzBacHB1ZUMwd1JpbDNxTGlwaGM5dXpKQ2NpOUtwd0Q0LWROaUN1OXc2QThwaTNOM3N3ZkZLWjhWWm9BUDRnalpsZw?oc=5)
 

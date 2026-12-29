@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om missbruk (substance abuse/dependence)"
+title: "Nyheter om beroende (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om missbruk (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om beroende (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
-# Nyheter om missbruk (substance abuse/dependence)
+# Nyheter om beroende (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om missbruk (substance abuse/dependence)?">
-<strong>missbruk (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
+<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ Den här sidan samlar de senaste hälsonyheterna om ”missbruk” och listar se
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Forskare varnar: Kommuner blir för beroende av techbolag - Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjUzYUJaNWxVdVJlVmZZQ2RfMm1QaEVYOXJVWFRCc1VtS3FuTHBaa09Ra3p0UktfSW9mYS1IaU9OSF82Q0hZTlMySDVqd2t1c0JxMWNBcVFORV9CQTNBREh0T2xGT19oM21ibEV6bW9WOXlnLUl1VzM0QWw3X2lNMW1jeWMzT3FXMDFTeDJnNDJYUQ?oc=5)
+
+2026-12-28
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjUzYUJaNWxVdVJlVmZZQ2RfMm1QaEVYOXJVWFRCc1VtS3FuTHBaa09Ra3p0UktfSW9mYS1IaU9OSF82Q0hZTlMySDVqd2t1c0JxMWNBcVFORV9CQTNBREh0T2xGT19oM21ibEV6bW9WOXlnLUl1VzM0QWw3X2lNMW1jeWMzT3FXMDFTeDJnNDJYUQ?oc=5)
+
+---
 
 ### [Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
 
@@ -421,14 +429,6 @@ Källa: [Folkhälsomyndigheten](https://news.google.com/rss/articles/CBMi_AFBVV9
 2026-12-06
 
 Källa: [DI](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
-
----
-
-### [FORSKARKRÖNIKAN: Sociala medieföretagen gör dig medvetet beroende](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZUlZsUzV4aFJrTEQ0Q01yVXBTRU8xODF1SDdoSzhwOW9JYzNHOWgtN3lmOUNIT3lOLUczcWY2cXE0TU5DRHZqQUFkbFhVWk9jZ1JiNENQV0JoMy1FR0Z3eW0zck9NaU93YUlkWUJYeE41eU01TExHRjF3V2xFTFNIYXZUUGpBN21JdjFUWk93cUVkRHRCSW9ZamczMnlYZXpJU3pFWE5zVUxITEtn?oc=5)
-
-2026-12-06
-
-Källa: [Ekuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVA0N0ZZUlZsUzV4aFJrTEQ0Q01yVXBTRU8xODF1SDdoSzhwOW9JYzNHOWgtN3lmOUNIT3lOLUczcWY2cXE0TU5DRHZqQUFkbFhVWk9jZ1JiNENQV0JoMy1FR0Z3eW0zck9NaU93YUlkWUJYeE41eU01TExHRjF3V2xFTFNIYXZUUGpBN21JdjFUWk93cUVkRHRCSW9ZamczMnlYZXpJU3pFWE5zVUxITEtn?oc=5)
 
 ---
 

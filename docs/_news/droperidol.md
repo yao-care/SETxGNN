@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Droperidol. 10 förutsagda indikationer."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Droperidol
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Överfulla fängelser drabbar intagna med adhd - Dagens Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5)
+
+---
 
 ### [Tidig upptäckt av akut rinosinusit är avgörande för att undvika att förväxla den med förkylning.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQamc5NEJVT1gxNmxsTWxDRTVwV2d1TmdPMXk5V1BFX1hpdVhrS2tNS0tKbnhMZzlCdTRweWpBSjBkN1VwTWlFYkVjYXU2NHNmSGV6Y0dqZkJ2bDRPa01zVkpwcVlCQ3VNZ3lzWkNDY1pmUjg0Y0l1X05UY3N2VGxLVHBkWTlKbDZld085ZWFGVk1OOHo5SGRrZE1Bcw?oc=5)
 
@@ -531,16 +541,6 @@ Källa: [Forskning.se](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGhYTlZMR2FTVlplS2xQc0dPV0pFcTZ0Qnd5LXVHSkNzWXRVWHZGdzg3YkhDM3A2d2cwX2RFTEFURy1vSFpRSExpUkVZOG5RM3dmSmc2QWFjaEZYQ2dMdk1vbDBaYVV0QmpKM1draUNSUUctcE51MVIzUGNsQUNEaTdwWFFQREtKNTBxUnJmb3g4anRPanF2Wg?oc=5)
-
----
-
-### [Nova fick hjälp för adhd - 8 Sidor](https://news.google.com/rss/articles/CBMia0FVX3lxTE45WDJMb3ptTGxRWXQ2SlprYm5vSElja0tvLW1OOERtNzVTRHdwSDREUEs0MnlZSXF0b0x0M2djSmRqdXU0OXd1cG9iS3VDSllQdWY5TmZXZXM5bk1vdHJKRVhiaDFXX1lTOV9Z?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [8 Sidor](https://news.google.com/rss/articles/CBMia0FVX3lxTE45WDJMb3ptTGxRWXQ2SlprYm5vSElja0tvLW1OOERtNzVTRHdwSDREUEs0MnlZSXF0b0x0M2djSmRqdXU0OXd1cG9iS3VDSllQdWY5TmZXZXM5bk1vdHJKRVhiaDFXX1lTOV9Z?oc=5)
 
 ---
 

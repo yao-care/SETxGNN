@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rotigotine. 10 förutsagda indikationer."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rotigotine?">
-<strong>Rotigotine</strong> har för närvarande <strong>44 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Rotigotine</strong> har för närvarande <strong>45 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rotigotine med d
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (44)
+## Relaterade nyheter (45)
+
+### [Överfulla fängelser drabbar intagna med adhd - Dagens Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5)
+
+---
 
 ### [Ny studie: Speciell neandertalargen skyddar oss mot schizofreni - Världens Historia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW95cnlyZThzODdHdWFTM0tRZ0h5LS11Mk5zcWo0ckgtZ2ZIQU9Yb0NwM2dXUldzSk01MG1ObXhMcjZFTVdiNF9KWE02NG41b3k1S1JENURCbEJIZmJrSy1qTEFxSzFRQ3V2c0Y3cVYtQlFHd0ZSN2ljRUhVaFJBUUlQNHFOTWpETzVnc1ladTEwTnp5Smo0d0xnWTk2RVdtcTc0?oc=5)
 

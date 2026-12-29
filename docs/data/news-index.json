@@ -1,7 +1,522 @@
 {
-  "generated": "2026-12-28T22:55:57.274701+00:00",
-  "count": 501,
+  "generated": "2026-12-29T04:53:27.512834+00:00",
+  "count": 506,
   "news": [
+    {
+      "id": "15a71e0b424b",
+      "title": "Kolorektal cancer drabbar yngre människor; läkare varnar för lätt förbisedda tecken.",
+      "published": "2026-12-29T00:13:56+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHMtc1NNUk9VdlhkdDVPNnlBa28wV3lnM1JRR29PZlVuUjI3eWRHTXhwaDNzTUNZU2JVREk5ZFMwcVBWcGJQWlFYWUl4VE45VnQ5dWJ2Y29ROUFyTWNhMUltNElzTm9LajVJeUhvajg2WTdIYklLUnhDdlhJSEZpb0ZkYWVQQTAzTEdFbUUxZmw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abf5c207fdb1",
+      "title": "Stötta insamlingen Gustavsbergs Bandy mot cancer!",
+      "published": "2026-12-29T00:00:53+00:00",
+      "sources": [
+        {
+          "name": "Cancerfonden",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQREdzTk13U1U1OGZySnYwa1gydW4xb0YySUFxU0F4UndJM1FWYUw1Z0hqc2J6ZEtvVG9NTURfbzJLZ3ZqVWhjUGFnTFJLZ1RIQ0c5djFWVkFaLTlGNmdjVy04MlNKQnlZQ2hxcnRfMzRvY19pTllTTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c95b9baa916",
+      "title": "Sepsis – lika vanligt som cancer och lika dödligt som hjärtinfarkt - TV4 Nyheterna",
+      "published": "2026-12-28T11:43:28+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTJGblJmN1R6WDRhQzI0cFFUSVZlVlZrUWloSkNkbnI0ZmN3U3d6MmlTXzVfOXhUTGJuRGdyaEIzRDdEN0ROMnJCTm9IZXVwT0VIU2VMY2ZkZHZ0czBKZXZISkZ1TnBkb1EzWnIzeHhmM19fZjRFamV3WXFzWmZQdFh5a1JCMklBbTdzQ0poMkdtQjdOSzZzakxaYkdjNXdzaHR0Z2s3eEgyT1NNMVlBN1RoMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lomustine",
+              "name": "Lomustine",
+              "url": "/drugs/lomustine/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b14aca00c54",
+      "title": "Forskare varnar: Kommuner blir för beroende av techbolag - Sveriges Radio",
+      "published": "2026-12-28T04:51:21+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjUzYUJaNWxVdVJlVmZZQ2RfMm1QaEVYOXJVWFRCc1VtS3FuTHBaa09Ra3p0UktfSW9mYS1IaU9OSF82Q0hZTlMySDVqd2t1c0JxMWNBcVFORV9CQTNBREh0T2xGT19oM21ibEV6bW9WOXlnLUl1VzM0QWw3X2lNMW1jeWMzT3FXMDFTeDJnNDJYUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "beroende",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d0767df94e3",
+      "title": "Överfulla fängelser drabbar intagna med adhd - Dagens Nyheter",
+      "published": "2026-12-28T04:42:37+00:00",
+      "sources": [
+        {
+          "name": "Dagens Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b1dca6e1278",
+      "title": "Vetenskaplig workshop \"De blommande stenarnas land\" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.",
+      "published": "2026-12-26T12:45:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16bf8063bdda",
+      "title": "Tidig upptäckt av akut rinosinusit är avgörande för att undvika att förväxla den med förkylning.",
+      "published": "2026-12-25T00:19:03+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamc5NEJVT1gxNmxsTWxDRTVwV2d1TmdPMXk5V1BFX1hpdVhrS2tNS0tKbnhMZzlCdTRweWpBSjBkN1VwTWlFYkVjYXU2NHNmSGV6Y0dqZkJ2bDRPa01zVkpwcVlCQ3VNZ3lzWkNDY1pmUjg0Y0l1X05UY3N2VGxLVHBkWTlKbDZld085ZWFGVk1OOHo5SGRrZE1Bcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "förkylning",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fac94808968a",
+      "title": "Så skyddar du dig mot Borrelia - TV4 Nyheterna",
+      "published": "2026-12-24T13:46:34+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBZ3hmTG84c1hBaDQ3RWI0YUN2azFSU0JzYnpidF9hRFFhTXhOWlhTQl9MMC1zaDRpMW04YjBLQWl5VzBacHB1ZUMwd1JpbDNxTGlwaGM5dXpKQ2NpOUtwd0Q0LWROaUN1OXc2QThwaTNOM3N3ZkZLWjhWWm9BUDRnalpsZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "borrelia",
+          "related_drugs": [
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
     {
       "id": "fc3fadaac97c",
       "title": "Postcovid kan göra dig sängbunden – nu slår läkare larm",
@@ -219,51 +734,6 @@
               "url": "/drugs/clonidine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
         }
       ]
     },
@@ -547,41 +1017,6 @@
               "slug": "niclosamide",
               "name": "Niclosamide",
               "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "16bf8063bdda",
-      "title": "Tidig upptäckt av akut rinosinusit är avgörande för att undvika att förväxla den med förkylning.",
-      "published": "2026-12-25T00:19:03+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamc5NEJVT1gxNmxsTWxDRTVwV2d1TmdPMXk5V1BFX1hpdVhrS2tNS0tKbnhMZzlCdTRweWpBSjBkN1VwTWlFYkVjYXU2NHNmSGV6Y0dqZkJ2bDRPa01zVkpwcVlCQ3VNZ3lzWkNDY1pmUjg0Y0l1X05UY3N2VGxLVHBkWTlKbDZld085ZWFGVk1OOHo5SGRrZE1Bcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "förkylning",
-          "related_drugs": [
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "methadone",
-              "name": "Methadone",
-              "url": "/drugs/methadone/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -1072,31 +1507,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8b1dca6e1278",
-      "title": "Vetenskaplig workshop \"De blommande stenarnas land\" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.",
-      "published": "2026-12-26T12:45:30+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }
@@ -5053,31 +5463,6 @@
               "slug": "prednisolone",
               "name": "Prednisolone",
               "url": "/drugs/prednisolone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fac94808968a",
-      "title": "Så skyddar du dig mot Borrelia - TV4 Nyheterna",
-      "published": "2026-12-22T09:41:27+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBZ3hmTG84c1hBaDQ3RWI0YUN2azFSU0JzYnpidF9hRFFhTXhOWlhTQl9MMC1zaDRpMW04YjBLQWl5VzBacHB1ZUMwd1JpbDNxTGlwaGM5dXpKQ2NpOUtwd0Q0LWROaUN1OXc2QThwaTNOM3N3ZkZLWjhWWm9BUDRnalpsZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "borrelia",
-          "related_drugs": [
-            {
-              "slug": "pyrazinamide",
-              "name": "Pyrazinamide",
-              "url": "/drugs/pyrazinamide/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clomipramine. 8 förutsagda indikationer."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clomipramine?">
-<strong>Clomipramine</strong> har för närvarande <strong>40 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Clomipramine</strong> har för närvarande <strong>41 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clomipramine med
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (40)
+## Relaterade nyheter (41)
+
+### [Överfulla fängelser drabbar intagna med adhd - Dagens Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Dagens Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5)
+
+---
 
 ### [Allt fler svenskar får ADHD-medicin - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFl4WVQxR2I5NkVoVk9RdkZQYVcwcUtSaVRfSlVfSkV6Q24xRjR2RU42UG90Y1ZBVFZBUlBWY0lfSnVXVlNvaUNMWGp3ZWZPSU9oN3d0UmNlVGN0Zmlua25KNmtxNUYtT1VCRlNDbnZlblVwUHhYbmh4ZE1xNFdra0l5YUxPa3hfWmVGQw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Thiopental
@@ -41,6 +41,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Forskare varnar: Kommuner blir för beroende av techbolag - Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjUzYUJaNWxVdVJlVmZZQ2RfMm1QaEVYOXJVWFRCc1VtS3FuTHBaa09Ra3p0UktfSW9mYS1IaU9OSF82Q0hZTlMySDVqd2t1c0JxMWNBcVFORV9CQTNBREh0T2xGT19oM21ibEV6bW9WOXlnLUl1VzM0QWw3X2lNMW1jeWMzT3FXMDFTeDJnNDJYUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjUzYUJaNWxVdVJlVmZZQ2RfMm1QaEVYOXJVWFRCc1VtS3FuTHBaa09Ra3p0UktfSW9mYS1IaU9OSF82Q0hZTlMySDVqd2t1c0JxMWNBcVFORV9CQTNBREh0T2xGT19oM21ibEV6bW9WOXlnLUl1VzM0QWw3X2lNMW1jeWMzT3FXMDFTeDJnNDJYUQ?oc=5)
+
+---
 
 ### [Yung Lean om tidigare missbruk: ”Inte sexigt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjVMbFBwLWh4T1BUTHJzbUJZQzBTVlFsSlZoR0xoZFdtVWNmbHA1Y0lka1RVeUVKVGlBajA3UW1BLUlfQUF1R2kzQ192WkJfVjhRcHRCSUR4TjMteWNGdlQwT1JfYTJYb3pGaTdfSkNwLVRFOEh5R1RDaU9DZXc2eXY5eEtlRnNzZUxoNUxWck5ELVZNdWd1VGlNak15NzQ?oc=5)
 
@@ -529,16 +539,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9
 <span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Kuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
-
----
-
-### [Svensk elmotor kan bryta bilindustrins beroende av Kina - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
-
-2026-12-12 <span class="news-indication-tag">beroende</span>
-
-<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHUxYlJTMkh6UFVlLWl2c1lUZ25rT1did1N0MkZubEdMMnhOUGdDQ1otXy05STl5THhQNl90Tk1kU2Yxc09lc2h3TkVqN0ZVRG1tVU1hbXA5Qkk5ZU4zSnJOekctWHJjUlNSSV8xSVNVVkIyWkQ3YVZvWGQ3em1vYVpqaHB3TU1H?oc=5)
 
 ---
 

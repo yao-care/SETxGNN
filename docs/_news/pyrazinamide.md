@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Pyrazinamide. 10 förutsagda indikationer."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Pyrazinamide
@@ -46,7 +46,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Pyrazinamide med
 
 ### [Så skyddar du dig mot Borrelia - TV4 Nyheterna](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBZ3hmTG84c1hBaDQ3RWI0YUN2azFSU0JzYnpidF9hRFFhTXhOWlhTQl9MMC1zaDRpMW04YjBLQWl5VzBacHB1ZUMwd1JpbDNxTGlwaGM5dXpKQ2NpOUtwd0Q0LWROaUN1OXc2QThwaTNOM3N3ZkZLWjhWWm9BUDRnalpsZw?oc=5)
 
-2026-12-22 <span class="news-indication-tag">borrelia</span>
+2026-12-24 <span class="news-indication-tag">borrelia</span>
 
 <span class="news-basis">Koppling: “borrelia” → förutsagd indikation ”Lyme disease” (L5)</span>
 
