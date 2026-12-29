@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om stroke"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om stroke. 32 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om stroke. 33 artiklar, 1 relaterade läkemedel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om stroke
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om stroke?">
-<strong>stroke</strong> har för närvarande <strong>32 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>stroke</strong> har för närvarande <strong>33 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (32)
+## Relaterade nyheter (33)
+
+### [Bussen transporterade mannen som drabbats av stroke till akutmottagningen.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckFScDlwUWFBYkVYSjE5am14Ym1RZDNZRFdMUzVubE5ZajRhR2JvbDVCbHdvQ2Q4ZWtOeTB5VEZZd2FrTDY4aUVEMDVBZXR6Sjd4NXJzMld2VVZ5eW9wMmtDS0phQnh4aHhidjZaMWg1MjRkdHB3Y2hRUm5iOWt0c1dRdk5ZX2pC?oc=5)
+
+2026-12-28
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckFScDlwUWFBYkVYSjE5am14Ym1RZDNZRFdMUzVubE5ZajRhR2JvbDVCbHdvQ2Q4ZWtOeTB5VEZZd2FrTDY4aUVEMDVBZXR6Sjd4NXJzMld2VVZ5eW9wMmtDS0phQnh4aHhidjZaMWg1MjRkdHB3Y2hRUm5iOWt0c1dRdk5ZX2pC?oc=5)
+
+---
 
 ### [Vetenskaplig workshop "De blommande stenarnas land" om diagnos och behandling av cerebrovaskulära sjukdomar och stroke.](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcy13TmVldzBiLWl5QzZkOXBocHo4M2NjbVpjSUg1anpienFDU1NOejE5NTdiQWdWb2VHVGVhTjlyQm53QUpSX1Jmby0tWjFPWlliRjRJbzJRSF9YWE1SMEE5QjJ1bndheFU1TkVfOWxVdXF5anM1cnM3czQ3Wm9KZ0VMZ2pMWG16LXczWXk5aUJIN01PUzYyMVFPNE1XU1JJLXctWmZfTnFFQ2tfNmkxZ1RR?oc=5)
 

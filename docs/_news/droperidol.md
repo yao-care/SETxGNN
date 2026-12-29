@@ -44,6 +44,86 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 
 ## Relaterade nyheter (50)
 
+### [LEDARE: Vi har alla ansvar för att få ner adhd-diagnoserna](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZm5kRVZobVpTbUZmdUxHRF9Ba0VOczlvM2tMLWVDajA3bV9DX0FoNGhtbUZEODNuUFpnSHJFX0E3amtUdVU0VldyWnY3dmQzblBXWkQtdnctTHFiV0FScUpLN0tfa3FUTy1KWWs5YlRiSzJ2bC0yZUd2aUZDaDBXQmlTMGRmaW0yLUUtMldoYlR6UFlTTV9QVA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Falu-Kuriren](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZm5kRVZobVpTbUZmdUxHRF9Ba0VOczlvM2tMLWVDajA3bV9DX0FoNGhtbUZEODNuUFpnSHJFX0E3amtUdVU0VldyWnY3dmQzblBXWkQtdnctTHFiV0FScUpLN0tfa3FUTy1KWWs5YlRiSzJ2bC0yZUd2aUZDaDBXQmlTMGRmaW0yLUUtMldoYlR6UFlTTV9QVA?oc=5)
+
+---
+
+### [Barn i Dalarna får mest adhd-medicin: ”Inte rimligt” - Södra Dalarnes Tidning](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZklRNmVza3I3ZmpVeEFIckFRVVBLLTM3bWZyYkdiYnJKamswVFBvenlkc3VOWDBrMXM0WlpIbk94MHRBejNWcU4xSEM1cXZNVVJWTkFheVRPc3BTa3hTblVNbnRHbHlwTHJIUnUtS3FHa2NfdHBSQTNXb0VUbXVfYzVJNzVTZFE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Södra Dalarnes Tidning](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZklRNmVza3I3ZmpVeEFIckFRVVBLLTM3bWZyYkdiYnJKamswVFBvenlkc3VOWDBrMXM0WlpIbk94MHRBejNWcU4xSEM1cXZNVVJWTkFheVRPc3BTa3hTblVNbnRHbHlwTHJIUnUtS3FHa2NfdHBSQTNXb0VUbXVfYzVJNzVTZFE?oc=5)
+
+---
+
+### [Adhd-klinik lånade ut 3,9 miljoner till kokosbollsfabrik - Dagens PS](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmJGVlQ4NnZQd2U0RGNGTk90cXJZdmljUE14NzdzLWJYM21vN3RvX2ZiZGgzbnFFR1hEY1Fac0xiUWxlbXB0ODBzOGNRbW1TVkN0Vy1LcXhtUmFyZ1JpUTFoYTBxR2NnU3NVbk4yVlgyazBmejUxS081WXBxUXExeXQwTWp6dXBoemptVVJB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Dagens PS](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmJGVlQ4NnZQd2U0RGNGTk90cXJZdmljUE14NzdzLWJYM21vN3RvX2ZiZGgzbnFFR1hEY1Fac0xiUWxlbXB0ODBzOGNRbW1TVkN0Vy1LcXhtUmFyZ1JpUTFoYTBxR2NnU3NVbk4yVlgyazBmejUxS081WXBxUXExeXQwTWp6dXBoemptVVJB?oc=5)
+
+---
+
+### [Konkursad adhd-klinik lånade ut miljoner – till godisfabrik - Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVlyV1RObzFtLXdXQTJqRWJkSDhxaFQ5MUNmQ2NXeVRlYkJmVS04UFVMRkNaNFdUeE5ab0FMdkkyTVJ3QXBrR2NPb2sxSXNGZm93VlZDekVXZW1zU1lwTUF2WFN4OVUzSkk4OXcxdlMxckxCeV9sSUlXSHlmeWVaYzBxTVdyUlNTWXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVlyV1RObzFtLXdXQTJqRWJkSDhxaFQ5MUNmQ2NXeVRlYkJmVS04UFVMRkNaNFdUeE5ab0FMdkkyTVJ3QXBrR2NPb2sxSXNGZm93VlZDekVXZW1zU1lwTUF2WFN4OVUzSkk4OXcxdlMxckxCeV9sSUlXSHlmeWVaYzBxTVdyUlNTWXc?oc=5)
+
+---
+
+### [Adhd-klinik lånade miljoner till godisfabrik – patienterna utan pengar - Sveriges Radio](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1BxZ0RORzNTVFEyTFJHWUlYUWpCME5OSDRYc1QwOGd1ZWYzRzNxSmt2TnFIQS1yMUZWR2xKZFBvaTI0MzdkTUJpQlZQRXVUSl9HVTNkTmVLSE82amx0WkJYN0stRHd4Vl9fdHlMOUhieHBMMVFzLVlqMm91cUxpYWU0VnV6eXlN?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1BxZ0RORzNTVFEyTFJHWUlYUWpCME5OSDRYc1QwOGd1ZWYzRzNxSmt2TnFIQS1yMUZWR2xKZFBvaTI0MzdkTUJpQlZQRXVUSl9HVTNkTmVLSE82amx0WkJYN0stRHd4Vl9fdHlMOUhieHBMMVFzLVlqMm91cUxpYWU0VnV6eXlN?oc=5)
+
+---
+
+### [Konkursade adhd-kliniken gav miljonlån till godisfabrik - SVT Nyheter](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzV6X2RQdmpaZ1JaRlZWN3FWd1k0ZzdONjBTMlRjRUNVamlsVXFROVBERVVOaXNWVTltUG5BeFpZN0R0M19kUnpYYzdVZVhHUXBmS0JfLUJYUVppTFp2QTJRS2JUR0dDX3A2VVQzMW56bm1La3BLY2FibFo4MlNtVi1KcV9ON0lWWUYwWTZuNGZMekZRUFdiRA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzV6X2RQdmpaZ1JaRlZWN3FWd1k0ZzdONjBTMlRjRUNVamlsVXFROVBERVVOaXNWVTltUG5BeFpZN0R0M19kUnpYYzdVZVhHUXBmS0JfLUJYUVppTFp2QTJRS2JUR0dDX3A2VVQzMW56bm1La3BLY2FibFo4MlNtVi1KcV9ON0lWWUYwWTZuNGZMekZRUFdiRA?oc=5)
+
+---
+
+### [Adhd-kliniken stoppades – patienter krävdes ändå på pengar - SVT Nyheter](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeEZmeXNVN3hOVFhaOUFOZTZ6OW8yRUc4UTc1MWFPR3RiVVV3bHNYOXAtVHRnREdzcGhVbkt2bUtKUE96NDBDbHYyaHIxX3RmRG1UMGpva2JVY3BQV2NZRUNPMldsWVZEY1JLTlJxV01sVTNyM3RRQ2JnNWVpRmlLTmg3bklKZXpENEZaNzlQMlNrSWVFZkRmZk1R?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeEZmeXNVN3hOVFhaOUFOZTZ6OW8yRUc4UTc1MWFPR3RiVVV3bHNYOXAtVHRnREdzcGhVbkt2bUtKUE96NDBDbHYyaHIxX3RmRG1UMGpva2JVY3BQV2NZRUNPMldsWVZEY1JLTlJxV01sVTNyM3RRQ2JnNWVpRmlLTmg3bklKZXpENEZaNzlQMlNrSWVFZkRmZk1R?oc=5)
+
+---
+
+### [”Ökade förskrivningen av adhd-medicin är riskabel” - Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMifkFVX3lxTFBxc2xYNHpobXlPczdIMC1sZW53ZHoyZUpLNjhPMzJJb2pxWGJqN19PUDFJanNtcUhQUWJnRGlDWjdBbjVwbktibHlGb2lCWkpCVlZ3VGdLVkozT3hzRjBiVUN0TmhybVBpS2hsUWtaWDVIOG9YaG41aG1RbUV1QQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Omni – Alla nyheter. Alla perspektiv.](https://news.google.com/rss/articles/CBMifkFVX3lxTFBxc2xYNHpobXlPczdIMC1sZW53ZHoyZUpLNjhPMzJJb2pxWGJqN19PUDFJanNtcUhQUWJnRGlDWjdBbjVwbktibHlGb2lCWkpCVlZ3VGdLVkozT3hzRjBiVUN0TmhybVBpS2hsUWtaWDVIOG9YaG41aG1RbUV1QQ?oc=5)
+
+---
+
 ### [Överfulla fängelser drabbar intagna med adhd - Dagens Nyheter](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ADHD</span>
@@ -461,86 +541,6 @@ Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiSkFVX3lxT
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFlcmxGakEtbTMtbnMwRWJ5aTB1OGhodXJtQTh2SEJEY1M5bHhsTGhRdFdIbkJwYl9tMmhQQUhib2prNVFaN0xyUUZfdWR0V2xONDIzU19qUFRpOXE4YmwyWUR2VkxDeWFtdW9tRkpYZ1NvWHJLUG5pZUFXY2NpZndQbTk4cFNwbnJxckd5c0lwRVI1dVlVMUNjZWc?oc=5)
-
----
-
-### [Han skapade appen han själv saknade efter adhd-diagnosen](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1NURzRCdGxGeXNCRE1DdmVGblFrdXVoY0tmTzhXcnZuanZyU0N3dWNHTzhza3FTZEFVbXBIY1AzYzRKNzBhSGhxRkMxeEQ4TU5GRHFFd20tS1UzT0kwbVNRRE9tQ241ZFlxTlNhVlVaTDdXMF84U1l3SjBwUGZZMVRzVGMtU3RMbDJr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [HD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1NURzRCdGxGeXNCRE1DdmVGblFrdXVoY0tmTzhXcnZuanZyU0N3dWNHTzhza3FTZEFVbXBIY1AzYzRKNzBhSGhxRkMxeEQ4TU5GRHFFd20tS1UzT0kwbVNRRE9tQ241ZFlxTlNhVlVaTDdXMF84U1l3SjBwUGZZMVRzVGMtU3RMbDJr?oc=5)
-
----
-
-### [Theresia nekas adhd-utredning: ”Jag missköter inte mitt jobb” - Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlN4MjBKMkZHY2ppaEd1bzJiaHVsT2MtdV9DbTlVdWxsLTN2S29mTngxdTBrZm5qaE5PSXBNNzlGbVUxekwzUGtQMU9QS09PQzRVcWEwd0lnbEY5RTV5MllOOXYwcUhGVEZsMjM2dGtxVm5nRFg5SThxSXBXa24tT0p3eVBtanY1U1RZUUxsQmFKQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlN4MjBKMkZHY2ppaEd1bzJiaHVsT2MtdV9DbTlVdWxsLTN2S29mTngxdTBrZm5qaE5PSXBNNzlGbVUxekwzUGtQMU9QS09PQzRVcWEwd0lnbEY5RTV5MllOOXYwcUhGVEZsMjM2dGtxVm5nRFg5SThxSXBXa24tT0p3eVBtanY1U1RZUUxsQmFKQQ?oc=5)
-
----
-
-### [Långa ADHD-köer gör att vuxna patienter hamnar i kläm - Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW9sV3ZTMEM0Y0oyQkptVW1ZNGxpdXFmZ0VIMUZhU0FMS2V6THhyVVhRbDBmY3FjcGE1eW14bU9yWHpWV1ZrQV9LamJDX3FPS0J3Z0pTams1d1hrMW45TEhCcmxHdDZDd3JhdVhNRkN1bnBVUno0MG5YLXdudjlMdFpFVVpaQzJuMFQzVDhYZnRfOGxa?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW9sV3ZTMEM0Y0oyQkptVW1ZNGxpdXFmZ0VIMUZhU0FMS2V6THhyVVhRbDBmY3FjcGE1eW14bU9yWHpWV1ZrQV9LamJDX3FPS0J3Z0pTams1d1hrMW45TEhCcmxHdDZDd3JhdVhNRkN1bnBVUno0MG5YLXdudjlMdFpFVVpaQzJuMFQzVDhYZnRfOGxa?oc=5)
-
----
-
-### [ADHD, relationer och jakten på ett meningsfullt liv - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5)
-
----
-
-### [Autism och adhd hos kvinnor: Stödbehoven kvarstår i vuxen ålder - Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5)
-
----
-
-### [Finansministern om sin adhd-diagnos: ”Man får kämpa väldigt mycket” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTcyakRpd0oyMTVVRTdtUFlfeVBMZ2FEWU1QZm9yZ2lnVHdQVEhNREhySXh1YlMwU2ZxTUpvWXV2dG4wUTRrTmdOUGQ2UDVmMlY0VEptTXV6SUw2SjJlampWLXFxWkpGY1hZQlBNeGtUOEtlNmNHRmtkQWxSRHd6dWM0M1A4eEtPYlJjb19jLTloV3hEY0ZMOEdDLURkMjd4My16SEFuZVExcTdKeXE1eUo0WQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTcyakRpd0oyMTVVRTdtUFlfeVBMZ2FEWU1QZm9yZ2lnVHdQVEhNREhySXh1YlMwU2ZxTUpvWXV2dG4wUTRrTmdOUGQ2UDVmMlY0VEptTXV6SUw2SjJlampWLXFxWkpGY1hZQlBNeGtUOEtlNmNHRmtkQWxSRHd6dWM0M1A4eEtPYlJjb19jLTloV3hEY0ZMOEdDLURkMjd4My16SEFuZVExcTdKeXE1eUo0WQ?oc=5)
-
----
-
-### [Därför vill unga ompröva sina autism- och adhd-diagnoser](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6RHlIWUdic0hlSmJ2MExEYWR3Y1VRZjdEbHhic3NJX0VISE94T2hpUDE4N2lGci14aDZRN0VTYnRRUkdNS2dlX0x2WTROUl9GeXVPM21rMlNUbUZSODUyVGFyQnZqMG5vM0RzNy1yUXNUVXdKcHlxZE54dnVaQ0NxclNIdmpfTkRfaTFLZ1gwdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Forskning.se](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6RHlIWUdic0hlSmJ2MExEYWR3Y1VRZjdEbHhic3NJX0VISE94T2hpUDE4N2lGci14aDZRN0VTYnRRUkdNS2dlX0x2WTROUl9GeXVPM21rMlNUbUZSODUyVGFyQnZqMG5vM0RzNy1yUXNUVXdKcHlxZE54dnVaQ0NxclNIdmpfTkRfaTFLZ1gwdw?oc=5)
-
----
-
-### [”Risk att adhd-vård inte blir patientsäker” - Svenska Dagbladet](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGhYTlZMR2FTVlplS2xQc0dPV0pFcTZ0Qnd5LXVHSkNzWXRVWHZGdzg3YkhDM3A2d2cwX2RFTEFURy1vSFpRSExpUkVZOG5RM3dmSmc2QWFjaEZYQ2dMdk1vbDBaYVV0QmpKM1draUNSUUctcE51MVIzUGNsQUNEaTdwWFFQREtKNTBxUnJmb3g4anRPanF2Wg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGhYTlZMR2FTVlplS2xQc0dPV0pFcTZ0Qnd5LXVHSkNzWXRVWHZGdzg3YkhDM3A2d2cwX2RFTEFURy1vSFpRSExpUkVZOG5RM3dmSmc2QWFjaEZYQ2dMdk1vbDBaYVV0QmpKM1draUNSUUctcE51MVIzUGNsQUNEaTdwWFFQREtKNTBxUnJmb3g4anRPanF2Wg?oc=5)
 
 ---
 

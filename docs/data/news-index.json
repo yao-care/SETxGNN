@@ -1,7 +1,802 @@
 {
-  "generated": "2026-12-29T13:55:08.408184+00:00",
-  "count": 507,
+  "generated": "2026-12-29T21:29:40.319765+00:00",
+  "count": 520,
   "news": [
+    {
+      "id": "f22cdb5e1971",
+      "title": "Vaccinering mot vattkoppor drar igång i Markaryd",
+      "published": "2026-12-29T15:40:22+00:00",
+      "sources": [
+        {
+          "name": "laholmstidning.se",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31ba56a6f920",
+      "title": "LEDARE: Vi har alla ansvar för att få ner adhd-diagnoserna",
+      "published": "2026-12-29T13:05:28+00:00",
+      "sources": [
+        {
+          "name": "Falu-Kuriren",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZm5kRVZobVpTbUZmdUxHRF9Ba0VOczlvM2tMLWVDajA3bV9DX0FoNGhtbUZEODNuUFpnSHJFX0E3amtUdVU0VldyWnY3dmQzblBXWkQtdnctTHFiV0FScUpLN0tfa3FUTy1KWWs5YlRiSzJ2bC0yZUd2aUZDaDBXQmlTMGRmaW0yLUUtMldoYlR6UFlTTV9QVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b59c50ddf088",
+      "title": "Barn i Dalarna får mest adhd-medicin: ”Inte rimligt” - Södra Dalarnes Tidning",
+      "published": "2026-12-29T10:43:00+00:00",
+      "sources": [
+        {
+          "name": "Södra Dalarnes Tidning",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZklRNmVza3I3ZmpVeEFIckFRVVBLLTM3bWZyYkdiYnJKamswVFBvenlkc3VOWDBrMXM0WlpIbk94MHRBejNWcU4xSEM1cXZNVVJWTkFheVRPc3BTa3hTblVNbnRHbHlwTHJIUnUtS3FHa2NfdHBSQTNXb0VUbXVfYzVJNzVTZFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da892951bd11",
+      "title": "Adhd-klinik lånade ut 3,9 miljoner till kokosbollsfabrik - Dagens PS",
+      "published": "2026-12-29T09:01:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens PS",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmJGVlQ4NnZQd2U0RGNGTk90cXJZdmljUE14NzdzLWJYM21vN3RvX2ZiZGgzbnFFR1hEY1Fac0xiUWxlbXB0ODBzOGNRbW1TVkN0Vy1LcXhtUmFyZ1JpUTFoYTBxR2NnU3NVbk4yVlgyazBmejUxS081WXBxUXExeXQwTWp6dXBoemptVVJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4e220bf24e3",
+      "title": "Konkursad adhd-klinik lånade ut miljoner – till godisfabrik - Omni – Alla nyheter. Alla perspektiv.",
+      "published": "2026-12-29T08:26:41+00:00",
+      "sources": [
+        {
+          "name": "Omni – Alla nyheter. Alla perspektiv.",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVlyV1RObzFtLXdXQTJqRWJkSDhxaFQ5MUNmQ2NXeVRlYkJmVS04UFVMRkNaNFdUeE5ab0FMdkkyTVJ3QXBrR2NPb2sxSXNGZm93VlZDekVXZW1zU1lwTUF2WFN4OVUzSkk4OXcxdlMxckxCeV9sSUlXSHlmeWVaYzBxTVdyUlNTWXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d712fae53d2c",
+      "title": "Adhd-klinik lånade miljoner till godisfabrik – patienterna utan pengar - Sveriges Radio",
+      "published": "2026-12-29T06:59:13+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1BxZ0RORzNTVFEyTFJHWUlYUWpCME5OSDRYc1QwOGd1ZWYzRzNxSmt2TnFIQS1yMUZWR2xKZFBvaTI0MzdkTUJpQlZQRXVUSl9HVTNkTmVLSE82amx0WkJYN0stRHd4Vl9fdHlMOUhieHBMMVFzLVlqMm91cUxpYWU0VnV6eXlN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "979c1a9faf4a",
+      "title": "Vaccinstart vid årsskiftet – barn kan slippa vattkoppor - Norra Halland",
+      "published": "2026-12-29T06:45:00+00:00",
+      "sources": [
+        {
+          "name": "Norra Halland",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ee761fa2284",
+      "title": "Konkursade adhd-kliniken gav miljonlån till godisfabrik - SVT Nyheter",
+      "published": "2026-12-29T04:30:08+00:00",
+      "sources": [
+        {
+          "name": "SVT Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzV6X2RQdmpaZ1JaRlZWN3FWd1k0ZzdONjBTMlRjRUNVamlsVXFROVBERVVOaXNWVTltUG5BeFpZN0R0M19kUnpYYzdVZVhHUXBmS0JfLUJYUVppTFp2QTJRS2JUR0dDX3A2VVQzMW56bm1La3BLY2FibFo4MlNtVi1KcV9ON0lWWUYwWTZuNGZMekZRUFdiRA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c27391187aba",
+      "title": "Adhd-kliniken stoppades – patienter krävdes ändå på pengar - SVT Nyheter",
+      "published": "2026-12-29T04:30:08+00:00",
+      "sources": [
+        {
+          "name": "SVT Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeEZmeXNVN3hOVFhaOUFOZTZ6OW8yRUc4UTc1MWFPR3RiVVV3bHNYOXAtVHRnREdzcGhVbkt2bUtKUE96NDBDbHYyaHIxX3RmRG1UMGpva2JVY3BQV2NZRUNPMldsWVZEY1JLTlJxV01sVTNyM3RRQ2JnNWVpRmlLTmg3bklKZXpENEZaNzlQMlNrSWVFZkRmZk1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9674766e1d71",
+      "title": "”Ökade förskrivningen av adhd-medicin är riskabel” - Omni – Alla nyheter. Alla perspektiv.",
+      "published": "2026-12-28T19:15:05+00:00",
+      "sources": [
+        {
+          "name": "Omni – Alla nyheter. Alla perspektiv.",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxc2xYNHpobXlPczdIMC1sZW53ZHoyZUpLNjhPMzJJb2pxWGJqN19PUDFJanNtcUhQUWJnRGlDWjdBbjVwbktibHlGb2lCWkpCVlZ3VGdLVkozT3hzRjBiVUN0TmhybVBpS2hsUWtaWDVIOG9YaG41aG1RbUV1QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b912f93794b0",
+      "title": "Bussen transporterade mannen som drabbats av stroke till akutmottagningen.",
+      "published": "2026-12-28T03:05:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckFScDlwUWFBYkVYSjE5am14Ym1RZDNZRFdMUzVubE5ZajRhR2JvbDVCbHdvQ2Q4ZWtOeTB5VEZZd2FrTDY4aUVEMDVBZXR6Sjd4NXJzMld2VVZ5eW9wMmtDS0phQnh4aHhidjZaMWg1MjRkdHB3Y2hRUm5iOWt0c1dRdk5ZX2pC?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "stroke",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe6e1f7b8ac9",
+      "title": "Nu börjar barn vaccineras mot vattkoppor - Falköpings Tidning",
+      "published": "2026-12-24T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Falköpings Tidning",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUi1GTlB2WGhrajFXRGVNTDFHYWZGQ2tYTEczaTFIUkhjMzR4YmV2bmdLSWpOYk45cGJfclRFSGxDSDdwb0Z1NG5GM0VVUTFab1pzSWJqUERLRjcyVHJZSFVFUVZnQXpZR1BRV3lNal9MbVFYQ01OQTZYWTN1TExHUzY0eXZOSVlIeWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "663112ea338e",
+      "title": "Därför införs vaccin mot vattkoppor – LT",
+      "published": "2026-12-24T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "www.ltz.se",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qTlpaQ2JGR2IxbVFQaHBCeTV0ZlhEOXdsRnZJR2VEU3RKZF9VUHdram12LUVDSTZaa3lDQlFUREtyYlIzSWVhTVRpNHE5Q0ZkUkdMUTFWbXo2ZWE3Ym5tVzZJUUpEaTZMOTBra3loNWo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a67eaed24ff",
+      "title": "Regionen: Barn ska vaccineras mot vattkoppor",
+      "published": "2026-12-23T10:30:00+00:00",
+      "sources": [
+        {
+          "name": "Östersunds-Posten",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CM1dfQ3h0eldqbUVQS1AzY1lCSlNXTnJKc1I0Nm5yUXJfalotZlZ5d21wN3Q3TC1ZaFQ5UWtEdkdTdzdRNHZCclpyNGVXR2Z5TjZ3NG1ya19qekxScXNMalJWd2Z5cS1kWEhhdzB1NUd2aklEXzdQWWRzOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
     {
       "id": "c52adb4daffb",
       "title": "Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030.",
@@ -224,51 +1019,6 @@
               "url": "/drugs/micafungin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
         }
       ]
     },
@@ -23613,31 +24363,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fb2b92c0cb86",
-      "title": "’Toni Erdmann’ har botat min fobi mot långa filmer",
-      "published": "2026-11-29T16:01:50+00:00",
-      "sources": [
-        {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHhPWUFrR1gyWlpKQ3EtdjljaGI4TVVvQy1va1p1LXB5N25TeldrZTBMVEVObjhyMXRjWEdOMC11NEJHTm5FV3lRWWJUcmRWQnoyckwtLURER1BkLUxnR3BOdE1OU0sycDkxX3hPSFNxMHg5WXNKLVZzOUZId09MX0tfRjJTMFluVG13cVI1dmU0MFdzS3pZMzZ6STY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "fobi",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
             }
           ]
         }

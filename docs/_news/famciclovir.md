@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (25)
+## Relaterade nyheter (30)
+
+### [Vaccinering mot vattkoppor drar igång i Markaryd](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [laholmstidning.se](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
+
+---
+
+### [Vaccinstart vid årsskiftet – barn kan slippa vattkoppor - Norra Halland](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5)
+
+2026-12-29 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Norra Halland](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5)
+
+---
 
 ### [Postcovid kan göra dig sängbunden – nu slår läkare larm](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
 
@@ -63,6 +83,26 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg
 
 ---
 
+### [Nu börjar barn vaccineras mot vattkoppor - Falköpings Tidning](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUi1GTlB2WGhrajFXRGVNTDFHYWZGQ2tYTEczaTFIUkhjMzR4YmV2bmdLSWpOYk45cGJfclRFSGxDSDdwb0Z1NG5GM0VVUTFab1pzSWJqUERLRjcyVHJZSFVFUVZnQXpZR1BRV3lNal9MbVFYQ01OQTZYWTN1TExHUzY0eXZOSVlIeWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Falköpings Tidning](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUi1GTlB2WGhrajFXRGVNTDFHYWZGQ2tYTEczaTFIUkhjMzR4YmV2bmdLSWpOYk45cGJfclRFSGxDSDdwb0Z1NG5GM0VVUTFab1pzSWJqUERLRjcyVHJZSFVFUVZnQXpZR1BRV3lNal9MbVFYQ01OQTZYWTN1TExHUzY0eXZOSVlIeWc?oc=5)
+
+---
+
+### [Därför införs vaccin mot vattkoppor – LT](https://news.google.com/rss/articles/CBMicEFVX3lxTE1qTlpaQ2JGR2IxbVFQaHBCeTV0ZlhEOXdsRnZJR2VEU3RKZF9VUHdram12LUVDSTZaa3lDQlFUREtyYlIzSWVhTVRpNHE5Q0ZkUkdMUTFWbXo2ZWE3Ym5tVzZJUUpEaTZMOTBra3loNWo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [www.ltz.se](https://news.google.com/rss/articles/CBMicEFVX3lxTE1qTlpaQ2JGR2IxbVFQaHBCeTV0ZlhEOXdsRnZJR2VEU3RKZF9VUHdram12LUVDSTZaa3lDQlFUREtyYlIzSWVhTVRpNHE5Q0ZkUkdMUTFWbXo2ZWE3Ym5tVzZJUUpEaTZMOTBra3loNWo?oc=5)
+
+---
+
 ### [Studie: Postcovid ökar risk för hjärtsjukdomar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hjärtsjukdomar</span> <span class="news-indication-tag">postcovid</span>
@@ -70,6 +110,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg
 <span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZrOVRVV0RmQlEzTWpUcG01d2xqb3p5bk00X2YtRXJlZi00MGxWSEVDVV9UcEw4M2pIN1dLTTMyTlU1Wld0eFRsYjI5NlBiVGVoX1dqVFhtQUw3ZkhkWDFkWDVyUDNhX3F2dFFFYmkyNUUzUUVjU2s1WTk4bEZSZV94Y2xndmtscFliWFlULUd0Wk9SUDd4eHRn?oc=5)
+
+---
+
+### [Regionen: Barn ska vaccineras mot vattkoppor](https://news.google.com/rss/articles/CBMie0FVX3lxTE5CM1dfQ3h0eldqbUVQS1AzY1lCSlNXTnJKc1I0Nm5yUXJfalotZlZ5d21wN3Q3TC1ZaFQ5UWtEdkdTdzdRNHZCclpyNGVXR2Z5TjZ3NG1ya19qekxScXNMalJWd2Z5cS1kWEhhdzB1NUd2aklEXzdQWWRzOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Östersunds-Posten](https://news.google.com/rss/articles/CBMie0FVX3lxTE5CM1dfQ3h0eldqbUVQS1AzY1lCSlNXTnJKc1I0Nm5yUXJfalotZlZ5d21wN3Q3TC1ZaFQ5UWtEdkdTdzdRNHZCclpyNGVXR2Z5TjZ3NG1ya19qekxScXNMalJWd2Z5cS1kWEhhdzB1NUd2aklEXzdQWWRzOA?oc=5)
 
 ---
 

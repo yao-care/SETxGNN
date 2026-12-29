@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om fobi (phobic disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om fobi (phobic disorder). 12 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om fobi (phobic disorder). 11 artiklar, 1 relaterade läkemedel."
 permalink: /news/phobic-disorder/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om fobi (phobic disorder)?">
-<strong>fobi (phobic disorder)</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>fobi (phobic disorder)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”fobi” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (12)
+## Relaterade nyheter (11)
 
 ### [Simon blir livrädd när han möter sin största fobi i grottan - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxPU19SS3F2MWpHSEtPdF9RUWg1TE1mRzhDU1BERm1oWWlSRktRcFdPUGdUNmdCbk1lUDBvSDRMRVIzd0dBV2RKZWNGSVRkZzRzVGZmTzVXckdXUzBITG5ETTEwRHBvNzlCN05iOGJjWFdnc01CYWhZS2NXM1M3a2FidW5ELV9CR1RGRmR3bTZhNldBTEtmQlYtdEFqaVBaeUU3ZkNNdFZ6dm1pRUJ2?oc=5)
 
@@ -117,14 +117,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVp
 2026-12-03
 
 Källa: [Hem & Hyra](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXBUY3pXUlhhd0JzbnhZUG5IaE41UTZxdGdzaFpadEFWb2VRUmRObnZWTnBUZE1HbURvYVJxZlpsSGwtLVp5bzlVZXFfR0VPbVVGY2VFNkR6Z3hYNzNuSm8yX1h5aTNNdE5MS29zVmFmNnQ4NFpKNnlqbjEwLVlYSDdmRkF1WnJpalE5TjB4Nk1DUHlyakZmNVRyY2kwelpDVnhYR2RJNlJucFpiUlE?oc=5)
-
----
-
-### [’Toni Erdmann’ har botat min fobi mot långa filmer](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHhPWUFrR1gyWlpKQ3EtdjljaGI4TVVvQy1va1p1LXB5N25TeldrZTBMVEVObjhyMXRjWEdOMC11NEJHTm5FV3lRWWJUcmRWQnoyckwtLURER1BkLUxnR3BOdE1OU0sycDkxX3hPSFNxMHg5WXNKLVZzOUZId09MX0tfRjJTMFluVG13cVI1dmU0MFdzS3pZMzZ6STY?oc=5)
-
-2026-11-29
-
-Källa: [Aftonbladet](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHhPWUFrR1gyWlpKQ3EtdjljaGI4TVVvQy1va1p1LXB5N25TeldrZTBMVEVObjhyMXRjWEdOMC11NEJHTm5FV3lRWWJUcmRWQnoyckwtLURER1BkLUxnR3BOdE1OU0sycDkxX3hPSFNxMHg5WXNKLVZzOUZId09MX0tfRjJTMFluVG13cVI1dmU0MFdzS3pZMzZ6STY?oc=5)
 
 ---
 

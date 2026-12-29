@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 15 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 20 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om vattkoppor (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (15)
+## Relaterade nyheter (20)
+
+### [Vaccinering mot vattkoppor drar igång i Markaryd](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
+
+2026-12-29
+
+Källa: [laholmstidning.se](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
+
+---
+
+### [Vaccinstart vid årsskiftet – barn kan slippa vattkoppor - Norra Halland](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5)
+
+2026-12-29
+
+Källa: [Norra Halland](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5)
+
+---
+
+### [Nu börjar barn vaccineras mot vattkoppor - Falköpings Tidning](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUi1GTlB2WGhrajFXRGVNTDFHYWZGQ2tYTEczaTFIUkhjMzR4YmV2bmdLSWpOYk45cGJfclRFSGxDSDdwb0Z1NG5GM0VVUTFab1pzSWJqUERLRjcyVHJZSFVFUVZnQXpZR1BRV3lNal9MbVFYQ01OQTZYWTN1TExHUzY0eXZOSVlIeWc?oc=5)
+
+2026-12-24
+
+Källa: [Falköpings Tidning](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUi1GTlB2WGhrajFXRGVNTDFHYWZGQ2tYTEczaTFIUkhjMzR4YmV2bmdLSWpOYk45cGJfclRFSGxDSDdwb0Z1NG5GM0VVUTFab1pzSWJqUERLRjcyVHJZSFVFUVZnQXpZR1BRV3lNal9MbVFYQ01OQTZYWTN1TExHUzY0eXZOSVlIeWc?oc=5)
+
+---
+
+### [Därför införs vaccin mot vattkoppor – LT](https://news.google.com/rss/articles/CBMicEFVX3lxTE1qTlpaQ2JGR2IxbVFQaHBCeTV0ZlhEOXdsRnZJR2VEU3RKZF9VUHdram12LUVDSTZaa3lDQlFUREtyYlIzSWVhTVRpNHE5Q0ZkUkdMUTFWbXo2ZWE3Ym5tVzZJUUpEaTZMOTBra3loNWo?oc=5)
+
+2026-12-24
+
+Källa: [www.ltz.se](https://news.google.com/rss/articles/CBMicEFVX3lxTE1qTlpaQ2JGR2IxbVFQaHBCeTV0ZlhEOXdsRnZJR2VEU3RKZF9VUHdram12LUVDSTZaa3lDQlFUREtyYlIzSWVhTVRpNHE5Q0ZkUkdMUTFWbXo2ZWE3Ym5tVzZJUUpEaTZMOTBra3loNWo?oc=5)
+
+---
+
+### [Regionen: Barn ska vaccineras mot vattkoppor](https://news.google.com/rss/articles/CBMie0FVX3lxTE5CM1dfQ3h0eldqbUVQS1AzY1lCSlNXTnJKc1I0Nm5yUXJfalotZlZ5d21wN3Q3TC1ZaFQ5UWtEdkdTdzdRNHZCclpyNGVXR2Z5TjZ3NG1ya19qekxScXNMalJWd2Z5cS1kWEhhdzB1NUd2aklEXzdQWWRzOA?oc=5)
+
+2026-12-23
+
+Källa: [Östersunds-Posten](https://news.google.com/rss/articles/CBMie0FVX3lxTE5CM1dfQ3h0eldqbUVQS1AzY1lCSlNXTnJKc1I0Nm5yUXJfalotZlZ5d21wN3Q3TC1ZaFQ5UWtEdkdTdzdRNHZCclpyNGVXR2Z5TjZ3NG1ya19qekxScXNMalJWd2Z5cS1kWEhhdzB1NUd2aklEXzdQWWRzOA?oc=5)
+
+---
 
 ### [Från 2027 ingår vaccin mot vattkoppor i det nationella vaccinationsprogrammet för barn - Region Blekinge](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNmI0dHRrM3oyT0tvN0Q3VDFYYTNEaWtyYVh0WXItbUpVY1V0aE5iR0czUUVNUFAxMjYweGVGLWRfdGd1czkxcVBGSjZOU0pDT0l5Q2FWODd2UHdvVTRaNjc2YmZleFc1eG14eGhIOUpCSjNQWTVXNWh6dzhZNTdwbTNab3IwNkdKZ0JfUXhRUVlwenZCNUxWU3FXNGYzc0VBVlZDdUJBWE5vb2NoVDRhSFlsaEUtSnRVTFRmU0RUQ2FIVG5JNTRPUVFJNmRBQzlJWVlmc0ZUYjZKRHM2U1J1TFgzOGFTVlpvM1RabkNXOVNnZV9saFExMC1waGhBM0c1azl0ZVk5QVgxZFU?oc=5)
 
