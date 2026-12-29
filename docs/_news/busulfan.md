@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Busulfan. 10 förutsagda indikationer."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Busulfan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Busulfan?">
-<strong>Busulfan</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Busulfan</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Busulfan med de 
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (21)
+## Relaterade nyheter (22)
+
+### [Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
+
+---
+
+### [Han var först i Sverige att överleva aids: ”Inget man pratade högt om” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5)
+
+---
 
 ### [An Giang förebygger proaktivt risken för HIV-infektion.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym5RRld0VVp1X0hZNFVoSmp5a05uYjdYMzZadzJIbWJaSWFOa2EyZFVKODZTVnhxRHE0RjFoc0JqanBHWk4xZkhnVlVVMGxVazU0c1I3ODhKU1ViajFSYVJWYk15S29iZ3BmNkxyN284cFRFSlBib0VXMlprRw?oc=5)
 
@@ -61,16 +81,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUt1Ym
 <span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5)
-
----
-
-### [Han var först i Sverige att överleva aids: ”Inget man pratade högt om” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5)
-
-2026-12-19 <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5)
 
 ---
 

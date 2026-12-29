@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om andningssvikt (respiratory failure)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om andningssvikt (respiratory failure). 5 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om andningssvikt (respiratory failure). 7 artiklar, 1 relaterade läkemedel."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om andningssvikt (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om andningssvikt (respiratory failure)?">
-<strong>andningssvikt (respiratory failure)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>andningssvikt (respiratory failure)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”andningssvikt” och list
 </ul>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (7)
+
+### [Räddning av ett för tidigt spädbarn med RSV och andningssvikt som kräver syrgasstöd.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW0xdzdTOG1sQms2b1F5TVdZbWM2QVh6anRyQjJtTXNHM3BQTnFrTEtIR0FabnN6WTJQLWdpMEQ3VmtDNTBNYlYtUWJUQmpMVzVyREpLS2VsM3B3T1RZSG9zQWlfUUtWX3E1X0J6WjdKcjB5VllaY0lNYjN0YTRsTjRfbw?oc=5)
+
+2026-12-26
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW0xdzdTOG1sQms2b1F5TVdZbWM2QVh6anRyQjJtTXNHM3BQTnFrTEtIR0FabnN6WTJQLWdpMEQ3VmtDNTBNYlYtUWJUQmpMVzVyREpLS2VsM3B3T1RZSG9zQWlfUUtWX3E1X0J6WjdKcjB5VllaY0lNYjN0YTRsTjRfbw?oc=5)
+
+---
+
+### [Cyanos, andningssvikt, pneumothorax, hjärtstillestånd hos ett 2 månader gammalt spädbarn.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcU80MlpYZFNjZ29RcGtDUzdUQ3EyZTJkMHNOcXE1Tmw3Vmx5eXUwOE8tX01feGp4WlNrQXp5UG5FcDBrTG96cHhnSmNlVGt0c05ZUTRmVE5pekFOUFlFTWNHaWhFcHVvVFdPY3FVZG1vd1o1c3hCTDBGajFLYmNjWEFDWk5iWXYtNm9wUnBTcXh1UG9x?oc=5)
+
+2026-12-23
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcU80MlpYZFNjZ29RcGtDUzdUQ3EyZTJkMHNOcXE1Tmw3Vmx5eXUwOE8tX01feGp4WlNrQXp5UG5FcDBrTG96cHhnSmNlVGt0c05ZUTRmVE5pekFOUFlFTWNHaWhFcHVvVFdPY3FVZG1vd1o1c3hCTDBGajFLYmNjWEFDWk5iWXYtNm9wUnBTcXh1UG9x?oc=5)
+
+---
 
 ### [I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5)
 

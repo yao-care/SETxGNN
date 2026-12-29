@@ -1,7 +1,317 @@
 {
-  "generated": "2026-12-29T04:53:27.512834+00:00",
-  "count": 506,
+  "generated": "2026-12-29T13:04:36.410816+00:00",
+  "count": 507,
   "news": [
+    {
+      "id": "c52adb4daffb",
+      "title": "Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030.",
+      "published": "2026-12-29T03:04:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b03d33a39dd8",
+      "title": "Räddning av ett för tidigt spädbarn med RSV och andningssvikt som kräver syrgasstöd.",
+      "published": "2026-12-26T00:34:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW0xdzdTOG1sQms2b1F5TVdZbWM2QVh6anRyQjJtTXNHM3BQTnFrTEtIR0FabnN6WTJQLWdpMEQ3VmtDNTBNYlYtUWJUQmpMVzVyREpLS2VsM3B3T1RZSG9zQWlfUUtWX3E1X0J6WjdKcjB5VllaY0lNYjN0YTRsTjRfbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "andningssvikt",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d15021354b4",
+      "title": "Han var först i Sverige att överleva aids: ”Inget man pratade högt om” - TV4 Nyheterna",
+      "published": "2026-12-24T15:26:44+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "aids",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ad61b8f4ad5",
+      "title": "Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.",
+      "published": "2026-12-23T13:22:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk chock",
+          "related_drugs": [
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "86f35a254804",
+      "title": "Cyanos, andningssvikt, pneumothorax, hjärtstillestånd hos ett 2 månader gammalt spädbarn.",
+      "published": "2026-12-23T08:31:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcU80MlpYZFNjZ29RcGtDUzdUQ3EyZTJkMHNOcXE1Tmw3Vmx5eXUwOE8tX01feGp4WlNrQXp5UG5FcDBrTG96cHhnSmNlVGt0c05ZUTRmVE5pekFOUFlFTWNHaWhFcHVvVFdPY3FVZG1vd1o1c3hCTDBGajFLYmNjWEFDWk5iWXYtNm9wUnBTcXh1UG9x?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "andningssvikt",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b43f5f8638ec",
+      "title": "Doktorn om Urinvägsinfektion: \"Undvik kraftiga antibiotikum, där är resistensrisken störst\" - TV4 Nyheterna",
+      "published": "2026-12-23T01:42:59+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2doTDI0MjR3ckVTNVBHY1h5alY2dFBvbEdTTkZmcXJiYm5XYjh5UzJHUnoxTnMydlZFNWNlWUtyR0didkVTS3dZbjlSNy1mNURFLXc3cTYwZWlYdW9TN28tck9zVElaN0xDNkVBZ3pxX2xYZ2N5ckJTTjlOZHE5dFBuZW5CR3FjaXNVdEVPeWpvaFQtRkxFS1NpSHM0TzRzTVgyOU1JLTctanc5bFlUdXhkWjB4WkRHU2hZMHNsa3gxaWY5ai12QzlqZEdyY0RBWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinvägsinfektion",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
     {
       "id": "15a71e0b424b",
       "title": "Kolorektal cancer drabbar yngre människor; läkare varnar för lätt förbisedda tecken.",
@@ -469,51 +779,6 @@
               "url": "/drugs/pyrazinamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
         }
       ]
     },
@@ -2605,46 +2870,6 @@
       ]
     },
     {
-      "id": "9ad61b8f4ad5",
-      "title": "Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.",
-      "published": "2026-12-23T13:22:02+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk chock",
-          "related_drugs": [
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1c51d96a1b58",
       "title": "Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna",
       "published": "2026-12-22T12:44:26+00:00",
@@ -4521,31 +4746,6 @@
               "slug": "urofollitropin",
               "name": "Urofollitropin",
               "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b43f5f8638ec",
-      "title": "Doktorn om Urinvägsinfektion: \"Undvik kraftiga antibiotikum, där är resistensrisken störst\" - TV4 Nyheterna",
-      "published": "2026-12-23T01:42:59+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2doTDI0MjR3ckVTNVBHY1h5alY2dFBvbEdTTkZmcXJiYm5XYjh5UzJHUnoxTnMydlZFNWNlWUtyR0didkVTS3dZbjlSNy1mNURFLXc3cTYwZWlYdW9TN28tck9zVElaN0xDNkVBZ3pxX2xYZ2N5ckJTTjlOZHE5dFBuZW5CR3FjaXNVdEVPeWpvaFQtRkxFS1NpSHM0TzRzTVgyOU1JLTctanc5bFlUdXhkWjB4WkRHU2hZMHNsa3gxaWY5ai12QzlqZEdyY0RBWmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "Urinvägsinfektion",
-          "related_drugs": [
-            {
-              "slug": "micafungin",
-              "name": "Micafungin",
-              "url": "/drugs/micafungin/"
             }
           ]
         }
@@ -7496,81 +7696,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTG55V1N1YXlUVHBNNm1WS1V6Mk13dnBUTUZQc3AzS1VSMGpLblN1OTNJWFhCczVlSGxUVDB4WjFsSWxrckV1TjV0Zk42QVZXT1JOMjRzOTRVRzlPOFVScEJWOWZsQmZkWVRwb0hUeFdaQU1tUzRFdDBnSWFaMmhRN3BR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hiv infectious disease",
-          "keyword": "aids",
-          "related_drugs": [
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "Cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "deferasirox",
-              "name": "Deferasirox",
-              "url": "/drugs/deferasirox/"
-            },
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "flutamide",
-              "name": "Flutamide",
-              "url": "/drugs/flutamide/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "pravastatin",
-              "name": "Pravastatin",
-              "url": "/drugs/pravastatin/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            },
-            {
-              "slug": "simvastatin",
-              "name": "Simvastatin",
-              "url": "/drugs/simvastatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5d15021354b4",
-      "title": "Han var först i Sverige att överleva aids: ”Inget man pratade högt om” - TV4 Nyheterna",
-      "published": "2026-12-19T19:27:33+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekk4R1RBRWlYU1NXT2lVZXFHbkIyRzhlOUpYejBpUDdOdVVWdFdnZUJpd3JTeDRxYkw0dE05aVU2azNwLS1QTWVXWllfRVZMRUFURFNGWkc5d3lwQmYwMDZtSm5yTHUtYk9oc25VLWpZMk9GazlFcG1KTjdCRldPUWdSSmNfakpYemItc3RuWlBLaE1UQXpON1YtZzNOQWg0bUVwZk0xbm02S19RUWNuS2owNUUtSG8?oc=5"
         }
       ],
       "keywords": [
@@ -23501,101 +23626,6 @@
         {
           "name": "Aftonbladet",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHhPWUFrR1gyWlpKQ3EtdjljaGI4TVVvQy1va1p1LXB5N25TeldrZTBMVEVObjhyMXRjWEdOMC11NEJHTm5FV3lRWWJUcmRWQnoyckwtLURER1BkLUxnR3BOdE1OU0sycDkxX3hPSFNxMHg5WXNKLVZzOUZId09MX0tfRjJTMFluVG13cVI1dmU0MFdzS3pZMzZ6STY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "fobi",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3979f6bd9bdf",
-      "title": "15 minuter från Uutiset – Fashionabla finnar finnes - SVT Play",
-      "published": "2026-11-29T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "SVT Play",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "finnar",
-          "related_drugs": [
-            {
-              "slug": "acitretin",
-              "name": "Acitretin",
-              "url": "/drugs/acitretin/"
-            },
-            {
-              "slug": "alitretinoin",
-              "name": "Alitretinoin",
-              "url": "/drugs/alitretinoin/"
-            },
-            {
-              "slug": "clotrimazole",
-              "name": "Clotrimazole",
-              "url": "/drugs/clotrimazole/"
-            },
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "famotidine",
-              "name": "Famotidine",
-              "url": "/drugs/famotidine/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            },
-            {
-              "slug": "mebendazol",
-              "name": "Mebendazol",
-              "url": "/drugs/mebendazol/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "efd2a30ad21a",
-      "title": "Försvann i depression och social fobi – hittade tillbaka i SAIK - Gefle Dagblad",
-      "published": "2026-11-29T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "Gefle Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVXVDWDdlTGhVaGR0Mm5XWnVqTVlBLTJPR2pxM1F5bDVlakY1eEZ3cXBwa1VjRVpQQWptZDkzR0V5elRvaFB5d3JHYUw5RHRQcS1aWEtsdDFnM0RSc1BJajMyVjE2VDdwTmpXRWRLdk8tbFZnUUJmZl9zb0VxZmxMSEhwcTVqLW1qR2FRUTFjT0NobDJZeFE?oc=5"
         }
       ],
       "keywords": [

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Desogestrel. 10 förutsagda indikationer."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Desogestrel?">
-<strong>Desogestrel</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Desogestrel</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Desogestrel med 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (6)
 
 ### [Dr Mikael: Choklad ger inte finnar - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0tnSTJDaWhCZEIwQ0tSektZUWN4UXBXaXdlWkd2WFV0YnlnREZ6MURlT3JTQWNYckZRX2pBbzFDdTQ5MDBlMU1HUU01bVR2cWdSTnVFN1ZfRDJ1bGVNMDR2LXNnNmU0X2FUcDlTQ1BqUEJkXzRpVlI4OGF6cDFZSDQxTDQ3bExNbWc?oc=5)
 
@@ -101,16 +101,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVp
 <span class="news-basis">Koppling: “tidigt klimakterium” → förutsagd indikation ”primary ovarian failure” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxORzhKakdFaUxHQldnTVpwSzM4cF9RbDllX2Q0anowTVpKeHFlMWVsTXZiVmItcXVwc1lFY1NheGZmUkZQMkw3b3ktSFJKSkJCbzFPUF9pV3BIZWF0VTNDbnlGdmQ5Y3lLS056RURmMEZxcmMtdW9VaVZlTjRXUVFTUG9DT1hDU0lMWmE3NFA5TTBuWHBlb2VWckVFUVdBX2d3T1ZGb1ZHQnk4eHhPTjBUYmR3?oc=5)
-
----
-
-### [15 minuter från Uutiset – Fashionabla finnar finnes - SVT Play](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">finnar</span>
-
-<span class="news-basis">Koppling: “finnar” → förutsagd indikation ”akne (acne (disease))” (L5)</span>
-
-Källa: [SVT Play](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFLalZEajZXeWFUME9HRVFibGlWb0owSnZPQWRxN1B5QXdTMW5TcWxmYUtwZWIzN2NnQ0ktOGlyaXkxTkN0MnlKMWZINlFhdV9ORThCYnBCdm0zZWo1Q2NvdkNsd0hVY1hkaDZobVlnNW9QUEdrb3pOZUlBT1p5dUtkRzRKelBORFpHLWxIMA?oc=5)
 
 ---
 

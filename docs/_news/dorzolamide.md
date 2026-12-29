@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dorzolamide. 7 förutsagda indikationer."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (19)
+
+### [Räddning av ett för tidigt spädbarn med RSV och andningssvikt som kräver syrgasstöd.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW0xdzdTOG1sQms2b1F5TVdZbWM2QVh6anRyQjJtTXNHM3BQTnFrTEtIR0FabnN6WTJQLWdpMEQ3VmtDNTBNYlYtUWJUQmpMVzVyREpLS2VsM3B3T1RZSG9zQWlfUUtWX3E1X0J6WjdKcjB5VllaY0lNYjN0YTRsTjRfbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">andningssvikt</span>
+
+<span class="news-basis">Koppling: “andningssvikt” → förutsagd indikation ”respiratory failure” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW0xdzdTOG1sQms2b1F5TVdZbWM2QVh6anRyQjJtTXNHM3BQTnFrTEtIR0FabnN6WTJQLWdpMEQ3VmtDNTBNYlYtUWJUQmpMVzVyREpLS2VsM3B3T1RZSG9zQWlfUUtWX3E1X0J6WjdKcjB5VllaY0lNYjN0YTRsTjRfbw?oc=5)
+
+---
+
+### [Cyanos, andningssvikt, pneumothorax, hjärtstillestånd hos ett 2 månader gammalt spädbarn.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcU80MlpYZFNjZ29RcGtDUzdUQ3EyZTJkMHNOcXE1Tmw3Vmx5eXUwOE8tX01feGp4WlNrQXp5UG5FcDBrTG96cHhnSmNlVGt0c05ZUTRmVE5pekFOUFlFTWNHaWhFcHVvVFdPY3FVZG1vd1o1c3hCTDBGajFLYmNjWEFDWk5iWXYtNm9wUnBTcXh1UG9x?oc=5)
+
+2026-12-23 <span class="news-indication-tag">andningssvikt</span>
+
+<span class="news-basis">Koppling: “andningssvikt” → förutsagd indikation ”respiratory failure” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcU80MlpYZFNjZ29RcGtDUzdUQ3EyZTJkMHNOcXE1Tmw3Vmx5eXUwOE8tX01feGp4WlNrQXp5UG5FcDBrTG96cHhnSmNlVGt0c05ZUTRmVE5pekFOUFlFTWNHaWhFcHVvVFdPY3FVZG1vd1o1c3hCTDBGajFLYmNjWEFDWk5iWXYtNm9wUnBTcXh1UG9x?oc=5)
+
+---
 
 ### [Elektrisk kam visar lovande resultat mot håravfall](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
 
