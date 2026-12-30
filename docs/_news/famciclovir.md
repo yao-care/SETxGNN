@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (30)
+## Relaterade nyheter (29)
 
 ### [Vaccinering mot vattkoppor drar igång i Markaryd](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
 
@@ -330,16 +330,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5)
-
----
-
-### [Nytt stöd ska vägleda vårdpersonal kring postcovid - Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU1KeHE4OUlTdWNDUTFrZVJBSkVNMEhwQ1k4OWRNX2pXQmxqQ3JfRy1kb0tTdlNvR0dBVUotME9fQ1FYRXp2T3N1Y2w2YkhlTm5TRUlsU2RwejhYeDluSmUxbXN2WXZXWHVVcUFRRE4yak1JWWFhYzFiNjJTLWJOLVZ5MV9fM1JSU3FEcjlQZHNfdzAzMDBvZ0ZjRHpOdzNUaEpYUC1vRzcwR0g1?oc=5)
-
-2026-11-29 <span class="news-indication-tag">postcovid</span>
-
-<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
-
-Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU1KeHE4OUlTdWNDUTFrZVJBSkVNMEhwQ1k4OWRNX2pXQmxqQ3JfRy1kb0tTdlNvR0dBVUotME9fQ1FYRXp2T3N1Y2w2YkhlTm5TRUlsU2RwejhYeDluSmUxbXN2WXZXWHVVcUFRRE4yak1JWWFhYzFiNjJTLWJOLVZ5MV9fM1JSU3FEcjlQZHNfdzAzMDBvZ0ZjRHpOdzNUaEpYUC1vRzcwR0g1?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om postcovid (sequela of covid-19)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om postcovid (sequela of covid-19). 10 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om postcovid (sequela of covid-19). 9 artiklar, 1 relaterade läkemedel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om postcovid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om postcovid (sequela of covid-19)?">
-<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”postcovid” och listar s
 </ul>
 </div>
 
-## Relaterade nyheter (10)
+## Relaterade nyheter (9)
 
 ### [Postcovid kan göra dig sängbunden – nu slår läkare larm](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5)
 
@@ -101,14 +101,6 @@ Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihgFBVV95cUxOO
 2026-12-02
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXhBZGF3aTE0aUo2M002OWxvUzhYdDZRcm14dDM0VDRhcU1kamdBSl9ydnlwVTBHRHZqbEJ5c1BRdjlYc0JNMS1xdGkzYk1YaGZZUk1kZWRSTEtpN3ZMV1NpUWJpdHlYdHphZWxPb1F1VGpPcnZULVpTWVp5Zmg5dk1Bbkw?oc=5)
-
----
-
-### [Nytt stöd ska vägleda vårdpersonal kring postcovid - Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU1KeHE4OUlTdWNDUTFrZVJBSkVNMEhwQ1k4OWRNX2pXQmxqQ3JfRy1kb0tTdlNvR0dBVUotME9fQ1FYRXp2T3N1Y2w2YkhlTm5TRUlsU2RwejhYeDluSmUxbXN2WXZXWHVVcUFRRE4yak1JWWFhYzFiNjJTLWJOLVZ5MV9fM1JSU3FEcjlQZHNfdzAzMDBvZ0ZjRHpOdzNUaEpYUC1vRzcwR0g1?oc=5)
-
-2026-11-29
-
-Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxQYU1KeHE4OUlTdWNDUTFrZVJBSkVNMEhwQ1k4OWRNX2pXQmxqQ3JfRy1kb0tTdlNvR0dBVUotME9fQ1FYRXp2T3N1Y2w2YkhlTm5TRUlsU2RwejhYeDluSmUxbXN2WXZXWHVVcUFRRE4yak1JWWFhYzFiNjJTLWJOLVZ5MV9fM1JSU3FEcjlQZHNfdzAzMDBvZ0ZjRHpOdzNUaEpYUC1vRzcwR0g1?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonidine. 10 förutsagda indikationer."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonidine?">
-<strong>Clonidine</strong> har för närvarande <strong>36 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Clonidine</strong> har för närvarande <strong>37 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (36)
+## Relaterade nyheter (37)
+
+### [DEBATT: Obesitas riskerar bryta utvecklingen för hjärtsjukdom i länet - Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hjärtsjukdom</span> <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “obesitas” → förutsagd indikation ”obesity disorder” (L5)</span>
+
+Källa: [Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
+
+---
 
 ### [Övervikt och obesitas i Sverige 2026 – regionala skillnader](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOY0kwS2lDcmxRNnkydVVIRE5xNXVEdHR5UW5VWWZ3SFl6S0lFTmRWTTlEa2Q2RHdvZ0RHNkZXbzRTZUdaVnBrYmstNlFsZ3F2VURIamE2RHVBcmd2U1E?oc=5)
 

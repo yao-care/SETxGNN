@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Ramipril. 9 förutsagda indikationer."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Ramipril
@@ -50,6 +50,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ramipril med de 
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 
 Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMirgFBVV95cUxQck5LUS16Y0g3VThHYm1VdlROcURCdHJScUdwanhseDI3a01jSExSd2tUTkxNRVAyR3A3bHhTbGdJV3dyVmlRSVB3T1R4SWtNWGRaYVpScFByOE11Z1dyQ3ZtX29Ya21CRHA5cmFfb0ZJV19PVVgwOVNqc2w2dEFWWU9DYlN4a0JENkY4OGh6emtJeFE0YTVheXU3ZXJ4R1k4eWhkczYwN1Q4a0d0R3c?oc=5)
+
+---
+
+### [Småbarnspappan drabbades av svår hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkFscmZpNHN6d1VVV25KVnBlczZ5T1QtX3NBaHhBU2dobE5rSUc1SExhRWc2eGNZekd2SHE4bC05WWhsNEc2bHNCbG5mV2c3a1BHWXZxejdYYmRGZUdnbDlLbmsxRGp2cHlDWHFsNjQzdjNHNUNpLXVCZHY5bTZBcTVjaXdwV0IzVXRvZUxwZDRReWt1dnFoUHNFRQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkFscmZpNHN6d1VVV25KVnBlczZ5T1QtX3NBaHhBU2dobE5rSUc1SExhRWc2eGNZekd2SHE4bC05WWhsNEc2bHNCbG5mV2c3a1BHWXZxejdYYmRGZUdnbDlLbmsxRGp2cHlDWHFsNjQzdjNHNUNpLXVCZHY5bTZBcTVjaXdwV0IzVXRvZUxwZDRReWt1dnFoUHNFRQ?oc=5)
 
 ---
 
@@ -120,16 +130,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOUl
 <span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmJQdnNadC1pcDJzdVp5eEcyRUJKZ3hVNkp3bXI0VEYwUEtRbEpORDNhVjVFR1d1Y2F0VGcyUEdnQUxUVmFaZlA1VDU4clFfLTBfZVFrR05BV3puYk5yamoxWnRGandxYkhrdlNBd0YyUXpmMzRXSXczTmxYVm9SOFdnTnFGLUdNQ0MzS2hURi1oMmNSZVpReXJB?oc=5)
-
----
-
-### [Småbarnspappan drabbades av svår hjärnblödning - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkFscmZpNHN6d1VVV25KVnBlczZ5T1QtX3NBaHhBU2dobE5rSUc1SExhRWc2eGNZekd2SHE4bC05WWhsNEc2bHNCbG5mV2c3a1BHWXZxejdYYmRGZUdnbDlLbmsxRGp2cHlDWHFsNjQzdjNHNUNpLXVCZHY5bTZBcTVjaXdwV0IzVXRvZUxwZDRReWt1dnFoUHNFRQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">hjärnblödning</span>
-
-<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkFscmZpNHN6d1VVV25KVnBlczZ5T1QtX3NBaHhBU2dobE5rSUc1SExhRWc2eGNZekd2SHE4bC05WWhsNEc2bHNCbG5mV2c3a1BHWXZxejdYYmRGZUdnbDlLbmsxRGp2cHlDWHFsNjQzdjNHNUNpLXVCZHY5bTZBcTVjaXdwV0IzVXRvZUxwZDRReWt1dnFoUHNFRQ?oc=5)
 
 ---
 

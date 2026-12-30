@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (27)
+## Relaterade nyheter (29)
+
+### [DEBATT: Obesitas riskerar bryta utvecklingen för hjärtsjukdom i länet - Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hjärtsjukdom</span> <span class="news-indication-tag">obesitas</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
+
+---
+
+### [Så upptäcker du om din hund har allvarlig hjärtsjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE5zU2JYM1VFYUdSa1ZkbmJMYXpucHFoYWFjN1N5d2JIb3Joek42Y09VSzZhUFlfMkpzREg2ZzFSNi14VzhaazNhdjg3QTUwYTlfd1YxblRFQ2EybFRZUnRjdGRucHk5azU1czBxNXpHMkxheDc0YnUyTG5lMHJpTWFHamNmN2Q0cmExVW1IblJMTGpWRXJzOXdJc3dEdmFsNDBLc2hB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hjärtsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE5zU2JYM1VFYUdSa1ZkbmJMYXpucHFoYWFjN1N5d2JIb3Joek42Y09VSzZhUFlfMkpzREg2ZzFSNi14VzhaazNhdjg3QTUwYTlfd1YxblRFQ2EybFRZUnRjdGRucHk5azU1czBxNXpHMkxheDc0YnUyTG5lMHJpTWFHamNmN2Q0cmExVW1IblJMTGpWRXJzOXdJc3dEdmFsNDBLc2hB?oc=5)
+
+---
 
 ### [Kultur och släktträffar kopplas till lägre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOU9ra20xVFZqRHlSUDNjdmNDWmlkTmJfc0JlMHVSUWhRc1Jvd01IeWFzdzBsd0hlVER3WE5MOWs5bW5lUEFESllxZGJ5UmpZS2tfNlJ1R0pjMEcwWnk4VmdpTnNzX3FmY0E2X0hnU28yZUQ3M2dhbXZvWGlVTUQ1eXVuMTVaQWNRTUsyS2t0WmVvMkh6WVBkUXFVZEtfMUtOVm1xYnc1a0JDRmdVeF9Ba1pvZTF3NzJyM1E2TEVuZVBZdWkxTUlRQlBHM1B3V2tpV3ZBbWxQRTMxTkZT?oc=5)
 
