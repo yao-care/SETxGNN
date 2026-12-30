@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Citalopram. 5 förutsagda indikationer."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Citalopram
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Citalopram?">
-<strong>Citalopram</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 5 förutsagda indikationer.
+<strong>Citalopram</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 5 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Citalopram med d
 <p><a href="{{ '/drugs/citalopram/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Kristin Johansson led av tvångssyndrom i åtta år - TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxOMl9pUXJKQjVvRjM4RjBoQWdlYUgwY0JBOWh2RC1OZzFWQWZZZGVyMERuU21yZGpoM1dLQW1wRXA0Y0xUWWNYdkt1MzBMb0trUEwtanhzMGtpczlvb0ZBWDVDcm52Mkw2ajQwMThoRzdlaXBlbi1rd29hemJwdmlNY3hvZmZRdDBtWjY1NzNSSTctQVBwT2NMaHNzbVZ0dw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">tvångssyndrom</span>
+
+<span class="news-basis">Koppling: “tvångssyndrom” → förutsagd indikation ”tvångssyndrom (obsessive-compulsive disorder)” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxOMl9pUXJKQjVvRjM4RjBoQWdlYUgwY0JBOWh2RC1OZzFWQWZZZGVyMERuU21yZGpoM1dLQW1wRXA0Y0xUWWNYdkt1MzBMb0trUEwtanhzMGtpczlvb0ZBWDVDcm52Mkw2ajQwMThoRzdlaXBlbi1rd29hemJwdmlNY3hvZmZRdDBtWjY1NzNSSTctQVBwT2NMaHNzbVZ0dw?oc=5)
+
+---
 
 ### [Tvångssyndrom vanligare än man tror - så får du hjälp - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGktaDJJdmlMWWdFZW1jVlV4dmpTUGpJeDVfcThDYnpjYlh6bHVwOHRWSEFPOWRESzR6aUgxUjhtOG5hY0lWOTY2OGhSbVp6UzUtcHAzLVA2VWRTbmVqRS0yRDdINnUwckJWaUVIZmw4Y09YUlFmVGpFa2s0VjhiZC1mM0FPdThnb21HMlEwbS1haFk0MlpXenpsWEFUc0R0Q1E?oc=5)
 

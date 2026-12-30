@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om andningssvikt (respiratory failure)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om andningssvikt (respiratory failure). 6 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om andningssvikt (respiratory failure). 5 artiklar, 1 relaterade läkemedel."
 permalink: /news/respiratory-failure/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om andningssvikt (respiratory failure)?">
-<strong>andningssvikt (respiratory failure)</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>andningssvikt (respiratory failure)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”andningssvikt” och list
 </ul>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (5)
 
 ### [Räddning av ett för tidigt spädbarn med RSV och andningssvikt som kräver syrgasstöd.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW0xdzdTOG1sQms2b1F5TVdZbWM2QVh6anRyQjJtTXNHM3BQTnFrTEtIR0FabnN6WTJQLWdpMEQ3VmtDNTBNYlYtUWJUQmpMVzVyREpLS2VsM3B3T1RZSG9zQWlfUUtWX3E1X0J6WjdKcjB5VllaY0lNYjN0YTRsTjRfbw?oc=5)
 
@@ -69,14 +69,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQ3Zadl
 2026-12-02
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFB0c0ViYmN0M0tLSTFwNm9qRGRER3ZWY0R4MjZQdmFkV25ZMWZDTVB3bkNLS3FCNmJtTE1LOHY5elY1aG15MVFwNVI3U3psYmM5UkJKa05SSzJWUnFGOFI2ODdNN29xdUlVOVJPWHA1M2tGTk5aSFktVGtfblAwZw?oc=5)
-
----
-
-### [Nästan två månader i en kapplöpning mot klockan för att rädda en pojke som lider av septisk chock och kritisk andningssvikt.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWpINXhoVXZPaGE5N29NVXdxb0t0VjJHM2JrbVRkOFZoQm1GZnVqTG5Nc0JzeW83VHNMY0tVbVZuM2gzcmVCcDZHd0ZyQmIyY3BKYXduajJPSmJZLTBNc3RBYnAyOGZVY19qYXIzTkZabFd1bW9IeTVQRzRSYWxNRUpqU205TzV6OU9xWDRzUThmQzNzcUhkUzdQNA?oc=5)
-
-2026-11-30
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWpINXhoVXZPaGE5N29NVXdxb0t0VjJHM2JrbVRkOFZoQm1GZnVqTG5Nc0JzeW83VHNMY0tVbVZuM2gzcmVCcDZHd0ZyQmIyY3BKYXduajJPSmJZLTBNc3RBYnAyOGZVY19qYXIzTkZabFd1bW9IeTVQRzRSYWxNRUpqU205TzV6OU9xWDRzUThmQzNzcUhkUzdQNA?oc=5)
 
 ---
 

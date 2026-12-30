@@ -1,7 +1,137 @@
 {
-  "generated": "2026-12-30T09:49:25.936381+00:00",
-  "count": 518,
+  "generated": "2026-12-30T17:56:49.955574+00:00",
+  "count": 515,
   "news": [
+    {
+      "id": "3c55e67e7082",
+      "title": "Då blir vaccin mot vattkoppor gratis för barn i Sverige - Sveriges Radio",
+      "published": "2026-12-30T12:59:44+00:00",
+      "sources": [
+        {
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "979c1a9faf4a",
+      "title": "Vaccinstart vid årsskiftet – barn kan slippa vattkoppor - Norra Halland",
+      "published": "2026-12-29T06:45:00+00:00",
+      "sources": [
+        {
+          "name": "Norra Halland",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed5b5a13c112",
+      "title": "Kristin Johansson led av tvångssyndrom i åtta år - TV4 Nyheterna",
+      "published": "2026-12-27T03:23:00+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMl9pUXJKQjVvRjM4RjBoQWdlYUgwY0JBOWh2RC1OZzFWQWZZZGVyMERuU21yZGpoM1dLQW1wRXA0Y0xUWWNYdkt1MzBMb0trUEwtanhzMGtpczlvb0ZBWDVDcm52Mkw2ajQwMThoRzdlaXBlbi1rd29hemJwdmlNY3hvZmZRdDBtWjY1NzNSSTctQVBwT2NMaHNzbVZ0dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsessive-compulsive disorder",
+          "keyword": "tvångssyndrom",
+          "related_drugs": [
+            {
+              "slug": "citalopram",
+              "name": "Citalopram",
+              "url": "/drugs/citalopram/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
     {
       "id": "2be3b627367a",
       "title": "Covid-19 kan utlösa sjukdomen POTS: \"Finns jättestor kunskapslucka\" - TV4 Nyheterna",
@@ -127,31 +257,6 @@
               "slug": "micafungin",
               "name": "Micafungin",
               "url": "/drugs/micafungin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
             }
           ]
         }
@@ -812,26 +917,6 @@
       ]
     },
     {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
-        }
-      ]
-    },
-    {
       "id": "f22cdb5e1971",
       "title": "Vaccinering mot vattkoppor drar igång i Markaryd",
       "published": "2026-12-29T15:40:22+00:00",
@@ -1226,31 +1311,6 @@
               "slug": "rotigotine",
               "name": "Rotigotine",
               "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "979c1a9faf4a",
-      "title": "Vaccinstart vid årsskiftet – barn kan slippa vattkoppor - Norra Halland",
-      "published": "2026-12-29T06:45:00+00:00",
-      "sources": [
-        {
-          "name": "Norra Halland",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "vattkoppor",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -25359,56 +25419,6 @@
       ]
     },
     {
-      "id": "2ad23b4ddd0d",
-      "title": "Nästan två månader i en kapplöpning mot klockan för att rädda en pojke som lider av septisk chock och kritisk andningssvikt.",
-      "published": "2026-11-30T16:51:51+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWpINXhoVXZPaGE5N29NVXdxb0t0VjJHM2JrbVRkOFZoQm1GZnVqTG5Nc0JzeW83VHNMY0tVbVZuM2gzcmVCcDZHd0ZyQmIyY3BKYXduajJPSmJZLTBNc3RBYnAyOGZVY19qYXIzTkZabFd1bW9IeTVQRzRSYWxNRUpqU205TzV6OU9xWDRzUThmQzNzcUhkUzdQNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "andningssvikt",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0032de8c3cb9",
-      "title": "Två hjärtstillestånd på grund av ventrikelflimmer, fördröjd risk för omfattande myokardischemi.",
-      "published": "2026-11-30T12:22:50+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUldEZlFsaW1JREVBdWxWQndBdE5RX2ZONVJyTm04STl5Ul9sbkZhWC1iUVY3ZHNFbm5FR2tMR1g1QkNIZ1lHdjdFdkp6SGZTS1NVSUdMZnJNOXU4TE9iMFpOZDJYdy0zdkJFYWpGRDc5bzgzRm40RXl4Umw5STZrTGtmRlhqSkVld1FOM3NCX2RQbXkwN1l2QVpKMlgzTnJfT1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial ischemia",
-          "keyword": "myokardischemi",
-          "related_drugs": [
-            {
-              "slug": "ebastine",
-              "name": "Ebastine",
-              "url": "/drugs/ebastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2cdbd5a8b6cc",
       "title": "Kristerssons regering blir mer beroende av utskotten - Sveriges Radio",
       "published": "2026-12-03T22:04:18+00:00",
@@ -26303,181 +26313,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b683fe5bd8a0",
-      "title": "Därför vill unga ompröva sina autism- och adhd-diagnoser",
-      "published": "2026-11-30T12:47:34+00:00",
-      "sources": [
-        {
-          "name": "Forskning.se",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6RHlIWUdic0hlSmJ2MExEYWR3Y1VRZjdEbHhic3NJX0VISE94T2hpUDE4N2lGci14aDZRN0VTYnRRUkdNS2dlX0x2WTROUl9GeXVPM21rMlNUbUZSODUyVGFyQnZqMG5vM0RzNy1yUXNUVXdKcHlxZE54dnVaQ0NxclNIdmpfTkRfaTFLZ1gwdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a945af88f456",
-      "title": "Vattkoppor kan orsaka lunginflammation och blodkoagulationsrubbningar hos vuxna.",
-      "published": "2026-11-30T11:45:49+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2RkZUxhaDJVMlUtdEl0azVLM0xTRnVpS1J6MEJrZ3ZUUGdjUFdTQTVvS0pGa0x6MmY3c3hIcEZTUmNzY3pVVW5NNEZGWHhzT0dYZEJQblRYbzVIM3JLMWpCNWdmbWdGV2Z2WkxIdEY5UFFTVDVvSk9PYXUtaXgycldidjMzV3p3ZExJWEw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "vattkoppor",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7f93ab9c32d0",
-      "title": "”Risk att adhd-vård inte blir patientsäker” - Svenska Dagbladet",
-      "published": "2026-11-30T10:15:00+00:00",
-      "sources": [
-        {
-          "name": "Svenska Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGhYTlZMR2FTVlplS2xQc0dPV0pFcTZ0Qnd5LXVHSkNzWXRVWHZGdzg3YkhDM3A2d2cwX2RFTEFURy1vSFpRSExpUkVZOG5RM3dmSmc2QWFjaEZYQ2dMdk1vbDBaYVV0QmpKM1draUNSUUctcE51MVIzUGNsQUNEaTdwWFFQREtKNTBxUnJmb3g4anRPanF2Wg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }

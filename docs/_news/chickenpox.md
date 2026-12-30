@@ -32,6 +32,14 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 
 ## Relaterade nyheter (19)
 
+### [Då blir vaccin mot vattkoppor gratis för barn i Sverige - Sveriges Radio](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5)
+
+2026-12-30
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5)
+
+---
+
 ### [Vaccinering mot vattkoppor drar igång i Markaryd](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
 
 2026-12-29
@@ -173,14 +181,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxORjB
 2026-11-30
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5)
-
----
-
-### [Vattkoppor kan orsaka lunginflammation och blodkoagulationsrubbningar hos vuxna.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2RkZUxhaDJVMlUtdEl0azVLM0xTRnVpS1J6MEJrZ3ZUUGdjUFdTQTVvS0pGa0x6MmY3c3hIcEZTUmNzY3pVVW5NNEZGWHhzT0dYZEJQblRYbzVIM3JLMWpCNWdmbWdGV2Z2WkxIdEY5UFFTVDVvSk9PYXUtaXgycldidjMzV3p3ZExJWEw?oc=5)
-
-2026-11-30
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2RkZUxhaDJVMlUtdEl0azVLM0xTRnVpS1J6MEJrZ3ZUUGdjUFdTQTVvS0pGa0x6MmY3c3hIcEZTUmNzY3pVVW5NNEZGWHhzT0dYZEJQblRYbzVIM3JLMWpCNWdmbWdGV2Z2WkxIdEY5UFFTVDVvSk9PYXUtaXgycldidjMzV3p3ZExJWEw?oc=5)
 
 ---
 

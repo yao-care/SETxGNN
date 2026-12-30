@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (18)
+## Relaterade nyheter (17)
 
 ### [Räddning av ett för tidigt spädbarn med RSV och andningssvikt som kräver syrgasstöd.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW0xdzdTOG1sQms2b1F5TVdZbWM2QVh6anRyQjJtTXNHM3BQTnFrTEtIR0FabnN6WTJQLWdpMEQ3VmtDNTBNYlYtUWJUQmpMVzVyREpLS2VsM3B3T1RZSG9zQWlfUUtWX3E1X0J6WjdKcjB5VllaY0lNYjN0YTRsTjRfbw?oc=5)
 
@@ -208,16 +208,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFB0c0ViYm
 <span class="news-basis">Koppling: “alopecia” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
-
----
-
-### [Nästan två månader i en kapplöpning mot klockan för att rädda en pojke som lider av septisk chock och kritisk andningssvikt.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWpINXhoVXZPaGE5N29NVXdxb0t0VjJHM2JrbVRkOFZoQm1GZnVqTG5Nc0JzeW83VHNMY0tVbVZuM2gzcmVCcDZHd0ZyQmIyY3BKYXduajJPSmJZLTBNc3RBYnAyOGZVY19qYXIzTkZabFd1bW9IeTVQRzRSYWxNRUpqU205TzV6OU9xWDRzUThmQzNzcUhkUzdQNA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">andningssvikt</span>
-
-<span class="news-basis">Koppling: “andningssvikt” → förutsagd indikation ”respiratory failure” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWpINXhoVXZPaGE5N29NVXdxb0t0VjJHM2JrbVRkOFZoQm1GZnVqTG5Nc0JzeW83VHNMY0tVbVZuM2gzcmVCcDZHd0ZyQmIyY3BKYXduajJPSmJZLTBNc3RBYnAyOGZVY19qYXIzTkZabFd1bW9IeTVQRzRSYWxNRUpqU205TzV6OU9xWDRzUThmQzNzcUhkUzdQNA?oc=5)
 
 ---
 

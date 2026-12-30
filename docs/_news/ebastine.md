@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Ebastine. 2 förutsagda indikationer."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Ebastine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Ebastine?">
-<strong>Ebastine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 2 förutsagda indikationer.
+<strong>Ebastine</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 2 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,13 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ebastine med de 
 <li><strong>Evidensnivå</strong>: L5</li>
 <li><strong>Förutsagda indikationer (2)</strong>:<ul>
 <li>Kranskärlssjukdom (coronary artery disease)</li>
-<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 myokardischemi</span></li>
+<li>myocardial ischemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (1)
 
 ### [Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5)
 
@@ -43,16 +43,6 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ebastine med de 
 <span class="news-basis">Koppling: “Kranskärlssjukdom” → förutsagd indikation ”Kranskärlssjukdom (coronary artery disease)” (L5)</span>
 
 Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5)
-
----
-
-### [Två hjärtstillestånd på grund av ventrikelflimmer, fördröjd risk för omfattande myokardischemi.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUldEZlFsaW1JREVBdWxWQndBdE5RX2ZONVJyTm04STl5Ul9sbkZhWC1iUVY3ZHNFbm5FR2tMR1g1QkNIZ1lHdjdFdkp6SGZTS1NVSUdMZnJNOXU4TE9iMFpOZDJYdy0zdkJFYWpGRDc5bzgzRm40RXl4Umw5STZrTGtmRlhqSkVld1FOM3NCX2RQbXkwN1l2QVpKMlgzTnJfT1E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">myokardischemi</span>
-
-<span class="news-basis">Koppling: “myokardischemi” → förutsagd indikation ”myocardial ischemia” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUldEZlFsaW1JREVBdWxWQndBdE5RX2ZONVJyTm04STl5Ul9sbkZhWC1iUVY3ZHNFbm5FR2tMR1g1QkNIZ1lHdjdFdkp6SGZTS1NVSUdMZnJNOXU4TE9iMFpOZDJYdy0zdkJFYWpGRDc5bzgzRm40RXl4Umw5STZrTGtmRlhqSkVld1FOM3NCX2RQbXkwN1l2QVpKMlgzTnJfT1E?oc=5)
 
 ---
 

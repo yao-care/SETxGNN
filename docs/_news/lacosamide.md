@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lacosamide. 10 förutsagda indikationer."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lacosamide?">
-<strong>Lacosamide</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Lacosamide</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lacosamide med d
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (18)
+## Relaterade nyheter (19)
+
+### [Kristin Johansson led av tvångssyndrom i åtta år - TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxOMl9pUXJKQjVvRjM4RjBoQWdlYUgwY0JBOWh2RC1OZzFWQWZZZGVyMERuU21yZGpoM1dLQW1wRXA0Y0xUWWNYdkt1MzBMb0trUEwtanhzMGtpczlvb0ZBWDVDcm52Mkw2ajQwMThoRzdlaXBlbi1rd29hemJwdmlNY3hvZmZRdDBtWjY1NzNSSTctQVBwT2NMaHNzbVZ0dw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">tvångssyndrom</span>
+
+<span class="news-basis">Koppling: “tvångssyndrom” → förutsagd indikation ”tvångssyndrom (obsessive-compulsive disorder)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMingFBVV95cUxOMl9pUXJKQjVvRjM4RjBoQWdlYUgwY0JBOWh2RC1OZzFWQWZZZGVyMERuU21yZGpoM1dLQW1wRXA0Y0xUWWNYdkt1MzBMb0trUEwtanhzMGtpczlvb0ZBWDVDcm52Mkw2ajQwMThoRzdlaXBlbi1rd29hemJwdmlNY3hvZmZRdDBtWjY1NzNSSTctQVBwT2NMaHNzbVZ0dw?oc=5)
+
+---
 
 ### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
