@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <ul>
 <li><strong>Evidensnivå</strong>: L4</li>
 <li><strong>Förutsagda indikationer (10)</strong>:<ul>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 hjärtsvikt</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 hjärtsjukdom</span></li>
 <li>Laubry-Pezzi syndrome</li>
 <li>Pierre Robin syndrome associated with a chromosomal anomaly</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (29)
+## Relaterade nyheter (28)
 
 ### [DEBATT: Obesitas riskerar bryta utvecklingen för hjärtsjukdom i länet - Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
 
@@ -321,16 +321,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdm
 <span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
 
 Källa: [Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5)
-
----
-
-### [Elisabeth fick hjärtsvikt av sitt schema](https://news.google.com/rss/articles/CBMilgFBVV95cUxNazZXR1pISWJoZk15MFJQSEV5S0FkTzU4b2c1TGdGNmREcERYUjNBOFdQNG5mSXBpT1lMOXcwQklWc29vWjV6YVgxbjl5M09KMmdJamV6S0FGNkIwM2lFSkJuM3JxSkkzMVpacDRqajJablVuc3ZEMnc2M1hCYmJZdURBOGQwVDlDWlpETm52OVdGTzdPbGc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hjärtsvikt</span>
-
-<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
-
-Källa: [Arbetet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNazZXR1pISWJoZk15MFJQSEV5S0FkTzU4b2c1TGdGNmREcERYUjNBOFdQNG5mSXBpT1lMOXcwQklWc29vWjV6YVgxbjl5M09KMmdJamV6S0FGNkIwM2lFSkJuM3JxSkkzMVpacDRqajJablVuc3ZEMnc2M1hCYmJZdURBOGQwVDlDWlpETm52OVdGTzdPbGc?oc=5)
 
 ---
 

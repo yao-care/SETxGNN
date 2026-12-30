@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Urinvägsinfektion (urinary tract infection). 5 artiklar, 1 relaterade läkemedel."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Urinvägsinfektion (urinary tract infection)
@@ -32,19 +32,19 @@ Den här sidan samlar de senaste hälsonyheterna om ”Urinvägsinfektion” och
 
 ## Relaterade nyheter (5)
 
+### [Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5)
+
+2026-12-28
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5)
+
+---
+
 ### [Doktorn om Urinvägsinfektion: "Undvik kraftiga antibiotikum, där är resistensrisken störst" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2doTDI0MjR3ckVTNVBHY1h5alY2dFBvbEdTTkZmcXJiYm5XYjh5UzJHUnoxTnMydlZFNWNlWUtyR0didkVTS3dZbjlSNy1mNURFLXc3cTYwZWlYdW9TN28tck9zVElaN0xDNkVBZ3pxX2xYZ2N5ckJTTjlOZHE5dFBuZW5CR3FjaXNVdEVPeWpvaFQtRkxFS1NpSHM0TzRzTVgyOU1JLTctanc5bFlUdXhkWjB4WkRHU2hZMHNsa3gxaWY5ai12QzlqZEdyY0RBWmc?oc=5)
 
 2026-12-23
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2doTDI0MjR3ckVTNVBHY1h5alY2dFBvbEdTTkZmcXJiYm5XYjh5UzJHUnoxTnMydlZFNWNlWUtyR0didkVTS3dZbjlSNy1mNURFLXc3cTYwZWlYdW9TN28tck9zVElaN0xDNkVBZ3pxX2xYZ2N5ckJTTjlOZHE5dFBuZW5CR3FjaXNVdEVPeWpvaFQtRkxFS1NpSHM0TzRzTVgyOU1JLTctanc5bFlUdXhkWjB4WkRHU2hZMHNsa3gxaWY5ai12QzlqZEdyY0RBWmc?oc=5)
-
----
-
-### [Doktorn om urinvägsinfektion – Då ska du söka vård - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5)
-
-2026-12-22
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTEtMW9wcEFQWWpTaXJqRG5wc0ltS0dvSWlJd3ZrbnNvU3plaWpRdm9oalhqel9tZjZ5YWJmaTVsNklKVlJHcmpKcVhIQzA5ODFZN3llUFpjVWUwbjNHbHpkQVYtQmNTbEdMMnQyRG5BQ0dRR2NBVEtENmZGSVFVcWFubmhYcTR3ZUN4cl9B?oc=5)
 
 ---
 

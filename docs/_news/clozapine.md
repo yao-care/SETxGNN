@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clozapine. 9 förutsagda indikationer."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Clozapine
@@ -42,6 +42,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clozapine med de
 </div>
 
 ## Relaterade nyheter (50)
+
+### [”Jättebra om fler får prova adhd-läkemedel”](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi11YmZzeEdnemdDNXViVjdIbV9DdlYzeXoxb0JvWVRwZ0ExcERmWmJJcUZ2V2diaG52cGQ3WHQzOFhna1dRRXdFOHhyVmZ6b0VzYWh5WEJPQkVqSE9Ra2tZcFNaWlhGUmYweWFFcjdOOHVUeGZDU05tTTJTMVZRQg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Falu-Kuriren](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi11YmZzeEdnemdDNXViVjdIbV9DdlYzeXoxb0JvWVRwZ0ExcERmWmJJcUZ2V2diaG52cGQ3WHQzOFhna1dRRXdFOHhyVmZ6b0VzYWh5WEJPQkVqSE9Ra2tZcFNaWlhGUmYweWFFcjdOOHVUeGZDU05tTTJTMVZRQg?oc=5)
+
+---
 
 ### [LEDARE: Vi har alla ansvar för att få ner adhd-diagnoserna](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZm5kRVZobVpTbUZmdUxHRF9Ba0VOczlvM2tMLWVDajA3bV9DX0FoNGhtbUZEODNuUFpnSHJFX0E3amtUdVU0VldyWnY3dmQzblBXWkQtdnctTHFiV0FScUpLN0tfa3FUTy1KWWs5YlRiSzJ2bC0yZUd2aUZDaDBXQmlTMGRmaW0yLUUtMldoYlR6UFlTTV9QVA?oc=5)
 
@@ -530,16 +540,6 @@ Källa: [Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTcyakRpd0oyMTVVRTdtUFlfeVBMZ2FEWU1QZm9yZ2lnVHdQVEhNREhySXh1YlMwU2ZxTUpvWXV2dG4wUTRrTmdOUGQ2UDVmMlY0VEptTXV6SUw2SjJlampWLXFxWkpGY1hZQlBNeGtUOEtlNmNHRmtkQWxSRHd6dWM0M1A4eEtPYlJjb19jLTloV3hEY0ZMOEdDLURkMjd4My16SEFuZVExcTdKeXE1eUo0WQ?oc=5)
-
----
-
-### [Därför vill unga ompröva sina autism- och adhd-diagnoser](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6RHlIWUdic0hlSmJ2MExEYWR3Y1VRZjdEbHhic3NJX0VISE94T2hpUDE4N2lGci14aDZRN0VTYnRRUkdNS2dlX0x2WTROUl9GeXVPM21rMlNUbUZSODUyVGFyQnZqMG5vM0RzNy1yUXNUVXdKcHlxZE54dnVaQ0NxclNIdmpfTkRfaTFLZ1gwdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Forskning.se](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXJ6RHlIWUdic0hlSmJ2MExEYWR3Y1VRZjdEbHhic3NJX0VISE94T2hpUDE4N2lGci14aDZRN0VTYnRRUkdNS2dlX0x2WTROUl9GeXVPM21rMlNUbUZSODUyVGFyQnZqMG5vM0RzNy1yUXNUVXdKcHlxZE54dnVaQ0NxclNIdmpfTkRfaTFLZ1gwdw?oc=5)
 
 ---
 

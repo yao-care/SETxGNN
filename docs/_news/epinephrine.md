@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Epinephrine. 3 förutsagda indikationer."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Epinephrine?">
-<strong>Epinephrine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+<strong>Epinephrine</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 3 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Epinephrine med 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (5)
 
 ### [I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5)
 
@@ -84,16 +84,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPckowLU
 <span class="news-basis">Koppling: “obstruktiv lungsjukdom” → förutsagd indikation ”obstructive lung disease” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZU0zX3VJS0tzRC0wRFdnal9qWkl3bTQ5VXpPZGxSd09oal80dVR1V0w3WHNua1NieFBGZ2lUdDNqZkZpMzhQT3kxTWRCMWFBeVkwY09aQXN0UWN3ZjA0TXlJZFBuMEp1c1UtcXFrSEJOMVp1U0hOMHlIUHJqUlJOdjBocUpFT1lJQUhybEduSGkxd21oYTRjYg?oc=5)
-
----
-
-### [UIT-studenter publicerar en AI-modell som stöder screening för kroniskt obstruktiv lungsjukdom (KOL) med 92,2 % noggrannhet i en SCIE Q1-tidskrift.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRmlxME1iallTYUV5eExGYkNDRkZpeWs1RUtaQ3hBLXpLblJQV0xuYzVOZXJDZFEtbnR0VW9OZkxuUTg5M2EzZ09KQ2xna2RaMk03V0l2cHVGNjhDZmRKRjM5dmNUVTBRUlZPZnZONnQ1azlaTFE1Q2EtME9qbS1TVWV6enoySjRJU1V0US1JV21MemJkaWREb3FKckthajU5bThsZXFpNmNsak5rTE45T1VZWE1ldXE2TkNxZTNpdHppOFJmVlhDV2tpZ0ZUU0JieGZPY3V2NE5WQlpOZlY4?oc=5)
-
-2026-11-30 <span class="news-indication-tag">obstruktiv lungsjukdom</span>
-
-<span class="news-basis">Koppling: “obstruktiv lungsjukdom” → förutsagd indikation ”obstructive lung disease” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRmlxME1iallTYUV5eExGYkNDRkZpeWs1RUtaQ3hBLXpLblJQV0xuYzVOZXJDZFEtbnR0VW9OZkxuUTg5M2EzZ09KQ2xna2RaMk03V0l2cHVGNjhDZmRKRjM5dmNUVTBRUlZPZnZONnQ1azlaTFE1Q2EtME9qbS1TVWV6enoySjRJU1V0US1JV21MemJkaWREb3FKckthajU5bThsZXFpNmNsak5rTE45T1VZWE1ldXE2TkNxZTNpdHppOFJmVlhDV2tpZ0ZUU0JieGZPY3V2NE5WQlpOZlY4?oc=5)
 
 ---
 

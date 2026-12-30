@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Droperidol. 10 förutsagda indikationer."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Droperidol
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [”Jättebra om fler får prova adhd-läkemedel”](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi11YmZzeEdnemdDNXViVjdIbV9DdlYzeXoxb0JvWVRwZ0ExcERmWmJJcUZ2V2diaG52cGQ3WHQzOFhna1dRRXdFOHhyVmZ6b0VzYWh5WEJPQkVqSE9Ra2tZcFNaWlhGUmYweWFFcjdOOHVUeGZDU05tTTJTMVZRQg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Falu-Kuriren](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi11YmZzeEdnemdDNXViVjdIbV9DdlYzeXoxb0JvWVRwZ0ExcERmWmJJcUZ2V2diaG52cGQ3WHQzOFhna1dRRXdFOHhyVmZ6b0VzYWh5WEJPQkVqSE9Ra2tZcFNaWlhGUmYweWFFcjdOOHVUeGZDU05tTTJTMVZRQg?oc=5)
+
+---
 
 ### [LEDARE: Vi har alla ansvar för att få ner adhd-diagnoserna](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZm5kRVZobVpTbUZmdUxHRF9Ba0VOczlvM2tMLWVDajA3bV9DX0FoNGhtbUZEODNuUFpnSHJFX0E3amtUdVU0VldyWnY3dmQzblBXWkQtdnctTHFiV0FScUpLN0tfa3FUTy1KWWs5YlRiSzJ2bC0yZUd2aUZDaDBXQmlTMGRmaW0yLUUtMldoYlR6UFlTTV9QVA?oc=5)
 
@@ -531,16 +541,6 @@ Källa: [Kvartal](https://news.google.com/rss/articles/CBMijAFBVV95cUxObm1ReG14a
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEN3EyQlVKdU9PTnZvTi1vWWtJR0RaSTBFZWh0RDdYcUdNNklZQ0Vudmx4OGZJeG5NTGVKcVNQMWs4VmF5SFc4Y3Jn?oc=5)
-
----
-
-### [Anders Bagge om sin adhd-diagnos: ”Jag älskar den” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFlcmxGakEtbTMtbnMwRWJ5aTB1OGhodXJtQTh2SEJEY1M5bHhsTGhRdFdIbkJwYl9tMmhQQUhib2prNVFaN0xyUUZfdWR0V2xONDIzU19qUFRpOXE4YmwyWUR2VkxDeWFtdW9tRkpYZ1NvWHJLUG5pZUFXY2NpZndQbTk4cFNwbnJxckd5c0lwRVI1dVlVMUNjZWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFlcmxGakEtbTMtbnMwRWJ5aTB1OGhodXJtQTh2SEJEY1M5bHhsTGhRdFdIbkJwYl9tMmhQQUhib2prNVFaN0xyUUZfdWR0V2xONDIzU19qUFRpOXE4YmwyWUR2VkxDeWFtdW9tRkpYZ1NvWHJLUG5pZUFXY2NpZndQbTk4cFNwbnJxckd5c0lwRVI1dVlVMUNjZWc?oc=5)
 
 ---
 

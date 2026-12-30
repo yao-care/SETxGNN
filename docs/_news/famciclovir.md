@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (29)
+## Relaterade nyheter (28)
 
 ### [Vaccinering mot vattkoppor drar igång i Markaryd](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
 
@@ -320,16 +320,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVem
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RMQ2RkZUxhaDJVMlUtdEl0azVLM0xTRnVpS1J6MEJrZ3ZUUGdjUFdTQTVvS0pGa0x6MmY3c3hIcEZTUmNzY3pVVW5NNEZGWHhzT0dYZEJQblRYbzVIM3JLMWpCNWdmbWdGV2Z2WkxIdEY5UFFTVDVvSk9PYXUtaXgycldidjMzV3p3ZExJWEw?oc=5)
-
----
-
-### [Om man bortser från vattkoppor utvecklade en 44-årig man komplikationer till följd av akut andningssvikt.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">andningssvikt</span> <span class="news-indication-tag">vattkoppor</span>
-
-<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFU2aHZYLW1KMDBaZVNDMGVCTEo4dHc1T2ZybktkQkZ6Uy1BNGFmbU1BNm5QbzUyT2pNQmlJeFdQZndWQjk4NjBpN3lJWVloUVNxTUloQ1JJbTFWSWxoYjJ3WWVnbmNUUlBLa0E1enRRanlreFRsZTJVUTcyd2hkV3R5Q2xfMDFNbE9TQXZjVTJNN2dQbGxDMDI5TQ?oc=5)
 
 ---
 

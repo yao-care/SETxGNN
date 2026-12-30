@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Urofollitropin. 9 förutsagda indikationer."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Urofollitropin
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Urofollitropin m
 
 ## Relaterade nyheter (21)
 
+### [Covid-19 kan utlösa sjukdomen POTS: "Finns jättestor kunskapslucka" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
+
+---
+
 ### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">migrän</span>
@@ -60,16 +70,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0h
 <span class="news-basis">Koppling: “restless legs” → förutsagd indikation ”Restless legs-syndrom (restless legs syndrome)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
-
----
-
-### [Covid-19 kan utlösa sjukdomen POTS: "Finns jättestor kunskapslucka" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
 
 ---
 

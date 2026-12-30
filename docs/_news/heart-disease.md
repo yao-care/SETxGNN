@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om hjärtsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärtsjukdom (heart disease). 29 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärtsjukdom (heart disease). 28 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärtsjukdom (heart disease)?">
-<strong>hjärtsjukdom (heart disease)</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>hjärtsjukdom (heart disease)</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärtsjukdom” och list
 </ul>
 </div>
 
-## Relaterade nyheter (29)
+## Relaterade nyheter (28)
 
 ### [DEBATT: Obesitas riskerar bryta utvecklingen för hjärtsjukdom i länet - Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
 
@@ -253,14 +253,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdm
 2026-12-02
 
 Källa: [Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5)
-
----
-
-### [Elisabeth fick hjärtsvikt av sitt schema](https://news.google.com/rss/articles/CBMilgFBVV95cUxNazZXR1pISWJoZk15MFJQSEV5S0FkTzU4b2c1TGdGNmREcERYUjNBOFdQNG5mSXBpT1lMOXcwQklWc29vWjV6YVgxbjl5M09KMmdJamV6S0FGNkIwM2lFSkJuM3JxSkkzMVpacDRqajJablVuc3ZEMnc2M1hCYmJZdURBOGQwVDlDWlpETm52OVdGTzdPbGc?oc=5)
-
-2026-11-30
-
-Källa: [Arbetet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNazZXR1pISWJoZk15MFJQSEV5S0FkTzU4b2c1TGdGNmREcERYUjNBOFdQNG5mSXBpT1lMOXcwQklWc29vWjV6YVgxbjl5M09KMmdJamV6S0FGNkIwM2lFSkJuM3JxSkkzMVpacDRqajJablVuc3ZEMnc2M1hCYmJZdURBOGQwVDlDWlpETm52OVdGTzdPbGc?oc=5)
 
 ---
 
