@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om håravfall (alopecia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om håravfall (alopecia). 12 artiklar, 10 relaterade läkemedel."
+description: "Hälsonyheter om håravfall (alopecia). 14 artiklar, 10 relaterade läkemedel."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om håravfall (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om håravfall (alopecia)?">
-<strong>håravfall (alopecia)</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+<strong>håravfall (alopecia)</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 10 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”håravfall” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (12)
+## Relaterade nyheter (14)
+
+### [Fler och fler unga människor söker läkarvård för håravfall och skallighet.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
+
+2026-12-29
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
+
+---
+
+### [Elektrisk kam mot håravfall gav möss pälsen tillbaka på en månad - Dagens PS](https://news.google.com/rss/articles/CBMingFBVV95cUxQRW5FZFNlRW9kYUE5RDlJSW9tMHllWmh3NVBpUHVoOGRCbzlBVDBidFZncXhFQWZIZGRrRi02M0dhUEcwcVFkUV9VMUVLNGNZRUx6TldXY2ZLM3lPSGFoWkxRejJ2TnNWQ0tyNEg1N0lnZVNMLWRQXzF2ei1uZVJ2OUZxbWdpRnN4UGR1MWxNVW9FYTFNWjMzTkh3M1NpUQ?oc=5)
+
+2026-12-28
+
+Källa: [Dagens PS](https://news.google.com/rss/articles/CBMingFBVV95cUxQRW5FZFNlRW9kYUE5RDlJSW9tMHllWmh3NVBpUHVoOGRCbzlBVDBidFZncXhFQWZIZGRrRi02M0dhUEcwcVFkUV9VMUVLNGNZRUx6TldXY2ZLM3lPSGFoWkxRejJ2TnNWQ0tyNEg1N0lnZVNMLWRQXzF2ei1uZVJ2OUZxbWdpRnN4UGR1MWxNVW9FYTFNWjMzTkh3M1NpUQ?oc=5)
+
+---
 
 ### [Elektrisk kam visar lovande resultat mot håravfall](https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdjdNc1lyeENnc2xDZFhBZmJIQ3pfaHplQ24zSjNTckJkbEhIcVMxUVhzR1liYzJ1aE40dnpWQ0xyUjgyZnJsMWF0MGx0WE9EcUR2b2RQX0l3ck4tR1pvT2FEU0Q2MlY4eDBCbFB2Wl9OV1VuSjExREtsQ0hFdWc?oc=5)
 

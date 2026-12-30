@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Candesartan. 9 förutsagda indikationer."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Candesartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Candesartan?">
-<strong>Candesartan</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Candesartan</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (25)
+## Relaterade nyheter (27)
+
+### [Fler och fler unga människor söker läkarvård för håravfall och skallighet.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
+
+---
+
+### [Elektrisk kam mot håravfall gav möss pälsen tillbaka på en månad - Dagens PS](https://news.google.com/rss/articles/CBMingFBVV95cUxQRW5FZFNlRW9kYUE5RDlJSW9tMHllWmh3NVBpUHVoOGRCbzlBVDBidFZncXhFQWZIZGRrRi02M0dhUEcwcVFkUV9VMUVLNGNZRUx6TldXY2ZLM3lPSGFoWkxRejJ2TnNWQ0tyNEg1N0lnZVNMLWRQXzF2ei1uZVJ2OUZxbWdpRnN4UGR1MWxNVW9FYTFNWjMzTkh3M1NpUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Dagens PS](https://news.google.com/rss/articles/CBMingFBVV95cUxQRW5FZFNlRW9kYUE5RDlJSW9tMHllWmh3NVBpUHVoOGRCbzlBVDBidFZncXhFQWZIZGRrRi02M0dhUEcwcVFkUV9VMUVLNGNZRUx6TldXY2ZLM3lPSGFoWkxRejJ2TnNWQ0tyNEg1N0lnZVNMLWRQXzF2ei1uZVJ2OUZxbWdpRnN4UGR1MWxNVW9FYTFNWjMzTkh3M1NpUQ?oc=5)
+
+---
 
 ### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 

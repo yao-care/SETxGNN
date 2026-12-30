@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 19 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 18 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (19)
+## Relaterade nyheter (18)
 
 ### [Då blir vaccin mot vattkoppor gratis för barn i Sverige - Sveriges Radio](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5)
 
@@ -173,14 +173,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWm
 2026-12-02
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxORjBhSXpKd01FS3lvOW1hVHlYa013Y1J5V2F2Yi1FZGZ6ZTZHNXZpeVp6akFoUVZQZUtYWnkxR2ZhVEIxZnJiRE41eFdLelRaMTd1R0VlcUxDZndHVWtYQmx4Wk10WWpRcjdRMDRQS2ZMT2JPRG9udnpxczFhX1IyOFBES3l0eE5fMGNjd3JPbw?oc=5)
-
----
-
-### [Varför är det mer sannolikt att vattkoppor blir allvarliga hos vuxna?](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5)
-
-2026-11-30
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ranFVemlYejlldFctNWNJZi1JQUVIdTBwOEY2cVFjVG9Xb0VEdExiRDlOTU55NmRVVXJnUFFrVkFYVHZseXROa1lNTDVNbUMxTnVRMm0yR2ZlSlVxZGYxQlJCUzA1Z1JoQTJXRkxvV2NFUzFPN2JNb2xjOA?oc=5)
 
 ---
 

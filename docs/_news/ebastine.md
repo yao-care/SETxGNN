@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Ebastine?">
-<strong>Ebastine</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 2 förutsagda indikationer.
+<strong>Ebastine</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 2 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,23 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Ebastine med de 
 <li><strong>Evidensnivå</strong>: L5</li>
 <li><strong>Förutsagda indikationer (2)</strong>:<ul>
 <li>Kranskärlssjukdom (coronary artery disease)</li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 myokardischemi</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Bröstsmärtor och andnöd bör observeras hos patienter med hjärtsvikt eller myokardischemi, vilket väcker misstanke om kardiogen chock.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWZ1VlNyN0xBTmZoVHRUOThXdGNaQ1gyaTRwV19iSUpTZWg1a2VtelBWOUFEX2I3ZU9GQ3NpYXRzbW5DSV9OeHdELVlDVWVZY1JfMm5FTW1tV3l4NFZXX3FGdlpnNG93MkxOaHpzTGlGWFR5OG1iRDUyUjA2QVJDNkV0SjZCWU9jSWQwLWZDZTd3UGhsOGdFXw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hjärtsvikt</span> <span class="news-indication-tag">myokardischemi</span>
+
+<span class="news-basis">Koppling: “myokardischemi” → förutsagd indikation ”myocardial ischemia” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWZ1VlNyN0xBTmZoVHRUOThXdGNaQ1gyaTRwV19iSUpTZWg1a2VtelBWOUFEX2I3ZU9GQ3NpYXRzbW5DSV9OeHdELVlDVWVZY1JfMm5FTW1tV3l4NFZXX3FGdlpnNG93MkxOaHpzTGlGWFR5OG1iRDUyUjA2QVJDNkV0SjZCWU9jSWQwLWZDZTd3UGhsOGdFXw?oc=5)
+
+---
 
 ### [Störd neuroendokrin reglering tycks kunna bidra till kvarstående inflammation vid kranskärlssjukdom](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON3E4RHNkdW5SX2x3cTdkeU5ZRFZMY29JdldyaUwxbkFfWERUaHFSUS1OSkdabU9nc2lDSDhETjJoMnZMaHJjV3ppQTBYMGE2TXZMUEVJR2NUM2tKbjVmZXFzR1BVZE9aa1ZFdGFIRzMwZnBPOUhYSEMwYzNNOWU0QW1qWXBhOWFlSGE1NV92NjFZRWl0RUpMYkFxZWNSQXNMNkVOYU9US2lMNFo2cmFPSHpRZnhIZWNfU1hhVXAtTjE4Q1RhQVo1VVE2YjdRODlOT2c?oc=5)
 

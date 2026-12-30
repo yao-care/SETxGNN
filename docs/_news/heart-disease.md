@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hjärtsjukdom (heart disease)"
+title: "Nyheter om hjärt-kärlsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärtsjukdom (heart disease). 28 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 31 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-30
 ---
 
-# Nyheter om hjärtsjukdom (heart disease)
+# Nyheter om hjärt-kärlsjukdom (heart disease)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om hjärtsjukdom (heart disease)?">
-<strong>hjärtsjukdom (heart disease)</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om hjärt-kärlsjukdom (heart disease)?">
+<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>31 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”hjärtsjukdom” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”hjärt-kärlsjukdom” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärtsjukdom” och list
 </ul>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (31)
+
+### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
+
+2026-12-30
+
+Källa: [News55](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
+
+---
+
+### [Kultur och släktträffar kopplas till lägre risk för hjärt-kärlsjukdom - Medicinsk Access](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY20tRzZ1MVRyQUhFNVBmdWRGR2ZtWWlfYUJRMHBpUENoTmo2OVpvNmJsMnNUakRibVQ5WDJMTjFlbDJfQ1FXMlRSZXNqdWQwTkZsQzJmbGVkbFZ5eVV1TWFZWHpKUXpIRlZnRUxQU2Z5ZE1zVGVxOEJRQzVMMkk5WWlFazdydFZna1NGbUFhZW56ZFZ0aEZKSDlMZVViMTdnWU9uU19UNnhsQmtpaE92Vg?oc=5)
+
+2026-12-30
+
+Källa: [Medicinsk Access](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY20tRzZ1MVRyQUhFNVBmdWRGR2ZtWWlfYUJRMHBpUENoTmo2OVpvNmJsMnNUakRibVQ5WDJMTjFlbDJfQ1FXMlRSZXNqdWQwTkZsQzJmbGVkbFZ5eVV1TWFZWHpKUXpIRlZnRUxQU2Z5ZE1zVGVxOEJRQzVMMkk5WWlFazdydFZna1NGbUFhZW56ZFZ0aEZKSDlMZVViMTdnWU9uU19UNnhsQmtpaE92Vg?oc=5)
+
+---
+
+### [Bröstsmärtor och andnöd bör observeras hos patienter med hjärtsvikt eller myokardischemi, vilket väcker misstanke om kardiogen chock.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWZ1VlNyN0xBTmZoVHRUOThXdGNaQ1gyaTRwV19iSUpTZWg1a2VtelBWOUFEX2I3ZU9GQ3NpYXRzbW5DSV9OeHdELVlDVWVZY1JfMm5FTW1tV3l4NFZXX3FGdlpnNG93MkxOaHpzTGlGWFR5OG1iRDUyUjA2QVJDNkV0SjZCWU9jSWQwLWZDZTd3UGhsOGdFXw?oc=5)
+
+2026-12-30
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWZ1VlNyN0xBTmZoVHRUOThXdGNaQ1gyaTRwV19iSUpTZWg1a2VtelBWOUFEX2I3ZU9GQ3NpYXRzbW5DSV9OeHdELVlDVWVZY1JfMm5FTW1tV3l4NFZXX3FGdlpnNG93MkxOaHpzTGlGWFR5OG1iRDUyUjA2QVJDNkV0SjZCWU9jSWQwLWZDZTd3UGhsOGdFXw?oc=5)
+
+---
 
 ### [DEBATT: Obesitas riskerar bryta utvecklingen för hjärtsjukdom i länet - Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
 

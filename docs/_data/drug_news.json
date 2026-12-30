@@ -244,12 +244,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nyheter om Bimatoprost",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/biperiden/": [
@@ -340,17 +340,17 @@
     {
       "url": "/news/candesartan/",
       "title": "Nyheter om Candesartan",
-      "count": 25
+      "count": 27
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nyheter om håravfall (alopecia)",
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 13
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
     }
   ],
   "/drugs/chlorzoxazone/": [
@@ -717,17 +717,17 @@
     {
       "url": "/news/dobutamine/",
       "title": "Nyheter om Dobutamine",
-      "count": 25
+      "count": 27
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nyheter om håravfall (alopecia)",
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 13
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
     }
   ],
   "/drugs/docetaxel/": [
@@ -746,12 +746,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Nyheter om Dorzolamide",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/respiratory-failure/",
@@ -821,6 +821,11 @@
     {
       "url": "/news/ebastine/",
       "title": "Nyheter om Ebastine",
+      "count": 2
+    },
+    {
+      "url": "/news/myocardial-ischemia/",
+      "title": "Nyheter om myokardischemi (myocardial ischemia)",
       "count": 1
     },
     {
@@ -927,12 +932,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nyheter om Famciclovir",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/chickenpox/",
       "title": "Nyheter om vattkoppor (chickenpox)",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1434,17 +1439,17 @@
     {
       "url": "/news/milrinone/",
       "title": "Nyheter om Milrinone",
-      "count": 25
+      "count": 27
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nyheter om håravfall (alopecia)",
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrän (migraine disorder)",
       "count": 13
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
     }
   ],
   "/drugs/modafinil/": [
@@ -1470,36 +1475,36 @@
     {
       "url": "/news/moxonidine/",
       "title": "Nyheter om Moxonidine",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/naphazoline/": [
     {
       "url": "/news/naphazoline/",
       "title": "Nyheter om Naphazoline",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/niclosamide/": [
     {
       "url": "/news/niclosamide/",
       "title": "Nyheter om Niclosamide",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nyheter om hjärtsjukdom (heart disease)",
-      "count": 28
+      "title": "Nyheter om hjärt-kärlsjukdom (heart disease)",
+      "count": 31
     }
   ],
   "/drugs/nitrofurantoin/": [
@@ -1530,12 +1535,12 @@
     {
       "url": "/news/olsalazine/",
       "title": "Nyheter om Olsalazine",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -1996,12 +2001,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Nyheter om Tamsulosin",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/tapentadol/": [
@@ -2032,12 +2037,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "Nyheter om Tenoxicam",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om håravfall (alopecia)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/theophylline/": [

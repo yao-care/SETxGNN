@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (19)
+
+### [Fler och fler unga människor söker läkarvård för håravfall och skallighet.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
+
+---
+
+### [Elektrisk kam mot håravfall gav möss pälsen tillbaka på en månad - Dagens PS](https://news.google.com/rss/articles/CBMingFBVV95cUxQRW5FZFNlRW9kYUE5RDlJSW9tMHllWmh3NVBpUHVoOGRCbzlBVDBidFZncXhFQWZIZGRrRi02M0dhUEcwcVFkUV9VMUVLNGNZRUx6TldXY2ZLM3lPSGFoWkxRejJ2TnNWQ0tyNEg1N0lnZVNMLWRQXzF2ei1uZVJ2OUZxbWdpRnN4UGR1MWxNVW9FYTFNWjMzTkh3M1NpUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">håravfall</span>
+
+<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
+
+Källa: [Dagens PS](https://news.google.com/rss/articles/CBMingFBVV95cUxQRW5FZFNlRW9kYUE5RDlJSW9tMHllWmh3NVBpUHVoOGRCbzlBVDBidFZncXhFQWZIZGRrRi02M0dhUEcwcVFkUV9VMUVLNGNZRUx6TldXY2ZLM3lPSGFoWkxRejJ2TnNWQ0tyNEg1N0lnZVNMLWRQXzF2ei1uZVJ2OUZxbWdpRnN4UGR1MWxNVW9FYTFNWjMzTkh3M1NpUQ?oc=5)
+
+---
 
 ### [Räddning av ett för tidigt spädbarn med RSV och andningssvikt som kräver syrgasstöd.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW0xdzdTOG1sQms2b1F5TVdZbWM2QVh6anRyQjJtTXNHM3BQTnFrTEtIR0FabnN6WTJQLWdpMEQ3VmtDNTBNYlYtUWJUQmpMVzVyREpLS2VsM3B3T1RZSG9zQWlfUUtWX3E1X0J6WjdKcjB5VllaY0lNYjN0YTRsTjRfbw?oc=5)
 

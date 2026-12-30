@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>31 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (31)
+
+### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hjärt-kärlsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärt-kärlsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [News55](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
+
+---
+
+### [Kultur och släktträffar kopplas till lägre risk för hjärt-kärlsjukdom - Medicinsk Access](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY20tRzZ1MVRyQUhFNVBmdWRGR2ZtWWlfYUJRMHBpUENoTmo2OVpvNmJsMnNUakRibVQ5WDJMTjFlbDJfQ1FXMlRSZXNqdWQwTkZsQzJmbGVkbFZ5eVV1TWFZWHpKUXpIRlZnRUxQU2Z5ZE1zVGVxOEJRQzVMMkk5WWlFazdydFZna1NGbUFhZW56ZFZ0aEZKSDlMZVViMTdnWU9uU19UNnhsQmtpaE92Vg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hjärt-kärlsjukdom</span>
+
+<span class="news-basis">Koppling: “hjärt-kärlsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Medicinsk Access](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY20tRzZ1MVRyQUhFNVBmdWRGR2ZtWWlfYUJRMHBpUENoTmo2OVpvNmJsMnNUakRibVQ5WDJMTjFlbDJfQ1FXMlRSZXNqdWQwTkZsQzJmbGVkbFZ5eVV1TWFZWHpKUXpIRlZnRUxQU2Z5ZE1zVGVxOEJRQzVMMkk5WWlFazdydFZna1NGbUFhZW56ZFZ0aEZKSDlMZVViMTdnWU9uU19UNnhsQmtpaE92Vg?oc=5)
+
+---
+
+### [Bröstsmärtor och andnöd bör observeras hos patienter med hjärtsvikt eller myokardischemi, vilket väcker misstanke om kardiogen chock.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWZ1VlNyN0xBTmZoVHRUOThXdGNaQ1gyaTRwV19iSUpTZWg1a2VtelBWOUFEX2I3ZU9GQ3NpYXRzbW5DSV9OeHdELVlDVWVZY1JfMm5FTW1tV3l4NFZXX3FGdlpnNG93MkxOaHpzTGlGWFR5OG1iRDUyUjA2QVJDNkV0SjZCWU9jSWQwLWZDZTd3UGhsOGdFXw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hjärtsvikt</span> <span class="news-indication-tag">myokardischemi</span>
+
+<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWZ1VlNyN0xBTmZoVHRUOThXdGNaQ1gyaTRwV19iSUpTZWg1a2VtelBWOUFEX2I3ZU9GQ3NpYXRzbW5DSV9OeHdELVlDVWVZY1JfMm5FTW1tV3l4NFZXX3FGdlpnNG93MkxOaHpzTGlGWFR5OG1iRDUyUjA2QVJDNkV0SjZCWU9jSWQwLWZDZTd3UGhsOGdFXw?oc=5)
+
+---
 
 ### [DEBATT: Obesitas riskerar bryta utvecklingen för hjärtsjukdom i länet - Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
 
