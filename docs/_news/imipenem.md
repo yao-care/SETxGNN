@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Imipenem. 9 förutsagda indikationer."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Imipenem?">
-<strong>Imipenem</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Imipenem</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Imipenem med de 
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (13)
+## Relaterade nyheter (14)
+
+### [Orbital abscess på grund av komplikationer av bihåleinflammation.](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jWWpRNWt0SXkyb0xYZjZ5ejhrR1RzcnlMR21pdXl2SVpiUWxFbC1nX1prWWZJOXA4ZUgwOTBfMDVXdUx1cjhrVU80alZhV1hyaDJobHZnOUxZN2UwYjJFcjVrZGVqbU5DTk1YejQzOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bihåleinflammation</span>
+
+<span class="news-basis">Koppling: “bihåleinflammation” → förutsagd indikation ”sinusitis” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jWWpRNWt0SXkyb0xYZjZ5ejhrR1RzcnlMR21pdXl2SVpiUWxFbC1nX1prWWZJOXA4ZUgwOTBfMDVXdUx1cjhrVU80alZhV1hyaDJobHZnOUxZN2UwYjJFcjVrZGVqbU5DTk1YejQzOA?oc=5)
+
+---
 
 ### [Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om beroende (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om beroende (substance abuse/dependence)
@@ -31,6 +31,14 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Lisa var beroende av Instagram: ”All min tid gick åt sociala medier”](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhKLVQxazRoY3dlX2hNVnRBZ0V5NUlsNGVELVdrV2dDU1R5a1ZrcG4ySkFLQTNjdUlxVTJrVnJCRHZhX1N6WGhhc1dGS1c4cWJZR0MydGVOc1RHS09RR2xNc2RBRElVZnZCdlpJVm1rVkEtUTFLRHdKb2NiWjN6X3RCVTZUMUozZHFJbW4yLTVtdWZXSU5JSEVHZjIxOU1tMjg3NnQwaDFxS0p5?oc=5)
+
+2026-12-30
+
+Källa: [Femina](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhKLVQxazRoY3dlX2hNVnRBZ0V5NUlsNGVELVdrV2dDU1R5a1ZrcG4ySkFLQTNjdUlxVTJrVnJCRHZhX1N6WGhhc1dGS1c4cWJZR0MydGVOc1RHS09RR2xNc2RBRElVZnZCdlpJVm1rVkEtUTFLRHdKb2NiWjN6X3RCVTZUMUozZHFJbW4yLTVtdWZXSU5JSEVHZjIxOU1tMjg3NnQwaDFxS0p5?oc=5)
+
+---
 
 ### [Forskare varnar: Kommuner blir för beroende av techbolag - Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjUzYUJaNWxVdVJlVmZZQ2RfMm1QaEVYOXJVWFRCc1VtS3FuTHBaa09Ra3p0UktfSW9mYS1IaU9OSF82Q0hZTlMySDVqd2t1c0JxMWNBcVFORV9CQTNBREh0T2xGT19oM21ibEV6bW9WOXlnLUl1VzM0QWw3X2lNMW1jeWMzT3FXMDFTeDJnNDJYUQ?oc=5)
 
@@ -421,14 +429,6 @@ Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dVZ
 2026-12-07
 
 Källa: [Folkhälsomyndigheten](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcUV5WmdVczVXNUhFQWw3Z3JOLTdWNnZ1WFVKcy12WHY5dGhCajk4dGhaZWtPdnJnckZCWmF0V2ZVZFZaeEhXTW9vYjBnbTFxWS0wSzF0X3BEZjFWcFVBdkMyMVE2cm9sb3NQMmVHS3ZnNW4zVWV6UHpTX3hYbmlCOF9QTjVTVTlfc05qc01FOUdJaENacXExZDBJWDQxdUw3cmZNWFo4d0NSS2kxcmdrQzZSLTdrSktNdGJGSnBiNXJkbEtfcW1fbEtvV01qU2g5bFZtY21HeUZqbllWUE5tNWV4VmJzY0FZUGpyX1c0MWFldUFldlRDU3kyUWQ?oc=5)
-
----
-
-### [SK Hynix och TSMC ska minska sitt beroende av Nvidia](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
-
-2026-12-06
-
-Källa: [DI](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMExFVEJpVngxUDVSZGdGeVFaTEJVTnBIdGthTUJYelRNbk1wM2k5cGpLS3RTaW9malJpcEEzcnZPQU1hWlB1dExnVk5aNGE5YVA4YUxRNWkzbDA1X0NwdkhfLXdYNTkwcmJWZUw4RUt2bnlyeklwN0JBM1BzRXB2TFhmMmhhZw?oc=5)
 
 ---
 

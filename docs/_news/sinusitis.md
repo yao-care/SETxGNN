@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om bihåleinflammation (sinusitis)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om bihåleinflammation (sinusitis). 1 artiklar, 2 relaterade läkemedel."
+description: "Hälsonyheter om bihåleinflammation (sinusitis). 2 artiklar, 2 relaterade läkemedel."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om bihåleinflammation (sinusitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om bihåleinflammation (sinusitis)?">
-<strong>bihåleinflammation (sinusitis)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 2 relaterade läkemedel.
+<strong>bihåleinflammation (sinusitis)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 2 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”bihåleinflammation” oc
 </ul>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Orbital abscess på grund av komplikationer av bihåleinflammation.](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jWWpRNWt0SXkyb0xYZjZ5ejhrR1RzcnlMR21pdXl2SVpiUWxFbC1nX1prWWZJOXA4ZUgwOTBfMDVXdUx1cjhrVU80alZhV1hyaDJobHZnOUxZN2UwYjJFcjVrZGVqbU5DTk1YejQzOA?oc=5)
+
+2026-12-29
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jWWpRNWt0SXkyb0xYZjZ5ejhrR1RzcnlMR21pdXl2SVpiUWxFbC1nX1prWWZJOXA4ZUgwOTBfMDVXdUx1cjhrVU80alZhV1hyaDJobHZnOUxZN2UwYjJFcjVrZGVqbU5DTk1YejQzOA?oc=5)
+
+---
 
 ### [Ihållande bihåleinflammation som inte svarar på behandling: När är kirurgi nödvändig?](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdzlXUzB5Nk92bjVJcTRnT2lFLVBCUGRQczV2TGh3SGJtSUQ1Q3MtalF2cUxsMzM3ODV5RVJ0UmJpXy1RQ2JxR2xSTGVLM1FyTFo2aFJwYm9uMFZfM3oycHllOVpRR25JYlRtUVVMWGRSQ0tfZ2dlQ2ZrajkySE94OWEyZUpIRG0zN0trT2t0MjZkQjA?oc=5)
 

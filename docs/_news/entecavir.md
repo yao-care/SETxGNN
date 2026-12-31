@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Entecavir. 9 förutsagda indikationer."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Entecavir?">
-<strong>Entecavir</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Entecavir</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Entecavir med de
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (26)
+## Relaterade nyheter (27)
+
+### [Finns det fortfarande risk för levercancer även efter att man tillfrisknat från hepatit C?](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQTdHRjhaZEhtWHJBVHdzUmZzMHdUeEtvMnh4ZUdxTktfNzQ5T2lkbk0tQ2dUQzFzSjdtWFVVUW40b0R0Zl85U0ZObWJZQ3RqV09yN2RlMmFkdWdSdUpVaWU5YXZMR1VYTHFOUjBmQk1ya3d1bmx3d1V1OFhhREVWY3NTVEhtQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatit C</span>
+
+<span class="news-basis">Koppling: “hepatit C” → förutsagd indikation ”hepatitis C virus infection” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQTdHRjhaZEhtWHJBVHdzUmZzMHdUeEtvMnh4ZUdxTktfNzQ5T2lkbk0tQ2dUQzFzSjdtWFVVUW40b0R0Zl85U0ZObWJZQ3RqV09yN2RlMmFkdWdSdUpVaWU5YXZMR1VYTHFOUjBmQk1ya3d1bmx3d1V1OFhhREVWY3NTVEhtQQ?oc=5)
+
+---
 
 ### [Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
 

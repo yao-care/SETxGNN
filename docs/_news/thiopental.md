@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Thiopental
@@ -33,7 +33,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 <li>Tourette syndrome</li>
 <li>Migrän med hjärnstamsaura (migraine with brainstem aura)</li>
 <li>obsolet grenblock (obsolete bundle branch block)</li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 beroende</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 drogmissbruk</span></li>
 <li>Nefrogent syndrom med inadekvat antidiures (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
@@ -41,6 +41,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Lisa var beroende av Instagram: ”All min tid gick åt sociala medier”](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhKLVQxazRoY3dlX2hNVnRBZ0V5NUlsNGVELVdrV2dDU1R5a1ZrcG4ySkFLQTNjdUlxVTJrVnJCRHZhX1N6WGhhc1dGS1c4cWJZR0MydGVOc1RHS09RR2xNc2RBRElVZnZCdlpJVm1rVkEtUTFLRHdKb2NiWjN6X3RCVTZUMUozZHFJbW4yLTVtdWZXSU5JSEVHZjIxOU1tMjg3NnQwaDFxS0p5?oc=5)
+
+2026-12-30 <span class="news-indication-tag">beroende</span>
+
+<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Femina](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhKLVQxazRoY3dlX2hNVnRBZ0V5NUlsNGVELVdrV2dDU1R5a1ZrcG4ySkFLQTNjdUlxVTJrVnJCRHZhX1N6WGhhc1dGS1c4cWJZR0MydGVOc1RHS09RR2xNc2RBRElVZnZCdlpJVm1rVkEtUTFLRHdKb2NiWjN6X3RCVTZUMUozZHFJbW4yLTVtdWZXSU5JSEVHZjIxOU1tMjg3NnQwaDFxS0p5?oc=5)
+
+---
 
 ### [Forskare varnar: Kommuner blir för beroende av techbolag - Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjUzYUJaNWxVdVJlVmZZQ2RfMm1QaEVYOXJVWFRCc1VtS3FuTHBaa09Ra3p0UktfSW9mYS1IaU9OSF82Q0hZTlMySDVqd2t1c0JxMWNBcVFORV9CQTNBREh0T2xGT19oM21ibEV6bW9WOXlnLUl1VzM0QWw3X2lNMW1jeWMzT3FXMDFTeDJnNDJYUQ?oc=5)
 
@@ -529,16 +539,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZllSdU
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
-
----
-
-### [INSÄNDARE: De i Stockholm förstår inte hur beroende vi är av motorvärmare](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">beroende</span>
-
-<span class="news-basis">Koppling: “beroende” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
-
-Källa: [Kuriren](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHMwRXpXdjhtXzd6Q0YwVEdzaXhGZUFtQVo0QS1ZWjQxbW1YUjlGVFBkNk90djFuOHBsSmg4YUNoRU5oS28xbW0wbG5JWVRtU3Y2eEN3VjJvNl9EZWVxTG5oWUhtN3JUYXo4TEN1QTZsQVg3bVN1azlnUXUzQXJnekhnZmllUEdWWllSR0dQNzd1QThSNUpVeDNKTWxtRHJVbndrdFZXU1oxQkJlQ3Rwa0d3?oc=5)
 
 ---
 

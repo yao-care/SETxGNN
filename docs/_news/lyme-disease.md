@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om borrelia (lyme disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om borrelia (lyme disease). 7 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om borrelia (lyme disease). 8 artiklar, 1 relaterade läkemedel."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om borrelia (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om borrelia (lyme disease)?">
-<strong>borrelia (lyme disease)</strong> har för närvarande <strong>7 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>borrelia (lyme disease)</strong> har för närvarande <strong>8 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Den här sidan samlar de senaste hälsonyheterna om ”borrelia” och listar se
 </ul>
 </div>
 
-## Relaterade nyheter (7)
+## Relaterade nyheter (8)
 
 ### [Så skyddar du dig mot Borrelia - TV4 Nyheterna](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBZ3hmTG84c1hBaDQ3RWI0YUN2azFSU0JzYnpidF9hRFFhTXhOWlhTQl9MMC1zaDRpMW04YjBLQWl5VzBacHB1ZUMwd1JpbDNxTGlwaGM5dXpKQ2NpOUtwd0Q0LWROaUN1OXc2QThwaTNOM3N3ZkZLWjhWWm9BUDRnalpsZw?oc=5)
 
 2026-12-24
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBZ3hmTG84c1hBaDQ3RWI0YUN2azFSU0JzYnpidF9hRFFhTXhOWlhTQl9MMC1zaDRpMW04YjBLQWl5VzBacHB1ZUMwd1JpbDNxTGlwaGM5dXpKQ2NpOUtwd0Q0LWROaUN1OXc2QThwaTNOM3N3ZkZLWjhWWm9BUDRnalpsZw?oc=5)
+
+---
+
+### [I Falun finns nytt test för att snabbare upptäcka borrelia hos barn - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXA0RDRFTnpnUk5Cam1ISHFTZzZRSFFpREl1dzBvOU83bEhiRktkRTlxVWJyc0JhQWZhU2lZT2NhX2hURXNrd2tfckFXUDRFeHdVemI5T2pjNmRBZ1JYSGtKaWJLTE9sMlFEQ3FLS3ZnbkFWVTJzMW83cmQ1X01PbWNwMWJiTWpZblc4aWFmbE04QkFUNmJXZlN0RFNFdy1YRHl1REpPUTYtc0lJS2UzYXF0bTRfd28?oc=5)
+
+2026-12-24
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXA0RDRFTnpnUk5Cam1ISHFTZzZRSFFpREl1dzBvOU83bEhiRktkRTlxVWJyc0JhQWZhU2lZT2NhX2hURXNrd2tfckFXUDRFeHdVemI5T2pjNmRBZ1JYSGtKaWJLTE9sMlFEQ3FLS3ZnbkFWVTJzMW83cmQ1X01PbWNwMWJiTWpZblc4aWFmbE04QkFUNmJXZlN0RFNFdy1YRHl1REpPUTYtc0lJS2UzYXF0bTRfd28?oc=5)
 
 ---
 

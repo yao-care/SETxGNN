@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hepatit C (hepatitis c virus infection)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hepatit C (hepatitis c virus infection). 2 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hepatit C (hepatitis c virus infection). 3 artiklar, 1 relaterade läkemedel."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om hepatit C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hepatit C (hepatitis c virus infection)?">
-<strong>hepatit C (hepatitis c virus infection)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>hepatit C (hepatitis c virus infection)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”hepatit C” och listar s
 </ul>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Finns det fortfarande risk för levercancer även efter att man tillfrisknat från hepatit C?](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQTdHRjhaZEhtWHJBVHdzUmZzMHdUeEtvMnh4ZUdxTktfNzQ5T2lkbk0tQ2dUQzFzSjdtWFVVUW40b0R0Zl85U0ZObWJZQ3RqV09yN2RlMmFkdWdSdUpVaWU5YXZMR1VYTHFOUjBmQk1ya3d1bmx3d1V1OFhhREVWY3NTVEhtQQ?oc=5)
+
+2026-12-31
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQTdHRjhaZEhtWHJBVHdzUmZzMHdUeEtvMnh4ZUdxTktfNzQ5T2lkbk0tQ2dUQzFzSjdtWFVVUW40b0R0Zl85U0ZObWJZQ3RqV09yN2RlMmFkdWdSdUpVaWU5YXZMR1VYTHFOUjBmQk1ya3d1bmx3d1V1OFhhREVWY3NTVEhtQQ?oc=5)
+
+---
 
 ### [Nobelpriset i medicin för upptäckten av hepatit C-virus - TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxNY2pibl8yZWMwMU8xczZIdWx0ajJCZzc1RXpnMkQ1SEY0SjhTdnlCQ2hsWHo1UGZ5Y2ppaWRvUk5NVTBfd09oM2Q4dVhveVhFWWlaX3dmeVUtZE12SVU1bVZHQ2dCSjZJUVFqbTRTUlRHMUt5NW91ZWszV3hfOG4xejBmNnhvdFhqQ1Q0SDg4WEE1c1RZZ2o1ZTBZYkR2X3dkeFJVSEJ6WQ?oc=5)
 
