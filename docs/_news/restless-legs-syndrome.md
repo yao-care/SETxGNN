@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om restless legs (restless legs syndrome)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om restless legs (restless legs syndrome). 1 artiklar, 6 relaterade läkemedel."
+description: "Hälsonyheter om restless legs (restless legs syndrome). 2 artiklar, 6 relaterade läkemedel."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om restless legs (restless legs syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om restless legs (restless legs syndrome)?">
-<strong>restless legs (restless legs syndrome)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 6 relaterade läkemedel.
+<strong>restless legs (restless legs syndrome)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 6 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”restless legs” och list
 </ul>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Varnades inte för biverkningar från läkemedel mot ”restless legs” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBVNDliM2liMmxfdmdmUVY0QTFJMUdPWVp5UVFPcHJ0Z3Q0V1dEa3ZBQmlaY1VndnMtWFNqbElBcmRLbHNDN0RGQ1V4MEJacTQ1QnNJY3NGd3BHbnRWOXY0b3FjMnVPOXphVlRPYno5ODRsOVBYLW9GWm9ScnRDem1kcGZMV3RQZVk4VXJKVDRWRXhEYUNqTklZeF90N0FuSHdBMFZCOTRFRUtEWlFUaW5B?oc=5)
+
+2026-12-29
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBVNDliM2liMmxfdmdmUVY0QTFJMUdPWVp5UVFPcHJ0Z3Q0V1dEa3ZBQmlaY1VndnMtWFNqbElBcmRLbHNDN0RGQ1V4MEJacTQ1QnNJY3NGd3BHbnRWOXY0b3FjMnVPOXphVlRPYno5ODRsOVBYLW9GWm9ScnRDem1kcGZMV3RQZVk4VXJKVDRWRXhEYUNqTklZeF90N0FuSHdBMFZCOTRFRUtEWlFUaW5B?oc=5)
+
+---
 
 ### [Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
 

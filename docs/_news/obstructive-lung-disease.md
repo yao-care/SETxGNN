@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om obstruktiv lungsjukdom (obstructive lung disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om obstruktiv lungsjukdom (obstructive lung disease). 5 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om obstruktiv lungsjukdom (obstructive lung disease). 4 artiklar, 1 relaterade läkemedel."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om obstruktiv lungsjukdom (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om obstruktiv lungsjukdom (obstructive lung disease)?">
-<strong>obstruktiv lungsjukdom (obstructive lung disease)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>obstruktiv lungsjukdom (obstructive lung disease)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”obstruktiv lungsjukdom”
 </ul>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (4)
 
 ### [I svårt kallt väder riskerar personer med kroniskt obstruktiv lungsjukdom (KOL) andningssvikt och död.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVBPZW9nVzVSblp0ZHFWVDl0VjN6NzIzNGpfVkhpN2VxQ25mUmJyZlBqOWI1cXN3cFU5RmlQaFV2cWxRRWJGNnRiNDV6ZHVKeWJFQ3ZqZTJIRzdQVy1jOE1HRGV6ODVaQkV5Wk96Yk12cFNNMklxV1lHbmpCTURfS0hTdG9INE1LZ09BRVlUM0U4OVNoNlBEakhoTmxQbzZmZWY0Zg?oc=5)
 
@@ -61,14 +61,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQLW5wMU
 2026-12-11
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPckowLUMxN3E0QXpwRDZYWlZmeXRXbTE2VnYzLUdObS1KdE00Y0gwalIxOUNPT2t0dU9BSzVjWF9TTDFhTVVlSkt1TFBvQzVzWmRwaDlfU2QtWHgzWmZsQ041QVBxSUpEZjdpYVZpUEtEb2d3V3Atb1ZxdmVLOF8xc3plWndBcV9uVDNHblRINA?oc=5)
-
----
-
-### [Farliga komplikationer för personer med kronisk obstruktiv lungsjukdom.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZU0zX3VJS0tzRC0wRFdnal9qWkl3bTQ5VXpPZGxSd09oal80dVR1V0w3WHNua1NieFBGZ2lUdDNqZkZpMzhQT3kxTWRCMWFBeVkwY09aQXN0UWN3ZjA0TXlJZFBuMEp1c1UtcXFrSEJOMVp1U0hOMHlIUHJqUlJOdjBocUpFT1lJQUhybEduSGkxd21oYTRjYg?oc=5)
-
-2026-12-01
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZU0zX3VJS0tzRC0wRFdnal9qWkl3bTQ5VXpPZGxSd09oal80dVR1V0w3WHNua1NieFBGZ2lUdDNqZkZpMzhQT3kxTWRCMWFBeVkwY09aQXN0UWN3ZjA0TXlJZFBuMEp1c1UtcXFrSEJOMVp1U0hOMHlIUHJqUlJOdjBocUpFT1lJQUhybEduSGkxd21oYTRjYg?oc=5)
 
 ---
 

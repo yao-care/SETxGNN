@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonazepam. 3 förutsagda indikationer."
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Clonazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonazepam?">
-<strong>Clonazepam</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 3 förutsagda indikationer.
+<strong>Clonazepam</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 3 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonazepam med d
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (2)
+## Relaterade nyheter (3)
+
+### [Varnades inte för biverkningar från läkemedel mot ”restless legs” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBVNDliM2liMmxfdmdmUVY0QTFJMUdPWVp5UVFPcHJ0Z3Q0V1dEa3ZBQmlaY1VndnMtWFNqbElBcmRLbHNDN0RGQ1V4MEJacTQ1QnNJY3NGd3BHbnRWOXY0b3FjMnVPOXphVlRPYno5ODRsOVBYLW9GWm9ScnRDem1kcGZMV3RQZVk4VXJKVDRWRXhEYUNqTklZeF90N0FuSHdBMFZCOTRFRUtEWlFUaW5B?oc=5)
+
+2026-12-29 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Koppling: “restless legs” → förutsagd indikation ”Restless legs-syndrom (restless legs syndrome)” (L3)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBVNDliM2liMmxfdmdmUVY0QTFJMUdPWVp5UVFPcHJ0Z3Q0V1dEa3ZBQmlaY1VndnMtWFNqbElBcmRLbHNDN0RGQ1V4MEJacTQ1QnNJY3NGd3BHbnRWOXY0b3FjMnVPOXphVlRPYno5ODRsOVBYLW9GWm9ScnRDem1kcGZMV3RQZVk4VXJKVDRWRXhEYUNqTklZeF90N0FuSHdBMFZCOTRFRUtEWlFUaW5B?oc=5)
+
+---
 
 ### [Doktor Mikael svarar på frågor: Har min trettonåring restless legs? - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzAwU0txanBNZFVsb0oyNm9BN204bzlxZGhKTjFIZFh6QWxPeXRyaDdYbGktVHRfUURrN2ZyenVMbkNNSVZYdWpXNkVhdm5oYjFjTmc4cUI3LUx1dlg3NGVXLTQybUxYV0RnZ3JfcWk4WWt3OWNHSlMxRU5PNDFUenY5d2tiMHJLdFhjcGRQUTdMVU51d0ZDRnVHdkk1X1FIaGpEUmdZNFIyRGRPQ3Vkd3lFYTc?oc=5)
 

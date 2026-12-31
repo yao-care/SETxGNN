@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Famciclovir?">
-<strong>Famciclovir</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Famciclovir</strong> har för närvarande <strong>29 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (27)
+## Relaterade nyheter (29)
 
 ### [Då blir vaccin mot vattkoppor gratis för barn i Sverige - Sveriges Radio](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5)
 
@@ -63,6 +63,16 @@ Källa: [laholmstidning.se](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 
 ---
 
+### [Karolinska ska kunna ta emot fler med postcovid](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbkprYnFVd3AwUjBoOUJpMGIyVDBGdjVmX1k2MFpwUFJsRk1XUDhLS2ZUZjdtbE5sdFJ1YnVSYk8wYTdwVjdDWGlOTmZRUjdubjJRbUZrXy1QRjhHWVJHUnlqZkVqbUJmQlVBeEF6TjFHNnNGM2kyQTJoUzJtdWc5VUVQQW9yOHBQWG5TVDczX3BsT1RL?oc=5)
+
+2026-12-29 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbkprYnFVd3AwUjBoOUJpMGIyVDBGdjVmX1k2MFpwUFJsRk1XUDhLS2ZUZjdtbE5sdFJ1YnVSYk8wYTdwVjdDWGlOTmZRUjdubjJRbUZrXy1QRjhHWVJHUnlqZkVqbUJmQlVBeEF6TjFHNnNGM2kyQTJoUzJtdWc5VUVQQW9yOHBQWG5TVDczX3BsT1RL?oc=5)
+
+---
+
 ### [Vaccinstart vid årsskiftet – barn kan slippa vattkoppor - Norra Halland](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5)
 
 2026-12-29 <span class="news-indication-tag">vattkoppor</span>
@@ -70,6 +80,16 @@ Källa: [laholmstidning.se](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 
 Källa: [Norra Halland](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2pxV2RVeTV2Mjl1b1lITVNYalFCRE5pZ1ZQT0VmeS1YSFYyS0ZpcXhPREh5MlJWYkgxLWNQTzNkZUlPcVJkZFlwS0lEQ2NzdnJITUdWOUdLay1pRDBoYXk1NWFsLVA2eVp5bUhyS3AtWGdsaTNQUmRoQkRienB1VVRySEFIVzZpek1QMzY3RzFvQW5lVlRN?oc=5)
+
+---
+
+### [Nytt kunskapscentrum för postcovid till Karolinska - Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzJHRC1sQ2lhX2ZEcFF3LWh4cndMTFdBSmZSZVhacXNScHFSdENFOTFlOWlkTExXT1ZJRncxQWlxbDVMZVZmdFZQZXVwdzA1SE1mSVJBLWNtZUtHQkpieVROV2xkc2hRVXlXRWVlcXFuT1dSMUdvYVJ5bWRKNndEc1VLNGl6SVV0bzEteWVoQkFaUHhaaGNFRm9WVHhHY1g5UE42aUdrSEUydmlP?oc=5)
+
+2026-12-29 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzJHRC1sQ2lhX2ZEcFF3LWh4cndMTFdBSmZSZVhacXNScHFSdENFOTFlOWlkTExXT1ZJRncxQWlxbDVMZVZmdFZQZXVwdzA1SE1mSVJBLWNtZUtHQkpieVROV2xkc2hRVXlXRWVlcXFuT1dSMUdvYVJ5bWRKNndEc1VLNGl6SVV0bzEteWVoQkFaUHhaaGNFRm9WVHhHY1g5UE42aUdrSEUydmlP?oc=5)
 
 ---
 

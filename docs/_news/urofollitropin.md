@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Urofollitropin?">
-<strong>Urofollitropin</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Urofollitropin</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Urofollitropin m
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (20)
+## Relaterade nyheter (21)
 
 ### [Covid-19 kan utlösa sjukdomen POTS: "Finns jättestor kunskapslucka" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
 
@@ -50,6 +50,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Urofollitropin m
 <span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
+
+---
+
+### [Varnades inte för biverkningar från läkemedel mot ”restless legs” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBVNDliM2liMmxfdmdmUVY0QTFJMUdPWVp5UVFPcHJ0Z3Q0V1dEa3ZBQmlaY1VndnMtWFNqbElBcmRLbHNDN0RGQ1V4MEJacTQ1QnNJY3NGd3BHbnRWOXY0b3FjMnVPOXphVlRPYno5ODRsOVBYLW9GWm9ScnRDem1kcGZMV3RQZVk4VXJKVDRWRXhEYUNqTklZeF90N0FuSHdBMFZCOTRFRUtEWlFUaW5B?oc=5)
+
+2026-12-29 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Koppling: “restless legs” → förutsagd indikation ”Restless legs-syndrom (restless legs syndrome)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBVNDliM2liMmxfdmdmUVY0QTFJMUdPWVp5UVFPcHJ0Z3Q0V1dEa3ZBQmlaY1VndnMtWFNqbElBcmRLbHNDN0RGQ1V4MEJacTQ1QnNJY3NGd3BHbnRWOXY0b3FjMnVPOXphVlRPYno5ODRsOVBYLW9GWm9ScnRDem1kcGZMV3RQZVk4VXJKVDRWRXhEYUNqTklZeF90N0FuSHdBMFZCOTRFRUtEWlFUaW5B?oc=5)
 
 ---
 
