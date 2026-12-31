@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Cisatracurium. 10 förutsagda indikationer."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Cisatracurium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Cisatracurium?">
-<strong>Cisatracurium</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Cisatracurium</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Cisatracurium me
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (14)
+## Relaterade nyheter (13)
 
 ### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
@@ -171,16 +171,6 @@ Källa: [Biostock](https://news.google.com/rss/articles/CBMie0FVX3lxTFBVWHRqYTVx
 <span class="news-basis">Koppling: “havandeskapsförgiftning” → förutsagd indikation ”preeclampsia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdW9JR040cy1YZDJadVNZVjBDNHl5WnEwX2tHZDR6ckd6aDdIUF9QaVpyeGFOcEZJX3MzNmlSMHJjbXoya2ppU243RjhnSXlsWkk0MTFCMVl4QnlzNVRWT0Y2bWNhMTNaTFRzR2ZNaEpsWGdmUWpkR2tCamRlQ25rY0FwQjZEOUtlX1FLQkNiaHRFREZSNkJUT3JjVFdlaF9HTVpNOWpCMlhYZw?oc=5)
-
----
-
-### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
 
 ---
 

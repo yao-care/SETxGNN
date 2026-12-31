@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om schizofreni (schizophrenia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om schizofreni (schizophrenia). 5 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om schizofreni (schizophrenia). 4 artiklar, 3 relaterade läkemedel."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om schizofreni (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om schizofreni (schizophrenia)?">
-<strong>schizofreni (schizophrenia)</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>schizofreni (schizophrenia)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”schizofreni” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (5)
+## Relaterade nyheter (4)
 
 ### [Ny studie: Speciell neandertalargen skyddar oss mot schizofreni - Världens Historia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW95cnlyZThzODdHdWFTM0tRZ0h5LS11Mk5zcWo0ckgtZ2ZIQU9Yb0NwM2dXUldzSk01MG1ObXhMcjZFTVdiNF9KWE02NG41b3k1S1JENURCbEJIZmJrSy1qTEFxSzFRQ3V2c0Y3cVYtQlFHd0ZSN2ljRUhVaFJBUUlQNHFOTWpETzVnc1ladTEwTnp5Smo0d0xnWTk2RVdtcTc0?oc=5)
 
@@ -63,14 +63,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnl
 2026-12-05
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRTRLU0swNjVFVHBJeVhmalZzcnR6elQtZmpBNnRaN043SGExblZWd011VEZkM01YbmQtQ3Z6R0x2U3UyNlFtV0liMU1PNzF3YlNjV0FHQ2JtOFMyX1dDbGo2bkRnZ0hDLUdqQXJmdnd5eV9pVnRDbWpScmhzZw?oc=5)
-
----
-
-### [Ridterapi kan hjälpa personer med schizofreni](https://news.google.com/rss/articles/CBMifkFVX3lxTE4tazhlUGpXR0VDTGRDVVlKX0w1Um1FMWpRVEpkdDhiZ2JXVTgtQVJvNkdpR2l0UkRzZUpfSTBySW9UUFZ3WTIzZWYtRC1QNWp3UlZHT1lmdmFQYVhvWlBiZU9ZZWdpMjR0QkI2ZktLcDI1QjgxMW5YMHpZUHhPUQ?oc=5)
-
-2026-12-01
-
-Källa: [Land.se](https://news.google.com/rss/articles/CBMifkFVX3lxTE4tazhlUGpXR0VDTGRDVVlKX0w1Um1FMWpRVEpkdDhiZ2JXVTgtQVJvNkdpR2l0UkRzZUpfSTBySW9UUFZ3WTIzZWYtRC1QNWp3UlZHT1lmdmFQYVhvWlBiZU9ZZWdpMjR0QkI2ZktLcDI1QjgxMW5YMHpZUHhPUQ?oc=5)
 
 ---
 

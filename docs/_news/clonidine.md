@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Clonidine. 10 förutsagda indikationer."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Clonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Clonidine?">
-<strong>Clonidine</strong> har för närvarande <strong>37 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Clonidine</strong> har för närvarande <strong>36 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Clonidine med de
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (37)
+## Relaterade nyheter (36)
 
 ### [DEBATT: Obesitas riskerar bryta utvecklingen för hjärtsjukdom i länet - Vimmerby Tidning](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeEVjQUhPc1I1YnlOSElzd083RF9OaVJsdUNmbWJ6aDZoQ3J2VXVFNXhNY0s3c291cTVMb2FGc0drSk9FcTVhQzN2SUNSQXlOWjJweElzOUlBUDdiX0w0dVhKbGU5Vnhadk9PTTJQQnZrZlNkM2pUbVUzcG9zTjdCN25lbEwzRzEzelR2M1R2QUVlMURtWC1WSURqTWtuUlBqeldHcFhKTk9Yd2dYZFRDaGFzSGJVT00?oc=5)
 
@@ -401,16 +401,6 @@ Källa: [Svensk Farmaci](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3
 <span class="news-basis">Koppling: “Tourettes syndrom” → förutsagd indikation ”Tourette syndrome” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
-
----
-
-### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
 
 ---
 

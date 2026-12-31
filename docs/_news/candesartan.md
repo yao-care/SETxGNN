@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Candesartan. 9 förutsagda indikationer."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Candesartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Candesartan?">
-<strong>Candesartan</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Candesartan</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Candesartan med 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (27)
+## Relaterade nyheter (26)
 
 ### [Fler och fler unga människor söker läkarvård för håravfall och skallighet.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
 
@@ -300,16 +300,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnl
 <span class="news-basis">Koppling: “alopecia” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
-
----
-
-### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L2)</span>
-
-Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
 
 ---
 

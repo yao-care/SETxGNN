@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 45 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 44 artiklar, 11 relaterade läkemedel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>45 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>44 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”ADHD” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (45)
+## Relaterade nyheter (44)
 
 ### [”Jättebra om fler får prova adhd-läkemedel”](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi11YmZzeEdnemdDNXViVjdIbV9DdlYzeXoxb0JvWVRwZ0ExcERmWmJJcUZ2V2diaG52cGQ3WHQzOFhna1dRRXdFOHhyVmZ6b0VzYWh5WEJPQkVqSE9Ra2tZcFNaWlhGUmYweWFFcjdOOHVUeGZDU05tTTJTMVZRQg?oc=5)
 
@@ -391,14 +391,6 @@ Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW
 2026-12-02
 
 Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5)
-
----
-
-### [Autism och adhd hos kvinnor: Stödbehoven kvarstår i vuxen ålder - Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5)
-
-2026-12-01
-
-Källa: [Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5)
 
 ---
 

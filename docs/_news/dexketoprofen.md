@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dexketoprofen. 10 förutsagda indikationer."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dexketoprofen?">
-<strong>Dexketoprofen</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Dexketoprofen</strong> har för närvarande <strong>15 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dexketoprofen me
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (16)
+## Relaterade nyheter (15)
 
 ### [Så vet du om din huvudvärk är migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMifkFVX3lxTE55T0hid3NHMkthQjZSdDE1LUNGbEpHc2ZFQ1RaRkpEcExkd3h6R3hCSmFRNG9nYmFqMGZhcVdQdVVXMWxvQXhfZzAwR3ZRSHRBR29EbzBwSDJaaDVDSUtxMnZPS2VtTkZRWW5xTW9IMWpUYlVyVE9BNk9HWl9rZw?oc=5)
 
@@ -191,16 +191,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjl
 <span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
 
 Källa: [Biostock](https://news.google.com/rss/articles/CBMie0FVX3lxTFBVWHRqYTVxVlRwTmhnUHprMTRoZ1E2a2xkYmJRdmExMnJpOGJWdjExNG1QQUJyOTRFb1h2SEdKQm9WeWxsMU0zWmdveERwYnV0WjBuMkFkaGVhSUdEV2F3TmJpWGtvVHJzaWRMUEt2a0RpajFkNXFpUkZTWQ?oc=5)
-
----
-
-### [AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [Securities.io](https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5)
 
 ---
 

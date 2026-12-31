@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om stroke"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om stroke. 33 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om stroke. 32 artiklar, 1 relaterade läkemedel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om stroke
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om stroke?">
-<strong>stroke</strong> har för närvarande <strong>33 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>stroke</strong> har för närvarande <strong>32 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (33)
+## Relaterade nyheter (32)
 
 ### [Bussen transporterade mannen som drabbats av stroke till akutmottagningen.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckFScDlwUWFBYkVYSjE5am14Ym1RZDNZRFdMUzVubE5ZajRhR2JvbDVCbHdvQ2Q4ZWtOeTB5VEZZd2FrTDY4aUVEMDVBZXR6Sjd4NXJzMld2VVZ5eW9wMmtDS0phQnh4aHhidjZaMWg1MjRkdHB3Y2hRUm5iOWt0c1dRdk5ZX2pC?oc=5)
 
@@ -285,14 +285,6 @@ Källa: [Oskarshamns-Nytt](https://news.google.com/rss/articles/CBMijAFBVV95cUxO
 2026-12-02
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEVvRmVXTkNGaERzMnlIdEx5cWZlaXdZNjNqNW9jZ3VsTXdQZzh2RGlUMHZuS1VEYTFfVlNtUlc2eFZ5VjJ6YWN3TFlGd3pHZzlSTXRsNnJ5RW1ncllyR3hsamFrMXFRQmJLYlVBNDJqd1VGV2wycEp6ZnNOR0pLb3ZYbWlXWEJSMG9aVGk3NmQ?oc=5)
-
----
-
-### [Förebygga stroke under kallt väder: Ignorera inte tidiga tecken.](https://news.google.com/rss/articles/CBMingFBVV95cUxPOGpOYXhXTUYzSkhmdklIelB2d3NRa3NZLXpmaTR1TE5NckhCYy1GOTRUNUVFYlg2RDlhamVzbG5FSV9SVXVZYjlYS3ZMdUVJQ1Npc0NfLUpWMWRUNjRiSFk3eUNpN08zaEdDX1lYWVpSbnM3bWFGNmxUQlZDVkJxQW5hWWc1M25McGFqOGxkaXlHZUR1N2l3U2piR3VvUQ?oc=5)
-
-2026-12-01
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPOGpOYXhXTUYzSkhmdklIelB2d3NRa3NZLXpmaTR1TE5NckhCYy1GOTRUNUVFYlg2RDlhamVzbG5FSV9SVXVZYjlYS3ZMdUVJQ1Npc0NfLUpWMWRUNjRiSFk3eUNpN08zaEdDX1lYWVpSbnM3bWFGNmxUQlZDVkJxQW5hWWc1M25McGFqOGxkaXlHZUR1N2l3U2piR3VvUQ?oc=5)
 
 ---
 

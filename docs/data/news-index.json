@@ -1,7 +1,172 @@
 {
-  "generated": "2026-12-31T07:11:35.458338+00:00",
-  "count": 525,
+  "generated": "2026-12-31T15:40:42.087540+00:00",
+  "count": 518,
   "news": [
+    {
+      "id": "c29c9eb80272",
+      "title": "Mannen blev chockad när han upptäckte att han hade leukemi, eftersom han trodde att hans gikt hade återfallit.",
+      "published": "2026-12-27T16:18:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbFFIWXBXMmdwejZyd0NGRmozTFZHYUdhNEZubUhJaEc4aUhuQ3UtSGVsc0d0MUpIYlNQY1dXcHhoemFUTkxGRng4Qk1aM3F1bGlCWEUyemg1MzJOcHNwb0pDOExHSjZjakdwOFdiM3RMY2IweEJEdXZlSjVpX3F3ZmZ3WnVOXzN5TFBGRG5DMW9jR2U5MUpVMEN0ZEZ6d00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gikt",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "balsalazide",
+              "name": "Balsalazide",
+              "url": "/drugs/balsalazide/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39ad6ecdef1f",
+      "title": "Läkaren misstagit det för vanlig konjunktivit och varnade för risken för hornhinnesår.",
+      "published": "2026-12-27T01:36:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Konjunktivit",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "artemeter",
+              "name": "Artemeter",
+              "url": "/drugs/artemeter/"
+            },
+            {
+              "slug": "fosphenytoin",
+              "name": "Fosphenytoin",
+              "url": "/drugs/fosphenytoin/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "isoniazid",
+              "name": "Isoniazid",
+              "url": "/drugs/isoniazid/"
+            },
+            {
+              "slug": "loperamide",
+              "name": "Loperamide",
+              "url": "/drugs/loperamide/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f74a0fb9f6a",
+      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
+      "published": "2026-12-21T06:58:11+00:00",
+      "sources": [
+        {
+          "name": "Metro Mode",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "obesitas",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a3eebb5aa75",
+      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
     {
       "id": "5a6570ecfa8d",
       "title": "Finns det fortfarande risk för levercancer även efter att man tillfrisknat från hepatit C?",
@@ -741,51 +906,6 @@
               "url": "/drugs/pyrazinamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8f74a0fb9f6a",
-      "title": "Rekordmånga barn behandlas med läkemedel mot obesitas - Metro Mode",
-      "published": "2026-12-21T06:58:11+00:00",
-      "sources": [
-        {
-          "name": "Metro Mode",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUdJZ3RzdXg5cjBIVVRGY01ETkVjSHh2MG81Tkpjd25xaUg5Y0hrT2NfYjV2RjF3djhwdHo2TUNYRlI2bGpFTG9Hdk5FY1hOYzd4WVhNaUo1R3dEbGd4c21rUEpzYUNKaF91VTctYUItRVR1ZFFra3NNMWFfN1BNNzJPWThhXzZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity disorder",
-          "keyword": "obesitas",
-          "related_drugs": [
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a3eebb5aa75",
-      "title": "Störd sömn vanligare hos småttingar som fick montelukast - Dagens Medicin",
-      "published": "2026-12-17T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVEtmODlHdExqTXhYOTI0RnFMUWRESmJRdU8xU1ZTeDcxdElBVktTRTctaHlHdWlFbHplclg4bFRRMVEtaFItUUdEcnRKcGZwSmxiTkVhaW5tS0xoLUlPdU5qLWZHcUlGMDdHcjVGWVZnUHJ2cDhaSjgwUDBFOG1iVXBfTWVZX3daM3FMZjNvMFlVNzN1aUNVVUo0SXQ0d3lnZkVCY1Q0d3d5T0FGNUtKa3k4dlJkY1lZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "montelukast",
-          "name": "Montelukast",
-          "slug": "montelukast",
-          "url": "/drugs/montelukast/"
         }
       ]
     },
@@ -4535,71 +4655,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "39ad6ecdef1f",
-      "title": "Läkaren misstagit det för vanlig konjunktivit och varnade för risken för hornhinnesår.",
-      "published": "2026-12-27T01:36:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXg0YUxBTVVtaDViOHdUbUxQMmgwR2U4aU5tRV9rLU1iYjF6ZElWOWpmNVYtSVZYU3RWUHo5LW1NdDUwZTkyVlBTcW9OM2FmRG1HcEQxR2RKblRhN09RZ0VvVkYyS3JiTUQ4MUFCTTBsZ2NDeERQT2FWSF9PYlJTMXZFZnhfMWg1Y1RvbHBfVTBOamZlVkFJSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Konjunktivit",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "artemeter",
-              "name": "Artemeter",
-              "url": "/drugs/artemeter/"
-            },
-            {
-              "slug": "fosphenytoin",
-              "name": "Fosphenytoin",
-              "url": "/drugs/fosphenytoin/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "isoniazid",
-              "name": "Isoniazid",
-              "url": "/drugs/isoniazid/"
-            },
-            {
-              "slug": "loperamide",
-              "name": "Loperamide",
-              "url": "/drugs/loperamide/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
@@ -23647,86 +23702,6 @@
       ]
     },
     {
-      "id": "8cdb4a157349",
-      "title": "Eurocash i Storlien och Svinesund återkallar butiksmald färs efter påvisad salmonella - Cision News",
-      "published": "2026-12-01T13:59:53+00:00",
-      "sources": [
-        {
-          "name": "Cision News",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQck9YZzFueHM5WjhoMjhXQm9OUVlnTU1mbjlZTnlVNklQWkgxZEFkUjhhejhCRnFaekZ6RzFfUXpZOVkxUE41NzJKWXJmQURVV21jcENyN1FoblBCaEtDQU9xS1pkU1c5NGFWT2RIOWhTaWRWVmdQSTVsTXFTOFJfVk1QMUJuUUFuSThIZmFLMFVmUTRQOTlmb3NYZmpWTXJaeWVDUVJnTk9VUlFtTmNhZFNLRWRjYkN4N2h2clJuUS11NzQtdFlNMnctNlY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a623ae7e2f02",
-      "title": "JUST NU: Köttfärs återkallas – risk för salmonella - Marcus Oscarsson",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Marcus Oscarsson",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEpyQXdNZkhLVXRNZDNFUm5KYXZ4QVNZdHRzUW1UVFpmQks1eTQzUm1ZNC1lX3pEMTVOZDhMX3A3a0ZGOHJ2dllyU3JnX1dBSWJna1BjTkdnbWU1MGJxUHI1bU9ad1FZSU1QNWZhdjJmcTZSa09NclRBcEZadmduQXdR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9754ec9487e7",
       "title": "Christines son dog i ovanliga sjukdomen meningokocker: ”Tragiskt” - TV4 Nyheterna",
       "published": "2026-12-03T15:21:56+00:00",
@@ -25191,106 +25166,6 @@
       ]
     },
     {
-      "id": "b4a0a54f8e2c",
-      "title": "Förebygga stroke under kallt väder: Ignorera inte tidiga tecken.",
-      "published": "2026-12-01T11:39:16+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGpOYXhXTUYzSkhmdklIelB2d3NRa3NZLXpmaTR1TE5NckhCYy1GOTRUNUVFYlg2RDlhamVzbG5FSV9SVXVZYjlYS3ZMdUVJQ1Npc0NfLUpWMWRUNjRiSFk3eUNpN08zaEdDX1lYWVpSbnM3bWFGNmxUQlZDVkJxQW5hWWc1M25McGFqOGxkaXlHZUR1N2l3U2piR3VvUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "stroke",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2b627482d03e",
-      "title": "Återkallar butiksmald färs – kan bära på salmonella",
-      "published": "2026-12-01T14:28:27+00:00",
-      "sources": [
-        {
-          "name": "Östersunds-Posten",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6OVF3SnNkRVBiQWVKczBXaTNoaklxcTlmalA5UVp6LWFJbW1kOEoycjM5ZU9sZlpldkptcHdSUXBpdU8xaUprS0R1bnR0UExsdzJGMGE0S05QREgxdWhFc0FiMjI4bXFsblZlVHEyQWdWRzVZM0FIUFBYTlc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            },
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a5b7d5c2b894",
-      "title": "Ridterapi kan hjälpa personer med schizofreni",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Land.se",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tazhlUGpXR0VDTGRDVVlKX0w1Um1FMWpRVEpkdDhiZ2JXVTgtQVJvNkdpR2l0UkRzZUpfSTBySW9UUFZ3WTIzZWYtRC1QNWp3UlZHT1lmdmFQYVhvWlBiZU9ZZWdpMjR0QkI2ZktLcDI1QjgxMW5YMHpZUHhPUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofreni",
-          "related_drugs": [
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c33766dfb481",
       "title": "Theresia nekas adhd-utredning: ”Jag missköter inte mitt jobb” - Sveriges Radio",
       "published": "2026-12-03T06:33:56+00:00",
@@ -25926,186 +25801,6 @@
       ]
     },
     {
-      "id": "b64447793ee4",
-      "title": "AbbVies Ubrelvy uppnår primära och sekundära effektmått i fas 3-studie av menstruell migrän",
-      "published": "2026-12-01T14:37:37+00:00",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0pyS2tsUkh6NHhJYXl2WWdWdGtoQVZ4R2trWWQxd1Vpbk9HUlhlVC12Slp5T3phMFpoQ3RSQmVVcExhY2VfaGFSYzc2bHRNTGh2VWlLWVJmdENzWFEtaEdaeGxRdnBvWk5TeGFZNFRjT1dLOTVhMXZqNWdvNVd2dWtWZGdGN1BnZGpaZVppMlNsME5B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrän",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clonidine",
-              "name": "Clonidine",
-              "url": "/drugs/clonidine/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "ethanol",
-              "name": "Ethanol",
-              "url": "/drugs/ethanol/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lynestrenol",
-              "name": "Lynestrenol",
-              "url": "/drugs/lynestrenol/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "mexiletine",
-              "name": "Mexiletine",
-              "url": "/drugs/mexiletine/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "rocuronium",
-              "name": "Rocuronium",
-              "url": "/drugs/rocuronium/"
-            },
-            {
-              "slug": "ropivacaine",
-              "name": "Ropivacaine",
-              "url": "/drugs/ropivacaine/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "tapentadol",
-              "name": "Tapentadol",
-              "url": "/drugs/tapentadol/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2cdbd5a8b6cc",
       "title": "Kristerssons regering blir mer beroende av utskotten - Sveriges Radio",
       "published": "2026-12-03T22:04:18+00:00",
@@ -26471,31 +26166,6 @@
       ]
     },
     {
-      "id": "4a118ad96074",
-      "title": "Enklaste huskuren mot urinvägsinfektion funkar!",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Land.se",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHFBU1p6bEVUTFVHdEJSRTY3ZVQxZ1h6MHZfNE00eXgtRDlJN05TVnZ5VGU2OGlnTzlYbUZqeXdjRDV0Vjhkdm8yN0RmbEIwdnpwVTRDelpRc2xRMnFWM1U3cjR5NGNGUnJYcXVMOHYxcXY2N0JMNDlkaXZpVzNYdnlTczc5ZjZtTWlKbQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "Urinvägsinfektion",
-          "related_drugs": [
-            {
-              "slug": "micafungin",
-              "name": "Micafungin",
-              "url": "/drugs/micafungin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "94e75d6ea2dc",
       "title": "Medan en ung man var inlagd på sjukhus för ryggsmärtor upptäcktes oväntat en sällsynt tumör i tunntarmen.",
       "published": "2026-12-02T11:48:53+00:00",
@@ -26693,81 +26363,6 @@
         {
           "name": "Svenska Epoch Times",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cbd56224cbe1",
-      "title": "Autism och adhd hos kvinnor: Stödbehoven kvarstår i vuxen ålder - Göteborgs universitet",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Göteborgs universitet",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5"
         }
       ],
       "keywords": [

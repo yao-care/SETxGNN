@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Rivaroxaban. 4 förutsagda indikationer."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Rivaroxaban?">
-<strong>Rivaroxaban</strong> har för närvarande <strong>25 nyhetsartiklar</strong> och 4 förutsagda indikationer.
+<strong>Rivaroxaban</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 4 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rivaroxaban med 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (25)
+## Relaterade nyheter (26)
 
 ### [Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
 
@@ -45,6 +45,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Rivaroxaban med 
 <span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
+
+---
+
+### [Mannen blev chockad när han upptäckte att han hade leukemi, eftersom han trodde att hans gikt hade återfallit.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbFFIWXBXMmdwejZyd0NGRmozTFZHYUdhNEZubUhJaEc4aUhuQ3UtSGVsc0d0MUpIYlNQY1dXcHhoemFUTkxGRng4Qk1aM3F1bGlCWEUyemg1MzJOcHNwb0pDOExHSjZjakdwOFdiM3RMY2IweEJEdXZlSjVpX3F3ZmZ3WnVOXzN5TFBGRG5DMW9jR2U5MUpVMEN0ZEZ6d00?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gikt</span>
+
+<span class="news-basis">Koppling: “Gikt” → förutsagd indikation ”Gikt (gout)” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbFFIWXBXMmdwejZyd0NGRmozTFZHYUdhNEZubUhJaEc4aUhuQ3UtSGVsc0d0MUpIYlNQY1dXcHhoemFUTkxGRng4Qk1aM3F1bGlCWEUyemg1MzJOcHNwb0pDOExHSjZjakdwOFdiM3RMY2IweEJEdXZlSjVpX3F3ZmZ3WnVOXzN5TFBGRG5DMW9jR2U5MUpVMEN0ZEZ6d00?oc=5)
 
 ---
 

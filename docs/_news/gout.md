@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om Gikt (gout)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om Gikt (gout). 3 artiklar, 8 relaterade läkemedel."
+description: "Hälsonyheter om Gikt (gout). 4 artiklar, 8 relaterade läkemedel."
 permalink: /news/gout/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Gikt (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Gikt (gout)?">
-<strong>Gikt (gout)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 8 relaterade läkemedel.
+<strong>Gikt (gout)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 8 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”Gikt” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (4)
+
+### [Mannen blev chockad när han upptäckte att han hade leukemi, eftersom han trodde att hans gikt hade återfallit.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbFFIWXBXMmdwejZyd0NGRmozTFZHYUdhNEZubUhJaEc4aUhuQ3UtSGVsc0d0MUpIYlNQY1dXcHhoemFUTkxGRng4Qk1aM3F1bGlCWEUyemg1MzJOcHNwb0pDOExHSjZjakdwOFdiM3RMY2IweEJEdXZlSjVpX3F3ZmZ3WnVOXzN5TFBGRG5DMW9jR2U5MUpVMEN0ZEZ6d00?oc=5)
+
+2026-12-27
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbFFIWXBXMmdwejZyd0NGRmozTFZHYUdhNEZubUhJaEc4aUhuQ3UtSGVsc0d0MUpIYlNQY1dXcHhoemFUTkxGRng4Qk1aM3F1bGlCWEUyemg1MzJOcHNwb0pDOExHSjZjakdwOFdiM3RMY2IweEJEdXZlSjVpX3F3ZmZ3WnVOXzN5TFBGRG5DMW9jR2U5MUpVMEN0ZEZ6d00?oc=5)
+
+---
 
 ### [Kombinerar traditionell och modern medicin vid behandling av gikt och stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXZlY2I3SFcyekhSaXZCUVRjcURnZEZsV3VpUmdHTkRKTERBeFVYWkpjVzZsZkE1VzNDdmJaUmVwWURYanZpU25rMXduWG1TY29NTVVmdlM4bEE2VU5hQ3RiY1otRFk5MUhMbkQ4MTMtdXI4dmRBU2I0cU01OF9RLVBrNFFlSlVyT1hOdzVxMnJocm8?oc=5)
 

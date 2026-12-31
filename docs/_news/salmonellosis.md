@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om salmonella (salmonellosis)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om salmonella (salmonellosis). 12 artiklar, 4 relaterade läkemedel."
+description: "Hälsonyheter om salmonella (salmonellosis). 9 artiklar, 4 relaterade läkemedel."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 4 relaterade läkemedel.
+<strong>salmonella (salmonellosis)</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 4 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”salmonella” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (12)
+## Relaterade nyheter (9)
 
 ### [Axfood, Kronägg, Lidl och Ica återkallar ägg. Detta efter att salmonella upptäckts. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2hGR1ZFR2JqeFhCME9aQXVReTZTaW5PQ2JsSm9WbjlZT21tTjE5VjVXQk9zNGJMRmVfcVFyS255c0R6Z0N5MWQ0em1RUHRzRTNGNEdxajVNUEJSSnRSVkpZOVNDeERXbFpXTmZFeVM1anh6T09TTXNhVV9Dbi1PSU1QQUlTRUoyNzdxUnUyaw?oc=5)
 
@@ -104,30 +104,6 @@ Källa: [Bota Sot](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMF85UThI
 2026-12-02
 
 Källa: [Nyheter24](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlY2Y0V3REgwY3c4OU4wQ3RIVWYtc3lsLWJvMl9SSGotRXFwOUFhdFoyMS1lRzlXX3VqRWY0c1FSRWIxaW9jV3hSWlBBd0ZfODdrbkdFRTdWaXJudFdFOFVMX0FXdEVKeDlnbWV0cnhEcWRFdnpEdDBsMXZVMVNId0ZyQkJJSUdWeXlNOHlTcXB5UF80X25UeDlqZEpMdVctVmpXMks5a0s?oc=5)
-
----
-
-### [Återkallar butiksmald färs – kan bära på salmonella](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6OVF3SnNkRVBiQWVKczBXaTNoaklxcTlmalA5UVp6LWFJbW1kOEoycjM5ZU9sZlpldkptcHdSUXBpdU8xaUprS0R1bnR0UExsdzJGMGE0S05QREgxdWhFc0FiMjI4bXFsblZlVHEyQWdWRzVZM0FIUFBYTlc?oc=5)
-
-2026-12-01
-
-Källa: [Östersunds-Posten](https://news.google.com/rss/articles/CBMifEFVX3lxTFB6OVF3SnNkRVBiQWVKczBXaTNoaklxcTlmalA5UVp6LWFJbW1kOEoycjM5ZU9sZlpldkptcHdSUXBpdU8xaUprS0R1bnR0UExsdzJGMGE0S05QREgxdWhFc0FiMjI4bXFsblZlVHEyQWdWRzVZM0FIUFBYTlc?oc=5)
-
----
-
-### [Eurocash i Storlien och Svinesund återkallar butiksmald färs efter påvisad salmonella - Cision News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQck9YZzFueHM5WjhoMjhXQm9OUVlnTU1mbjlZTnlVNklQWkgxZEFkUjhhejhCRnFaekZ6RzFfUXpZOVkxUE41NzJKWXJmQURVV21jcENyN1FoblBCaEtDQU9xS1pkU1c5NGFWT2RIOWhTaWRWVmdQSTVsTXFTOFJfVk1QMUJuUUFuSThIZmFLMFVmUTRQOTlmb3NYZmpWTXJaeWVDUVJnTk9VUlFtTmNhZFNLRWRjYkN4N2h2clJuUS11NzQtdFlNMnctNlY?oc=5)
-
-2026-12-01
-
-Källa: [Cision News](https://news.google.com/rss/articles/CBMizAFBVV95cUxQck9YZzFueHM5WjhoMjhXQm9OUVlnTU1mbjlZTnlVNklQWkgxZEFkUjhhejhCRnFaekZ6RzFfUXpZOVkxUE41NzJKWXJmQURVV21jcENyN1FoblBCaEtDQU9xS1pkU1c5NGFWT2RIOWhTaWRWVmdQSTVsTXFTOFJfVk1QMUJuUUFuSThIZmFLMFVmUTRQOTlmb3NYZmpWTXJaeWVDUVJnTk9VUlFtTmNhZFNLRWRjYkN4N2h2clJuUS11NzQtdFlNMnctNlY?oc=5)
-
----
-
-### [JUST NU: Köttfärs återkallas – risk för salmonella - Marcus Oscarsson](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEpyQXdNZkhLVXRNZDNFUm5KYXZ4QVNZdHRzUW1UVFpmQks1eTQzUm1ZNC1lX3pEMTVOZDhMX3A3a0ZGOHJ2dllyU3JnX1dBSWJna1BjTkdnbWU1MGJxUHI1bU9ad1FZSU1QNWZhdjJmcTZSa09NclRBcEZadmduQXdR?oc=5)
-
-2026-12-01
-
-Källa: [Marcus Oscarsson](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEpyQXdNZkhLVXRNZDNFUm5KYXZ4QVNZdHRzUW1UVFpmQks1eTQzUm1ZNC1lX3pEMTVOZDhMX3A3a0ZGOHJ2dllyU3JnX1dBSWJna1BjTkdnbWU1MGJxUHI1bU9ad1FZSU1QNWZhdjJmcTZSa09NclRBcEZadmduQXdR?oc=5)
 
 ---
 

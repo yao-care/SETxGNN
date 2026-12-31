@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Baclofen?">
-<strong>Baclofen</strong> har för närvarande <strong>46 nyhetsartiklar</strong> och 2 förutsagda indikationer.
+<strong>Baclofen</strong> har för närvarande <strong>45 nyhetsartiklar</strong> och 2 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Baclofen med de 
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (46)
+## Relaterade nyheter (45)
 
 ### [”Jättebra om fler får prova adhd-läkemedel”](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi11YmZzeEdnemdDNXViVjdIbV9DdlYzeXoxb0JvWVRwZ0ExcERmWmJJcUZ2V2diaG52cGQ3WHQzOFhna1dRRXdFOHhyVmZ6b0VzYWh5WEJPQkVqSE9Ra2tZcFNaWlhGUmYweWFFcjdOOHVUeGZDU05tTTJTMVZRQg?oc=5)
 
@@ -483,16 +483,6 @@ Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiggFBVV95c
 <span class="news-basis">Koppling: “nikotinberoende” → förutsagd indikation ”nicotine dependence” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQVc4U3JLZFhfckVtRm1Sc3NpWTZwNUFQeURoTXFjNlRKeDVrc0N3MFZlYlNlZ3UyS2dKRlpVekFPRlk3S3hDbVVuZnRhRnlrQmJCRXF2Q3hkM1I5Snp1ekJwY3VfRGw5dUhIMEhNWlpQcWhHUl9WRjZpbk1KdHNwYUpJcVVLcExRSFdGSklOZzJhS19zTWdvTms0SnZVWEhteU80Q0RUNkN6bXVBUG5WQQ?oc=5)
-
----
-
-### [Autism och adhd hos kvinnor: Stödbehoven kvarstår i vuxen ålder - Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Göteborgs universitet](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUVmY1N4UFhhbzhfcTdtNUE2R2hKcGdic21yaFdNSl8yV013U3VIZGhTVUxMdXdKYWN1UDdjZTZQNlBzSTJYZzlLbHMxUVJ3LUEyZGNvZnVEVVg3ZFpKaXdMWUg2R250TERMQWRUUTBybkFoZkppMkJxSmIzbWs5eW84dGMyS0JvTjdVYkdTWllUQQ?oc=5)
 
 ---
 
