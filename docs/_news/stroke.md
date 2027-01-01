@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om stroke"
+title: "Nyheter om hjärninfarkt (stroke)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om stroke. 32 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärninfarkt (stroke). 39 artiklar, 1 relaterade läkemedel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# Nyheter om stroke
+# Nyheter om hjärninfarkt (stroke)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om stroke?">
-<strong>stroke</strong> har för närvarande <strong>32 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om hjärninfarkt (stroke)?">
+<strong>hjärninfarkt (stroke)</strong> har för närvarande <strong>39 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”hjärninfarkt” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,71 @@ Den här sidan samlar de senaste hälsonyheterna om ”stroke” och listar sepa
 </ul>
 </div>
 
-## Relaterade nyheter (32)
+## Relaterade nyheter (39)
+
+### [Polisen förde omedelbart mannen som misstänktes ha drabbats av stroke till sjukhus för akutvård.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUwtLXRYdURSYlJCdkZEWHRNMGlKdmxVZGFOam5NZjlsUFRzbC1FMWhMeUlQVnFlTTVRa2ZTaTVKVXNkWmFKTUJnTGFBX0xRX3lEVkpDVnNpbjl3eklPS04zclM2U2tjUG9rSDlXSFhvQmhJSmRvZDZnR0dzYkcyQk9hUE9qRkJOTTJhc2JrSWEzTElGOHc?oc=5)
+
+2027-01-01
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUwtLXRYdURSYlJCdkZEWHRNMGlKdmxVZGFOam5NZjlsUFRzbC1FMWhMeUlQVnFlTTVRa2ZTaTVKVXNkWmFKTUJnTGFBX0xRX3lEVkpDVnNpbjl3eklPS04zclM2U2tjUG9rSDlXSFhvQmhJSmRvZDZnR0dzYkcyQk9hUE9qRkJOTTJhc2JrSWEzTElGOHc?oc=5)
+
+---
+
+### [Snabb hjälp till personer som visar tecken på stroke sprider en positiv bild av poliser.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUm95YVBtUVhZdzBlUXZLYjdudzJxcnNSeDZMYU5BUEFvV1BxT19OZG81M0xJbG9xRU11cHBpbTdiRkRERXBoQjJpZVBfOXJhNFUxWmFtQjh3N29NdmlxQ2hhVVU1N19NajVzeld2Y0IzNDA1Yml1N3RQbGJJSDBTVW9Cb2NxNnVkSDk1MkE1UFl4dnZ1OXllcExobHZzQUpkcW5pSk1VOEFiemVaYVBYblNzWDBCT3Jt?oc=5)
+
+2027-01-01
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUm95YVBtUVhZdzBlUXZLYjdudzJxcnNSeDZMYU5BUEFvV1BxT19OZG81M0xJbG9xRU11cHBpbTdiRkRERXBoQjJpZVBfOXJhNFUxWmFtQjh3N29NdmlxQ2hhVVU1N19NajVzeld2Y0IzNDA1Yml1N3RQbGJJSDBTVW9Cb2NxNnVkSDk1MkE1UFl4dnZ1OXllcExobHZzQUpkcW5pSk1VOEFiemVaYVBYblNzWDBCT3Jt?oc=5)
+
+---
+
+### [En pappa som säljer traditionella vietnamesiska kakor i Ho Chi Minh-staden försörjer sina fyra barn och tar hand om sin fru som drabbades av en stroke.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xHdjFxUXVqR0E0NE9sN0g2UXRkVFYyRGppYWFkYWFrd3NPYnVIRnJDUHFuVkZPX1V4YWxGczkwVnhXd19kZ0ZtR0RGNUp3T1BDNk41UURXYm9jeUxuaVEyV3k3UWJxVlo2Ri1DNm1UTTV4OWJMUUY1MlZrQ3lCY3J4UXNWN1ZsNlRacGk1QXJMUQ?oc=5)
+
+2026-12-31
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xHdjFxUXVqR0E0NE9sN0g2UXRkVFYyRGppYWFkYWFrd3NPYnVIRnJDUHFuVkZPX1V4YWxGczkwVnhXd19kZ0ZtR0RGNUp3T1BDNk41UURXYm9jeUxuaVEyV3k3UWJxVlo2Ri1DNm1UTTV4OWJMUUY1MlZrQ3lCY3J4UXNWN1ZsNlRacGk1QXJMUQ?oc=5)
+
+---
+
+### [Läkare varnar för en ökning av stroke bland små barn på grund av kallt väder.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnlwVTZueTZxbzlBd0FQcXBfRVhkMUpsSDZlNC00eV95dGY2WTNhX0YyMzlUSjB3OEJrb0JEQkRwWW5PdkM2VURNd21aaUJTeXZEcmxfOFB0eUdRTldMWldENjN4NUNpMFpuWTZhbk1qUFdaZlo1MWoxbHVzeDFpM01uSXdhNUo5ekpiTFcyVm5BNWFqOERkUmw5SDY2TGVWVkdkaXhR?oc=5)
+
+2026-12-31
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnlwVTZueTZxbzlBd0FQcXBfRVhkMUpsSDZlNC00eV95dGY2WTNhX0YyMzlUSjB3OEJrb0JEQkRwWW5PdkM2VURNd21aaUJTeXZEcmxfOFB0eUdRTldMWldENjN4NUNpMFpuWTZhbk1qUFdaZlo1MWoxbHVzeDFpM01uSXdhNUo5ekpiTFcyVm5BNWFqOERkUmw5SDY2TGVWVkdkaXhR?oc=5)
+
+---
+
+### [Hjärninfarkt hos barn är ofta plötslig och farlig; vad bör föräldrar vara medvetna om?](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmZiaFRxX1ktdjMxb1RvT2FNRV9tRHU3dnhYTjdSY0djQ2pQWDlOU0UzVEQ5b3BYSUdRbXpWcVB4QkxlYU5NN0xVN0Fsak9LZ1hnUTQzS3JUaEg4T1YzcExETnR2N3FrZ3FJdkNBNS1NZkk4SzdIVXQ4NmlhNXd1UWxIemNXNXFjRnFVY2RYZllaZV9sMkdjcQ?oc=5)
+
+2026-12-31
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmZiaFRxX1ktdjMxb1RvT2FNRV9tRHU3dnhYTjdSY0djQ2pQWDlOU0UzVEQ5b3BYSUdRbXpWcVB4QkxlYU5NN0xVN0Fsak9LZ1hnUTQzS3JUaEg4T1YzcExETnR2N3FrZ3FJdkNBNS1NZkk4SzdIVXQ4NmlhNXd1UWxIemNXNXFjRnFVY2RYZllaZV9sMkdjcQ?oc=5)
+
+---
+
+### [Förmaksflimmer och risk för stroke](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LSnJfZGxzanVoc3N4MVZaZGhjT1dxelpSZy1GdnVGdEYxbGF4YVM1SEVxZWdtU2RUcmdpMWNLb21hZHE2MDF5c2NqUGRoYWdfVFBMX2tEb2xaNmlVSl9IWTlmOA?oc=5)
+
+2026-12-31
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LSnJfZGxzanVoc3N4MVZaZGhjT1dxelpSZy1GdnVGdEYxbGF4YVM1SEVxZWdtU2RUcmdpMWNLb21hZHE2MDF5c2NqUGRoYWdfVFBMX2tEb2xaNmlVSl9IWTlmOA?oc=5)
+
+---
+
+### [Frode, 2, fick en stroke – nu leker han igen](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUS1YWXRPZFRRVFNLR2tzbUdaT1YyVkVUVlpVcDBaNndHUldWeXdMRlNMRFo5djZNZ2I3U0VfRXJkZktJRlRHaXdSTUcyQzlrWWhrYlJSSVhMZlpxZVpVZVgzcE9WZ3h5RzJsaEdKMmsxQVBfZEpRcDhaRHpSSzgwYmpqR0htX19JeWRfUWNVbkNWYXRiWEo5RjBUbVZtQjJWc0UydVVUd1BqcXdYcUpB?oc=5)
+
+2026-12-31
+
+Källa: [Norran](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUS1YWXRPZFRRVFNLR2tzbUdaT1YyVkVUVlpVcDBaNndHUldWeXdMRlNMRFo5djZNZ2I3U0VfRXJkZktJRlRHaXdSTUcyQzlrWWhrYlJSSVhMZlpxZVpVZVgzcE9WZ3h5RzJsaEdKMmsxQVBfZEpRcDhaRHpSSzgwYmpqR0htX19JeWRfUWNVbkNWYXRiWEo5RjBUbVZtQjJWc0UydVVUd1BqcXdYcUpB?oc=5)
+
+---
+
+### [Basilararterieocklusion: En farlig typ av stroke som kan orsaka skador på hjärnstammen.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWWpBOHdGNlRaYmw2bGp3cWVUdV8wMl9sNnV0N0pESG0tX1hxLU0wQV9HNVl5bTFmR2ZVY1F6M3ZIcVBYZ0l6dklvUFVCNGRrZC1haHZHYUtScDNxekYtcVF4MmVMeElmdWt6VWxnQW16RjJOM3lUTkU1QllGTnVGNllUaWEtOWpRRDRjV0c2bC1HRWtjV3dHMHFwRmRxb2tBeWZmTw?oc=5)
+
+2026-12-31
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWWpBOHdGNlRaYmw2bGp3cWVUdV8wMl9sNnV0N0pESG0tX1hxLU0wQV9HNVl5bTFmR2ZVY1F6M3ZIcVBYZ0l6dklvUFVCNGRrZC1haHZHYUtScDNxekYtcVF4MmVMeElmdWt6VWxnQW16RjJOM3lUTkU1QllGTnVGNllUaWEtOWpRRDRjV0c2bC1HRWtjV3dHMHFwRmRxb2tBeWZmTw?oc=5)
+
+---
 
 ### [Bussen transporterade mannen som drabbats av stroke till akutmottagningen.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckFScDlwUWFBYkVYSjE5am14Ym1RZDNZRFdMUzVubE5ZajRhR2JvbDVCbHdvQ2Q4ZWtOeTB5VEZZd2FrTDY4aUVEMDVBZXR6Sjd4NXJzMld2VVZ5eW9wMmtDS0phQnh4aHhidjZaMWg1MjRkdHB3Y2hRUm5iOWt0c1dRdk5ZX2pC?oc=5)
 
@@ -277,14 +341,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOamp0SH
 2026-12-09
 
 Källa: [Oskarshamns-Nytt](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGsxNDBpb3ZEYUdmRWJJSVRoXzliUDRZdkhBTEVaTk1MZlkzVFM3U0FIN0dsazNaYVBrTEFMcmJWTWw1SGpxUExMa2N0TVp5YzVsRk03Q2dsQnpGR0ZfQ1lVVmVhdUdpb3JKaWZhWm12MnJkMEFiTEdrTHNSTVd1STJGTm03bEh2Z01xNA?oc=5)
-
----
-
-### [Ångest ökar risken för stroke med 71 %: Hjärtpatienter bör inte vara självbelåtna.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEVvRmVXTkNGaERzMnlIdEx5cWZlaXdZNjNqNW9jZ3VsTXdQZzh2RGlUMHZuS1VEYTFfVlNtUlc2eFZ5VjJ6YWN3TFlGd3pHZzlSTXRsNnJ5RW1ncllyR3hsamFrMXFRQmJLYlVBNDJqd1VGV2wycEp6ZnNOR0pLb3ZYbWlXWEJSMG9aVGk3NmQ?oc=5)
-
-2026-12-02
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEVvRmVXTkNGaERzMnlIdEx5cWZlaXdZNjNqNW9jZ3VsTXdQZzh2RGlUMHZuS1VEYTFfVlNtUlc2eFZ5VjJ6YWN3TFlGd3pHZzlSTXRsNnJ5RW1ncllyR3hsamFrMXFRQmJLYlVBNDJqd1VGV2wycEp6ZnNOR0pLb3ZYbWlXWEJSMG9aVGk3NmQ?oc=5)
 
 ---
 

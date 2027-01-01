@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 19 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 20 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (19)
+## Relaterade nyheter (20)
+
+### [Vaccin mot vattkoppor införs i barnvaccinationsprogrammet](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVDVoRHpYLW1SUXhGRkZDcWt6UWpKYXd0NUJOcVM1cmNmZE00M3ZROUtwanpZc1RGTFBFTkNncUpRdnEzOU1CVWZOOXZzWm5FNnh0MVNnQnViejBDaGxSY19tdjFVRG9Tdi1QV1VTaktjbGczWEx5NUF4YlBCdzNEb3ppamdHLUJsN2xJWXU4Snp6QQ?oc=5)
+
+2027-01-01
+
+Källa: [Örebronyheter](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVDVoRHpYLW1SUXhGRkZDcWt6UWpKYXd0NUJOcVM1cmNmZE00M3ZROUtwanpZc1RGTFBFTkNncUpRdnEzOU1CVWZOOXZzWm5FNnh0MVNnQnViejBDaGxSY19tdjFVRG9Tdi1QV1VTaktjbGczWEx5NUF4YlBCdzNEb3ppamdHLUJsN2xJWXU4Snp6QQ?oc=5)
+
+---
+
+### [Vaccinering mot vattkoppor drar igång i Markaryd](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
+
+2026-12-31
+
+Källa: [laholmstidning.se](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
+
+---
 
 ### [Vattkoppor, abort och beredskapslager påverkas av nya lagar 2027 - Dagens Medicin](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRXaVVHMFBzbUg0cm5yVnQ2OVQ4dzZQQzQtVEgtUjVKVklkVk9PSnBvYlI3RTVLZ1dieW5aLU5STkdnZUx1WHJfaTJjelhqRzVqQjZUVXNrMTJVbWYxb2h0am92Y3liRFFWUHJZNXlnLXVsQTVfT0QtdmhnSkJ0M3J3aXdSd0tDbWNQWHNxdGE1MTM4SUhmUkNpbEtZWWtHSlp4S3hfRldTcjgxUTBKY29JbDFqZFJqMVE?oc=5)
 
@@ -45,14 +61,6 @@ Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdT
 2026-12-30
 
 Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5)
-
----
-
-### [Vaccinering mot vattkoppor drar igång i Markaryd](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
-
-2026-12-29
-
-Källa: [laholmstidning.se](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3lqR3JyRjcxVHZvczFBU0p5dDYyTzhmVks5NndXOWxaVGdPcTV5TkVveHZsR29fc2U2RnBMOWgyUUtiQVphZmd6cEZLMllVZmNyQkxNMEFuN1hfWHRvZm93V01ZdmU5SFV5WVVpT0RqY09NUk5zbDRKWFprZWdUM3BnN2tiRU5qQUd5S1ZBem9EU2pVMHdsVjlBZFQ?oc=5)
 
 ---
 

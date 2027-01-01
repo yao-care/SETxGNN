@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <ul>
 <li><strong>Evidensnivå</strong>: L4</li>
 <li><strong>Förutsagda indikationer (10)</strong>:<ul>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 hjärtsvikt</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 hjärtsjukdom</span></li>
 <li>Laubry-Pezzi syndrome</li>
 <li>Pierre Robin syndrome associated with a chromosomal anomaly</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (30)
+## Relaterade nyheter (28)
 
 ### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
 
@@ -321,26 +321,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUF
 <span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5)
-
----
-
-### [Relief Cardiovascular avslutar serie B-finansiering på 62 miljoner dollar för studier av hjärtsvikt](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05uTDRUYXpLcURXalFHZWRQMEZKMVRjM0JUVnBINjNKSmcyN3N0SXEtLW9OdVN5Um9uMlBFNUR2TXJrZHJLcUVJcXppaUxRWEN3c0FTblFKVld3eWRkVHlYUGxNdFlBUm9DOGNLRDZleW0xZzFsbVFocktvMUZRQm1TSmJxZmZNSk9oNVN0MzV3cjI1aHMtbmh3Z1hpM0ZjSzB1a2Zn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hjärtsvikt</span>
-
-<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
-
-Källa: [Securities.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05uTDRUYXpLcURXalFHZWRQMEZKMVRjM0JUVnBINjNKSmcyN3N0SXEtLW9OdVN5Um9uMlBFNUR2TXJrZHJLcUVJcXppaUxRWEN3c0FTblFKVld3eWRkVHlYUGxNdFlBUm9DOGNLRDZleW0xZzFsbVFocktvMUZRQm1TSmJxZmZNSk9oNVN0MzV3cjI1aHMtbmh3Z1hpM0ZjSzB1a2Zn?oc=5)
-
----
-
-### [Plötslig andnöd, cyanos, höger hjärtsvikt: Se upp för lungemboli.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hjärtsvikt</span>
-
-<span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5)
 
 ---
 

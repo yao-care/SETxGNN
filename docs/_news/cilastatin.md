@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Cilastatin. 9 förutsagda indikationer."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Cilastatin?">
-<strong>Cilastatin</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Cilastatin</strong> har för närvarande <strong>9 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Cilastatin med d
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (9)
 
 ### [Orbital abscess på grund av komplikationer av bihåleinflammation.](https://news.google.com/rss/articles/CBMib0FVX3lxTE9jWWpRNWt0SXkyb0xYZjZ5ejhrR1RzcnlMR21pdXl2SVpiUWxFbC1nX1prWWZJOXA4ZUgwOTBfMDVXdUx1cjhrVU80alZhV1hyaDJobHZnOUxZN2UwYjJFcjVrZGVqbU5DTk1YejQzOA?oc=5)
 
@@ -130,26 +130,6 @@ Källa: [Nyheter24](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlhlZ1d
 <span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDBVcmJhdXFOR2I1RElBZmNrTmxjWUR5WUwzUGtMbC0zZUc0VThXam01aGUyYkgwSU9MNmJpdHRsbmpYbV81azlPVDRFc056dGpIUnBVWjZGMUxwdjRnR19jM0dyc1dhZUNzbm4wdzk0TEk2aG1xS1puZENyM05wcFdwSmRMbktQRnl2YQ?oc=5)
-
----
-
-### [Helmimi me ushqim: Salmonella në sallatë, i çoi 23 veta në spital - Bota Sot](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMF85UThIMVRrQUNDS2l0NXV3RE51VlVzVll5RkMxRDRCUW1PNE1jbTZMdmZacFcwSEFydXEzYkY1SklUM1BVcVJlTjZmZlp2Q2hqZHEzQWpVYVFjcy1TNjFCR2h3RWxxQUNlWjdhbXdFTnZDNVBzZmtOc2xfZTBLa3psYlJxR3k1MnFaOE0tTUE4TmNiaU8zTWVCREp4ZF9FUTVRTFVJTW1EdlU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
-
-Källa: [Bota Sot](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMF85UThIMVRrQUNDS2l0NXV3RE51VlVzVll5RkMxRDRCUW1PNE1jbTZMdmZacFcwSEFydXEzYkY1SklUM1BVcVJlTjZmZlp2Q2hqZHEzQWpVYVFjcy1TNjFCR2h3RWxxQUNlWjdhbXdFTnZDNVBzZmtOc2xfZTBLa3psYlJxR3k1MnFaOE0tTUE4TmNiaU8zTWVCREp4ZF9FUTVRTFVJTW1EdlU?oc=5)
-
----
-
-### [Flera sorters köttfärs återkallas – kan innehålla salmonella](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlY2Y0V3REgwY3c4OU4wQ3RIVWYtc3lsLWJvMl9SSGotRXFwOUFhdFoyMS1lRzlXX3VqRWY0c1FSRWIxaW9jV3hSWlBBd0ZfODdrbkdFRTdWaXJudFdFOFVMX0FXdEVKeDlnbWV0cnhEcWRFdnpEdDBsMXZVMVNId0ZyQkJJSUdWeXlNOHlTcXB5UF80X25UeDlqZEpMdVctVmpXMks5a0s?oc=5)
-
-2026-12-02 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Koppling: “salmonella” → förutsagd indikation ”salmonellosis” (L5)</span>
-
-Källa: [Nyheter24](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlY2Y0V3REgwY3c4OU4wQ3RIVWYtc3lsLWJvMl9SSGotRXFwOUFhdFoyMS1lRzlXX3VqRWY0c1FSRWIxaW9jV3hSWlBBd0ZfODdrbkdFRTdWaXJudFdFOFVMX0FXdEVKeDlnbWV0cnhEcWRFdnpEdDBsMXZVMVNId0ZyQkJJSUdWeXlNOHlTcXB5UF80X25UeDlqZEpMdVctVmpXMks5a0s?oc=5)
 
 ---
 

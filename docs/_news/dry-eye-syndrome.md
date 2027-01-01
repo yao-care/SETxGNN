@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om torra ögon (dry eye syndrome)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om torra ögon (dry eye syndrome). 1 artiklar, 2 relaterade läkemedel."
+description: "Hälsonyheter om torra ögon (dry eye syndrome). 2 artiklar, 2 relaterade läkemedel."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om torra ögon (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om torra ögon (dry eye syndrome)?">
-<strong>torra ögon (dry eye syndrome)</strong> har för närvarande <strong>1 nyhetsartiklar</strong> och 2 relaterade läkemedel.
+<strong>torra ögon (dry eye syndrome)</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 2 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”torra ögon” och listar
 </ul>
 </div>
 
-## Relaterade nyheter (1)
+## Relaterade nyheter (2)
+
+### [Här köper du ögondroppar och produkter för torra ögon bäst online 2027](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkpvYmF2UmRfSXpfblJLNHJ0RGNDVW5EVVBKVkJONmlRWnhRVU1aX3NrTFJDU2ttUG9lN3NXMGRrYjQ5Y3ZRbVVwZlNHaElMUjhJTW4tb01ZS05rUWtoRk1QbmNIZzVmLVVDUHhQOVFfLVpwa240b3hLdGtIeHhhTkcxb1BteXI3cEtjU19LRjlSb2pQX2c?oc=5)
+
+2026-12-31
+
+Källa: [Finanstid](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkpvYmF2UmRfSXpfblJLNHJ0RGNDVW5EVVBKVkJONmlRWnhRVU1aX3NrTFJDU2ttUG9lN3NXMGRrYjQ5Y3ZRbVVwZlNHaElMUjhJTW4tb01ZS05rUWtoRk1QbmNIZzVmLVVDUHhQOVFfLVpwa240b3hLdGtIeHhhTkcxb1BteXI3cEtjU19LRjlSb2pQX2c?oc=5)
+
+---
 
 ### [Anna Sahlin tar vaginalkräm i ansiktet – mot torra ögon - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdjB3MGxTT2JzN3JIQjhHbklybVA1cFdsazVvT1Z6MGwyVVU3dmM4SWlXVjVTN1VWd1hvbFIwRVBPMGpBODZDckFzNlBXekFsc2ZsbkxLSGJMV2ltWVc4QXNrcElxSUUyd2pOT1Jtb0ctQUM1cEw4cWRYMl94SlVLLWo2RlhWVVItejZQRGdHQ1luTlhNenRmTjI4YlNPTHQzNFBHdGFhNzgtYVA1R0FaQVgyRzE?oc=5)
 

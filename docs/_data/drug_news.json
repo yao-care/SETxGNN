@@ -3,17 +3,17 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Nyheter om Acetylcysteine",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Nyheter om torra ögon (dry eye syndrome)",
+      "count": 2
     },
     {
       "url": "/news/pharyngitis/",
       "title": "Nyheter om halsfluss (pharyngitis)",
       "count": 2
-    },
-    {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "Nyheter om torra ögon (dry eye syndrome)",
-      "count": 1
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -73,12 +73,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheter om Amikacin",
-      "count": 9
+      "count": 7
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 9
+      "count": 7
     }
   ],
   "/drugs/amiodarone/": [
@@ -97,12 +97,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nyheter om Amlodipine",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nyheter om hjärnblödning (intracerebral hemorrhage)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/ampicillin/": [
@@ -376,12 +376,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheter om Cilastatin",
-      "count": 11
+      "count": 9
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 9
+      "count": 7
     },
     {
       "url": "/news/sinusitis/",
@@ -536,17 +536,17 @@
     {
       "url": "/news/cysteine/",
       "title": "Nyheter om Cysteine",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Nyheter om torra ögon (dry eye syndrome)",
+      "count": 2
     },
     {
       "url": "/news/pharyngitis/",
       "title": "Nyheter om halsfluss (pharyngitis)",
       "count": 2
-    },
-    {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "Nyheter om torra ögon (dry eye syndrome)",
-      "count": 1
     }
   ],
   "/drugs/cytarabine/": [
@@ -559,18 +559,6 @@
       "url": "/news/cancer/",
       "title": "Nyheter om tumör (cancer)",
       "count": 50
-    }
-  ],
-  "/drugs/dalbavancin/": [
-    {
-      "url": "/news/dalbavancin/",
-      "title": "Nyheter om Dalbavancin",
-      "count": 1
-    },
-    {
-      "url": "/news/infectious-mononucleosis/",
-      "title": "Nyheter om kyssjuka (infectious mononucleosis)",
-      "count": 1
     }
   ],
   "/drugs/dapoxetine/": [
@@ -758,12 +746,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 32
+      "count": 39
     },
     {
       "url": "/news/stroke/",
-      "title": "Nyheter om stroke",
-      "count": 32
+      "title": "Nyheter om hjärninfarkt (stroke)",
+      "count": 39
     }
   ],
   "/drugs/droperidol/": [
@@ -915,12 +903,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Nyheter om Famciclovir",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/chickenpox/",
       "title": "Nyheter om vattkoppor (chickenpox)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1089,12 +1077,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheter om Imipenem",
-      "count": 11
+      "count": 9
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 9
+      "count": 7
     },
     {
       "url": "/news/sinusitis/",
@@ -1465,12 +1453,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "Nyheter om Niclosamide",
-      "count": 30
+      "count": 28
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nyheter om hjärt-kärlsjukdom (heart disease)",
-      "count": 30
+      "count": 28
     }
   ],
   "/drugs/nitrofurantoin/": [
@@ -1725,12 +1713,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Nyheter om Ramipril",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nyheter om hjärnblödning (intracerebral hemorrhage)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/rifabutin/": [
@@ -1991,12 +1979,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Nyheter om Telmisartan",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nyheter om hjärnblödning (intracerebral hemorrhage)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/tenoxicam/": [
@@ -2110,12 +2098,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nyheter om Vancomycin",
-      "count": 9
+      "count": 7
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 9
+      "count": 7
     }
   ],
   "/drugs/vinblastine/": [

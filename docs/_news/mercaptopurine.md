@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Mercaptopurine. 8 förutsagda indikationer."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Mercaptopurine
@@ -72,6 +72,26 @@ Källa: [Dagens.se](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDJscFQ
 
 ---
 
+### [En anmärkningsvärd operation utfördes på en 4 dagar gammal bebis med en massiv tumör som vägde mer än hälften av sin kroppsvikt.](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0IybURGUnEydXVkX1BHbUdheTktT05yTjNMbXk2OGo2anFmYk5XZnJ1cUpjdkhDV0tHX2V0QktiM003RnlnRzZBaWRNMDh4NS1idjdiRkR6RDkwUUlxMVd5WjVDT090OFBMdE9nb3JyV2hJbU9rLVJKMDZDeEZsTlNsbThReWJNdFZQRnVNS0wzNmNQNWoxcE9FOEVPWk1PWVN3LUdDcjhISkpsTko1emhIdDhLMWJNMUZINlpENjZlOWVs?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”myeloid leukemia” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0IybURGUnEydXVkX1BHbUdheTktT05yTjNMbXk2OGo2anFmYk5XZnJ1cUpjdkhDV0tHX2V0QktiM003RnlnRzZBaWRNMDh4NS1idjdiRkR6RDkwUUlxMVd5WjVDT090OFBMdE9nb3JyV2hJbU9rLVJKMDZDeEZsTlNsbThReWJNdFZQRnVNS0wzNmNQNWoxcE9FOEVPWk1PWVN3LUdDcjhISkpsTko1emhIdDhLMWJNMUZINlpENjZlOWVs?oc=5)
+
+---
+
+### [En 26-årig gravid kvinna bär på en 2,5 kg tung tumör i buken.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1J3dVJZZmotcTdubjNaQU1lVUtpeVl2WldCY1hkTUtqZHBZWDMtREJGTFRRRFozMHJxcW4wQk9xTDhCNkJvejBtX1VpdnlRVmR4THJjbHZlSHVobTUyMnVlTXQ5Z3lzM3dfZldqUWVNdWxOWk9ZYzZxc0V2aUJOdVUyTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”myeloid leukemia” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1J3dVJZZmotcTdubjNaQU1lVUtpeVl2WldCY1hkTUtqZHBZWDMtREJGTFRRRFozMHJxcW4wQk9xTDhCNkJvejBtX1VpdnlRVmR4THJjbHZlSHVobTUyMnVlTXQ5Z3lzM3dfZldqUWVNdWxOWk9ZYzZxc0V2aUJOdVUyTQ?oc=5)
+
+---
+
 ### [Få vet att champinjoner kan orsaka cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWJvXzlBUnU4cEw4U3lWVms1WjhyamRqQjdxQzBRYmVIRUNBREFGV1ZaWjQwekRMU1VETkYwWHdZRkZoY05TbDJoaVZvV1lDZjdOMjdnOVpJYllLbDJWS0w1ZXF5MmhXeHVyRTdUeU55M3hhN25wQ2F0aDNGT0lLVGc2QV9hTnNWODVJdGNIRkdlVEx0NjEwTVBPU1F1bnh1N0hzeHFfNHQ3aWQwaldaVV91eC1LLVVvcmc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span>
@@ -89,6 +109,16 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWJ
 <span class="news-basis">Koppling: “cancer” → förutsagd indikation ”myeloid leukemia” (L2)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRERPMFljY0xxUE1yOUl3eV9DY1FtNjFNQ1RvU1F5MHluRG84NW41Zi03U3JSVnh3MDZxSDlOTy1GMkJQMlByMDRnS3FyMV9FSXd6eTVzWkRsVExKWG0wWXA4VTZNMXVFZTZlcDNPU21mb0lHeXBFS3dBaS1ra01TU212dUhfT0xlbTd5UnFZYw?oc=5)
+
+---
+
+### [En mirakulös operation lyckades avlägsna en tumör som vägde hälften av det nyföddas kroppsvikt.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYnp4aWRyMW5ZcFU0U3NNcnRPZG9UNjV3UVhfeVRiVmFqZGNnbFJhMXc3YUJSOTdKdGdWZ1o5ekpXZzRMTVk0TU5XTVQ2akM3cUQzVVU0QWZlaU1VSjJFSGlBX0FJNldweExrbHozTDZvcmpnMFB5NU83MU1ZeE5wbXlVZFZNN1VrRkJ6WDNwajQ5LV9GNUZUYmxHWElmWVJibFFVYnA0a184SjNKVU9CQg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumör</span>
+
+<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”myeloid leukemia” (L2)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNYnp4aWRyMW5ZcFU0U3NNcnRPZG9UNjV3UVhfeVRiVmFqZGNnbFJhMXc3YUJSOTdKdGdWZ1o5ekpXZzRMTVk0TU5XTVQ2akM3cUQzVVU0QWZlaU1VSjJFSGlBX0FJNldweExrbHozTDZvcmpnMFB5NU83MU1ZeE5wbXlVZFZNN1VrRkJ6WDNwajQ5LV9GNUZUYmxHWElmWVJibFFVYnA0a184SjNKVU9CQg?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmZtLU
 <span class="news-basis">Koppling: “tumör” → förutsagd indikation ”myeloid leukemia” (L2)</span>
 
 Källa: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE90REhUUG11cDF2Rnk0UFhRTDFLS1pxV2RRTmlHN3l4ajltdm14aFN0UUFDOExMNFBTbFlXVk05V3JTV1BrbW1IazE3VkNybDBTZDVYQ0x3dmpudURVU216M1VyVzlSX0U5T2I4Nkh4dTF3eXJ2TTlTNw?oc=5)
-
----
-
-### [En nästan 10 cm stor tumör brast i buken på en 6 månader gammal pojke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”myeloid leukemia” (L2)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGlBVUV4TjU5azI5eHl2Q0lKYmpfeEpWSmp2VG5qbjVkc0VpcC02WTAwcXB5R2FTcDQtS1V2aGtHLTd1STZZeTd0UVRKMEIyVV92T3hPeGRaYmUyNzRnYU9NVnU3RnFGbmY0WXJ2LVllSGo5S2dydGMzTTlUQm9PQ3Rhcw?oc=5)
-
----
-
-### [Läkare opererade bort fel tumör – kvinna tvingades till tre operationer - SVT Nyheter](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFozSDNLSE5BUHpCYWFkTkFVdjF0V3VERnZ3YVBaNUtSN2RQeHA4UjNhX3N2Q3kzRjl6c0dRaWFVUFVuREdWMzVXeXJ1TXQ4OTA4YUVCUHFac1pfTVN1NzNBZVhJNEZycEM0SXN5c0pJeGhick1MOFpFc3BpMDNhSXlwdDM1SlJJLWRXeTlLejF2T3d1Rjl2Si1FT2sxVm5MSmIyQ3FDZmJfLVgzVlNRYQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tumör</span>
-
-<span class="news-basis">Koppling: “tumör” → förutsagd indikation ”myeloid leukemia” (L2)</span>
-
-Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFozSDNLSE5BUHpCYWFkTkFVdjF0V3VERnZ3YVBaNUtSN2RQeHA4UjNhX3N2Q3kzRjl6c0dRaWFVUFVuREdWMzVXeXJ1TXQ4OTA4YUVCUHFac1pfTVN1NzNBZVhJNEZycEM0SXN5c0pJeGhick1MOFpFc3BpMDNhSXlwdDM1SlJJLWRXeTlLejF2T3d1Rjl2Si1FT2sxVm5MSmIyQ3FDZmJfLVgzVlNRYQ?oc=5)
-
----
-
-### [Experterna svarade på frågor om cancer - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFFnbmlHLTlER0l5YW9NUjd5UXExRFIzX2Jhamp0RDRtTHFMLThrVnFvc1pVTklTR0g4Xy1Kd0t5RFNESkZTbXI3UGtVMDZHUFc1QlRjby1UNWdvTjJMMUhmYXJKckFuYUVqV01sSE8zNkxkTG1yYksxSGxjSk5YTmtqNFVlTUZBREVqcE5wVzh2NW1i?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Koppling: “cancer” → förutsagd indikation ”myeloid leukemia” (L2)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFFnbmlHLTlER0l5YW9NUjd5UXExRFIzX2Jhamp0RDRtTHFMLThrVnFvc1pVTklTR0g4Xy1Kd0t5RFNESkZTbXI3UGtVMDZHUFc1QlRjby1UNWdvTjJMMUhmYXJKckFuYUVqV01sSE8zNkxkTG1yYksxSGxjSk5YTmtqNFVlTUZBREVqcE5wVzh2NW1i?oc=5)
 
 ---
 

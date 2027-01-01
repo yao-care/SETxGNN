@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om hjärt-kärlsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 30 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 28 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärt-kärlsjukdom (heart disease)?">
-<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärt-kärlsjukdom” oc
 </ul>
 </div>
 
-## Relaterade nyheter (30)
+## Relaterade nyheter (28)
 
 ### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
 
@@ -253,22 +253,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUF
 2026-12-03
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5)
-
----
-
-### [Relief Cardiovascular avslutar serie B-finansiering på 62 miljoner dollar för studier av hjärtsvikt](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05uTDRUYXpLcURXalFHZWRQMEZKMVRjM0JUVnBINjNKSmcyN3N0SXEtLW9OdVN5Um9uMlBFNUR2TXJrZHJLcUVJcXppaUxRWEN3c0FTblFKVld3eWRkVHlYUGxNdFlBUm9DOGNLRDZleW0xZzFsbVFocktvMUZRQm1TSmJxZmZNSk9oNVN0MzV3cjI1aHMtbmh3Z1hpM0ZjSzB1a2Zn?oc=5)
-
-2026-12-02
-
-Källa: [Securities.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05uTDRUYXpLcURXalFHZWRQMEZKMVRjM0JUVnBINjNKSmcyN3N0SXEtLW9OdVN5Um9uMlBFNUR2TXJrZHJLcUVJcXppaUxRWEN3c0FTblFKVld3eWRkVHlYUGxNdFlBUm9DOGNLRDZleW0xZzFsbVFocktvMUZRQm1TSmJxZmZNSk9oNVN0MzV3cjI1aHMtbmh3Z1hpM0ZjSzB1a2Zn?oc=5)
-
----
-
-### [Plötslig andnöd, cyanos, höger hjärtsvikt: Se upp för lungemboli.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5)
-
-2026-12-02
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5)
 
 ---
 

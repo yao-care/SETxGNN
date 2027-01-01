@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Acetylcysteine. 10 förutsagda indikationer."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Acetylcysteine?">
-<strong>Acetylcysteine</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Acetylcysteine</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Acetylcysteine m
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (5)
+
+### [Här köper du ögondroppar och produkter för torra ögon bäst online 2027](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkpvYmF2UmRfSXpfblJLNHJ0RGNDVW5EVVBKVkJONmlRWnhRVU1aX3NrTFJDU2ttUG9lN3NXMGRrYjQ5Y3ZRbVVwZlNHaElMUjhJTW4tb01ZS05rUWtoRk1QbmNIZzVmLVVDUHhQOVFfLVpwa240b3hLdGtIeHhhTkcxb1BteXI3cEtjU19LRjlSb2pQX2c?oc=5)
+
+2026-12-31 <span class="news-indication-tag">torra ögon</span>
+
+<span class="news-basis">Koppling: “torra ögon” → förutsagd indikation ”Torrt öga-syndrom (dry eye syndrome)” (L5)</span>
+
+Källa: [Finanstid](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkpvYmF2UmRfSXpfblJLNHJ0RGNDVW5EVVBKVkJONmlRWnhRVU1aX3NrTFJDU2ttUG9lN3NXMGRrYjQ5Y3ZRbVVwZlNHaElMUjhJTW4tb01ZS05rUWtoRk1QbmNIZzVmLVVDUHhQOVFfLVpwa240b3hLdGtIeHhhTkcxb1BteXI3cEtjU19LRjlSb2pQX2c?oc=5)
+
+---
 
 ### [Christinas halsfluss slutade med amputerade armar och ben - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpRek5ab19aWkxvYS1td2VDdkFWWTFPeXNNRlBBckNsWFJ4elFWTHEwZXpRRzlVNFNSMU5RYXh0dk00Q1pVbGRTNjBCa1ZkSXFYS0psU1ZncF9VT0h1cVhGbjRyQ3Q4ZHNkeVNoYVBLdkFnQ2ktZlFwd3RXMzhNQmFNYTQybl9vekJRRkM1VlJCRV9hWHp5eE1hTE1sQ1hKTExodEx1NDBhdw?oc=5)
 

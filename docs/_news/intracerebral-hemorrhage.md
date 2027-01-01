@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjärnblödning (intracerebral hemorrhage)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärnblödning (intracerebral hemorrhage). 22 artiklar, 3 relaterade läkemedel."
+description: "Hälsonyheter om hjärnblödning (intracerebral hemorrhage). 23 artiklar, 3 relaterade läkemedel."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om hjärnblödning (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärnblödning (intracerebral hemorrhage)?">
-<strong>hjärnblödning (intracerebral hemorrhage)</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 3 relaterade läkemedel.
+<strong>hjärnblödning (intracerebral hemorrhage)</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 3 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärnblödning” och li
 </ul>
 </div>
 
-## Relaterade nyheter (22)
+## Relaterade nyheter (23)
+
+### [En 27-årig man drabbades av en hjärnblödning på grund av en orsak som unga människor ofta förbiser.](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0VQWWlLZzRxUlBQNkg3TmRhTTJMZDhlaHk2ZFhod0lNeEU0LXZNTjktak93c3dkR1YwT1Y0ZTFMTE11MGw0TlZ3U1J2TnRlbVhoZ3pUdTFwZkxUZTc2ZVRtTnljdzQ0ci1KR0w0NjdTT2t1dkE2NVpXZ2hQSF8wWGJMYVdjYVUzVnlTMkVDLURVY1pFdEdXWnRIYTludw?oc=5)
+
+2027-01-01
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0VQWWlLZzRxUlBQNkg3TmRhTTJMZDhlaHk2ZFhod0lNeEU0LXZNTjktak93c3dkR1YwT1Y0ZTFMTE11MGw0TlZ3U1J2TnRlbVhoZ3pUdTFwZkxUZTc2ZVRtTnljdzQ0ci1KR0w0NjdTT2t1dkE2NVpXZ2hQSF8wWGJMYVdjYVUzVnlTMkVDLURVY1pFdEdXWnRIYTludw?oc=5)
+
+---
 
 ### [Liftvajer lossnade i Härjedalen – man till sjukhus med hjärnblödning - SVT Nyheter](https://news.google.com/rss/articles/CBMirgFBVV95cUxQck5LUS16Y0g3VThHYm1VdlROcURCdHJScUdwanhseDI3a01jSExSd2tUTkxNRVAyR3A3bHhTbGdJV3dyVmlRSVB3T1R4SWtNWGRaYVpScFByOE11Z1dyQ3ZtX29Ya21CRHA5cmFfb0ZJV19PVVgwOVNqc2w2dEFWWU9DYlN4a0JENkY4OGh6emtJeFE0YTVheXU3ZXJ4R1k4eWhkczYwN1Q4a0d0R3c?oc=5)
 

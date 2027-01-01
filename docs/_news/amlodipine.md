@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Amlodipine. 9 förutsagda indikationer."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Amlodipine?">
-<strong>Amlodipine</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Amlodipine</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Amlodipine med d
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (22)
+## Relaterade nyheter (23)
+
+### [En 27-årig man drabbades av en hjärnblödning på grund av en orsak som unga människor ofta förbiser.](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0VQWWlLZzRxUlBQNkg3TmRhTTJMZDhlaHk2ZFhod0lNeEU0LXZNTjktak93c3dkR1YwT1Y0ZTFMTE11MGw0TlZ3U1J2TnRlbVhoZ3pUdTFwZkxUZTc2ZVRtTnljdzQ0ci1KR0w0NjdTT2t1dkE2NVpXZ2hQSF8wWGJMYVdjYVUzVnlTMkVDLURVY1pFdEdXWnRIYTludw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hjärnblödning</span>
+
+<span class="news-basis">Koppling: “hjärnblödning” → förutsagd indikation ”intracerebral hemorrhage” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0VQWWlLZzRxUlBQNkg3TmRhTTJMZDhlaHk2ZFhod0lNeEU0LXZNTjktak93c3dkR1YwT1Y0ZTFMTE11MGw0TlZ3U1J2TnRlbVhoZ3pUdTFwZkxUZTc2ZVRtTnljdzQ0ci1KR0w0NjdTT2t1dkE2NVpXZ2hQSF8wWGJMYVdjYVUzVnlTMkVDLURVY1pFdEdXWnRIYTludw?oc=5)
+
+---
 
 ### [Liftvajer lossnade i Härjedalen – man till sjukhus med hjärnblödning - SVT Nyheter](https://news.google.com/rss/articles/CBMirgFBVV95cUxQck5LUS16Y0g3VThHYm1VdlROcURCdHJScUdwanhseDI3a01jSExSd2tUTkxNRVAyR3A3bHhTbGdJV3dyVmlRSVB3T1R4SWtNWGRaYVpScFByOE11Z1dyQ3ZtX29Ya21CRHA5cmFfb0ZJV19PVVgwOVNqc2w2dEFWWU9DYlN4a0JENkY4OGh6emtJeFE0YTVheXU3ZXJ4R1k4eWhkczYwN1Q4a0d0R3c?oc=5)
 
