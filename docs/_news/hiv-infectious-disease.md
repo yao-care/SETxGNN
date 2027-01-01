@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om aids (hiv infectious disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om aids (hiv infectious disease). 22 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om aids (hiv infectious disease). 24 artiklar, 11 relaterade läkemedel."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om aids (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om aids (hiv infectious disease)?">
-<strong>aids (hiv infectious disease)</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>aids (hiv infectious disease)</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,29 @@ Den här sidan samlar de senaste hälsonyheterna om ”aids” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (22)
+## Relaterade nyheter (24)
+
+### [Läkemedelsföretag chockhöjde priset på aids-medicin med 5 000 procent - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWlhcXIwbU8wS3EzSGVIX0s0Z3E2VkI4RDNrUGxmTUhKOUlud2s3N2pjc2xESWxjcVl6MVNmQ0psMUVUa0Z4Rl9TNTN6NnRMZVJGRHJGdFZubm5tR3lHcXRmZ2ZTMDluN05XUWhXOFNoTGZXYTdtQ1FPVzYtLTZiejdDeW1VUWJFYUhyazFiLUpEVGFBa0UyYXAwdm02R05qaDRJT2ZCb0FFancwNWZFSnp1bmxQUXNIX2c?oc=5)
+
+2026-12-29
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWlhcXIwbU8wS3EzSGVIX0s0Z3E2VkI4RDNrUGxmTUhKOUlud2s3N2pjc2xESWxjcVl6MVNmQ0psMUVUa0Z4Rl9TNTN6NnRMZVJGRHJGdFZubm5tR3lHcXRmZ2ZTMDluN05XUWhXOFNoTGZXYTdtQ1FPVzYtLTZiejdDeW1VUWJFYUhyazFiLUpEVGFBa0UyYXAwdm02R05qaDRJT2ZCb0FFancwNWZFSnp1bmxQUXNIX2c?oc=5)
+
+---
 
 ### [Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
 
 2026-12-29
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
+
+---
+
+### [Prinsessan Christina får Guldarken 2025 för sina insatser inom hiv och aids - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODVJSjJXWG05ZEctVDFxbzhrLVJYcnNqVDVtSGx4aTJkNUFmeW9ZbTNWSUFiTEliT1dpbTM0RFZVbW41NEM2SloxY3VXRjRnTFRVM2p6aFExaWhaOHVJaUFYZlViX3lOZ3FEa2thblp0SDNPWlVLYmt3cDItZFhYYk9vckx6dlJHNlhodFQ2UW53aDcwaDFsa3BIWndEYjZ2a2JKWi1rdU56OXBWQXZmdmF2QndnVUliRDdzdjFQTGtwZw?oc=5)
+
+2026-12-27
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODVJSjJXWG05ZEctVDFxbzhrLVJYcnNqVDVtSGx4aTJkNUFmeW9ZbTNWSUFiTEliT1dpbTM0RFZVbW41NEM2SloxY3VXRjRnTFRVM2p6aFExaWhaOHVJaUFYZlViX3lOZ3FEa2thblp0SDNPWlVLYmt3cDItZFhYYk9vckx6dlJHNlhodFQ2UW53aDcwaDFsa3BIWndEYjZ2a2JKWi1rdU56OXBWQXZmdmF2QndnVUliRDdzdjFQTGtwZw?oc=5)
 
 ---
 

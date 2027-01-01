@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Cabazitaxel. 10 förutsagda indikationer."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Cabazitaxel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Cabazitaxel?">
-<strong>Cabazitaxel</strong> har för närvarande <strong>22 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Cabazitaxel</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Cabazitaxel med 
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (22)
+## Relaterade nyheter (24)
+
+### [Läkemedelsföretag chockhöjde priset på aids-medicin med 5 000 procent - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWlhcXIwbU8wS3EzSGVIX0s0Z3E2VkI4RDNrUGxmTUhKOUlud2s3N2pjc2xESWxjcVl6MVNmQ0psMUVUa0Z4Rl9TNTN6NnRMZVJGRHJGdFZubm5tR3lHcXRmZ2ZTMDluN05XUWhXOFNoTGZXYTdtQ1FPVzYtLTZiejdDeW1VUWJFYUhyazFiLUpEVGFBa0UyYXAwdm02R05qaDRJT2ZCb0FFancwNWZFSnp1bmxQUXNIX2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWlhcXIwbU8wS3EzSGVIX0s0Z3E2VkI4RDNrUGxmTUhKOUlud2s3N2pjc2xESWxjcVl6MVNmQ0psMUVUa0Z4Rl9TNTN6NnRMZVJGRHJGdFZubm5tR3lHcXRmZ2ZTMDluN05XUWhXOFNoTGZXYTdtQ1FPVzYtLTZiejdDeW1VUWJFYUhyazFiLUpEVGFBa0UyYXAwdm02R05qaDRJT2ZCb0FFancwNWZFSnp1bmxQUXNIX2c?oc=5)
+
+---
 
 ### [Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
 
@@ -51,6 +61,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Cabazitaxel med 
 <span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5)
+
+---
+
+### [Prinsessan Christina får Guldarken 2025 för sina insatser inom hiv och aids - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODVJSjJXWG05ZEctVDFxbzhrLVJYcnNqVDVtSGx4aTJkNUFmeW9ZbTNWSUFiTEliT1dpbTM0RFZVbW41NEM2SloxY3VXRjRnTFRVM2p6aFExaWhaOHVJaUFYZlViX3lOZ3FEa2thblp0SDNPWlVLYmt3cDItZFhYYk9vckx6dlJHNlhodFQ2UW53aDcwaDFsa3BIWndEYjZ2a2JKWi1rdU56OXBWQXZmdmF2QndnVUliRDdzdjFQTGtwZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODVJSjJXWG05ZEctVDFxbzhrLVJYcnNqVDVtSGx4aTJkNUFmeW9ZbTNWSUFiTEliT1dpbTM0RFZVbW41NEM2SloxY3VXRjRnTFRVM2p6aFExaWhaOHVJaUFYZlViX3lOZ3FEa2thblp0SDNPWlVLYmt3cDItZFhYYk9vckx6dlJHNlhodFQ2UW53aDcwaDFsa3BIWndEYjZ2a2JKWi1rdU56OXBWQXZmdmF2QndnVUliRDdzdjFQTGtwZw?oc=5)
 
 ---
 
