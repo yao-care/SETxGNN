@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om håravfall (alopecia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om håravfall (alopecia). 14 artiklar, 10 relaterade läkemedel."
+description: "Hälsonyheter om håravfall (alopecia). 13 artiklar, 10 relaterade läkemedel."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om håravfall (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om håravfall (alopecia)?">
-<strong>håravfall (alopecia)</strong> har för närvarande <strong>14 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+<strong>håravfall (alopecia)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 10 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”håravfall” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (14)
+## Relaterade nyheter (13)
 
 ### [Fler och fler unga människor söker läkarvård för håravfall och skallighet.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
 
@@ -142,14 +142,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd
 2026-12-03
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
-
----
-
-### [Håravfall var alopecia – nu vill Lykke sprida kunskap - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
-
-2026-12-02
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
 
 ---
 

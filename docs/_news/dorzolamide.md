@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dorzolamide. 7 förutsagda indikationer."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <li><strong>Förutsagda indikationer (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 håravfall</span></li>
 <li>diffuse alopecia areata</li>
 <li>congestive heart failure</li>
 <li>Akut pulmonell hjärtsjukdom (acute pulmonary heart disease)</li>
@@ -39,7 +39,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (19)
+## Relaterade nyheter (17)
 
 ### [Fler och fler unga människor söker läkarvård för håravfall och skallighet.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
 
@@ -208,26 +208,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd
 <span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
-
----
-
-### [Att rädda ett barn med kritisk andningssvikt på grund av septisk chock.](https://news.google.com/rss/articles/CBMifkFVX3lxTFB0c0ViYmN0M0tLSTFwNm9qRGRER3ZWY0R4MjZQdmFkV25ZMWZDTVB3bkNLS3FCNmJtTE1LOHY5elY1aG15MVFwNVI3U3psYmM5UkJKa05SSzJWUnFGOFI2ODdNN29xdUlVOVJPWHA1M2tGTk5aSFktVGtfblAwZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">andningssvikt</span>
-
-<span class="news-basis">Koppling: “andningssvikt” → förutsagd indikation ”respiratory failure” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTFB0c0ViYmN0M0tLSTFwNm9qRGRER3ZWY0R4MjZQdmFkV25ZMWZDTVB3bkNLS3FCNmJtTE1LOHY5elY1aG15MVFwNVI3U3psYmM5UkJKa05SSzJWUnFGOFI2ODdNN29xdUlVOVJPWHA1M2tGTk5aSFktVGtfblAwZw?oc=5)
-
----
-
-### [Håravfall var alopecia – nu vill Lykke sprida kunskap - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Koppling: “alopecia” → förutsagd indikation ”alopecia” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVVvM0pGalBMZHVEbUlNWDF2Z1l6ZHB4ZmtTakliWGhyekpHTkt0Z1V1YmMxSjBvVkk5aHF3T2U5T1FmRnZGMzlGUE1fbWJDOGJyWXUwTm9fREpYVTVvcUg4eGtfVVpsX3JqWUtCbmxHRHExRjBPbndVU2RQLWhUY3k2TER6dFBScjB5OHkwTExGc0ZnUjRlX1JQWEJtQWJ0SUE?oc=5)
 
 ---
 

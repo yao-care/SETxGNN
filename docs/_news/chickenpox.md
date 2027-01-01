@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om vattkoppor (chickenpox)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om vattkoppor (chickenpox). 18 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om vattkoppor (chickenpox). 19 artiklar, 1 relaterade läkemedel."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om vattkoppor (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om vattkoppor (chickenpox)?">
-<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>18 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>vattkoppor (chickenpox)</strong> har för närvarande <strong>19 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”vattkoppor” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (18)
+## Relaterade nyheter (19)
+
+### [Vattkoppor, abort och beredskapslager påverkas av nya lagar 2027 - Dagens Medicin](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRXaVVHMFBzbUg0cm5yVnQ2OVQ4dzZQQzQtVEgtUjVKVklkVk9PSnBvYlI3RTVLZ1dieW5aLU5STkdnZUx1WHJfaTJjelhqRzVqQjZUVXNrMTJVbWYxb2h0am92Y3liRFFWUHJZNXlnLXVsQTVfT0QtdmhnSkJ0M3J3aXdSd0tDbWNQWHNxdGE1MTM4SUhmUkNpbEtZWWtHSlp4S3hfRldTcjgxUTBKY29JbDFqZFJqMVE?oc=5)
+
+2026-12-31
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRXaVVHMFBzbUg0cm5yVnQ2OVQ4dzZQQzQtVEgtUjVKVklkVk9PSnBvYlI3RTVLZ1dieW5aLU5STkdnZUx1WHJfaTJjelhqRzVqQjZUVXNrMTJVbWYxb2h0am92Y3liRFFWUHJZNXlnLXVsQTVfT0QtdmhnSkJ0M3J3aXdSd0tDbWNQWHNxdGE1MTM4SUhmUkNpbEtZWWtHSlp4S3hfRldTcjgxUTBKY29JbDFqZFJqMVE?oc=5)
+
+---
 
 ### [Då blir vaccin mot vattkoppor gratis för barn i Sverige - Sveriges Radio](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5)
 

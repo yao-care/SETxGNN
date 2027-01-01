@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 44 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 47 artiklar, 11 relaterade läkemedel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>44 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>47 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ Den här sidan samlar de senaste hälsonyheterna om ”ADHD” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (44)
+## Relaterade nyheter (47)
+
+### [Ökning av adhd-diagnoser hos medelålders kvinnor i Stockholm - Sveriges Radio](https://news.google.com/rss/articles/CBMingFBVV95cUxNV2pfSVI1Q0N3aS1LbjVMUTVmRjVPVlkyZy1Id21pbjQ0aVhzVUNGQlFkVlNKVDBKSHgybnZYV2ttZVY0SjZrX2Q2NW9TaS14N3V0RXpuWFJTcG5KYllVSDlydG13N1dXMDhmV0E1akZ6V0ZiUUpHa1lsa1VPVHRiaTlvZXpCdnNtMUpBMnFhTUd1WjRaanVleWJxbkdJZw?oc=5)
+
+2027-01-01
+
+Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMingFBVV95cUxNV2pfSVI1Q0N3aS1LbjVMUTVmRjVPVlkyZy1Id21pbjQ0aVhzVUNGQlFkVlNKVDBKSHgybnZYV2ttZVY0SjZrX2Q2NW9TaS14N3V0RXpuWFJTcG5KYllVSDlydG13N1dXMDhmV0E1akZ6V0ZiUUpHa1lsa1VPVHRiaTlvZXpCdnNtMUpBMnFhTUd1WjRaanVleWJxbkdJZw?oc=5)
+
+---
+
+### [Nya riktlinjer för vård vid adhd och autism - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzZwQUxCQlZEOUh6UWluZ1VlQ011Sm1YRDJKOWtvSVQwcVRiMGZna2hhX1F1T1JaZkZnN0FLSXhNaFJJMEh6SDFlYkpScC1kTU5TcXBSakNBUERCd2pDTGhaQUkySkE2T2ZkcjVjcTdVSjJQVUxILTlWaTBRWTVTYkliRjNPa2tweGg0el94d0N6Y0p3UmY0?oc=5)
+
+2026-12-31
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzZwQUxCQlZEOUh6UWluZ1VlQ011Sm1YRDJKOWtvSVQwcVRiMGZna2hhX1F1T1JaZkZnN0FLSXhNaFJJMEh6SDFlYkpScC1kTU5TcXBSakNBUERCd2pDTGhaQUkySkE2T2ZkcjVjcTdVSjJQVUxILTlWaTBRWTVTYkliRjNPa2tweGg0el94d0N6Y0p3UmY0?oc=5)
+
+---
+
+### [Adhd-klinik lånade ut miljoner till godisfabrik – gick i konkurs](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdm8zVnZja25ybXFUakRHYzVyV2Z4d1BiVjVJRlUxUjd5cmVZWGFwdURKeU5qb01hSXZXUkxGQllzR0ZMNTlqc0VaUHlhaE5kcXltS3kwc0luemw1cFJzNXRheEw5VGJMbWZyX2RveDJhWjE5QXN6Znd4SFZDTzBhWmozQQ?oc=5)
+
+2026-12-30
+
+Källa: [Nu.se](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdm8zVnZja25ybXFUakRHYzVyV2Z4d1BiVjVJRlUxUjd5cmVZWGFwdURKeU5qb01hSXZXUkxGQllzR0ZMNTlqc0VaUHlhaE5kcXltS3kwc0luemw1cFJzNXRheEw5VGJMbWZyX2RveDJhWjE5QXN6Znd4SFZDTzBhWmozQQ?oc=5)
+
+---
+
+### [Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
+
+2026-12-30
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
+
+---
+
+### [Unga i Skåne blev av med sin adhd-diagnos – Blekinge säger nej till satsning - Blekinge Läns Tidning](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkk4Si1Bb090aWk3dFpRN1BYM19NMzZtbWN0aFZhb1BITFBGUGVFaXlFSDAwU0ZPb3k1d0ctbXNOUXlpcERsSEVwWlVTdHhUWjhBMjBkNWI1bTdvTHZlTk9ITi1XTDFyeWNOYWRoOEREYWhRU01vLXN1YzhmUG1oYjJXWmR1cFFueThjQTcwTmJGUmdadjN5RWluVEdJckhESVdxTg?oc=5)
+
+2026-12-30
+
+Källa: [Blekinge Läns Tidning](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkk4Si1Bb090aWk3dFpRN1BYM19NMzZtbWN0aFZhb1BITFBGUGVFaXlFSDAwU0ZPb3k1d0ctbXNOUXlpcERsSEVwWlVTdHhUWjhBMjBkNWI1bTdvTHZlTk9ITi1XTDFyeWNOYWRoOEREYWhRU01vLXN1YzhmUG1oYjJXWmR1cFFueThjQTcwTmJGUmdadjN5RWluVEdJckhESVdxTg?oc=5)
+
+---
 
 ### [”Jättebra om fler får prova adhd-läkemedel”](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi11YmZzeEdnemdDNXViVjdIbV9DdlYzeXoxb0JvWVRwZ0ExcERmWmJJcUZ2V2diaG52cGQ3WHQzOFhna1dRRXdFOHhyVmZ6b0VzYWh5WEJPQkVqSE9Ra2tZcFNaWlhGUmYweWFFcjdOOHVUeGZDU05tTTJTMVZRQg?oc=5)
 
@@ -135,14 +175,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N
 2026-12-24
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFl4WVQxR2I5NkVoVk9RdkZQYVcwcUtSaVRfSlVfSkV6Q24xRjR2RU42UG90Y1ZBVFZBUlBWY0lfSnVXVlNvaUNMWGp3ZWZPSU9oN3d0UmNlVGN0Zmlua25KNmtxNUYtT1VCRlNDbnZlblVwUHhYbmh4ZE1xNFdra0l5YUxPa3hfWmVGQw?oc=5)
-
----
-
-### [Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
-
-2026-12-24
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5)
 
 ---
 
@@ -383,14 +415,6 @@ Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUl
 2026-12-03
 
 Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW9sV3ZTMEM0Y0oyQkptVW1ZNGxpdXFmZ0VIMUZhU0FMS2V6THhyVVhRbDBmY3FjcGE1eW14bU9yWHpWV1ZrQV9LamJDX3FPS0J3Z0pTams1d1hrMW45TEhCcmxHdDZDd3JhdVhNRkN1bnBVUno0MG5YLXdudjlMdFpFVVpaQzJuMFQzVDhYZnRfOGxa?oc=5)
-
----
-
-### [ADHD, relationer och jakten på ett meningsfullt liv - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5)
-
-2026-12-02
-
-Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlJNN19zd19GbFBTV1ROV21iZWtXU28yLXFfcGR1Qld3Q3VYMnk4MXNRa0laZEk5RWFiSGkzSmtpMXFadnhmNlRydFNVWWx4TG4wZGc0RVNWYkRYYWdrZE52UXVlYl9lbFZnUjA4ZXlXdlRLRVBaSzhrVzM0WFRSSWVB?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjärt-kärlsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 31 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 30 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om hjärt-kärlsjukdom (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärt-kärlsjukdom (heart disease)?">
-<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>31 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärt-kärlsjukdom” oc
 </ul>
 </div>
 
-## Relaterade nyheter (31)
+## Relaterade nyheter (30)
 
 ### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
 
@@ -269,14 +269,6 @@ Källa: [Securities.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05
 2026-12-02
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5)
-
----
-
-### [Din kropps form kan avslöja din risk för hjärtsjukdom och diabetes, visar ny studie - Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5)
-
-2026-12-02
-
-Källa: [Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5)
 
 ---
 

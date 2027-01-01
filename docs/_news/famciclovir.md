@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Famciclovir. 9 förutsagda indikationer."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Famciclovir
@@ -42,6 +42,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Famciclovir med 
 </div>
 
 ## Relaterade nyheter (29)
+
+### [Vattkoppor, abort och beredskapslager påverkas av nya lagar 2027 - Dagens Medicin](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRXaVVHMFBzbUg0cm5yVnQ2OVQ4dzZQQzQtVEgtUjVKVklkVk9PSnBvYlI3RTVLZ1dieW5aLU5STkdnZUx1WHJfaTJjelhqRzVqQjZUVXNrMTJVbWYxb2h0am92Y3liRFFWUHJZNXlnLXVsQTVfT0QtdmhnSkJ0M3J3aXdSd0tDbWNQWHNxdGE1MTM4SUhmUkNpbEtZWWtHSlp4S3hfRldTcjgxUTBKY29JbDFqZFJqMVE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">vattkoppor</span>
+
+<span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
+
+Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRXaVVHMFBzbUg0cm5yVnQ2OVQ4dzZQQzQtVEgtUjVKVklkVk9PSnBvYlI3RTVLZ1dieW5aLU5STkdnZUx1WHJfaTJjelhqRzVqQjZUVXNrMTJVbWYxb2h0am92Y3liRFFWUHJZNXlnLXVsQTVfT0QtdmhnSkJ0M3J3aXdSd0tDbWNQWHNxdGE1MTM4SUhmUkNpbEtZWWtHSlp4S3hfRldTcjgxUTBKY29JbDFqZFJqMVE?oc=5)
+
+---
 
 ### [Då blir vaccin mot vattkoppor gratis för barn i Sverige - Sveriges Radio](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5)
 
@@ -320,16 +330,6 @@ Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihgFBVV95cUxOO
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijwFBVV95cUxORjBhSXpKd01FS3lvOW1hVHlYa013Y1J5V2F2Yi1FZGZ6ZTZHNXZpeVp6akFoUVZQZUtYWnkxR2ZhVEIxZnJiRE41eFdLelRaMTd1R0VlcUxDZndHVWtYQmx4Wk10WWpRcjdRMDRQS2ZMT2JPRG9udnpxczFhX1IyOFBES3l0eE5fMGNjd3JPbw?oc=5)
-
----
-
-### [Ny svensk studie om postcovid - TV4 Nyheterna](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXhBZGF3aTE0aUo2M002OWxvUzhYdDZRcm14dDM0VDRhcU1kamdBSl9ydnlwVTBHRHZqbEJ5c1BRdjlYc0JNMS1xdGkzYk1YaGZZUk1kZWRSTEtpN3ZMV1NpUWJpdHlYdHphZWxPb1F1VGpPcnZULVpTWVp5Zmg5dk1Bbkw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">postcovid</span>
-
-<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXhBZGF3aTE0aUo2M002OWxvUzhYdDZRcm14dDM0VDRhcU1kamdBSl9ydnlwVTBHRHZqbEJ5c1BRdjlYc0JNMS1xdGkzYk1YaGZZUk1kZWRSTEtpN3ZMV1NpUWJpdHlYdHphZWxPb1F1VGpPcnZULVpTWVp5Zmg5dk1Bbkw?oc=5)
 
 ---
 

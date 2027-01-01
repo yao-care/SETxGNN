@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om bipolär sjukdom (bipolar disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om bipolär sjukdom (bipolar disorder). 4 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om bipolär sjukdom (bipolar disorder). 3 artiklar, 1 relaterade läkemedel."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om bipolär sjukdom (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om bipolär sjukdom (bipolar disorder)?">
-<strong>bipolär sjukdom (bipolar disorder)</strong> har för närvarande <strong>4 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>bipolär sjukdom (bipolar disorder)</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”bipolär sjukdom” och l
 </ul>
 </div>
 
-## Relaterade nyheter (4)
+## Relaterade nyheter (3)
 
 ### [Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5)
 
@@ -53,14 +53,6 @@ Källa: [Yle Arenan](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YMW9TT3
 2026-12-10
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEFoNzU2UGNXcXpEUXp4Y016bFFiN3N4SFdWYTlzQVY1Qno2dnVwMi1jNXRoLUtkUWstT2I0R1pfbjdfZkNFY0FrU283RU5GUFRWenRsbHlxUzRBbURYMjlrTUxhTjBpc1R4N0VFN3B5ck5HZ2RGcGF2T2JlaU9XYVl5dEU3TnVMQUxtSnltV2cyM0tMazRUamdFUnRJSGk4SWNYTE9uWFVEaTlTUW42VUp5aXdwUzRyRFltMnZSbEJraVlVRWNRcmJFQ0RDZw?oc=5)
-
----
-
-### [Gustav Mandelmann: ”Jag har bipolär sjukdom” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5)
-
-2026-12-02
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjFjM1VzMUdySTdma1JOdnZWMU9uYkhBWjd2MUZvdEtwTFdORV9qdWQ0dk9TQkMyRzZINUFFdHpIdF9BMnZ3RmNWdDFVcTNYeWdISndlbzNOaFJ1RGpoMENtQl85UUZNTFJoLXQ4cUp4RTVpZ2tYZEw4R0JERU5xV0dpdVRUTEw3VlVtQklpcTB1OUZF?oc=5)
 
 ---
 

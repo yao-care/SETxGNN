@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om postcovid (sequela of covid-19)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om postcovid (sequela of covid-19). 11 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om postcovid (sequela of covid-19). 10 artiklar, 1 relaterade läkemedel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om postcovid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om postcovid (sequela of covid-19)?">
-<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>postcovid (sequela of covid-19)</strong> har för närvarande <strong>10 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”postcovid” och listar s
 </ul>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (10)
 
 ### [Karolinska ska kunna ta emot fler med postcovid](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbkprYnFVd3AwUjBoOUJpMGIyVDBGdjVmX1k2MFpwUFJsRk1XUDhLS2ZUZjdtbE5sdFJ1YnVSYk8wYTdwVjdDWGlOTmZRUjdubjJRbUZrXy1QRjhHWVJHUnlqZkVqbUJmQlVBeEF6TjFHNnNGM2kyQTJoUzJtdWc5VUVQQW9yOHBQWG5TVDczX3BsT1RL?oc=5)
 
@@ -109,14 +109,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeG5
 2026-12-03
 
 Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5)
-
----
-
-### [Ny svensk studie om postcovid - TV4 Nyheterna](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXhBZGF3aTE0aUo2M002OWxvUzhYdDZRcm14dDM0VDRhcU1kamdBSl9ydnlwVTBHRHZqbEJ5c1BRdjlYc0JNMS1xdGkzYk1YaGZZUk1kZWRSTEtpN3ZMV1NpUWJpdHlYdHphZWxPb1F1VGpPcnZULVpTWVp5Zmg5dk1Bbkw?oc=5)
-
-2026-12-02
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXhBZGF3aTE0aUo2M002OWxvUzhYdDZRcm14dDM0VDRhcU1kamdBSl9ydnlwVTBHRHZqbEJ5c1BRdjlYc0JNMS1xdGkzYk1YaGZZUk1kZWRSTEtpN3ZMV1NpUWJpdHlYdHphZWxPb1F1VGpPcnZULVpTWVp5Zmg5dk1Bbkw?oc=5)
 
 ---
 

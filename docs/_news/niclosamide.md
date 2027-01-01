@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>31 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>30 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <ul>
 <li><strong>Evidensnivå</strong>: L4</li>
 <li><strong>Förutsagda indikationer (10)</strong>:<ul>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 hjärtsjukdom</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 hjärtsvikt</span></li>
 <li>Laubry-Pezzi syndrome</li>
 <li>Pierre Robin syndrome associated with a chromosomal anomaly</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (31)
+## Relaterade nyheter (30)
 
 ### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
 
@@ -341,16 +341,6 @@ Källa: [Securities.io](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa05
 <span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmtxdmwySFQ4YndueVQtRnVteEtNOTJPaGhNZG1lM19SZ2lRMEF5N3dkMXRIekdJRjdIXzVJV1pDaXhvX3BEQnQ5blY4YmVNUThyc1daeURIMkVsXzVmemFlVVkzR0U2dGRKMkVIcVh4Zm9US0I1RlUyX0tCUklTN3hFVndqaWNPbkJvYVd0ODM1MlNWM0EybFdrXzhIaldm?oc=5)
-
----
-
-### [Din kropps form kan avslöja din risk för hjärtsjukdom och diabetes, visar ny studie - Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hjärtsjukdom</span>
-
-<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
-
-Källa: [Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZBWVlBdF9wejV5NWhVZEtnR3p2dHdsbmZNb2swaWNNVmZtQ19iTlZ2TlluSGhrUVFVZGlGaDIwT3piVXNyaGFjZE1MUkpQSkh2SXNVb2NuX0pfQXZFcTVydlVTbUp4bHlpU2tFNlVTNkkxNEJ1enhYVjB5TGMwemw3LXJRbjZhXzAzVm1jNXNmc2VnbkZ6NUJHRkpueGNBRzVBcmMteC14UQ?oc=5)
 
 ---
 

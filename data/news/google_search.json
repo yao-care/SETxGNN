@@ -1,590 +1,421 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T03:06:35.656623+00:00",
-  "count": 40,
+  "fetched_at": "2027-01-01T11:44:18.283312+00:00",
+  "count": 27,
   "queries": [
-    "Vuxna astrocytära tumörer",
-    "WHIM-syndrom",
-    "X-bunden iktyos",
-    "abdominell graviditet",
-    "acne keloidalis nuchae",
-    "acne vulgaris",
-    "adenosarkom",
-    "afte",
-    "aftösa sår",
-    "aggressiv systemisk mastocytos",
-    "agorafobi",
-    "aids",
-    "akrodysostos",
-    "akut cor pulmonale",
-    "akut konjunktivit",
-    "akut monocytleukemi",
-    "akut porfyri",
-    "akut uratnefropati",
-    "allergisk astma",
-    "allergisk nässelutslag",
-    "allergisk urtikaria",
-    "alopeci",
-    "amenorré",
-    "amöbadysenteri",
-    "anafylaktisk chock",
-    "anafylaxi",
-    "analatresi",
-    "andningssvikt",
-    "aneurysm i hjärnan",
-    "angiodysplasi",
-    "angiolipom",
-    "angioödem",
-    "ankyloserande spondylit",
-    "ansiktsneuralgi",
-    "ansträngningsutlöst anafylaxi",
-    "antisyntetassyndrom",
-    "aortamissbildning",
-    "arbetsutlöst malign hypertermi",
-    "arytmogen högerkammarkardiomyopati",
-    "astrocytom",
-    "atopisk dermatit",
-    "atrofisk vaginit",
-    "badöra",
-    "bakteriell artrit",
-    "barbituratmissbruk",
-    "barnreumatism",
-    "benmärgscancer",
-    "benutväxt",
-    "beroende",
-    "beroende personlighetsstörning",
-    "bihåleinflammation",
-    "bilateral njuragenesi",
-    "bilateral parasagittal parieto-occipital polymikrogyri",
-    "bindhinneinflammation",
-    "binjureadenom",
-    "binjurebarksadenom",
-    "biotinidasbrist",
-    "biotinmetabol sjukdom",
-    "bipolaritet",
-    "bipolär sjukdom"
+    "16p11.2-deletion",
+    "ACE-hämmarinducerat angioödem",
+    "ADHD",
+    "APBD",
+    "ARVC",
+    "Aarskogs syndrom",
+    "Akne",
+    "Akut pulmonell hjärtsjukdom",
+    "Akut smittsam konjunktivit",
+    "Ambras syndrom",
+    "Ambras typ av hypertrichosis universalis congenita",
+    "Anorektal striktur",
+    "BPES",
+    "Bechterews sjukdom",
+    "Benign prostatahyperplasi",
+    "Beta-ketotiolasbrist",
+    "Brennertumör",
+    "Bröstvårtscancer",
+    "CETP-brist",
+    "CPVT",
+    "Carney-komplex",
+    "Carneys komplex",
+    "Cauda equina-syndrom",
+    "Caudaequinaneoplasm",
+    "D-vitaminbrist",
+    "Diffus skleroderma",
+    "Dunbars syndrom",
+    "Duodenal obstruktion",
+    "Ewing-sarkom",
+    "Ewings sarkom",
+    "FNAIT",
+    "Familjär horisontell blickpares med progressiv skolios",
+    "Faryngit",
+    "Fibromatos i tandköttet",
+    "Fokalt stelbensyndrom",
+    "Förhöjt plasmazink",
+    "Förvärvat angioödem",
+    "GAPPS",
+    "Gastropares",
+    "Gikt",
+    "Glanzmanns trombasteni",
+    "Griscellis syndrom",
+    "HBOC",
+    "HIV-sjukdom",
+    "Hirayamas sjukdom",
+    "Hodgkins lymfom",
+    "Hodgkins sjukdom",
+    "Huvudvärkssjukdom",
+    "Hypertrikos",
+    "Hypofyscancer",
+    "Hypotrichosis simplex i hårbotten",
+    "INAD",
+    "IPMN",
+    "Infektiös mellanöreinflammation",
+    "Kallmanns syndrom",
+    "Katekolaminerg polymorf ventrikeltakykardi",
+    "Klassiskt stelmanssyndrom",
+    "Kohlschütter-Tönz syndrom",
+    "Kolobomatös mikroftalmi-rhizomelisk dysplasi-syndrom",
+    "Konjunktivit"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "3b15612b0a3b",
-      "title": "Ger förklaringar och förtydliganden i många \"heta\" frågor. - Vietnam.vn",
-      "published": "2026-12-31T10:51:08+00:00",
-      "summary": "Ger förklaringar och förtydliganden i många \"heta\" frågor.&nbsp;&nbsp;Vietnam.vn",
+      "id": "16fc05414db2",
+      "title": "INSÄNDARE: Sluta hänvisa svårt deprimerade till hälsocentralen - Arbetarbladet",
+      "published": "2027-01-01T07:00:00+00:00",
+      "summary": "INSÄNDARE: Sluta hänvisa svårt deprimerade till hälsocentralen&nbsp;&nbsp;Arbetarbladet",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50THRESWJncGtMalUwSHYyam81bmx1c3JqU2ktcTEzV1puSUIzX1VQUEplV1h2aGc1NUZsQ0pLenpfTEsxd3BYcTdNOXVKTXZsQkw4VG9mR0QtTkVOWjJwTDhnN25IMnlWRE1ndUdR?oc=5"
+          "name": "Arbetarbladet",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUc0dzQ2Wjd3dkNnS2x4QnJYMFdpWlAzbWdYNVpfdFBacVVzdEk1TGJxaDVjSFBwNmdMRVdkRGRSRnRDc0NKdFk2UjcxUXdnOFd1RTBNRExaSmN3X1dtZWNTc1VQN252TGFFdUVzQjlHUXJMMWVsRnBpaWw1SzJVTnluRVlRRmhsWnUzQ1lWcENDcGNTTVE?oc=5"
         }
       ],
-      "query": "aids"
+      "query": "ADHD"
     },
     {
-      "id": "58a15098e3d3",
-      "title": "Det provinsiella centrumet för sjukdomskontroll förebygger proaktivt sjukdomar och förbättrar effektiviteten i förebyggande hälso- och sjukvård. - Vietnam.vn",
-      "published": "2026-12-30T16:29:28+00:00",
-      "summary": "Det provinsiella centrumet för sjukdomskontroll förebygger proaktivt sjukdomar och förbättrar effektiviteten i förebyggande hälso- och sjukvård.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8376b112d872",
+      "title": "Ökning av adhd-diagnoser hos medelålders kvinnor i Stockholm - Sveriges Radio",
+      "published": "2027-01-01T06:03:39+00:00",
+      "summary": "Ökning av adhd-diagnoser hos medelålders kvinnor i Stockholm&nbsp;&nbsp;Sveriges Radio",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUGFQc1A5T1FiNllxaXpWeVRvSDZVd0g4aTJReVdTS1JhYnlhclVqVmlDUlpfbVNPa0NoLUIzNGs5NGhITnE0aVpKSlpDVlFNRVJLa2haWncxVlNUc1hNMHZQMmt4MjhFODgxTnFTQUx6ZDVjYjZRYTUwOFZQZTF1dy1BeDYtNmNCa2JvT2RUWWRPaHpqVjRKaTJWclk0cDRUcFc4bzllVlRQcHZXTmZrdw?oc=5"
+          "name": "Sveriges Radio",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2pfSVI1Q0N3aS1LbjVMUTVmRjVPVlkyZy1Id21pbjQ0aVhzVUNGQlFkVlNKVDBKSHgybnZYV2ttZVY0SjZrX2Q2NW9TaS14N3V0RXpuWFJTcG5KYllVSDlydG13N1dXMDhmV0E1akZ6V0ZiUUpHa1lsa1VPVHRiaTlvZXpCdnNtMUpBMnFhTUd1WjRaanVleWJxbkdJZw?oc=5"
         }
       ],
-      "query": "aids"
+      "query": "ADHD"
     },
     {
-      "id": "b6612fe2806f",
-      "title": "Läkemedelsföretag chockhöjde priset på aids-medicin med 5 000 procent - TV4 Nyheterna",
-      "published": "2026-12-29T13:32:17+00:00",
-      "summary": "Läkemedelsföretag chockhöjde priset på aids-medicin med 5 000 procent&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "eef2c88e55ca",
+      "title": "Cecilia, 39, väljer sina strider – och vill ligga steget före - Västerviks-Tidningen",
+      "published": "2027-01-01T02:00:00+00:00",
+      "summary": "Cecilia, 39, väljer sina strider – och vill ligga steget före&nbsp;&nbsp;Västerviks-Tidningen",
       "sources": [
         {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWlhcXIwbU8wS3EzSGVIX0s0Z3E2VkI4RDNrUGxmTUhKOUlud2s3N2pjc2xESWxjcVl6MVNmQ0psMUVUa0Z4Rl9TNTN6NnRMZVJGRHJGdFZubm5tR3lHcXRmZ2ZTMDluN05XUWhXOFNoTGZXYTdtQ1FPVzYtLTZiejdDeW1VUWJFYUhyazFiLUpEVGFBa0UyYXAwdm02R05qaDRJT2ZCb0FFancwNWZFSnp1bmxQUXNIX2c?oc=5"
+          "name": "Västerviks-Tidningen",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXdwQVVZUDlxbWM4cm5qcXF5OXd0LW9GMDl1eFlIZGxRTFdjekM3M1BJenp4RmlrQ2Y2NlhMMHpyWjN2RXZvck5MZENpclFTSlBXWFk0YVFKbHF5ZnNjbmhMa1ZlWWkzY3cwNWxsMFcxZlhlZVRoOGZEUktUTzk4NS1DQUNmUzkweVd3Sk4zN2NvYUFDSl9FMzJaY0tISDRVNUd6U3RMWGZnQQ?oc=5"
         }
       ],
-      "query": "aids"
+      "query": "ADHD"
     },
     {
-      "id": "79961845e1f8",
-      "title": "”Varför skapa politisk ryckighet i biståndet?” - Svenska Dagbladet",
-      "published": "2026-12-29T13:00:00+00:00",
-      "summary": "”Varför skapa politisk ryckighet i biståndet?”&nbsp;&nbsp;Svenska Dagbladet",
+      "id": "dd8d36bf2732",
+      "title": "SANNA HOGMAN: Jag tog pillret trots allt – och det blev alldeles tyst - Västerviks-Tidningen",
+      "published": "2027-01-01T02:00:00+00:00",
+      "summary": "SANNA HOGMAN: Jag tog pillret trots allt – och det blev alldeles tyst&nbsp;&nbsp;Västerviks-Tidningen",
       "sources": [
         {
-          "name": "Svenska Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWQ4dXZOcjJrRHZYSmlSODVkczg2cldfdFhqTFJUbUlONWFvemtFSzNzMHNxSXJGU0lscFNoT1NDdVJ0QlU0ZkVPNk8xdlI4OEp0OFAteF8wZllDSDZya1FaMTNMaXpldkh1MGgtdkY1dWRPRC1xSHdfaWQ2ZHBWcnUtTWxHUUdfUHhJay1BZVU2YW9NQmtZWnl3OU9kaE52M1d1UmZlMkE2T1ppUHhJM0tzNEE?oc=5"
+          "name": "Västerviks-Tidningen",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUjV6UWkxR0t4NHZTQlA5d2pYNnVBZ1kyenBKcEpWSEJpQ2lWMFYwZVZQQXcxVGl1YS1zdUtnaTJsdTl3SGgydlMwTGl0cHl6aGxLVUtpTDFzWm9YczZwMFRETHlWb0JkalptQVF6MExrMGoweGtLZ1Y1VDF4QTlpN19VY29EM2ZSTk9EZXlBbjBrSEZGRW5IQ1QxSGpIV0hIWTRURmhjVlQwZw?oc=5"
         }
       ],
-      "query": "aids"
+      "query": "ADHD"
     },
     {
-      "id": "3127b7f1568d",
-      "title": "Dela erfarenheter inom mödra- och barnomsorg. - Vietnam.vn",
-      "published": "2026-12-29T05:22:49+00:00",
-      "summary": "Dela erfarenheter inom mödra- och barnomsorg.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREVXaFlvUDBXUW9jX3d4dFNLWUtISW90bGpzNmVNdlRPcm1ZNm9ScHpYNlloaFI0dFZzejB1RGl0QTlxbjVFTkw0cEZKMVBVVzJsUzl5S0V4cGpiaWstYmJKRzRHLVZLLVI2b0hJOWg4TzhHQjNnM3BuT3RhLTVCMlFn?oc=5"
-        }
-      ],
-      "query": "aids"
-    },
-    {
-      "id": "a9433a608abd",
-      "title": "Hue behöver öka resurserna för förebyggande hälsovård. - Vietnam.vn",
-      "published": "2026-12-29T05:20:53+00:00",
-      "summary": "Hue behöver öka resurserna för förebyggande hälsovård.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa19BYkpCdTFrM0ZUYnZUT0xNNno5djBDMEx2T3RQanBTR2owVmVRem5nWjI5bWI0YlRIazRXX1dha2ZVWUNRREVQamloeV9TcGdvUHVxUy1STng0b3lHR3ZraS1UWXZiYkpSRzQ5d3NPYmhrQjVrVFg2N0ZmbG9kbTZFYXU?oc=5"
-        }
-      ],
-      "query": "aids"
-    },
-    {
-      "id": "c52adb4daffb",
-      "title": "Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030. - Vietnam.vn",
-      "published": "2026-12-29T03:04:23+00:00",
-      "summary": "Hue minskar antalet nya HIV-infektioner och strävar efter att få ett slut på AIDS-epidemin senast 2030.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjYtUWtTejlPUDZTSXY4OHk2ZG1TLXlVcnpvTWJVLW9hdFdkOFRadWFlbV93bzY0QjNJczYySmdxRU1zUTA1NDNSenRabjVfUUgtTDdTR01tblYxbk9tU1ZCenVGLTlnQWxWRkUtNlV1WHhuZXZVVzZYWG4zdnpSLVlQVnVKc1FIc2puc19wYXJyb0oyT1ZuM3NQcw?oc=5"
-        }
-      ],
-      "query": "aids"
-    },
-    {
-      "id": "b6cfa65a9a0c",
-      "title": "Prinsessan Christina får Guldarken 2025 för sina insatser inom hiv och aids - TV4 Nyheterna",
-      "published": "2026-12-27T05:37:03+00:00",
-      "summary": "Prinsessan Christina får Guldarken 2025 för sina insatser inom hiv och aids&nbsp;&nbsp;TV4 Nyheterna",
+      "id": "6b9fb770de44",
+      "title": "Nya riktlinjer för vård vid adhd och autism - TV4 Nyheterna",
+      "published": "2026-12-31T15:24:37+00:00",
+      "summary": "Nya riktlinjer för vård vid adhd och autism&nbsp;&nbsp;TV4 Nyheterna",
       "sources": [
         {
           "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODVJSjJXWG05ZEctVDFxbzhrLVJYcnNqVDVtSGx4aTJkNUFmeW9ZbTNWSUFiTEliT1dpbTM0RFZVbW41NEM2SloxY3VXRjRnTFRVM2p6aFExaWhaOHVJaUFYZlViX3lOZ3FEa2thblp0SDNPWlVLYmt3cDItZFhYYk9vckx6dlJHNlhodFQ2UW53aDcwaDFsa3BIWndEYjZ2a2JKWi1rdU56OXBWQXZmdmF2QndnVUliRDdzdjFQTGtwZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzZwQUxCQlZEOUh6UWluZ1VlQ011Sm1YRDJKOWtvSVQwcVRiMGZna2hhX1F1T1JaZkZnN0FLSXhNaFJJMEh6SDFlYkpScC1kTU5TcXBSakNBUERCd2pDTGhaQUkySkE2T2ZkcjVjcTdVSjJQVUxILTlWaTBRWTVTYkliRjNPa2tweGg0el94d0N6Y0p3UmY0?oc=5"
         }
       ],
-      "query": "aids"
+      "query": "ADHD"
     },
     {
-      "id": "f1d2d11d0148",
-      "title": "\"Drogfri konsert – för ett drogfritt samhälle\" - Vietnam.vn",
+      "id": "002ed66e553f",
+      "title": "INSÄNDARE: Nationell skämskudde för BUP i Dalarna - Borlänge Tidning",
+      "published": "2026-12-31T08:28:00+00:00",
+      "summary": "INSÄNDARE: Nationell skämskudde för BUP i Dalarna&nbsp;&nbsp;Borlänge Tidning",
+      "sources": [
+        {
+          "name": "Borlänge Tidning",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVnBmcHpaNi1sSFlJeHdsejlHTXlGa01pXzA1SGZrbkY5V1NwWEkwb0g4Vi1sYlRxcXQ1a21abGlJYTlkczlPVVo3TzMyU0ZVMUhTWEJnLTI4NWZDTTk5LTZ0WWw5RUoxN0VRZHlhN2dNNHNOQ3d2QUpHajRfZ0VlckRzc095ZHNSV3RCSkd5dURMUQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "b7c6af62b64f",
+      "title": "Gott nytt år önskar Special Nest – här är några populära artiklar från 2026 - | Special Nest",
+      "published": "2026-12-31T02:00:00+00:00",
+      "summary": "Gott nytt år önskar Special Nest – här är några populära artiklar från 2026&nbsp;&nbsp;| Special Nest",
+      "sources": [
+        {
+          "name": "| Special Nest",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFdCTnRUUFhid050VjJSRDVLRWM5SmhudXl3aW1wM3I0dlFKNS16blVtYTJueU9ieGtUSHNmMUpFVGF0bGJkdXFuaU5LNHJyVFN3NmJzaXBnRXM2YTRCWjlLMmoyQjV5bmpKMXh1dm91X2hjRTFNdW44MlJwRVRTdnFLdE1vazZqMGd0N3JVSHdDQlNlYnBycWZvemZraTZFYnc?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "a6e2a941e6cb",
+      "title": "Adhd-klinik lånade ut miljoner till godisfabrik – gick i konkurs - Nu.se",
+      "published": "2026-12-30T17:15:00+00:00",
+      "summary": "Adhd-klinik lånade ut miljoner till godisfabrik – gick i konkurs&nbsp;&nbsp;Nu.se",
+      "sources": [
+        {
+          "name": "Nu.se",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdm8zVnZja25ybXFUakRHYzVyV2Z4d1BiVjVJRlUxUjd5cmVZWGFwdURKeU5qb01hSXZXUkxGQllzR0ZMNTlqc0VaUHlhaE5kcXltS3kwc0luemw1cFJzNXRheEw5VGJMbWZyX2RveDJhWjE5QXN6Znd4SFZDTzBhWmozQQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "9d013a5cbdc9",
+      "title": "Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD. - TV4 Nyheterna",
+      "published": "2026-12-30T13:39:21+00:00",
+      "summary": "Ing-Marie Wieselgren, läkare och specialist inom psykiatri, svarar på frågor om ADHD.&nbsp;&nbsp;TV4 Nyheterna",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM0R3I0ck8xdDNaN0NhMmJ6MHFJc251WmtxMEhYQktXWHI4VnF3RG1nMm42WGNwdUZ4a3lJV2Q4dmhDdXMtSmRua05QZUg4cjRYcjZFQnB1WG1sMlpRYTI1OXlXVjk2SkxPSjFXTVF1TFBGcFB0RHRPWVY1cnJuZkl3SlotNVMtTTVGLVRMSUhUZmxSbkpqRVlZTVB1dHViajNkcERQTlpXOU9lalBJX1V4LUdmMHlOdWg3NVdPUW5nNEJWMlQzaF9xbEdfd1U?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "13558984691a",
+      "title": "Unga i Skåne blev av med sin adhd-diagnos – Blekinge säger nej till satsning - Blekinge Läns Tidning",
+      "published": "2026-12-30T13:08:16+00:00",
+      "summary": "Unga i Skåne blev av med sin adhd-diagnos – Blekinge säger nej till satsning&nbsp;&nbsp;Blekinge Läns Tidning",
+      "sources": [
+        {
+          "name": "Blekinge Läns Tidning",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkk4Si1Bb090aWk3dFpRN1BYM19NMzZtbWN0aFZhb1BITFBGUGVFaXlFSDAwU0ZPb3k1d0ctbXNOUXlpcERsSEVwWlVTdHhUWjhBMjBkNWI1bTdvTHZlTk9ITi1XTDFyeWNOYWRoOEREYWhRU01vLXN1YzhmUG1oYjJXWmR1cFFueThjQTcwTmJGUmdadjN5RWluVEdJckhESVdxTg?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "040199961b8b",
+      "title": "Att föra endoskopisk ryggradskirurgi genom snitt mindre än 1 cm närmare människorna. - Vietnam.vn",
+      "published": "2026-12-28T05:48:20+00:00",
+      "summary": "Att föra endoskopisk ryggradskirurgi genom snitt mindre än 1 cm närmare människorna.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3Y1Tk9oYmRBeDJsUUJ2bVZEVzVkUDRySzJGMGVTOVhNdElEcFBSczFQY05NRUZmQjdibmJIbnhDa2FNRXRUR1FxaHl1TzZYTlNvM3VTVVM1VlZjWC04MHJ3cVd5MUhyX0ZIN1owYVJEbTYwVkNHcEQ1dG9Dc3IzaFNPUk1rQ3ZNVml5RG53Wkp0dmUzWlNSRW1HWTJuTDJIaVJ3?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "dff1e6e68ab3",
+      "title": "När året närmar sig sitt slut, behöver patienter med sjukförsäkring ansöka om ett remissbrev på nytt en gång om året? - Vietnam.vn",
+      "published": "2026-12-28T01:32:56+00:00",
+      "summary": "När året närmar sig sitt slut, behöver patienter med sjukförsäkring ansöka om ett remissbrev på nytt en gång om året?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEpKM1puREV4N3ZNdFdib1FhQVdiOEdULUdyTTNvRDhzWnR0RTNQMHh3cmVWRnV1blJGOURvOVZiWjNxREF5T2p5dW0wdWxEazhzb1NSeVRJbDBnUDhUQ0ttcWJXUjlyVkI4VlVSNjRXMV9aS1JPRUFDanVkbjVldGhjOUM3WEJ0Y2JhR1FFUk1mT3VOZTFxTGxiUGZFaERkRkp3U1lqNFc?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "3342597cd2b6",
+      "title": "Forskning visar att en kombination av dessa tre vanor kan minska risken för typ 2-diabetes med 31 %. - Vietnam.vn",
+      "published": "2026-12-26T03:35:28+00:00",
+      "summary": "Forskning visar att en kombination av dessa tre vanor kan minska risken för typ 2-diabetes med 31 %.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMDVpdlViLXVkTTR0Q1FoNjBOQWpnT1h1RG9WSmZEWVBkTm5FSjZzMm1aVHJEcFh1Y05haDc4czVaWkZQMmc5d2JPNWF3aHpwLS1NTnlDa09CV2ZQV3JrdE9tUzVvZkF4eGI2UWpEUVhVcWhMdXpYTkhjV1Zoa3ByOFNlUzU0VnQtUXVFQ1plRWRTc2hRa3hvTDBWRVQ3bU0?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "f70f9ebabdb3",
+      "title": "Medicinsk nyhetsuppdatering, 30 december: Förlängning av arbetet med att återställa synen för barn med funktionsnedsättning. - Vietnam.vn",
+      "published": "2026-12-30T06:21:50+00:00",
+      "summary": "Medicinsk nyhetsuppdatering, 30 december: Förlängning av arbetet med att återställa synen för barn med funktionsnedsättning.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGY5ZUxzT0xEWnVFN3JBT3NXTFNOTHRFdlpTaVE3WGhiY1dReGtXRExfVWwyRnE4VGZGY1VoM05wdmIyRDc4T3ZpRXM1a284ekFiNkVxTDRabXZxNE9XcUh0TWR6aGJRYjJXNU9yR0NMR0V6b3FUa184dU5sUi15QjAyazU0RmItVjlWQ2lsS25sSERNSjBQcF90Uzg0dVFPYlBmbVNxTQ?oc=5"
+        }
+      ],
+      "query": "Cauda equina-syndrom"
+    },
+    {
+      "id": "16d9e78f0570",
+      "title": "En 37-årig man fick diagnosen diskbråck efter att ha upplevt smärta i nedre delen av ryggen som strålade ner i benet. - Vietnam.vn",
+      "published": "2026-12-29T05:20:52+00:00",
+      "summary": "En 37-årig man fick diagnosen diskbråck efter att ha upplevt smärta i nedre delen av ryggen som strålade ner i benet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1c1Z2FIR1RiYzFsRmtFZXU3bHRnZy1qa3NDZ2JMSndlaHprTXlTVFlzTEFOdk85enllTlNUX1kzWkNleEEtWTgzdWNZdXh2LVJ6QVdEYmxkRXNveUtNVlktNVRVRE1lNmtRS0hDNGlESUpMRld1STdMMFJnbDNQc0R3dmhuRW4tYTVJdUN1cTZXQW45Z3o4RmRTcUpKR3pKaV82RUNB?oc=5"
+        }
+      ],
+      "query": "Cauda equina-syndrom"
+    },
+    {
+      "id": "53ef3747f375",
+      "title": "Utmaning till svenskarna: Läs igenom Nya testamentet under 2027 - Världen idag",
+      "published": "2027-01-01T06:10:00+00:00",
+      "summary": "Utmaning till svenskarna: Läs igenom Nya testamentet under 2027&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcG9yV0VIZllCVi1oS1NxM0hGN3poS2pSZ0R5S2Y4MjNQLUt1MHB2alJPNzIyTXRJbGUxY1ZFZFZLTnU0aUphSU55LUJtTWQwYmpFYkFrbHdlTmdGdFRiR3ZkVlVEd3JsSG01bmQya1FtS21hcURLT3U4NEdITjhYRjZnbUFscjhUaEpHOGgtYWdaTzhDZW1pOUhqY0MybF8ySk5iMkZRX3FkZUU?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "f79a9bdcf2b4",
+      "title": "Då kan D-vitamin­brist vara en risk - Världen idag",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "Då kan D-vitamin­brist vara en risk&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVjdWYXZydUJuTUd6NTJyZGdlS1BrOGg4NFhDNzhXckJ5U04wNHdnNmtFaHB0aDFEQmx2Ull5dzRRY19Wcm40RE1jaGpabkJFOFY4djIyOWFHY1JDQmNwWm9hc0NYWlc2VWlyMUxOSVZad0hqZDJ6SUFOWENUN2k2Qw?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "c29777b9add8",
+      "title": "Judinnan Yael lämnar Sverige: ”I Israel kan jag andas ut” - Världen idag",
+      "published": "2026-12-30T09:10:00+00:00",
+      "summary": "Judinnan Yael lämnar Sverige: ”I Israel kan jag andas ut”&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemVHUzNXUWVRYUd4OGpQb3ZBbXVPd0c2QUFMWlhRX0dBZnFfUWtIUE5DeUJ2YmFZYWFIaVJMMDl6MUJBYmpycjlhY3RMNHBrT1NxTkdxanFadm5CNmJia1dDX2ExUmZiLVFUSUY1ZGZHQ2pKTjUtNWs1aktnWUV3b1JOREcyV2R1ME55U05RNVJJNVM2dlZlRTVNdFFlQQ?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "2a9fddd1246c",
+      "title": "Så mycket höjs din pension nästa år - Världen idag",
+      "published": "2026-12-30T07:00:00+00:00",
+      "summary": "Så mycket höjs din pension nästa år&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRHNkZVFYbF9KeFFsOXBFc2dxYU1tUE5JUVl4SFUtdDlJU3l6bGRTdXpMNDZaT0xUS29sU2ZGMDRfX3BLTl9hODRmeWExVzNvVG9GUDdfS0pSVDhVNGZmNExGS1lzRmZ1X2dJeHNzVnNzYWIybXFzSWVtb2NJWTRfUElKTlA?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "f0e9a19d75d6",
+      "title": "D-vitamin på vintern jämfört med sommaren: varför din nivå sjunker - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-30T04:19:22+00:00",
+      "summary": "D-vitamin på vintern jämfört med sommaren: varför din nivå sjunker&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGZRX29aVW54NlpqdUQwRURtV2tYVzdfQkRtRTJXMU01ZWwwU1dKdmZ5c2tQVThuV3BwdmROaXkwRG4zbkNoUXNQU2xzTUQySEptbXNLalRZWlZCT1prcktiU1NXMS1zM2dFeVd3MGQwV0h3Z1JuUnA2dV9yVE1sOWFrakc4ZE9feEVfX3VOV21xS1N0UUN2aVZ6c2o3UQ?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "a45ca049f02e",
+      "title": "Jan Emanuel: Be om frihet för Kubas förtryckta folk - Världen idag",
+      "published": "2026-12-29T16:45:00+00:00",
+      "summary": "Jan Emanuel: Be om frihet för Kubas förtryckta folk&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSks5SkFDTG5OS3VMSUQ4MHdxM3loVnpCMzVxN0pFOFJLM3JJcGZfejZBZ1RrSnNPRGphX1FBRGJqSXhvOWdtMUFVbDhjMXJ2Z2R0VnlTTWpqYU40ZDJ1amRNLWFWSXVJYm5NM2hqRnRTR0djMUFkNnlxR1Z3MkdpdUpUMXVwNTVOcHViQlBmZHo1MXdZeWxEYlN3?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "895316fd6720",
+      "title": "Uppgifter: 34 kristna hals­huggna i Moçambique - Världen idag",
+      "published": "2026-12-29T09:07:55+00:00",
+      "summary": "Uppgifter: 34 kristna hals­huggna i Moçambique&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUt3ZDB3UFE1OG9UU3RSRXUwaWpqZzlSUGd3REJGclF6NEZoUTF2anFIS1VsMGVlWFlUTnh2NWRBTFNpbS0xMkhidnN0cnJRVlc2VzlCdV85MDBQSkZwU2JfdURnTW8zQWdwczJlNmJaQXFtNzQtRjNrcjRsX0lHN1NiOUJaSHlnMjVlT09R?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "b157cdd749c7",
+      "title": "Ebba Busch: Positivt att ses som Israelvän - Världen idag",
+      "published": "2026-12-28T14:27:29+00:00",
+      "summary": "Ebba Busch: Positivt att ses som Israelvän&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNFczWHozWWRNLVBnSXc3WHF4MUEwT3lkOXZrdlJXSlQyX3ROdllVRGpQQWxQOWxOaEZ3U0F0X0dwWmVPUE8xdnVIMGhhWWhzZGlFcUppZ0hhWTRXNzJHQUJURUhlZW1Bd0tpRHlqLVRsazhpd2k0SmhQVUY4ei1fZU9BeGFCOU16MWxRdw?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "0f851738045d",
+      "title": "Så ska flyktingarna fördelas nästa år – majoritet av kommunerna nöjda - Världen idag",
+      "published": "2026-12-28T06:10:00+00:00",
+      "summary": "Så ska flyktingarna fördelas nästa år – majoritet av kommunerna nöjda&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUs4bHVnY2JycVRpbGoxdnFYRVB2amJEQ3hxQkpCeVg1dm9uTER1U1pXUnVHa2VIQk5yQnEwMllXOVA1V3RZb3ZqNGVReWQ1UWp5ZHR5a2xvYUNmbmRxcGVsMkJzNllMUk9UQ2hXbG9sRUxoS0lDN3VUUW9fUmx4QzdJME9Vam03NjhPOERabXJMTHRscmZvMDNEUk90SDVXY2gtWFpBTlNGTm5UdkUtR1h3?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "9a2fa30ddb93",
+      "title": "Johan Westerholm: Tryck­friheten håller på att naggas i kanten - Världen idag",
       "published": "2026-12-26T08:00:00+00:00",
-      "summary": "\"Drogfri konsert – för ett drogfritt samhälle\"&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Johan Westerholm: Tryck­friheten håller på att naggas i kanten&nbsp;&nbsp;Världen idag",
+      "sources": [
+        {
+          "name": "Världen idag",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNzhGYUVZMGExZGRpMXRydjFFdnBtWEQzUWlOcXdPRmozOVNTc2xjaVMydkF3eG9LODJCRTVnNDE2Ui1memZNejE0ZVNzV19LMVRKUzU4RGtSXzhvOVB0SVAzQXNSSXRpMUNUYzNPQWhteUdCVVJfNnNYZ2FQQTE5QWlWd0kyc1J1OWV6OF9DU0pIWTJQNmFPT1JTWFhmcldmQmlr?oc=5"
+        }
+      ],
+      "query": "D-vitaminbrist"
+    },
+    {
+      "id": "8a8e8706d947",
+      "title": "Blev som Amanda önskade: \"Känns bra för oss alla\" - Katrineholms-Kuriren",
+      "published": "2026-12-27T00:01:00+00:00",
+      "summary": "Blev som Amanda önskade: \"Känns bra för oss alla\"&nbsp;&nbsp;Katrineholms-Kuriren",
+      "sources": [
+        {
+          "name": "Katrineholms-Kuriren",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2twWjhhOF9qb2VlZzltbnZGbE1UTDhUM3MtemtKNU1vempJWUhvQk0xN0NucWt4c3FFaFY3OVIwVWdJaUdOZVVaRmNNYlNGWDhlNGZUZWVCX0VYZEVQZVBFa2o4WVdoQXpEaW02NldsTFJtLThEUXUzak9wR0VVR3p6bnRyaUo4QTJ3RkRpZ3U3X3VfVFpqQQ?oc=5"
+        }
+      ],
+      "query": "Ewing-sarkom"
+    },
+    {
+      "id": "404dc41f6c43",
+      "title": "Chu Puh Power Company intensifierar sin kampanj för att främja säker elanvändning under nyårshelgerna. - Vietnam.vn",
+      "published": "2026-12-29T06:45:43+00:00",
+      "summary": "Chu Puh Power Company intensifierar sin kampanj för att främja säker elanvändning under nyårshelgerna.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTmgwZ0U3VThyTGVtSDg3NDFYSlBqNWk5by1zaGZpSHpVaGpjdXEwRXR2a1VmNFVmaVNzMXVBQlBGME5sX2NSQXJyenhmMlFsWkJiS3hfYTJFQ3FFR2h1OWxlUDFHeE43aTdZLS1GcjZ6dWpVRDdoSWRMcU1uTlhERTJQTWl6TEtq?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS2h2UFltd3pBVGZ1NzJ3N1BWR1Vna2d0QzAwbTBaTE9zOFUtX0JtMFRMOFI0dHZDOUcwV1Z0T2FfazkzVGlQY0RvUHlydDVOcXB4UWxsV0ZfNFR3QXVkaDF4dl9lWURZRndyREhPU2JyR0JQcldzRjVBRWItM2JfNjlWYUVCTWZNUXIxSnVDWnh5Z2g0VnFMQURtcEVRMVFNekVJZWd0eWJ1Zw?oc=5"
         }
       ],
-      "query": "aids"
-    },
-    {
-      "id": "f1dfb5d7b857",
-      "title": "Konstprogrammet \"Drogfri konsert - För ett drogfritt samhälle\" - Vietnam.vn",
-      "published": "2026-12-26T08:00:00+00:00",
-      "summary": "Konstprogrammet \"Drogfri konsert - För ett drogfritt samhälle\"&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRU9XcndmeGVFWWZMTnlpenZFd2NXYTh3ODNpZWo0S3pWR1ZSWUVIbFRuRF9OdmNZeGFrVFdrX1o1UzVxMG5YOHVxU2lvRmlRYklneFpycktNcWQ2RXk1bktfMkcxX2tJN29yX0M4NGw1MlhQUGFLYnJTb0hXb1lrVzhIQjdlTHVPT0tBMjQwdUJSa3dzc1Fv?oc=5"
-        }
-      ],
-      "query": "aids"
-    },
-    {
-      "id": "8cc7bb28addc",
-      "title": "Läs chatten om 'sjukdom mitt i livet' med Susanna Rosenqvist, Mattias Särnholm och Eric Rydman - TV4 Nyheterna",
-      "published": "2026-12-29T00:51:55+00:00",
-      "summary": "Läs chatten om 'sjukdom mitt i livet' med Susanna Rosenqvist, Mattias Särnholm och Eric Rydman&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOGllaFVpTW52QTJpY05uczd6WWxSaUN1VWpJVGtaUHpTTW9FTWZpbG5sWU4tUUVVOEZNbGtPRFZTaGNoQTdUaFc0OWRrTnFaZFRuQ04xaENWSVg0bEtVTEJSaS0xYUJQeGg4NWYtZkJ3MEFXZTktZEJ5MzZZTVIzakFzaVhlT2Y1SUt1VzRCVS1XcWRPbkYxNm5zdlZDZS01VUstT2x2Q2dsRDk1YUV5SmtyXzJrcEpfZ1UxNExCbHRqeWxVU042UGZiYUt5OGRMSXZITHRiMlZKb2c?oc=5"
-        }
-      ],
-      "query": "alopeci"
-    },
-    {
-      "id": "39a3b2d82148",
-      "title": "Den 67-åriga kvinnan gnuggade salt över hela kroppen och badade i alla möjliga löv för att behandla klådan i ett helt år. - Vietnam.vn",
-      "published": "2026-12-30T05:34:42+00:00",
-      "summary": "Den 67-åriga kvinnan gnuggade salt över hela kroppen och badade i alla möjliga löv för att behandla klådan i ett helt år.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekpfTXJFVnJ6bU4wbnhJcnVkSFJ6eGJkNlo1NnVCd0RUM0h1eklsWFhsSmFpS2FMRG5QN09TbGIzRVU0S3pFTjNlTTl5c01fMHhoS2pqU3luUGhpbm9INGVUUDRPa1FjREdkSWotZ2JCWDd6Q2JVQVR1a212R1NrY2h4dnhBNGJpVjJhN2pJYW43Q0Nra1NlMGRMUXU1dkNUWllnUA?oc=5"
-        }
-      ],
-      "query": "atopisk dermatit"
-    },
-    {
-      "id": "045cd9055f27",
-      "title": "Vietnamesiskt robustakaffe har bred tillgång till den algeriska marknaden. - Vietnam.vn",
-      "published": "2027-01-01T01:02:20+00:00",
-      "summary": "Vietnamesiskt robustakaffe har bred tillgång till den algeriska marknaden.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckNIak5BUWZETGQ0bWJBU2hGcnJEQ0JzOENoT1ZScGJ2eVBRbkxzaklIUVVUMExjZTZGZFYwcURWdzdEMEFPd2p1aHo2TzFyUzRLUGJtdGY4UG9BVlBkMEo1R2tZYi16S09YYkNxaGgtZy03LWM0WjU4alkxaWJVelVKRW1RUWs?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "09410e73385f",
-      "title": "Fastighetsmarknaden går in i en ny anpassningsfas; hur skiljer sig den från förra gången? - Vietnam.vn",
-      "published": "2027-01-01T00:55:40+00:00",
-      "summary": "Fastighetsmarknaden går in i en ny anpassningsfas; hur skiljer sig den från förra gången?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVRGVndpalpwbjE5anE3aWlKNzN1eUVQS1VLaWNOTXdNWjQ0eGs4WmZpemtsdVRsOExva244c0dBU3Rhak02SVFPMjFnckV6Nk1EUkp4NEZISDQ0c05wQ1JpdjBOZml2SUFfeXR2cWh0YmJkanVTb240Ml8tQzE0LThaSG85Q1FRSjBYTGFGN2VwdkVhUmc?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "1da8f23f396a",
-      "title": "USA inför tullar på koppar - Svenska Dagbladet",
-      "published": "2026-12-31T19:49:02+00:00",
-      "summary": "USA inför tullar på koppar&nbsp;&nbsp;Svenska Dagbladet",
-      "sources": [
-        {
-          "name": "Svenska Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHeVQ5VElBdFRaTjAtR2NETm1qSnlDQWx6RWV2WEFkUGNqMWRxanhMWGVBRHQ5T2FwQ1FoQ3VWbEZPUjRTT1Q5R1IyVnAwVkFvY0lHRzRtX0gzMzhHT1o2cjk3dW4?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "90ecd1510b93",
-      "title": "Nytt bakslag för Snap – måste ändra i appen efter rättegång - Realtid",
-      "published": "2026-12-31T14:39:57+00:00",
-      "summary": "Nytt bakslag för Snap – måste ändra i appen efter rättegång&nbsp;&nbsp;Realtid",
-      "sources": [
-        {
-          "name": "Realtid",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNazl3NWpHZDdiM1czbENTUzgzQ0UzVzhDWnkyUmp0T3R5QlNVbzk4WHN0dUsyUjVOZC1EQ2l6cU5adE1rQ3ljSnVsNF9UVTNRWW1oQ2JxU0VzX1pKek1kcVh3SFYyYi1rRDVLWDhlR0E5SW01eEp3bUczN1dPeUVlczhmWHlHWFh5ejBXcEs3dnEzN0E?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "a7709632bf2a",
-      "title": "Nya incitamentspolicyer för högpresterande idrottare från och med 2027. - Vietnam.vn",
-      "published": "2026-12-31T13:26:24+00:00",
-      "summary": "Nya incitamentspolicyer för högpresterande idrottare från och med 2027.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2lUekZUUVRCQ1ZFcWdRWHNUMG1aeWtVS0RQU29wc1pYWmxYU0lMT0hwOVRWR2s2cmxUcThuTGZ5MHFZSWR4U1VGMDZBc2tWeEZrYURhQlUyYUliSXA0eERleEdPOF9xUUVzYk1oeG5ndWtLVENEUDlzcERNUktDbWlqQzNLUVo3R0VYaW53M042MXBuX2RURS13SGJvZWtsblB4RA?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "be18d2a1b2c8",
-      "title": "Så sårbart är Finland om Östersjön blir en högriskzon - Yle",
-      "published": "2026-12-31T09:03:42+00:00",
-      "summary": "Så sårbart är Finland om Östersjön blir en högriskzon&nbsp;&nbsp;Yle",
-      "sources": [
-        {
-          "name": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB0d0JDZXgtdEllc3RNaUFFeGE4OUdYalZUQzNadkY0MHlocHJuOXpSQ1JBV3dieHhBVFpRWjN6Tk8?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "a37879d70213",
-      "title": "”Skogsbruk viktigare än jakt, som är en hobby” - ATL",
-      "published": "2026-12-31T07:01:19+00:00",
-      "summary": "”Skogsbruk viktigare än jakt, som är en hobby”&nbsp;&nbsp;ATL",
-      "sources": [
-        {
-          "name": "ATL",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xV2JuUTFYVEp3ME9JQWpKSE5zcjZJaGk3bFdOME5vUTNjaEFHOEpWNzY3V3dIUUw4eE5reXBiT3VVUjNRaDh4aTJpYXFpbWw1NV9UT2ZHNE5VOTRXMnF3VnE5cnVMLTdDSVBHeG1Pbw?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "85716aa1d552",
-      "title": "INSÄNDARE: Ska det bli en klassfråga att ta bussen till jobbet? - Tidningen Ångermanland",
-      "published": "2026-12-31T06:29:00+00:00",
-      "summary": "INSÄNDARE: Ska det bli en klassfråga att ta bussen till jobbet?&nbsp;&nbsp;Tidningen Ångermanland",
-      "sources": [
-        {
-          "name": "Tidningen Ångermanland",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdE5OQTdiZl81cTVXWXh1bTJNcW9RbDN3alZoR0ZGUkVRXzlzWFZ2M1UtY0xnX2l1UUVmYmpJU0F6ZjdRNm5pWGozbWl1aVdPUElCX3hqRXM2V0hfOTlVQ2RmZ1ZXQlJKSTllbkNLTkprZzB3Q3JFZVlvQ0lSUzMyMXoxQWNRaVE3aDl3X3ByTEwtTHdmdG9KSDJNWUE2Uk1l?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "9fd36780477a",
-      "title": "Med släkt kvar på Kuba: ”I attacken finns också hopp” - Hufvudstadsbladet – HBL",
-      "published": "2026-12-31T05:03:00+00:00",
-      "summary": "Med släkt kvar på Kuba: ”I attacken finns också hopp”&nbsp;&nbsp;Hufvudstadsbladet – HBL",
-      "sources": [
-        {
-          "name": "Hufvudstadsbladet – HBL",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNGVCUlhSM2c3aklFcC02YVNMVncxTGx1eUhnQnR5LVoyMnRmQlAtMVFVY0pxeHRvQmRfQ0poak5XNEthbEc2Yi1QTDQxazBIR1pmcGQ3OHoyMk5BMnZBdmpLZ0x2aTZFN2V4UFdKUmo2eXkzYnhnUUE0VzZua2ZjS2U3N0s?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "d6b867230f26",
-      "title": "Allt fler hushåll söker hjälp i Borås – nu väntar krisplan - Borås Tidning",
-      "published": "2026-12-31T03:00:00+00:00",
-      "summary": "Allt fler hushåll söker hjälp i Borås – nu väntar krisplan&nbsp;&nbsp;Borås Tidning",
-      "sources": [
-        {
-          "name": "Borås Tidning",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNmJlLXliLXpBTmliZEtfTk5CREZzZ1NDOFZiM0RRX3ZMcDUxWlZYaGNTVVFjS3RUTEtWVlFvWjAybE83dFkyVmUydXh2S2lZc09FNkpLNERtMkp0U2wtUGdtdGUtS2M4OURPV0xjY2ZkWUVMR29oaFFZb21JMFpnMUdVM2Vjdm94YWc?oc=5"
-        }
-      ],
-      "query": "beroende"
-    },
-    {
-      "id": "1a6a38931899",
-      "title": "Orbital abscess på grund av komplikationer av bihåleinflammation. - Vietnam.vn",
-      "published": "2026-12-29T18:15:41+00:00",
-      "summary": "Orbital abscess på grund av komplikationer av bihåleinflammation.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jWWpRNWt0SXkyb0xYZjZ5ejhrR1RzcnlMR21pdXl2SVpiUWxFbC1nX1prWWZJOXA4ZUgwOTBfMDVXdUx1cjhrVU80alZhV1hyaDJobHZnOUxZN2UwYjJFcjVrZGVqbU5DTk1YejQzOA?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "fdc84ae2d417",
-      "title": "Dong Thap: Två sjukhus hyllades i hälsoministeriets tävling \"Rökfri vårdinrättning\". - Vietnam.vn",
-      "published": "2026-12-28T14:14:52+00:00",
-      "summary": "Dong Thap: Två sjukhus hyllades i hälsoministeriets tävling \"Rökfri vårdinrättning\".&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcTlFNXZ2RHZlcUFRdUxSOWtYMHFaajFjcFNrVXdGQVNMTHM4ejZleEoyc3RNSkZmTlQ3VjMtSjhCMVJLMm1kTERiV25TYUg3SFhDaU9kT2NsQjRHSGlXX0pFNXJtWkUxR0ZVMFZsQVpZMXdHUXJiUXUzR2VkN2VubjlGcndZV1cxMXdVamI0aG1NZEtpcm50QzMxY2JMenpZUm5WWVVHODRmVHZzTlNKUzlzUzJEVzBfRGc?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "9ddf3a7b908b",
-      "title": "Långsam tillväxt hos barn: Missa inte den gyllene möjligheten. - Vietnam.vn",
-      "published": "2026-12-28T09:30:49+00:00",
-      "summary": "Långsam tillväxt hos barn: Missa inte den gyllene möjligheten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGdFS0o1NlRuMXhhZDRFRjVxeVViYzR5U2FPTkFfbmVBNVJ6M0htVi1rR3o1dV9DbWQzU3RwaF84Y0pkallLcGhyZUViZ2EtQ1hNdzJUVktrdzRNWlMzZFF4RDVwRWRPemhobTI0Rk4yaVZWcWpIZkI2VTNMQnVtdHV4SnVTNUFVNkt5ZA?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "316ffa41994c",
-      "title": "Dong Nai välkomnar det nya året 2027 med en storslagen musikfestival och fyrverkerier på hög höjd. - Vietnam.vn",
-      "published": "2026-12-28T08:59:12+00:00",
-      "summary": "Dong Nai välkomnar det nya året 2027 med en storslagen musikfestival och fyrverkerier på hög höjd.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0ttNXVmekYwVkIwTG9pT0JYZVNLaUJ1YV9HRnVzQUZZc2dMUkUwZnEyM2R6Ml9mRkFZTkhKNDBrempWSHg1dlpmaWlxLUVkbklGdlRORjdBTktwVU5DMk9yRE1CWjE5OUd2UnM5QUV3LXpuSW51UkJOWjI1TGZvbThUZHprQndDVjJmVTZVczhWU1U?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "e76a13c3b1b8",
-      "title": "Främja digital transformation, gå mot ett smart hälso- och sjukvårdssystem. - Vietnam.vn",
-      "published": "2026-12-28T08:00:42+00:00",
-      "summary": "Främja digital transformation, gå mot ett smart hälso- och sjukvårdssystem.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQW1RY3RhckdDWWdBOVI4ZkJ0d05LM3NnVnJLYjVPN0E3bWRXcHJrdWpfN3lkZzZNdjlGazlOWGxvTjREckpKVFpoaVc2ODJpVXZPVEwxTy13VUVoNW1sZHpQWU1zVzhHRHVMQ3NCN1B5OXNTR1RzRC1nb2tBaXVVSGRPUjVDNXlTOURR?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "4b10f54b9b10",
-      "title": "Hai Phong förebygger proaktivt denguefeber: Var försiktig med risken för spridning inom familjer. - Vietnam.vn",
-      "published": "2026-12-28T05:31:16+00:00",
-      "summary": "Hai Phong förebygger proaktivt denguefeber: Var försiktig med risken för spridning inom familjer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlhrbHctZEFvNTV5cVhMMFo0ajZQVUc1MUtfbkgtWms0bjNUdVBlenNMWGU0TFZwZFhuSmYyVmh4aGFkWUlYOFdoV2xkRXVwWWF1QzRGU1l6UjVxWWZSWF9OSkhGZUdNVk1XS2tFTldoa1NyMHpMVGRHa3kwV3lQV0tmMFZwQUNzeGJzVTFFc0Y1WkpjNlpaTi1IODFUVjJtdHJoN2RYTXFxUnI4b3hpU0J6SQ?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "c2760d33fbaf",
-      "title": "Att tugga rå kininvin är en trend på sociala medier: Läkare varnar för risken för förgiftning. - Vietnam.vn",
-      "published": "2026-12-28T03:12:19+00:00",
-      "summary": "Att tugga rå kininvin är en trend på sociala medier: Läkare varnar för risken för förgiftning.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHpEWWVvUzd1cDZvV0dTZHZ5b0p2b0FRNG5DZXZLaGVmTFpwWi13N1d1UmYtaXFhYkhCdzRnZTJGSzZxVnktdU1fNUR3bGxTMi11ZndaeDIwVFBKeGZTbi1HdVI3N2J0VWhQWFUwYzI0VzFUVGJFVE5oYk1IUWxqYTgwaDg5cUtjbXN4UVFhS0ZBa2ItcmE3bFZvUGpNYkpk?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "b912f93794b0",
-      "title": "Bussen transporterade mannen som drabbats av stroke till akutmottagningen. - Vietnam.vn",
-      "published": "2026-12-28T03:05:40+00:00",
-      "summary": "Bussen transporterade mannen som drabbats av stroke till akutmottagningen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckFScDlwUWFBYkVYSjE5am14Ym1RZDNZRFdMUzVubE5ZajRhR2JvbDVCbHdvQ2Q4ZWtOeTB5VEZZd2FrTDY4aUVEMDVBZXR6Sjd4NXJzMld2VVZ5eW9wMmtDS0phQnh4aHhidjZaMWg1MjRkdHB3Y2hRUm5iOWt0c1dRdk5ZX2pC?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "02ba8282adf3",
-      "title": "Över 10 000 personer fick kostnadsfria hälsokontroller och screeningar. - Vietnam.vn",
-      "published": "2026-12-27T08:22:17+00:00",
-      "summary": "Över 10 000 personer fick kostnadsfria hälsokontroller och screeningar.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2IxZkd5bUxHbFVyMWRrUDJ1SGJ0eTluMXppZUY3dEVnOGdGWkdBa2FRWnprMndXUUZmUDktMU1ESWowdUY3TFQtR0Faakk4VXRWNmdscHVNV1pvVm1qODlScGRZQ2h3WWhIYU9YRGF3Xy1VR2JOX2NUdHpxcmpnNlVMSFV3QQ?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "1db989b0b67e",
-      "title": "Var uppmärksam på öron-, näs- och halssjukdomar under den kalla årstiden. - Vietnam.vn",
-      "published": "2026-12-27T02:27:38+00:00",
-      "summary": "Var uppmärksam på öron-, näs- och halssjukdomar under den kalla årstiden.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KUWVERDN6b2lZa2RIT3NDbTJFVzZvUndlNzRvRFlQZWZTLV91cDZwaGc5MEgyQU9tZnJSQ19VX2RNa3RaMlhDRXpFaFBFa2hrc3lvblJtcng3b256azZGS3BjQ0ZlYjdXVlg1ZXB0TU9wV2JzaG1EUE93?oc=5"
-        }
-      ],
-      "query": "bihåleinflammation"
-    },
-    {
-      "id": "e8be3d113e1f",
-      "title": "Mikael är bipolär: \"Jag har varit omöjlig att leva med\" - PT.se",
-      "published": "2027-01-01T02:30:00+00:00",
-      "summary": "Mikael är bipolär: \"Jag har varit omöjlig att leva med\"&nbsp;&nbsp;PT.se",
-      "sources": [
-        {
-          "name": "PT.se",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmdCWlA5TWRUenNTZkJueU5xRHMzVi1fckNkRUZ1dVVaYWZBX3ByNk50aHJKcGp0eGJlOWUxejRaUEk1Qmx1RG9SRmNlME5LQ1MwVVRJV24tdnhLVUFGMGRuTFNILThuM2ozdjJDYXgybXlROFZ5a1pGNl8tWTJYTDJvUHlRNkdjd0l0c3IyOGp3VXRYbm5SS25jMHdtS21TWjhyanhuODRjbzBhOXE4NXdqSQ?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "8d7ecb6252c4",
-      "title": "DIREKT: MFF-mittfältare lämnar för norsk klubb - Sydsvenskan",
-      "published": "2026-12-31T06:22:10+00:00",
-      "summary": "DIREKT: MFF-mittfältare lämnar för norsk klubb&nbsp;&nbsp;Sydsvenskan",
-      "sources": [
-        {
-          "name": "Sydsvenskan",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOMEotWXV2NG9WWTE4WFZocmhfdWx4bVRuRWJHRU9abWNTdngxVXdEZDZRc0ZZMHg0bGpsQ1hIQjg0YU9ycXU5OTZLNXdkaFRVUTVDR2tQc1RydzYyVWVNLUU2QzZmdjZnNWgtMjF4SjZUUktFTGFnTWhnZWJoZjBYN1plRHc4RHNvWFZMOU9vTzhRaHpOOFNBTjRvMHEzQlBTcWFrOTk1d2VhZkJIV0JoaXJRd1pLZVY4eTc5Rm5VWFJ2RDh6VzVPNFNvSkRuVVR4YTI1bXJTVWNULUp0QU81cFY5ZzFRbm1kX3ZJempXS3BxbjJTWDhrQThVUm1BNlBCVjNTU1BzaHBGcGhFOEV6SjVXd2F0WkZXOW5uMDMzME5TanNwbWliRVhiSVFvQk1BdlF6bE9iMW9VU0dYUEttbG45TWhGdw?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "6d0767df94e3",
-      "title": "Överfulla fängelser drabbar intagna med adhd - Dagens Nyheter",
-      "published": "2026-12-28T04:42:37+00:00",
-      "summary": "Överfulla fängelser drabbar intagna med adhd&nbsp;&nbsp;Dagens Nyheter",
-      "sources": [
-        {
-          "name": "Dagens Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDZGtEZWFpTzkwUXBEanJoby11V2tFZ3h3QnpwWHY2NWx5SkctdXUwOEI5VnNVT1RBODFQRkQ3OS1nYUxjcFB2c3o3dVc1aXNESTRVWXJhZTlsZFRkaFJNM3VFZGVlRzhpRFROOXpraUdnMl9GSU0ya3RObw?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "3b111b60d4ea",
-      "title": "Vem var Carrie Fisher? Prinsessan Leia och livet i Hollywood - HurBra.se",
-      "published": "2026-12-28T00:31:05+00:00",
-      "summary": "Vem var Carrie Fisher? Prinsessan Leia och livet i Hollywood&nbsp;&nbsp;HurBra.se",
-      "sources": [
-        {
-          "name": "HurBra.se",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FVE1GV1dNcGt4R3p4RW1RMzgzYTZMVXVONEp2MnpJRVMzNkkwYTVvRG5sYjdFZWp3OWoxa0NLd0FIMHlUa0tN?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "830ebfef8da6",
-      "title": "27 filmstjärnor som har lämnat oss under 2026 - MovieZine",
-      "published": "2026-12-27T16:30:00+00:00",
-      "summary": "27 filmstjärnor som har lämnat oss under 2026&nbsp;&nbsp;MovieZine",
-      "sources": [
-        {
-          "name": "MovieZine",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWJKZWRTUDRIWmxOVGlDZXhkWnoyel9Gb2otTUZncklFanNzMVkydktWSUJFSzFRWGVOeUpsMHMyNHU3SGtGTHQ2YkdBZUdtU1JoRXVzQnQwREdUVDk4Ql9TV3lWbVNtRXIzYmZuYnZlWjBFUU81VnlvRGt6RDNtallqQkU3RFlJa3VCYw?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "ee5027456c57",
-      "title": "Allt om sjukersättning 2026–2027 - Hejaolika.se",
-      "published": "2026-12-27T13:17:12+00:00",
-      "summary": "Allt om sjukersättning 2026–2027&nbsp;&nbsp;Hejaolika.se",
-      "sources": [
-        {
-          "name": "Hejaolika.se",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kQUhpVWZFNmI1LTBXR0diLTltUFQ4ZndjMWltdmZ4eWFxZ2lndHo1YThsT0FOMF9XZzViNXF2OU42dG1tTnlKNC1BN21SVFZCQVotZXZSbXd5Z0RZNEhz?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "564a936e419d",
-      "title": "Så klarar du relationen när ena partner har ADHD och bipolär sjukdom - TV4 Nyheterna",
-      "published": "2026-12-27T12:30:51+00:00",
-      "summary": "Så klarar du relationen när ena partner har ADHD och bipolär sjukdom&nbsp;&nbsp;TV4 Nyheterna",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1N2eEhWcGEwdUZmallXTWUxcEhlbDluREgzbDFVTzY1SlByajZtM1FRN0V3R1BmTTFadUlvSmhGak1nUU1ZdW9oaTVpZzlOVVU5MXN6TUwxTS1RcTZuVktNU1hMR2tTOXkzRC02ck41RnNnekdsY3V3Z0syOTh0LWtqVG1XTUVsX3FHN2k2REJ2V25nMVNNenViWHJfUkNLamxjbHJ6MGtfbU5Wc2hFelp5d1htZGRHeGdYQg?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
-    },
-    {
-      "id": "6aa3331d24b1",
-      "title": "Mattias är bipolär: ”Kommer alltid ett bakslag” - Dala-Demokraten",
-      "published": "2026-12-27T03:34:00+00:00",
-      "summary": "Mattias är bipolär: ”Kommer alltid ett bakslag”&nbsp;&nbsp;Dala-Demokraten",
-      "sources": [
-        {
-          "name": "Dala-Demokraten",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWxQYmJoWTBlRmRRSlVZUGdfZG1SUW92TkV3aFpKVWZsbndYQUt0SjVnamZkVFRiQk4wLTdaNzJzdlBZVEJfWHNQS3g0Ql9OanY1bWNsWVJpdm5tWjhEb1VCY3lSZ1hfSHNCSFlWMWxiLWUxalVaOUlKVzd3a2V5TXlHOWVpSnRJajhwWXZzX2dCeDF6RTJVTmUzNUh4aVVV?oc=5"
-        }
-      ],
-      "query": "bipolär sjukdom"
+      "query": "Gikt"
     }
   ]
 }
