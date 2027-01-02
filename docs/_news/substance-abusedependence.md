@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om beroende (substance abuse/dependence)"
+title: "Nyheter om drogmissbruk (substance abuse/dependence)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om beroende (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om drogmissbruk (substance abuse/dependence). 50 artiklar, 1 relaterade läkemedel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
-# Nyheter om beroende (substance abuse/dependence)
+# Nyheter om drogmissbruk (substance abuse/dependence)
 
 [← Tillbaka till nyhetsöversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Vilka nyheter finns om beroende (substance abuse/dependence)?">
-<strong>beroende (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<p class="key-answer" data-question="Vilka nyheter finns om drogmissbruk (substance abuse/dependence)?">
+<strong>drogmissbruk (substance abuse/dependence)</strong> har för närvarande <strong>50 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
-Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
+Den här sidan samlar de senaste hälsonyheterna om ”drogmissbruk” och listar separat de läkemedel i SETxGNN-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ Den här sidan samlar de senaste hälsonyheterna om ”beroende” och listar se
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Att förebygga återfall i drogmissbruk: 2 tillvägagångssätt, 2 vägar efter hemkomst.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1Q1RFJFWk4za3A1TXRXLXFwWjZwdXZXRXpYSDd6TWpBeTBqamxoaVVpM1plTTJ4VHdyMXY3dDVva1lCbkhzSWxCMUhDLTZZN3FvbUloYWo4cjBEaWRyMkY5cnYxMkhHaF9OcEl0M0FGcENKS3B6bEJBZFNUbC1hNFpaZnBhdXlUSnpacTU2ak9OczFfb1E2eWVR?oc=5)
+
+2026-12-31
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1Q1RFJFWk4za3A1TXRXLXFwWjZwdXZXRXpYSDd6TWpBeTBqamxoaVVpM1plTTJ4VHdyMXY3dDVva1lCbkhzSWxCMUhDLTZZN3FvbUloYWo4cjBEaWRyMkY5cnYxMkhHaF9OcEl0M0FGcENKS3B6bEJBZFNUbC1hNFpaZnBhdXlUSnpacTU2ak9OczFfb1E2eWVR?oc=5)
+
+---
 
 ### [Lisa var beroende av Instagram: ”All min tid gick åt sociala medier”](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhKLVQxazRoY3dlX2hNVnRBZ0V5NUlsNGVELVdrV2dDU1R5a1ZrcG4ySkFLQTNjdUlxVTJrVnJCRHZhX1N6WGhhc1dGS1c4cWJZR0MydGVOc1RHS09RR2xNc2RBRElVZnZCdlpJVm1rVkEtUTFLRHdKb2NiWjN6X3RCVTZUMUozZHFJbW4yLTVtdWZXSU5JSEVHZjIxOU1tMjg3NnQwaDFxS0p5?oc=5)
 
@@ -421,14 +429,6 @@ Källa: [Dagens PS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUklySEV
 2026-12-08
 
 Källa: [SVT Nyheter](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dVZ29tSVk2SXVFQ1B0ZHpFNm1CLVJoYW1SS3VmVmhaNFNuQVhYVzllVi1EdUR6N1Zxb2JERHYwVFFZWklfQmVRR2VvZExxamZvd2M5T1pHZDUxSlRLS1FoZDgxRkFUdGNLazF4UnhjODdfRHZyU3V4ZC14UmJrQWdSUTJRRlczNXA2Mg?oc=5) · [SVT Nyheter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2pmUHI5bkFjb2RsSUl3Vm1XZlJFQzZYSGNneUZZRm52aC1kalRrY1lvSUtGNWJZUHNlQ1ZlcE9OaGRwb2hRSXN3ZTBVRWlSa2dFZWFBSUg0TjR6QXEzSkxFS0FyMlZzZ0lRcFdOTk53ZFhidE5kVDM5MDQzYTZ3N1lrNnR3MzBU?oc=5)
-
----
-
-### [Injicering av narkotika och skadligt bruk och beroende av opioider i Sverige](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcUV5WmdVczVXNUhFQWw3Z3JOLTdWNnZ1WFVKcy12WHY5dGhCajk4dGhaZWtPdnJnckZCWmF0V2ZVZFZaeEhXTW9vYjBnbTFxWS0wSzF0X3BEZjFWcFVBdkMyMVE2cm9sb3NQMmVHS3ZnNW4zVWV6UHpTX3hYbmlCOF9QTjVTVTlfc05qc01FOUdJaENacXExZDBJWDQxdUw3cmZNWFo4d0NSS2kxcmdrQzZSLTdrSktNdGJGSnBiNXJkbEtfcW1fbEtvV01qU2g5bFZtY21HeUZqbllWUE5tNWV4VmJzY0FZUGpyX1c0MWFldUFldlRDU3kyUWQ?oc=5)
-
-2026-12-07
-
-Källa: [Folkhälsomyndigheten](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcUV5WmdVczVXNUhFQWw3Z3JOLTdWNnZ1WFVKcy12WHY5dGhCajk4dGhaZWtPdnJnckZCWmF0V2ZVZFZaeEhXTW9vYjBnbTFxWS0wSzF0X3BEZjFWcFVBdkMyMVE2cm9sb3NQMmVHS3ZnNW4zVWV6UHpTX3hYbmlCOF9QTjVTVTlfc05qc01FOUdJaENacXExZDBJWDQxdUw3cmZNWFo4d0NSS2kxcmdrQzZSLTdrSktNdGJGSnBiNXJkbEtfcW1fbEtvV01qU2g5bFZtY21HeUZqbllWUE5tNWV4VmJzY0FZUGpyX1c0MWFldUFldlRDU3kyUWQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Urofollitropin. 9 förutsagda indikationer."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Urofollitropin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Urofollitropin?">
-<strong>Urofollitropin</strong> har för närvarande <strong>21 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Urofollitropin</strong> har för närvarande <strong>20 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Urofollitropin m
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (21)
+## Relaterade nyheter (20)
 
 ### [Covid-19 kan utlösa sjukdomen POTS: "Finns jättestor kunskapslucka" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkk5VEVLSTJ2b3BfcXQ3dU9qdHBab29JOTBEdE1GQ1ZSazFSeEloNE1lTURTZmI2X3pEai1Yc0V1QVhxUkt3NlpNTnlldkhDM2tsZGpja2xtSTVXaDZzMFFCazgzMGpsSWQ1SVV6bWt1M0dNOWNKQ293eEJaQVVGN3ktMEl2T2lfR0tQWDNJNjlhNkVPMHF0eGJaQjVtWUdOaFFFUGRvLXo5eUJPYmctSFA0UQ?oc=5)
 
@@ -240,16 +240,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVF
 <span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
 
 Källa: [Kuriren](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MX254R0x4Z0pleF9KUDVTd2oxanloenhJMGprM2VBZmQ0RFhsTUxWR19pV0tPd25PU25aZ0lGWTkyQUJEZVZCTGVJRmhKX2JD?oc=5)
-
----
-
-### [The Rockin’ Pots hyllar Tomas Ledin med "Vi är på gång" - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3EzeWNEekhEU3FKc0pkSjA5YUZFT0JoTXM0blBjdEowVVZBWi1zbkRRMDJRYkxRTFd4WmQ0WHl5YUw2MWdNZkY1Q1NQNGxFZHVQQjliMjJobkJqaUdpanJlMUl5UmM4RGxwMDB5ejBvS3Y0VjJWUktuaXNNMEJDSGdXX2N3M1F5eHY0eU9TOHNBRHluU0IzcFNmZVZWV2VaZFRR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Koppling: “POTS” → förutsagd indikation ”postural orthostatic tachycardia syndrome” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3EzeWNEekhEU3FKc0pkSjA5YUZFT0JoTXM0blBjdEowVVZBWi1zbkRRMDJRYkxRTFd4WmQ0WHl5YUw2MWdNZkY1Q1NQNGxFZHVQQjliMjJobkJqaUdpanJlMUl5UmM4RGxwMDB5ejBvS3Y0VjJWUktuaXNNMEJDSGdXX2N3M1F5eHY0eU9TOHNBRHluU0IzcFNmZVZWV2VaZFRR?oc=5)
 
 ---
 

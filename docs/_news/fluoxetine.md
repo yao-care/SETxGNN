@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Fluoxetine. 8 förutsagda indikationer."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Fluoxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Fluoxetine?">
-<strong>Fluoxetine</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 8 förutsagda indikationer.
+<strong>Fluoxetine</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 8 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,11 +40,31 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Fluoxetine med d
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (11)
+## Relaterade nyheter (13)
+
+### [Anna Brolin: ”Du bidrar till min fobi!” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2poZ1Y4WW81YjN0VnlGczFWT2J4SkczdjZETGhVamVibmwzZ2tGN1ZsYkwyVGJZT01OcTBkNURXVy1CRWJtTTBGQm9GWHdjLWFCZlpGM0drWmxrdTVUcHpOcmxPYUxaRmJ0d08yUk5jV05ZcFJyMVhESUF1ZE81RE5ZWlZKYkMySGF1TA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">fobi</span>
+
+<span class="news-basis">Koppling: “fobi” → förutsagd indikation ”phobic disorder” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2poZ1Y4WW81YjN0VnlGczFWT2J4SkczdjZETGhVamVibmwzZ2tGN1ZsYkwyVGJZT01OcTBkNURXVy1CRWJtTTBGQm9GWHdjLWFCZlpGM0drWmxrdTVUcHpOcmxPYUxaRmJ0d08yUk5jV05ZcFJyMVhESUF1ZE81RE5ZWlZKYkMySGF1TA?oc=5)
+
+---
+
+### [Fobier och psykisk ohälsa - TV4 Nyheterna](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGtsX3dlM2s2SjNXdHhTamVfWW5aTG9MUDZObVEzak9wRWl3andvZ0FGcXUzcGRsUmJiczEwVXZCaW9UTjZLSURzeHZQU0RQM255a0VfZlZxNmRKU2lDOFZvNll0Uy1ZOU1OTFZXdklTX1NncHlSZlhsR3QwSUtLMWlrMA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">fobier</span>
+
+<span class="news-basis">Koppling: “fobier” → förutsagd indikation ”phobic disorder” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGtsX3dlM2s2SjNXdHhTamVfWW5aTG9MUDZObVEzak9wRWl3andvZ0FGcXUzcGRsUmJiczEwVXZCaW9UTjZLSURzeHZQU0RQM255a0VfZlZxNmRKU2lDOFZvNll0Uy1ZOU1OTFZXdklTX1NncHlSZlhsR3QwSUtLMWlrMA?oc=5)
+
+---
 
 ### [Simon blir livrädd när han möter sin största fobi i grottan - TV4 Nyheterna](https://news.google.com/rss/articles/CBMirAFBVV95cUxPU19SS3F2MWpHSEtPdF9RUWg1TE1mRzhDU1BERm1oWWlSRktRcFdPUGdUNmdCbk1lUDBvSDRMRVIzd0dBV2RKZWNGSVRkZzRzVGZmTzVXckdXUzBITG5ETTEwRHBvNzlCN05iOGJjWFdnc01CYWhZS2NXM1M3a2FidW5ELV9CR1RGRmR3bTZhNldBTEtmQlYtdEFqaVBaeUU3ZkNNdFZ6dm1pRUJ2?oc=5)
 
-2026-12-23 <span class="news-indication-tag">fobi</span>
+2026-12-27 <span class="news-indication-tag">fobi</span>
 
 <span class="news-basis">Koppling: “fobi” → förutsagd indikation ”phobic disorder” (L5)</span>
 

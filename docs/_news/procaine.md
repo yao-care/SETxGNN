@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Procaine. 10 förutsagda indikationer."
 permalink: /news/procaine/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Procaine
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Procaine med de 
 </div>
 
 ## Relaterade nyheter (8)
+
+### [Professor Eva Kosek om fibromyalgi: ”Vi har sett tecken på inflammation i hjärnan” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromyalgi</span>
+
+<span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
+
+---
 
 ### [Svårt kallt väder kan orsaka akronekros i extremiteterna och anafylaktisk chock hos personer med autoimmuna sjukdomar.](https://news.google.com/rss/articles/CBMingFBVV95cUxPd01OM1kxRlItd055c29ET25NVXVxbXRVelBiNjdGaENvYlFtdUZrQVVKNE9kVGJ0WWlDWk4xTGhCd1M0TjNKc20xSHN3dzNmRWVGbFplNW9aR2tSWWlvbVhiNGV0QkZ5b0NlNW80S1pRUFlEenZZT2JnRnNjb1Y4WG5XcnZzOGhKaVphb3hNTjZWOV93bHFuM1I1MWRjUQ?oc=5)
 
@@ -101,16 +111,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JUkotMk
 <span class="news-basis">Koppling: “anafylaktisk chock” → förutsagd indikation ”anaphylaxis” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2MnJIYkVySU5xandqTk5paC1tLWwwLVNldVpJcTZMaHNJd2puT2lEQ21nSG5mNFF3ZmZHV2Z3RU9wSTNnUXRjQzJIUGxyLTlaVHZybWdJdG1lSVYtT3VpQlVFLWU4WTVLb1NEQXc0NXNwQnlzaTBR?oc=5)
-
----
-
-### [Professor Eva Kosek om fibromyalgi: ”Vi har sett tecken på inflammation i hjärnan” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">fibromyalgi</span>
-
-<span class="news-basis">Koppling: “fibromyalgi” → förutsagd indikation ”fibromyalgia” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
 
 ---
 

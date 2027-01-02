@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om fibromyalgi (fibromyalgia). 3 artiklar, 5 relaterade läkemedel."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om fibromyalgi (fibromyalgia)
@@ -36,6 +36,14 @@ Den här sidan samlar de senaste hälsonyheterna om ”fibromyalgi” och listar
 
 ## Relaterade nyheter (3)
 
+### [Professor Eva Kosek om fibromyalgi: ”Vi har sett tecken på inflammation i hjärnan” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
+
+2026-12-30
+
+Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
+
+---
+
 ### [Professorn: Så fungerar sjukdomen fibromyalgi - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFNvOGRNcnlLaUZhUklLcjlyMkR2TTVHb0FjVDA3dHJzMVpUTi1aWXNIOVJXU0ZpYnByODFUUnlIZ0VQR2NxOXBsbWYwYVpYTjVNNWc5N0xONjNjdXl4QnlRRU1FVzdENFlRdEJ5Q084blZtNFlHOGF0Q0FXM1d6cDJMOGxpMmpm?oc=5)
 
 2026-12-17
@@ -49,14 +57,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFN
 2026-12-17
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMipwFBVV95cUxObW91RkRmdXN6X08xcmNVdzV0QnE0aHUxb1dYYXN2cnNablZtWGNwY1BqN3pfdkFYZGxNMkVYY2psR3ptekJOVXhhY2hjMGF4ZnhBNHdkaG5hT0g2d18yanNqSXBoVTNJUDlSaVg5bXIySDZ4QUstcnhIX2hwZlFKQ0ZwZFFFU1N2VTRJOWM1ekRDWDRYUzR4MDJHRUV1MVBEUEtTenYybw?oc=5)
-
----
-
-### [Professor Eva Kosek om fibromyalgi: ”Vi har sett tecken på inflammation i hjärnan” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
-
-2026-12-13
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRodXBoWnFMcnBXNExIZU9kYWZhNGhvXzlpSlAyWjJWaVFGRm1EanROa3hiTF84S0JkazhjUFllbVRlcG96VGR0VUF3cXNIbngxbk9HcUQxb3cwRGZsVUVMNUh4UGxYVUJkWjhUUE1OcWJGMTZVTEpGQ3RrNmRTVXppTE1DVEMtRnRNN2lfbjFyWmFBS3hBVWZubVUyeE9ZTy1WZzRDYlozeUhDYVNoU3lNUW1Qekk?oc=5)
 
 ---
 

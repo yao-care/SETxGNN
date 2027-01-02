@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Thiopental. 8 förutsagda indikationer."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Thiopental
@@ -41,6 +41,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Thiopental med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Att förebygga återfall i drogmissbruk: 2 tillvägagångssätt, 2 vägar efter hemkomst.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1Q1RFJFWk4za3A1TXRXLXFwWjZwdXZXRXpYSDd6TWpBeTBqamxoaVVpM1plTTJ4VHdyMXY3dDVva1lCbkhzSWxCMUhDLTZZN3FvbUloYWo4cjBEaWRyMkY5cnYxMkhHaF9OcEl0M0FGcENKS3B6bEJBZFNUbC1hNFpaZnBhdXlUSnpacTU2ak9OczFfb1E2eWVR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">drogmissbruk</span>
+
+<span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
+
+Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1Q1RFJFWk4za3A1TXRXLXFwWjZwdXZXRXpYSDd6TWpBeTBqamxoaVVpM1plTTJ4VHdyMXY3dDVva1lCbkhzSWxCMUhDLTZZN3FvbUloYWo4cjBEaWRyMkY5cnYxMkhHaF9OcEl0M0FGcENKS3B6bEJBZFNUbC1hNFpaZnBhdXlUSnpacTU2ak9OczFfb1E2eWVR?oc=5)
+
+---
 
 ### [Lisa var beroende av Instagram: ”All min tid gick åt sociala medier”](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhKLVQxazRoY3dlX2hNVnRBZ0V5NUlsNGVELVdrV2dDU1R5a1ZrcG4ySkFLQTNjdUlxVTJrVnJCRHZhX1N6WGhhc1dGS1c4cWJZR0MydGVOc1RHS09RR2xNc2RBRElVZnZCdlpJVm1rVkEtUTFLRHdKb2NiWjN6X3RCVTZUMUozZHFJbW4yLTVtdWZXSU5JSEVHZjIxOU1tMjg3NnQwaDFxS0p5?oc=5)
 
@@ -529,16 +539,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUtoRm
 <span class="news-basis">Koppling: “drogmissbruk” → förutsagd indikation ”substance abuse/dependence” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZllSdU1Eb1pFYUFmV2hBcS1BbjJoampwTnAxeDRIRTdPSExFNDNBY2hVdkstQkpxV1ZJSGdTTy1FemQxb1RLVWFjNS1lSjd6TWFhZ0lZMndJeXFoT3JoZG5xcDRLYVFIM2hXTDNYOWZaaHlvN1JmdnM2NjNVellOY2wxVC1KX3dWOTJfbGdxTVRQV2prWlFEYy1ZM01ScUtvZ3RKYkNB?oc=5)
-
----
-
-### [Så kan hjärnforskningen bidra till bättre vård mot migrän - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">migrän</span>
-
-<span class="news-basis">Koppling: “migrän” → förutsagd indikation ”Migrän (migraine disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW9ic1ZYR0dyVklZRlJzVktmSlhQZHN6aGg5SFlXNUlUM1RsSWZqR21rMU5NUkxCaldZU3JpZDhKaXR2WG9xejdWM3c4bHBNZnZPZ2RMdWI3TWdpbDV3cjV0blJWei02bEJOTDV6UlhOclYtQ3MxanZTcF8wSFZQcHFkSGI1dm1ycTM2NFhsbmtGMFlUNzR0Tmw5a0NaNGFaUk93aWpWczg0UQ?oc=5)
 
 ---
 

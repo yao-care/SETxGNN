@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Busulfan. 10 förutsagda indikationer."
 permalink: /news/busulfan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Busulfan
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Busulfan?">
-<strong>Busulfan</strong> har för närvarande <strong>24 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Busulfan</strong> har för närvarande <strong>23 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Busulfan med de 
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (24)
+## Relaterade nyheter (23)
 
 ### [Läkemedelsföretag chockhöjde priset på aids-medicin med 5 000 procent - TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWlhcXIwbU8wS3EzSGVIX0s0Z3E2VkI4RDNrUGxmTUhKOUlud2s3N2pjc2xESWxjcVl6MVNmQ0psMUVUa0Z4Rl9TNTN6NnRMZVJGRHJGdFZubm5tR3lHcXRmZ2ZTMDluN05XUWhXOFNoTGZXYTdtQ1FPVzYtLTZiejdDeW1VUWJFYUhyazFiLUpEVGFBa0UyYXAwdm02R05qaDRJT2ZCb0FFancwNWZFSnp1bmxQUXNIX2c?oc=5)
 
@@ -271,16 +271,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY19aOE
 <span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYll0R1BDNlNFdmhkTWVJT1dYTnhGRTlnVXBROXFVQVZVRkZoVElEMUFYenNPTDAwZWtVbEpURzNSMnllUVNfY0I2ejA3ZGNCVWRvakpBUnY0bG9IV3NEa3gxUnQ2bWxSbmUzMDhhb1Y5d2x5SVRSNTRJbG1qRmViUmc5UTI2a2JCRF9CY2lzeVVaaFNyQ190VHpOTXNZSHFaakZlTHRsZzZRUQ?oc=5)
-
----
-
-### [HIV/AIDS: Kampen är inte över.](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWjROa0p1UnFQVjNtSFdRZ3lMajN3RWZpaFhpLXVVd0lROEZlWlFCeEJUTl9KaGEtRFZyeVduak12V2dRQ3N2ZHBnQTR0YlRjN3JPY09naVozMVZWUS00cWdHTmVEWEh1a1Fr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWjROa0p1UnFQVjNtSFdRZ3lMajN3RWZpaFhpLXVVd0lROEZlWlFCeEJUTl9KaGEtRFZyeVduak12V2dRQ3N2ZHBnQTR0YlRjN3JPY09naVozMVZWUS00cWdHTmVEWEh1a1Fr?oc=5)
 
 ---
 
