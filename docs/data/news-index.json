@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T08:27:46.269059+00:00",
-  "count": 514,
+  "generated": "2027-01-02T15:44:12.633570+00:00",
+  "count": 503,
   "news": [
     {
       "id": "e6bf119f61c8",
@@ -78,20 +78,170 @@
       ]
     },
     {
-      "id": "de66bebd0ce5",
-      "title": "Vattkoppor, abort och beredskapslager påverkas av nya lagar 2027 - Dagens Medicin",
-      "published": "2026-12-31T21:00:00+00:00",
+      "id": "c664f3a944bd",
+      "title": "Postcovid – sök inte under fel stenar | Hanne Kjöller | SvD Ledare - Svenska Dagbladet",
+      "published": "2026-12-31T18:55:46+00:00",
       "sources": [
         {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRXaVVHMFBzbUg0cm5yVnQ2OVQ4dzZQQzQtVEgtUjVKVklkVk9PSnBvYlI3RTVLZ1dieW5aLU5STkdnZUx1WHJfaTJjelhqRzVqQjZUVXNrMTJVbWYxb2h0am92Y3liRFFWUHJZNXlnLXVsQTVfT0QtdmhnSkJ0M3J3aXdSd0tDbWNQWHNxdGE1MTM4SUhmUkNpbEtZWWtHSlp4S3hfRldTcjgxUTBKY29JbDFqZFJqMVE?oc=5"
+          "name": "Svenska Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WjFUVl9xZGpaSVUwV3JwRzJUOGF4S3lBN24xekwwTWNWeEE1WGxNeWNHOGt4RXdYRHh0SC05NHViUkpmSzhya2FOWFpjbUhuLWlIUnFOSTlZaEh6TFFYZExXTF9FOW9ScFZzTEtseHo?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "chickenpox",
-          "keyword": "vattkoppor",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff685c4d2e13",
+      "title": "Varnades inte för biverkningar från läkemedel mot ”restless legs” - TV4 Nyheterna",
+      "published": "2026-12-29T18:13:07+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBVNDliM2liMmxfdmdmUVY0QTFJMUdPWVp5UVFPcHJ0Z3Q0V1dEa3ZBQmlaY1VndnMtWFNqbElBcmRLbHNDN0RGQ1V4MEJacTQ1QnNJY3NGd3BHbnRWOXY0b3FjMnVPOXphVlRPYno5ODRsOVBYLW9GWm9ScnRDem1kcGZMV3RQZVk4VXJKVDRWRXhEYUNqTklZeF90N0FuSHdBMFZCOTRFRUtEWlFUaW5B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "493461a1bb96",
+      "title": "Karolinska ska kunna ta emot fler med postcovid",
+      "published": "2026-12-29T15:08:02+00:00",
+      "sources": [
+        {
+          "name": "Läkartidningen",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbkprYnFVd3AwUjBoOUJpMGIyVDBGdjVmX1k2MFpwUFJsRk1XUDhLS2ZUZjdtbE5sdFJ1YnVSYk8wYTdwVjdDWGlOTmZRUjdubjJRbUZrXy1QRjhHWVJHUnlqZkVqbUJmQlVBeEF6TjFHNnNGM2kyQTJoUzJtdWc5VUVQQW9yOHBQWG5TVDczX3BsT1RL?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4806043394f8",
+      "title": "Nytt kunskapscentrum för postcovid till Karolinska - Dagens Medicin",
+      "published": "2026-12-29T03:37:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzJHRC1sQ2lhX2ZEcFF3LWh4cndMTFdBSmZSZVhacXNScHFSdENFOTFlOWlkTExXT1ZJRncxQWlxbDVMZVZmdFZQZXVwdzA1SE1mSVJBLWNtZUtHQkpieVROV2xkc2hRVXlXRWVlcXFuT1dSMUdvYVJ5bWRKNndEc1VLNGl6SVV0bzEteWVoQkFaUHhaaGNFRm9WVHhHY1g5UE42aUdrSEUydmlP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc3fadaac97c",
+      "title": "Postcovid kan göra dig sängbunden – nu slår läkare larm",
+      "published": "2026-12-28T18:12:35+00:00",
+      "sources": [
+        {
+          "name": "News55",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1b3e3e546b2",
+      "title": "50 miljoner kronor till postcovid-forskning - TV4 Nyheterna",
+      "published": "2026-12-27T01:21:16+00:00",
+      "sources": [
+        {
+          "name": "TV4 Nyheterna",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg4MVNZaEZISWFPdGd1bHhucDlGSUlrRDR3TjdVbVdkTW9kTngwblVLVjlHQ0Nza1VkUXhCLWQwTWZRRW54VHNSZTZoWGVLeXE5aWY2MlluaEU2WER2bmk1RUNkdjc4Nm1TdlRXX241R3plTGtZbkNuVGR3a0ZlZWxFM28ta0ZvUERDY3VOaXdwT2FvY3Rv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "postcovid",
           "related_drugs": [
             {
               "slug": "famciclovir",
@@ -144,6 +294,31 @@
           "name": "Montelukast",
           "slug": "montelukast",
           "url": "/drugs/montelukast/"
+        }
+      ]
+    },
+    {
+      "id": "de66bebd0ce5",
+      "title": "Vattkoppor, abort och beredskapslager påverkas av nya lagar 2027 - Dagens Medicin",
+      "published": "2026-12-31T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medicin",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTRXaVVHMFBzbUg0cm5yVnQ2OVQ4dzZQQzQtVEgtUjVKVklkVk9PSnBvYlI3RTVLZ1dieW5aLU5STkdnZUx1WHJfaTJjelhqRzVqQjZUVXNrMTJVbWYxb2h0am92Y3liRFFWUHJZNXlnLXVsQTVfT0QtdmhnSkJ0M3J3aXdSd0tDbWNQWHNxdGE1MTM4SUhmUkNpbEtZWWtHSlp4S3hfRldTcjgxUTBKY29JbDFqZFJqMVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "vattkoppor",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
         }
       ]
     },
@@ -1814,156 +1989,6 @@
               "slug": "simvastatin",
               "name": "Simvastatin",
               "url": "/drugs/simvastatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ff685c4d2e13",
-      "title": "Varnades inte för biverkningar från läkemedel mot ”restless legs” - TV4 Nyheterna",
-      "published": "2026-12-29T18:13:07+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzBVNDliM2liMmxfdmdmUVY0QTFJMUdPWVp5UVFPcHJ0Z3Q0V1dEa3ZBQmlaY1VndnMtWFNqbElBcmRLbHNDN0RGQ1V4MEJacTQ1QnNJY3NGd3BHbnRWOXY0b3FjMnVPOXphVlRPYno5ODRsOVBYLW9GWm9ScnRDem1kcGZMV3RQZVk4VXJKVDRWRXhEYUNqTklZeF90N0FuSHdBMFZCOTRFRUtEWlFUaW5B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "restless legs",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "oxcarbazepine",
-              "name": "Oxcarbazepine",
-              "url": "/drugs/oxcarbazepine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "493461a1bb96",
-      "title": "Karolinska ska kunna ta emot fler med postcovid",
-      "published": "2026-12-29T15:08:43+00:00",
-      "sources": [
-        {
-          "name": "Läkartidningen",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbkprYnFVd3AwUjBoOUJpMGIyVDBGdjVmX1k2MFpwUFJsRk1XUDhLS2ZUZjdtbE5sdFJ1YnVSYk8wYTdwVjdDWGlOTmZRUjdubjJRbUZrXy1QRjhHWVJHUnlqZkVqbUJmQlVBeEF6TjFHNnNGM2kyQTJoUzJtdWc5VUVQQW9yOHBQWG5TVDczX3BsT1RL?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "postcovid",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4806043394f8",
-      "title": "Nytt kunskapscentrum för postcovid till Karolinska - Dagens Medicin",
-      "published": "2026-12-29T03:37:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medicin",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzJHRC1sQ2lhX2ZEcFF3LWh4cndMTFdBSmZSZVhacXNScHFSdENFOTFlOWlkTExXT1ZJRncxQWlxbDVMZVZmdFZQZXVwdzA1SE1mSVJBLWNtZUtHQkpieVROV2xkc2hRVXlXRWVlcXFuT1dSMUdvYVJ5bWRKNndEc1VLNGl6SVV0bzEteWVoQkFaUHhaaGNFRm9WVHhHY1g5UE42aUdrSEUydmlP?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "postcovid",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fc3fadaac97c",
-      "title": "Postcovid kan göra dig sängbunden – nu slår läkare larm",
-      "published": "2026-12-28T18:12:35+00:00",
-      "sources": [
-        {
-          "name": "News55",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVNFZHh5VnBneEZPMkRlUWpDTWFCMHFxU1JHZ1dFM3g4YjIyME5iem5fRFB6S0ljZFNyUTUyNlp0WS13Zk1RcWZmSUxfUlZwY2xMNUZWZ2I0cEJBaDFNdExDQ0NLYmk5U2VEbTUyUTlpRm1xRFhoTG01SjFtczVBR0VuQmd4WjRaTjdvN3RiXzBPRllQbVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "postcovid",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a1b3e3e546b2",
-      "title": "50 miljoner kronor till postcovid-forskning - TV4 Nyheterna",
-      "published": "2026-12-27T01:21:16+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkg4MVNZaEZISWFPdGd1bHhucDlGSUlrRDR3TjdVbVdkTW9kTngwblVLVjlHQ0Nza1VkUXhCLWQwTWZRRW54VHNSZTZoWGVLeXE5aWY2MlluaEU2WER2bmk1RUNkdjc4Nm1TdlRXX241R3plTGtZbkNuVGR3a0ZlZWxFM28ta0ZvUERDY3VOaXdwT2FvY3Rv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "postcovid",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -24817,61 +24842,6 @@
       ]
     },
     {
-      "id": "b41d3c521ade",
-      "title": "Ger råd vid PEM i ny vägledning om postcovid",
-      "published": "2026-12-03T15:01:32+00:00",
-      "sources": [
-        {
-          "name": "Läkartidningen",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "postcovid",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9754ec9487e7",
-      "title": "Christines son dog i ovanliga sjukdomen meningokocker: ”Tragiskt” - TV4 Nyheterna",
-      "published": "2026-12-03T15:21:56+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlZLZjYyWUN3dEwxUVh5SWdfendEWHVvQWZncktXRk9YcWlBV1VFNHNFMjdHRmtFbFFqZXY1SURteVpoTktSWFIxaFQyMXl4b3k3TnhkTXY1VnowRFBJZjlQUFYxckRqZVBPN0VlTGpVRURMRS00cnY0TkwwcmYxeVFCV2lLXzJwNDl6aUZfbEd2SXVaMmJyTy1FS3hJend3S1kzeDF0cU92MzRCSU9idA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningokocker",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "xylitol",
-              "name": "Xylitol",
-              "url": "/drugs/xylitol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "08af0ae9c3c4",
       "title": "Energidryck ökar risken för missbruk - TV4 Nyheterna",
       "published": "2026-12-06T00:07:20+00:00",
@@ -24966,156 +24936,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fb82d1ff170f",
-      "title": "Anders Bagge om sin adhd-diagnos: ”Jag älskar den” - TV4 Nyheterna",
-      "published": "2026-12-03T15:13:24+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFlcmxGakEtbTMtbnMwRWJ5aTB1OGhodXJtQTh2SEJEY1M5bHhsTGhRdFdIbkJwYl9tMmhQQUhib2prNVFaN0xyUUZfdWR0V2xONDIzU19qUFRpOXE4YmwyWUR2VkxDeWFtdW9tRkpYZ1NvWHJLUG5pZUFXY2NpZndQbTk4cFNwbnJxckd5c0lwRVI1dVlVMUNjZWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b7f6364b45dc",
-      "title": "Han skapade appen han själv saknade efter adhd-diagnosen",
-      "published": "2026-12-03T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "HD",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1NURzRCdGxGeXNCRE1DdmVGblFrdXVoY0tmTzhXcnZuanZyU0N3dWNHTzhza3FTZEFVbXBIY1AzYzRKNzBhSGhxRkMxeEQ4TU5GRHFFd20tS1UzT0kwbVNRRE9tQ241ZFlxTlNhVlVaTDdXMF84U1l3SjBwUGZZMVRzVGMtU3RMbDJr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -25379,85 +25199,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY19aOEc1bzl1ZkMxWHoxVVRfNjlzZ3ppSVNjeDJadmlmRTd1UDRIOUh6bi1iWXpidmRkNzFuYWM3Z28wLU5wdk9iLUpZdENKSkE3N2NBYUJCUW5wcVU3NF9JYVR6dzRJU0ZJQVZxM0puRkdVX3hteVlGTFRHQVZKMTBRZ0VINzFVMkl4eVRpQS00ZmE4UGN2ejNxMmlsa3FJZlZaeVdRNHRmUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hiv infectious disease",
-          "keyword": "aids",
-          "related_drugs": [
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "Cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "deferasirox",
-              "name": "Deferasirox",
-              "url": "/drugs/deferasirox/"
-            },
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "flutamide",
-              "name": "Flutamide",
-              "url": "/drugs/flutamide/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "pravastatin",
-              "name": "Pravastatin",
-              "url": "/drugs/pravastatin/"
-            },
-            {
-              "slug": "rifabutin",
-              "name": "Rifabutin",
-              "url": "/drugs/rifabutin/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "Rifampicin",
-              "url": "/drugs/rifampicin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            },
-            {
-              "slug": "simvastatin",
-              "name": "Simvastatin",
-              "url": "/drugs/simvastatin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bc022dde0b17",
-      "title": "Cam Lam kommun lanserar den nationella aktionsmånaden för förebyggande och kontroll av hiv/aids år 2026.",
-      "published": "2026-12-03T11:46:13+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5"
-        },
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYll0R1BDNlNFdmhkTWVJT1dYTnhGRTlnVXBROXFVQVZVRkZoVElEMUFYenNPTDAwZWtVbEpURzNSMnllUVNfY0I2ejA3ZGNCVWRvakpBUnY0bG9IV3NEa3gxUnQ2bWxSbmUzMDhhb1Y5d2x5SVRSNTRJbG1qRmViUmc5UTI2a2JCRF9CY2lzeVVaaFNyQ190VHpOTXNZSHFaakZlTHRsZzZRUQ?oc=5"
         }
       ],
       "keywords": [
@@ -25906,151 +25647,6 @@
       ]
     },
     {
-      "id": "327f5af39372",
-      "title": "David Lindgren utmanar sin orm-fobi i Fortet - TV4 Nyheterna",
-      "published": "2026-12-03T15:07:48+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVprTWNXdHJPMU9KdDdwYV9ZZXd5aU14dGpsWG5SUjhUYmFCcW9nQXNxdlNoWl9MOUNoMGZLN2dLSVRHMnBRQVhLTDR4dXV6bUZKUnpUamlfUE5UYXJlLU5wNWl3UERYOVNiTVBMdXVFX3A1X0ZBOFAwM2JnM1RpSWh5TzFCYUlFYW9HSWRTbHktOG93clI4cQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "fobi",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17b6c8062bac",
-      "title": "Så bor humorduon Dilan & Moa ihop med barn och partners: \"Fobi mot kärnfamiljen\" - Hem & Hyra",
-      "published": "2026-12-03T09:04:16+00:00",
-      "sources": [
-        {
-          "name": "Hem & Hyra",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXBUY3pXUlhhd0JzbnhZUG5IaE41UTZxdGdzaFpadEFWb2VRUmRObnZWTnBUZE1HbURvYVJxZlpsSGwtLVp5bzlVZXFfR0VPbVVGY2VFNkR6Z3hYNzNuSm8yX1h5aTNNdE5MS29zVmFmNnQ4NFpKNnlqbjEwLVlYSDdmRkF1WnJpalE5TjB4Nk1DUHlyakZmNVRyY2kwelpDVnhYR2RJNlJucFpiUlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "fobi",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f11fb60ab94a",
-      "title": "Så stoppar du håravfall – läkaren reder ut - TV4 Nyheterna",
-      "published": "2026-12-03T14:38:33+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "håravfall",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3112a1a6f75f",
-      "title": "Här är de vanligaste symptomen vid hjärtsvikt - TV4 Nyheterna",
-      "published": "2026-12-03T08:33:55+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUFyTG9hR2ZXX015RjV2NUNYUW96blFHbjk3dTVyaXhRa3ZLZ3gzelFJUGVFMVh5UzIwTXdMZVJfV1ozV2NSdkJ1ZGI4RVpueGV1TTRZaTlfWVF6YV9tbVh1c3FkT1pGaTE0ZDZHSHlHN3N2R0RGeGJxNWZQMkQ2c3RJZno1RjJvcUdpLW02cUEzLThJUDh5eHpR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjärtsvikt",
-          "related_drugs": [
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "79ed3e69df33",
       "title": "Eddie om sitt missbruk – så tog han sig ur det: ”Då bestämde jag mig för att sluta ljuga” - TV4 Nyheterna",
       "published": "2026-12-03T19:07:53+00:00",
@@ -26070,31 +25666,6 @@
               "slug": "thiopental",
               "name": "Thiopental",
               "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d08918fd8c01",
-      "title": "Flera hundra sjuka i narkolepsi efter vaccin kräver skadestånd och ursäkt - TV4 Nyheterna",
-      "published": "2026-12-03T13:49:24+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEh2Wks3MW9FaWRBT2hHMWdVR3huWnhIUnRsY3pKZUJmTzVBWlF1UHVEa0g2SVVVLUh5dXhwQmtCZjdnV0dGN1ZTOTFpN3lYTzBLN1c5ZmtRSldZSzhfdlh4NGlySkpVLXc5NG9zVjF3TXNWVFM4b0lDR1MwT1MwN1FHZE5EYjdXRWt1TndNSG54ZDBDMm9zTmNCdURDX1laNFd6OE1IVW9tMEFIa2RVcUdPUll6eVRqMm9PNG9iUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "narcolepsy",
-          "keyword": "narkolepsi",
-          "related_drugs": [
-            {
-              "slug": "lisdexamfetamine",
-              "name": "Lisdexamfetamine",
-              "url": "/drugs/lisdexamfetamine/"
             }
           ]
         }
@@ -26158,56 +25729,6 @@
         {
           "name": "Expressen",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUtsd3kxS1V0UWpnU1FXRE92NWoyb2hSckhKZ2ladjlPWGszX2ktY3BXdWtlZXR2UkFmMi1pMkRpbThOY0VUWmY0U2FtXzZKdmswT0I1R0F0c1ZMUDlmbV9QWmxPWDJqMEpCcjl6cUpMNmg4c3ZuazVGTC1GUW9fMi1kWXdGMGhZWHNJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "beroende",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b258c6dd3b65",
-      "title": "Ukraina är inte längre beroende av HIMARS nu när den \"överlägsna\" Vilkha-M är redo.",
-      "published": "2026-12-03T10:02:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkNzakI5aHp5XzVsbzc1eXRLUWhJV0hUX1otektROFkwZzBKRElWNHZNMktwUWl5ZTJlZTNqRjNYMjRXRS1KRFlzeXlZQ0pUV2FWcEdXb0xtVU80YkNyVzdZZF9VbHJ4QkdaMlZhWm55MDRHNGxja3VhRHlvV0NNQWNEcWplZlNtTjQ3S0dRV25NeVJiQnBxNENuaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "beroende",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d8cbcd367abd",
-      "title": "Natalie var kriminell: ”Blev beroende av det livet” - TV4 Nyheterna",
-      "published": "2026-12-03T08:56:46+00:00",
-      "sources": [
-        {
-          "name": "TV4 Nyheterna",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWFtQmVkWnhmY2V1MENPTmc2N1JFS3Vtd29Ma1EtX0h2T1g3VlRNZ0gxbVhpNGNXRVdNZ0QwOHhCVGVVN3ltOU1wTlhWcmN6SFVuSUI0bFliOUZOWTBUb0JDTWhSRWdUZFVzeUE1Mk9sV3BKOUxiMVlZRXRGQ0F5aE13V1JSVFI5RGhRcUg1bDB5YXAwN056NUdCNmJ1QQ?oc=5"
         }
       ],
       "keywords": [

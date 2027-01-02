@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Lisdexamfetamine. 9 förutsagda indikationer."
 permalink: /news/lisdexamfetamine/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Lisdexamfetamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Lisdexamfetamine?">
-<strong>Lisdexamfetamine</strong> har för närvarande <strong>6 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Lisdexamfetamine</strong> har för närvarande <strong>5 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Lisdexamfetamine
 <p><a href="{{ '/drugs/lisdexamfetamine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (6)
+## Relaterade nyheter (5)
 
 ### [Fler får ersättning för narkolepsi efter vaccin - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWE0RFJlU0VPNTR3RlBzUDJSRy03ZnVfOGpTbjl2TDFrdnlWanoxVks3NWpkczNLbWF3NjZ4VXM1YUctOUpLY254bXlCdjYycDIxRnBCODBxX3RQU1pEVG9RYUJiTnBUTl94R2luZmJINWdRQXZuR2xtaC1sS25oTW1TMXpuUW82eTVfUE1uS09YMWhLcWpROWYtVFY?oc=5)
 
@@ -90,16 +90,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlN
 <span class="news-basis">Koppling: “narkolepsi” → förutsagd indikation ”narcolepsy” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivwFBVV95cUxONElRWGFFVXdIT2h5UC13d1dFZEJydW5uLUdHcnpnTnJXN2d3dmNlVVdNYVJMZG80S0VVei1GaHZBdTIyYjZCam1qYkVvTVM5QXdnU3o1TzR1cFZEZkFsZWNMaExpYzhNQVE0dS1NUG1ENHYzenZtUjg1MWZQZmEwWnZYcFpmNy1QQlBGcWwzR2o0d0YwS2ZjUDE3VU0weFRQRHV3V0NIbE9IY1ZvYTc5bUZMVGNuRnVFYlpQVnNybw?oc=5)
-
----
-
-### [Flera hundra sjuka i narkolepsi efter vaccin kräver skadestånd och ursäkt - TV4 Nyheterna](https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEh2Wks3MW9FaWRBT2hHMWdVR3huWnhIUnRsY3pKZUJmTzVBWlF1UHVEa0g2SVVVLUh5dXhwQmtCZjdnV0dGN1ZTOTFpN3lYTzBLN1c5ZmtRSldZSzhfdlh4NGlySkpVLXc5NG9zVjF3TXNWVFM4b0lDR1MwT1MwN1FHZE5EYjdXRWt1TndNSG54ZDBDMm9zTmNCdURDX1laNFd6OE1IVW9tMEFIa2RVcUdPUll6eVRqMm9PNG9iUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">narkolepsi</span>
-
-<span class="news-basis">Koppling: “narkolepsi” → förutsagd indikation ”narcolepsy” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEh2Wks3MW9FaWRBT2hHMWdVR3huWnhIUnRsY3pKZUJmTzVBWlF1UHVEa0g2SVVVLUh5dXhwQmtCZjdnV0dGN1ZTOTFpN3lYTzBLN1c5ZmtRSldZSzhfdlh4NGlySkpVLXc5NG9zVjF3TXNWVFM4b0lDR1MwT1MwN1FHZE5EYjdXRWt1TndNSG54ZDBDMm9zTmNCdURDX1laNFd6OE1IVW9tMEFIa2RVcUdPUll6eVRqMm9PNG9iUQ?oc=5)
 
 ---
 

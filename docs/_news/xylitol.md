@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Xylitol. 1 förutsagda indikationer."
 permalink: /news/xylitol/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Xylitol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Xylitol?">
-<strong>Xylitol</strong> har för närvarande <strong>3 nyhetsartiklar</strong> och 1 förutsagda indikationer.
+<strong>Xylitol</strong> har för närvarande <strong>2 nyhetsartiklar</strong> och 1 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -27,13 +27,13 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Xylitol med de s
 <ul>
 <li><strong>Evidensnivå</strong>: L5</li>
 <li><strong>Förutsagda indikationer (1)</strong>:<ul>
-<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningokocker</span></li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningokockinfektion</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/xylitol/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (3)
+## Relaterade nyheter (2)
 
 ### [Proaktiv vaccination: Skapa en "sköld" mot sjukdomen och minimera de olyckliga konsekvenserna av meningokockinfektion.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV29yc1VsbnY2U3Z1ZERtMGFjTjdhempCS1E2VWNFUmgwd3NfandVVG9hYkh3SGtiak9HTHpoczM0RDd4ZUduaXVqVUJHb1MtTzlWVlZiUzN4dVM0Vk4wd0pNZHhBYmUxdDdLaVNSY1dsdFNsMzZrTlUyZXhrTEwwY0R0TC1GRWxfMTRQUV8yOHNXUFNaM2lSVUVoTlNWbW1mUWNlTGEtZXljRnY3d1pKRHZlMA?oc=5)
 
@@ -52,16 +52,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV29yc1
 <span class="news-basis">Koppling: “meningokockinfektion” → förutsagd indikation ”meningococcal infection” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFhRVWF2QzZBWklFV0hTWS0ydzgwWS1CN1NnSXF2QWM5Y0g4aUNtV1ViOW1vR3VkN2Q5YV9pMDhnVUkwdlZfY0d6OG9HNUpCVG9sSmZ6Vk1Zamg2UzVyWjhjTnlBUGQ3TGNhUVFoREdYRF9jb3pPZW52RWxwbzNOUHQ0SlZfRTVvOGEtM0dvbGZTYnppOHJ1bmY4a3doRkNrQkozbC1B?oc=5)
-
----
-
-### [Christines son dog i ovanliga sjukdomen meningokocker: ”Tragiskt” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlZLZjYyWUN3dEwxUVh5SWdfendEWHVvQWZncktXRk9YcWlBV1VFNHNFMjdHRmtFbFFqZXY1SURteVpoTktSWFIxaFQyMXl4b3k3TnhkTXY1VnowRFBJZjlQUFYxckRqZVBPN0VlTGpVRURMRS00cnY0TkwwcmYxeVFCV2lLXzJwNDl6aUZfbEd2SXVaMmJyTy1FS3hJend3S1kzeDF0cU92MzRCSU9idA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">meningokocker</span>
-
-<span class="news-basis">Koppling: “meningokocker” → förutsagd indikation ”meningococcal infection” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlZLZjYyWUN3dEwxUVh5SWdfendEWHVvQWZncktXRk9YcWlBV1VFNHNFMjdHRmtFbFFqZXY1SURteVpoTktSWFIxaFQyMXl4b3k3TnhkTXY1VnowRFBJZjlQUFYxckRqZVBPN0VlTGpVRURMRS00cnY0TkwwcmYxeVFCV2lLXzJwNDl6aUZfbEd2SXVaMmJyTy1FS3hJend3S1kzeDF0cU92MzRCSU9idA?oc=5)
 
 ---
 

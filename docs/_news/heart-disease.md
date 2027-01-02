@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om hjärt-kärlsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 27 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 26 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärt-kärlsjukdom (heart disease)?">
-<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>26 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärt-kärlsjukdom” oc
 </ul>
 </div>
 
-## Relaterade nyheter (27)
+## Relaterade nyheter (26)
 
 ### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
 
@@ -237,14 +237,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNsZ3
 2026-12-08
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2x3Y2tSdEYzTEk3YV9kdTB0Q3BKRkFCRGdSenM2RUFZMU9zYTVBU3JuODhFcXZKTVd6RThsVlhGTHJaWmxYc0hlNTNXNl9JVXpGeXZKMFQ4aUF4eXR0b2hTR1N5SHlBX2dfNHFWcTBqUlJER0RlbUZ3TG5Jbllack8yZFNCZG9lMVhFQTBjMHdzcnpzX2dWSjgzQjJES2Vu?oc=5)
-
----
-
-### [Här är de vanligaste symptomen vid hjärtsvikt - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUFyTG9hR2ZXX015RjV2NUNYUW96blFHbjk3dTVyaXhRa3ZLZ3gzelFJUGVFMVh5UzIwTXdMZVJfV1ozV2NSdkJ1ZGI4RVpueGV1TTRZaTlfWVF6YV9tbVh1c3FkT1pGaTE0ZDZHSHlHN3N2R0RGeGJxNWZQMkQ2c3RJZno1RjJvcUdpLW02cUEzLThJUDh5eHpR?oc=5)
-
-2026-12-03
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUFyTG9hR2ZXX015RjV2NUNYUW96blFHbjk3dTVyaXhRa3ZLZ3gzelFJUGVFMVh5UzIwTXdMZVJfV1ozV2NSdkJ1ZGI4RVpueGV1TTRZaTlfWVF6YV9tbVh1c3FkT1pGaTE0ZDZHSHlHN3N2R0RGeGJxNWZQMkQ2c3RJZno1RjJvcUdpLW02cUEzLThJUDh5eHpR?oc=5)
 
 ---
 

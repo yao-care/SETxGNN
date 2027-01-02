@@ -73,6 +73,16 @@ Källa: [Dagens Medicin](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdT
 
 ---
 
+### [Postcovid – sök inte under fel stenar | Hanne Kjöller | SvD Ledare - Svenska Dagbladet](https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WjFUVl9xZGpaSVUwV3JwRzJUOGF4S3lBN24xekwwTWNWeEE1WGxNeWNHOGt4RXdYRHh0SC05NHViUkpmSzhya2FOWFpjbUhuLWlIUnFOSTlZaEh6TFFYZExXTF9FOW9ScFZzTEtseHo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">postcovid</span>
+
+<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
+
+Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WjFUVl9xZGpaSVUwV3JwRzJUOGF4S3lBN24xekwwTWNWeEE1WGxNeWNHOGt4RXdYRHh0SC05NHViUkpmSzhya2FOWFpjbUhuLWlIUnFOSTlZaEh6TFFYZExXTF9FOW9ScFZzTEtseHo?oc=5)
+
+---
+
 ### [Då blir vaccin mot vattkoppor gratis för barn i Sverige - Sveriges Radio](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1Zyei13X2pPbDFmTEVReWlnTXItVExNTlprSEl4czBZV1RtbUVqWFcwZFRxOEliTml3ZTBpQjlQSHhNdFVma1B5ZTlsZTVBTXJSN2p1U2ZqYngzY19jX05iVU1XR0RiVTh1RjB2ODNQV2NqMXBrSW5xOXpyWWx1dGIxZkdtOVFnUnlYeEFZa0Rqcm5yOGNV?oc=5)
 
 2026-12-30 <span class="news-indication-tag">vattkoppor</span>
@@ -320,16 +330,6 @@ Källa: [Nya Lidköpings-Tidningen](https://news.google.com/rss/articles/CBMihwF
 <span class="news-basis">Koppling: “vattkoppor” → förutsagd indikation ”chickenpox” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM01rWmxhWlBCSzU2ZndFb3pwaE01RmlIUkpQT3R4WHQ4V1lpMEhScmE5VDNvNE9ubEdpUktzQndvRFdoUkliRkZjd0RMVVp0UDNYVm41U1VSTXJvNVZ3MDdXRjE5NEN4cFZ1QzlYQU82Yk1KZ0FtNVJVVEdhekhKVEVIRnVZTFc1ZFptODgtVjQxU3M?oc=5)
-
----
-
-### [Ger råd vid PEM i ny vägledning om postcovid](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">postcovid</span>
-
-<span class="news-basis">Koppling: “postcovid” → förutsagd indikation ”sequela of COVID-19” (L5)</span>
-
-Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5)
 
 ---
 

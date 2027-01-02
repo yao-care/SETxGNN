@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Dorzolamide. 7 förutsagda indikationer."
 permalink: /news/dorzolamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Dorzolamide?">
-<strong>Dorzolamide</strong> har för närvarande <strong>17 nyhetsartiklar</strong> och 7 förutsagda indikationer.
+<strong>Dorzolamide</strong> har för närvarande <strong>16 nyhetsartiklar</strong> och 7 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Dorzolamide med 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (17)
+## Relaterade nyheter (16)
 
 ### [Fler och fler unga människor söker läkarvård för håravfall och skallighet.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
 
@@ -198,16 +198,6 @@ Källa: [Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE
 <span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
-
----
-
-### [Så stoppar du håravfall – läkaren reder ut - TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
-
-2026-12-03 <span class="news-indication-tag">håravfall</span>
-
-<span class="news-basis">Koppling: “håravfall” → förutsagd indikation ”alopecia” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
 
 ---
 

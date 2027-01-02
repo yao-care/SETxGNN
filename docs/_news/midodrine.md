@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Midodrine?">
-<strong>Midodrine</strong> har för närvarande <strong>46 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Midodrine</strong> har för närvarande <strong>44 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Midodrine med de
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (46)
+## Relaterade nyheter (44)
 
 ### [Adhd-medicin missbrukas för viktnedgång – allvarliga risker - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0hPc1JkMHZ4cVhDM0F4RHByR3ZrNmQzbTJxa3BwSzIyWl9VbFZaUXhIWWNKN2Yzek41QkIzTjd5ZWlQU01tMW96T3VoeVpUMVhyZUZqN0RRUk9OTU5Mbk9OMF9oNEpHNXNwNE9aVVpsUUZKYWM5el96SEdCOTNGdlBCazM4Z2E1NDE0?oc=5)
 
@@ -481,26 +481,6 @@ Källa: [Kvartal](https://news.google.com/rss/articles/CBMijAFBVV95cUxObm1ReG14a
 <span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEN3EyQlVKdU9PTnZvTi1vWWtJR0RaSTBFZWh0RDdYcUdNNklZQ0Vudmx4OGZJeG5NTGVKcVNQMWs4VmF5SFc4Y3Jn?oc=5)
-
----
-
-### [Anders Bagge om sin adhd-diagnos: ”Jag älskar den” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFlcmxGakEtbTMtbnMwRWJ5aTB1OGhodXJtQTh2SEJEY1M5bHhsTGhRdFdIbkJwYl9tMmhQQUhib2prNVFaN0xyUUZfdWR0V2xONDIzU19qUFRpOXE4YmwyWUR2VkxDeWFtdW9tRkpYZ1NvWHJLUG5pZUFXY2NpZndQbTk4cFNwbnJxckd5c0lwRVI1dVlVMUNjZWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFlcmxGakEtbTMtbnMwRWJ5aTB1OGhodXJtQTh2SEJEY1M5bHhsTGhRdFdIbkJwYl9tMmhQQUhib2prNVFaN0xyUUZfdWR0V2xONDIzU19qUFRpOXE4YmwyWUR2VkxDeWFtdW9tRkpYZ1NvWHJLUG5pZUFXY2NpZndQbTk4cFNwbnJxckd5c0lwRVI1dVlVMUNjZWc?oc=5)
-
----
-
-### [Han skapade appen han själv saknade efter adhd-diagnosen](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1NURzRCdGxGeXNCRE1DdmVGblFrdXVoY0tmTzhXcnZuanZyU0N3dWNHTzhza3FTZEFVbXBIY1AzYzRKNzBhSGhxRkMxeEQ4TU5GRHFFd20tS1UzT0kwbVNRRE9tQ241ZFlxTlNhVlVaTDdXMF84U1l3SjBwUGZZMVRzVGMtU3RMbDJr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [HD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1NURzRCdGxGeXNCRE1DdmVGblFrdXVoY0tmTzhXcnZuanZyU0N3dWNHTzhza3FTZEFVbXBIY1AzYzRKNzBhSGhxRkMxeEQ4TU5GRHFFd20tS1UzT0kwbVNRRE9tQ241ZFlxTlNhVlVaTDdXMF84U1l3SjBwUGZZMVRzVGMtU3RMbDJr?oc=5)
 
 ---
 

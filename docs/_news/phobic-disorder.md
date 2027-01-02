@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om fobi (phobic disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om fobi (phobic disorder). 13 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om fobi (phobic disorder). 11 artiklar, 1 relaterade läkemedel."
 permalink: /news/phobic-disorder/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om fobi (phobic disorder)?">
-<strong>fobi (phobic disorder)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>fobi (phobic disorder)</strong> har för närvarande <strong>11 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”fobi” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (13)
+## Relaterade nyheter (11)
 
 ### [Anna Brolin: ”Du bidrar till min fobi!” - TV4 Nyheterna](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2poZ1Y4WW81YjN0VnlGczFWT2J4SkczdjZETGhVamVibmwzZ2tGN1ZsYkwyVGJZT01OcTBkNURXVy1CRWJtTTBGQm9GWHdjLWFCZlpGM0drWmxrdTVUcHpOcmxPYUxaRmJ0d08yUk5jV05ZcFJyMVhESUF1ZE81RE5ZWlZKYkMySGF1TA?oc=5)
 
@@ -117,22 +117,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHZ
 2026-12-10
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmdYT3BLRU9DZ3NILUF1Z1BBV3pvd0JINHRqMm9MYmdEZk1IMUNWeXJHbnFTbWFKOXBybXpUNHpyQWNqSXJuT2NLVlBUY04yMms5bDljZjhLcmlvZVZQYl9wb2hEX2VURDNYTnhydk5TMW84LTR3TUJXdEdNNkthakttb2pVVk1QazdyS0N3Z0NOYkV1SDI2VWFHRQ?oc=5)
-
----
-
-### [David Lindgren utmanar sin orm-fobi i Fortet - TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVprTWNXdHJPMU9KdDdwYV9ZZXd5aU14dGpsWG5SUjhUYmFCcW9nQXNxdlNoWl9MOUNoMGZLN2dLSVRHMnBRQVhLTDR4dXV6bUZKUnpUamlfUE5UYXJlLU5wNWl3UERYOVNiTVBMdXVFX3A1X0ZBOFAwM2JnM1RpSWh5TzFCYUlFYW9HSWRTbHktOG93clI4cQ?oc=5)
-
-2026-12-03
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVprTWNXdHJPMU9KdDdwYV9ZZXd5aU14dGpsWG5SUjhUYmFCcW9nQXNxdlNoWl9MOUNoMGZLN2dLSVRHMnBRQVhLTDR4dXV6bUZKUnpUamlfUE5UYXJlLU5wNWl3UERYOVNiTVBMdXVFX3A1X0ZBOFAwM2JnM1RpSWh5TzFCYUlFYW9HSWRTbHktOG93clI4cQ?oc=5)
-
----
-
-### [Så bor humorduon Dilan & Moa ihop med barn och partners: "Fobi mot kärnfamiljen" - Hem & Hyra](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXBUY3pXUlhhd0JzbnhZUG5IaE41UTZxdGdzaFpadEFWb2VRUmRObnZWTnBUZE1HbURvYVJxZlpsSGwtLVp5bzlVZXFfR0VPbVVGY2VFNkR6Z3hYNzNuSm8yX1h5aTNNdE5MS29zVmFmNnQ4NFpKNnlqbjEwLVlYSDdmRkF1WnJpalE5TjB4Nk1DUHlyakZmNVRyY2kwelpDVnhYR2RJNlJucFpiUlE?oc=5)
-
-2026-12-03
-
-Källa: [Hem & Hyra](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXBUY3pXUlhhd0JzbnhZUG5IaE41UTZxdGdzaFpadEFWb2VRUmRObnZWTnBUZE1HbURvYVJxZlpsSGwtLVp5bzlVZXFfR0VPbVVGY2VFNkR6Z3hYNzNuSm8yX1h5aTNNdE5MS29zVmFmNnQ4NFpKNnlqbjEwLVlYSDdmRkF1WnJpalE5TjB4Nk1DUHlyakZmNVRyY2kwelpDVnhYR2RJNlJucFpiUlE?oc=5)
 
 ---
 

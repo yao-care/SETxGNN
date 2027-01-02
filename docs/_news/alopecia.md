@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om håravfall (alopecia)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om håravfall (alopecia). 13 artiklar, 10 relaterade läkemedel."
+description: "Hälsonyheter om håravfall (alopecia). 12 artiklar, 10 relaterade läkemedel."
 permalink: /news/alopecia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om håravfall (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om håravfall (alopecia)?">
-<strong>håravfall (alopecia)</strong> har för närvarande <strong>13 nyhetsartiklar</strong> och 10 relaterade läkemedel.
+<strong>håravfall (alopecia)</strong> har för närvarande <strong>12 nyhetsartiklar</strong> och 10 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”håravfall” och listar 
 </ul>
 </div>
 
-## Relaterade nyheter (13)
+## Relaterade nyheter (12)
 
 ### [Fler och fler unga människor söker läkarvård för håravfall och skallighet.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjNJYi1MNnNVeG1rcVN5cVltZXhGcVlVSU1WTXVwOFpaTVM0YWE3SURhRHVVX0E4bEtWOTd0Wm5IeUZtdUo4ajlGTmdHUkRyWUdsMkp0d1B6dko1OXZGNnlWOWZWMVBCTjl5aGtxUExJOW9kMmp4QnNHaGtURkZ2OXp1Qm5KQQ?oc=5)
 
@@ -134,14 +134,6 @@ Källa: [Allt om Norrtälje](https://news.google.com/rss/articles/CBMifEFVX3lxTE
 2026-12-03
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEd6SXliQ3hyWVBYa2NmQnMwRnVUcDNPeFpYdFN3bk9mYklSbFhDTFVUZVAxdHBxYlBtV1duWXhXVGhCZkF5ZE1IenhlUjREU2FhNDluN1doSjhQWVRsM2lBeVVsT3NPOFlpQmViNnJVVi1sUnJwRjdiZnhGVDdpZGVYb2g3aUFlX3Mxc3F6TFFJSnFXdmxSSlJ6S25IN0NNaW1WZ3FleE5mSjZSaHhEbUxSNA?oc=5)
-
----
-
-### [Så stoppar du håravfall – läkaren reder ut - TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
-
-2026-12-03
-
-Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnlFeTJEYmZ0TEMxcVZmYjZyYkJXeHg5X05PcGhHWW10dmplTEZ5RHZ1dXZZdGxkV0NpYVU0M3pSbUI4bU9ENjdRdWF4MGlqTl8wb1RJeTNkRnJlQ0I3WnF6MXJMaDBrRVZGblpkTXR5NzhGTmdXM0FHTXZsVnIwRGdJeVhFcWpyQ2x4eThFcURCa1k?oc=5)
 
 ---
 

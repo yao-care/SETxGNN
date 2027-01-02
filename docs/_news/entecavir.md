@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Entecavir?">
-<strong>Entecavir</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 9 förutsagda indikationer.
+<strong>Entecavir</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 9 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Entecavir med de
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (27)
 
 ### [Finns det fortfarande risk för levercancer även efter att man tillfrisknat från hepatit C?](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQTdHRjhaZEhtWHJBVHdzUmZzMHdUeEtvMnh4ZUdxTktfNzQ5T2lkbk0tQ2dUQzFzSjdtWFVVUW40b0R0Zl85U0ZObWJZQ3RqV09yN2RlMmFkdWdSdUpVaWU5YXZMR1VYTHFOUjBmQk1ya3d1bmx3d1V1OFhhREVWY3NTVEhtQQ?oc=5)
 
@@ -310,16 +310,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZ1pSMn
 <span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
 
 Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY19aOEc1bzl1ZkMxWHoxVVRfNjlzZ3ppSVNjeDJadmlmRTd1UDRIOUh6bi1iWXpidmRkNzFuYWM3Z28wLU5wdk9iLUpZdENKSkE3N2NBYUJCUW5wcVU3NF9JYVR6dzRJU0ZJQVZxM0puRkdVX3hteVlGTFRHQVZKMTBRZ0VINzFVMkl4eVRpQS00ZmE4UGN2ejNxMmlsa3FJZlZaeVdRNHRmUQ?oc=5)
-
----
-
-### [Cam Lam kommun lanserar den nationella aktionsmånaden för förebyggande och kontroll av hiv/aids år 2026.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Koppling: “aids” → förutsagd indikation ”HIV-sjukdom (HIV infectious disease)” (L5)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3VWbGw2bHBuOENJcWhZRThiUk1RaXN4SFRVNTQzSVR5UXF4TTNRM3VYMlc0YlpCWTJZQnBTXy1XR1Znc2V6TFpEbmQxUEp1cnpWRHJoU29ScnVuQnI1b1dzVGZNQWtETXhkb3A0dkFWZ0k5TzhLNzBtQkxFaklMZzRneVJNS1AxM3Y0Z1Q5R0FvLUUxRVcyQmNmQUloV1RLLVlr?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYll0R1BDNlNFdmhkTWVJT1dYTnhGRTlnVXBROXFVQVZVRkZoVElEMUFYenNPTDAwZWtVbEpURzNSMnllUVNfY0I2ejA3ZGNCVWRvakpBUnY0bG9IV3NEa3gxUnQ2bWxSbmUzMDhhb1Y5d2x5SVRSNTRJbG1qRmViUmc5UTI2a2JCRF9CY2lzeVVaaFNyQ190VHpOTXNZSHFaakZlTHRsZzZRUQ?oc=5)
 
 ---
 

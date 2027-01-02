@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om postcovid (sequela of covid-19). 10 artiklar, 1 relaterade läkemedel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om postcovid (sequela of covid-19)
@@ -31,6 +31,14 @@ Den här sidan samlar de senaste hälsonyheterna om ”postcovid” och listar s
 </div>
 
 ## Relaterade nyheter (10)
+
+### [Postcovid – sök inte under fel stenar | Hanne Kjöller | SvD Ledare - Svenska Dagbladet](https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WjFUVl9xZGpaSVUwV3JwRzJUOGF4S3lBN24xekwwTWNWeEE1WGxNeWNHOGt4RXdYRHh0SC05NHViUkpmSzhya2FOWFpjbUhuLWlIUnFOSTlZaEh6TFFYZExXTF9FOW9ScFZzTEtseHo?oc=5)
+
+2026-12-31
+
+Källa: [Svenska Dagbladet](https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WjFUVl9xZGpaSVUwV3JwRzJUOGF4S3lBN24xekwwTWNWeEE1WGxNeWNHOGt4RXdYRHh0SC05NHViUkpmSzhya2FOWFpjbUhuLWlIUnFOSTlZaEh6TFFYZExXTF9FOW9ScFZzTEtseHo?oc=5)
+
+---
 
 ### [Karolinska ska kunna ta emot fler med postcovid](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbkprYnFVd3AwUjBoOUJpMGIyVDBGdjVmX1k2MFpwUFJsRk1XUDhLS2ZUZjdtbE5sdFJ1YnVSYk8wYTdwVjdDWGlOTmZRUjdubjJRbUZrXy1QRjhHWVJHUnlqZkVqbUJmQlVBeEF6TjFHNnNGM2kyQTJoUzJtdWc5VUVQQW9yOHBQWG5TVDczX3BsT1RL?oc=5)
 
@@ -101,14 +109,6 @@ Källa: [Dagens Juridik](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY2
 2026-12-07
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMigAFBVV95cUxOeG5iWVdzdVR5bGx2UWp3bG9hRDlpYzBkak1HdXJnd2k2ZmktNk5CMFhFU1dtTm5KdHF3eFpkX1BCMEQxdnBkSjBkMGZDazlET0IycHpoc0hoRWZlYkhlZWs5Sm1BUXBUaHQ4anAwNUl0eWZhRHhDM3paV1Ixai1qRw?oc=5)
-
----
-
-### [Ger råd vid PEM i ny vägledning om postcovid](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5)
-
-2026-12-03
-
-Källa: [Läkartidningen](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5XV0NOTC1pMmw0X0xjRmhpTkhzNVFpZUlUUUpwb0xrU0YyX2V2WkxKVGdtTWcyTC1ud3ZwTko4WVdLZ1RybmVFRlprU1BXZEsxUGRraEdGTlJSam91elBLcGVvRUtQU3BQWDFmczc5RG9WX1htYjhxbk42TDd2LXFWbzhZZw?oc=5)
 
 ---
 
