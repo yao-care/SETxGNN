@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjärt-kärlsjukdom (heart disease)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 28 artiklar, 1 relaterade läkemedel."
+description: "Hälsonyheter om hjärt-kärlsjukdom (heart disease). 27 artiklar, 1 relaterade läkemedel."
 permalink: /news/heart-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om hjärt-kärlsjukdom (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om hjärt-kärlsjukdom (heart disease)?">
-<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 1 relaterade läkemedel.
+<strong>hjärt-kärlsjukdom (heart disease)</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 1 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Den här sidan samlar de senaste hälsonyheterna om ”hjärt-kärlsjukdom” oc
 </ul>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (27)
 
 ### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
 
@@ -245,14 +245,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2x3Y2
 2026-12-03
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUFyTG9hR2ZXX015RjV2NUNYUW96blFHbjk3dTVyaXhRa3ZLZ3gzelFJUGVFMVh5UzIwTXdMZVJfV1ozV2NSdkJ1ZGI4RVpueGV1TTRZaTlfWVF6YV9tbVh1c3FkT1pGaTE0ZDZHSHlHN3N2R0RGeGJxNWZQMkQ2c3RJZno1RjJvcUdpLW02cUEzLThJUDh5eHpR?oc=5)
-
----
-
-### [Professor Alain Carpentier, som räddade livet på många vietnamesiska barn med medfödd hjärtsjukdom, har avlidit vid 93 års ålder.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5)
-
-2026-12-03
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5)
 
 ---
 

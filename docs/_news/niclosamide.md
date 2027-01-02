@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Niclosamide. 10 förutsagda indikationer."
 permalink: /news/niclosamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om Niclosamide?">
-<strong>Niclosamide</strong> har för närvarande <strong>28 nyhetsartiklar</strong> och 10 förutsagda indikationer.
+<strong>Niclosamide</strong> har för närvarande <strong>27 nyhetsartiklar</strong> och 10 förutsagda indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <ul>
 <li><strong>Evidensnivå</strong>: L4</li>
 <li><strong>Förutsagda indikationer (10)</strong>:<ul>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 hjärtsjukdom</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 hjärtsvikt</span></li>
 <li>Laubry-Pezzi syndrome</li>
 <li>Pierre Robin syndrome associated with a chromosomal anomaly</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
@@ -42,7 +42,7 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Niclosamide med 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">Se hela läkemedelsrapporten →</a></p>
 </div>
 
-## Relaterade nyheter (28)
+## Relaterade nyheter (27)
 
 ### [Fira nyår ihop: 19 procent högre risk för hjärt-kärlsjukdom](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDJSRVlQNXhpT3d6TGc3a09zMU00NlVRZGxRLXRyYnhZSlVVT2RBTnFmME8ySTJuSFpIMkNCTkRQQXNEUmhtQ2ltVEZ2ckNQZlJEMWlOdVNRQ0tKck1wQ0VmZlllYmtISmd1R2QxNU9tTndnUEhBcVNfc2RrMDk4N3ZYVEpldkJQLXV4VGVvY20?oc=5)
 
@@ -311,16 +311,6 @@ Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2x3Y2
 <span class="news-basis">Koppling: “hjärtsvikt” → förutsagd indikation ”heart disease” (L4)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUFyTG9hR2ZXX015RjV2NUNYUW96blFHbjk3dTVyaXhRa3ZLZ3gzelFJUGVFMVh5UzIwTXdMZVJfV1ozV2NSdkJ1ZGI4RVpueGV1TTRZaTlfWVF6YV9tbVh1c3FkT1pGaTE0ZDZHSHlHN3N2R0RGeGJxNWZQMkQ2c3RJZno1RjJvcUdpLW02cUEzLThJUDh5eHpR?oc=5)
-
----
-
-### [Professor Alain Carpentier, som räddade livet på många vietnamesiska barn med medfödd hjärtsjukdom, har avlidit vid 93 års ålder.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hjärtsjukdom</span>
-
-<span class="news-basis">Koppling: “hjärtsjukdom” → förutsagd indikation ”heart disease” (L4)</span>
-
-Källa: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdWsycVZCV2U5NzdEYnFTS3hhWFI1Q3dlMnpDV3ByQXVKcWFoanAydmNMZTgyNmtrajFUbmlKdG5qOUV0cTk5QS02cGpCc05LeEE2M01jU3d5OU5zUl9aMUVqaFQ5Z2pmanQzNjZXQm5vMkljOElIZlB1WGlXSHg4SjhjZ0M4YklNLWowd3lZcGRqUUtRcDBMT0QzN0xMS08teU0xRlFOOTM5eW5XaWc1SGhnT19IRlF4bktJbFY0d05fdw?oc=5)
 
 ---
 

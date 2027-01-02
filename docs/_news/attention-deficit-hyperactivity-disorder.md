@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Hälsonyheter
 nav_exclude: true
-description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 47 artiklar, 11 relaterade läkemedel."
+description: "Hälsonyheter om ADHD (attention deficit-hyperactivity disorder). 46 artiklar, 11 relaterade läkemedel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Vilka nyheter finns om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>47 nyhetsartiklar</strong> och 11 relaterade läkemedel.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har för närvarande <strong>46 nyhetsartiklar</strong> och 11 relaterade läkemedel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Den här sidan samlar de senaste hälsonyheterna om ”ADHD” och listar separa
 </ul>
 </div>
 
-## Relaterade nyheter (47)
+## Relaterade nyheter (46)
+
+### [Adhd-medicin missbrukas för viktnedgång – allvarliga risker - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0hPc1JkMHZ4cVhDM0F4RHByR3ZrNmQzbTJxa3BwSzIyWl9VbFZaUXhIWWNKN2Yzek41QkIzTjd5ZWlQU01tMW96T3VoeVpUMVhyZUZqN0RRUk9OTU5Mbk9OMF9oNEpHNXNwNE9aVVpsUUZKYWM5el96SEdCOTNGdlBCazM4Z2E1NDE0?oc=5)
+
+2027-01-02
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0hPc1JkMHZ4cVhDM0F4RHByR3ZrNmQzbTJxa3BwSzIyWl9VbFZaUXhIWWNKN2Yzek41QkIzTjd5ZWlQU01tMW96T3VoeVpUMVhyZUZqN0RRUk9OTU5Mbk9OMF9oNEpHNXNwNE9aVVpsUUZKYWM5el96SEdCOTNGdlBCazM4Z2E1NDE0?oc=5)
+
+---
 
 ### [Ökning av adhd-diagnoser hos medelålders kvinnor i Stockholm - Sveriges Radio](https://news.google.com/rss/articles/CBMingFBVV95cUxNV2pfSVI1Q0N3aS1LbjVMUTVmRjVPVlkyZy1Id21pbjQ0aVhzVUNGQlFkVlNKVDBKSHgybnZYV2ttZVY0SjZrX2Q2NW9TaS14N3V0RXpuWFJTcG5KYllVSDlydG13N1dXMDhmV0E1akZ6V0ZiUUpHa1lsa1VPVHRiaTlvZXpCdnNtMUpBMnFhTUd1WjRaanVleWJxbkdJZw?oc=5)
 
@@ -399,22 +407,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTF
 2026-12-03
 
 Källa: [HD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ1NURzRCdGxGeXNCRE1DdmVGblFrdXVoY0tmTzhXcnZuanZyU0N3dWNHTzhza3FTZEFVbXBIY1AzYzRKNzBhSGhxRkMxeEQ4TU5GRHFFd20tS1UzT0kwbVNRRE9tQ241ZFlxTlNhVlVaTDdXMF84U1l3SjBwUGZZMVRzVGMtU3RMbDJr?oc=5)
-
----
-
-### [Theresia nekas adhd-utredning: ”Jag missköter inte mitt jobb” - Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlN4MjBKMkZHY2ppaEd1bzJiaHVsT2MtdV9DbTlVdWxsLTN2S29mTngxdTBrZm5qaE5PSXBNNzlGbVUxekwzUGtQMU9QS09PQzRVcWEwd0lnbEY5RTV5MllOOXYwcUhGVEZsMjM2dGtxVm5nRFg5SThxSXBXa24tT0p3eVBtanY1U1RZUUxsQmFKQQ?oc=5)
-
-2026-12-03
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlN4MjBKMkZHY2ppaEd1bzJiaHVsT2MtdV9DbTlVdWxsLTN2S29mTngxdTBrZm5qaE5PSXBNNzlGbVUxekwzUGtQMU9QS09PQzRVcWEwd0lnbEY5RTV5MllOOXYwcUhGVEZsMjM2dGtxVm5nRFg5SThxSXBXa24tT0p3eVBtanY1U1RZUUxsQmFKQQ?oc=5)
-
----
-
-### [Långa ADHD-köer gör att vuxna patienter hamnar i kläm - Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW9sV3ZTMEM0Y0oyQkptVW1ZNGxpdXFmZ0VIMUZhU0FMS2V6THhyVVhRbDBmY3FjcGE1eW14bU9yWHpWV1ZrQV9LamJDX3FPS0J3Z0pTams1d1hrMW45TEhCcmxHdDZDd3JhdVhNRkN1bnBVUno0MG5YLXdudjlMdFpFVVpaQzJuMFQzVDhYZnRfOGxa?oc=5)
-
-2026-12-03
-
-Källa: [Sveriges Radio](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW9sV3ZTMEM0Y0oyQkptVW1ZNGxpdXFmZ0VIMUZhU0FMS2V6THhyVVhRbDBmY3FjcGE1eW14bU9yWHpWV1ZrQV9LamJDX3FPS0J3Z0pTams1d1hrMW45TEhCcmxHdDZDd3JhdVhNRkN1bnBVUno0MG5YLXdudjlMdFpFVVpaQzJuMFQzVDhYZnRfOGxa?oc=5)
 
 ---
 

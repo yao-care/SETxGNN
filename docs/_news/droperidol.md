@@ -5,7 +5,7 @@ parent: Hälsonyheter
 nav_exclude: true
 description: "Hälsonyheter om Droperidol. 10 förutsagda indikationer."
 permalink: /news/droperidol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Droperidol
@@ -43,6 +43,16 @@ Den här sidan kombinerar de AI-förutsagda indikationerna för Droperidol med d
 </div>
 
 ## Relaterade nyheter (50)
+
+### [Adhd-medicin missbrukas för viktnedgång – allvarliga risker - Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0hPc1JkMHZ4cVhDM0F4RHByR3ZrNmQzbTJxa3BwSzIyWl9VbFZaUXhIWWNKN2Yzek41QkIzTjd5ZWlQU01tMW96T3VoeVpUMVhyZUZqN0RRUk9OTU5Mbk9OMF9oNEpHNXNwNE9aVVpsUUZKYWM5el96SEdCOTNGdlBCazM4Z2E1NDE0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Källa: [Svenska Epoch Times](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0hPc1JkMHZ4cVhDM0F4RHByR3ZrNmQzbTJxa3BwSzIyWl9VbFZaUXhIWWNKN2Yzek41QkIzTjd5ZWlQU01tMW96T3VoeVpUMVhyZUZqN0RRUk9OTU5Mbk9OMF9oNEpHNXNwNE9aVVpsUUZKYWM5el96SEdCOTNGdlBCazM4Z2E1NDE0?oc=5)
+
+---
 
 ### [Ökning av adhd-diagnoser hos medelålders kvinnor i Stockholm - Sveriges Radio](https://news.google.com/rss/articles/CBMingFBVV95cUxNV2pfSVI1Q0N3aS1LbjVMUTVmRjVPVlkyZy1Id21pbjQ0aVhzVUNGQlFkVlNKVDBKSHgybnZYV2ttZVY0SjZrX2Q2NW9TaS14N3V0RXpuWFJTcG5KYllVSDlydG13N1dXMDhmV0E1akZ6V0ZiUUpHa1lsa1VPVHRiaTlvZXpCdnNtMUpBMnFhTUd1WjRaanVleWJxbkdJZw?oc=5)
 
@@ -531,16 +541,6 @@ Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMijgFBVV95cUxNakM
 <span class="news-basis">Koppling: “Tourettes syndrom” → förutsagd indikation ”Tourette syndrome” (L5)</span>
 
 Källa: [TV4 Nyheterna](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzI5ZFZETkNBM3lRUEdrbjVQOWRJQV9kTmlKWWV1UEs4Nlp3ZUdWOWdqNjg0SDZ1c3JmNlMzaFQ2dFd6QnFDd2dERGVvUFhqV1NOOUZzV0F2MDhvb2NZR1hVUDNvblVKS3Z6V2lhRWg1aE9vQ2dlRnFfSVVYSDRxS2Y5TUs3M2JGTTUtQUxXdURGSHFqQ28xQXdCSktTRDB5RTl0M3BJUmVhY2pPX2pweWlaVGM3dw?oc=5)
-
----
-
-### [Efter drygt 3 000 hjärnavbildningar: Forskare gör häpnadsväckande upptäckt om orsaken till adhd och autism - Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckw4bXplUlhwVHFibmJiejdQdTEzTzlSSXZ0bVVyS1d4ZzRkdTljYmlSRmE4UGRWWmNUZDlMU3RfeHR6UHNLcEdNUFpaVUkwTjVaOXRIbXNXT2FfUXlCdXhIMHRPN3ZzUy1wTXJIN1A2ZWlvSDhiR3hpQzY3a1Y2TEQtenRHTVFGcFF5ZFdrOUV3Q0pFdFhLWTFDUmloZlVVUWVkM1M3S1hxTVAyYUxpNTBkYkdSRFlJNE9MZkxnREwxWjE0bExlTk9xSUMwdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Koppling: “ADHD” → förutsagd indikation ”ADHD (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Källa: [Illustrerad Vetenskap](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckw4bXplUlhwVHFibmJiejdQdTEzTzlSSXZ0bVVyS1d4ZzRkdTljYmlSRmE4UGRWWmNUZDlMU3RfeHR6UHNLcEdNUFpaVUkwTjVaOXRIbXNXT2FfUXlCdXhIMHRPN3ZzUy1wTXJIN1A2ZWlvSDhiR3hpQzY3a1Y2TEQtenRHTVFGcFF5ZFdrOUV3Q0pFdFhLWTFDUmloZlVVUWVkM1M3S1hxTVAyYUxpNTBkYkdSRFlJNE9MZkxnREwxWjE0bExlTk9xSUMwdw?oc=5)
 
 ---
 
